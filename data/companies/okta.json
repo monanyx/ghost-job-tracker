@@ -163,6 +163,10 @@
   {
    "date": "2026-11-28",
    "open": 360
+  },
+  {
+   "date": "2026-11-29",
+   "open": 360
   }
  ],
  "jobs": {
@@ -452,7 +456,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/7273087?gh_jid=7273087"
   },
   "7307866": {
-   "closed_at": null,
+   "closed_at": "2026-11-29T12:36:25+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-22T08:55:54+00:00",
@@ -1007,18 +1011,18 @@
    "url": "https://www.okta.com/company/careers/opportunity/7774234?gh_jid=7774234"
   },
   "7780376": {
-   "closed_at": "2026-10-23T08:50:35+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-22T08:55:54+00:00",
-   "fp": "senior software engineer java @ bengaluru, india",
-   "location": "Bengaluru, India",
+   "fp": "senior software engineer @ bengaluru",
+   "location": "Bengaluru",
    "posted_at": "2026-10-22T07:41:58+00:00",
    "posted_history": [
     "2026-10-22T07:41:58+00:00"
    ],
-   "reopened": 0,
-   "title": "Senior Software Engineer - Java",
+   "reopened": 1,
+   "title": "Senior Software Engineer - (Java & System design)",
    "url": "https://www.okta.com/company/careers/opportunity/7780376?gh_jid=7780376"
   },
   "7780488": {
@@ -5702,7 +5706,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/8255902?gh_jid=8255902"
   },
   "8255904": {
-   "closed_at": null,
+   "closed_at": "2026-11-29T12:36:25+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -9390,6 +9394,21 @@
    "reopened": 0,
    "title": "Senior Software Engineer (Java & System design)",
    "url": "https://www.okta.com/company/careers/opportunity/8411579?gh_jid=8411579"
+  },
+  "8411945": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-11-29T12:36:25+00:00",
+   "fp": "sr director finance legal people business systems @ bengaluru",
+   "location": "Bengaluru",
+   "posted_at": "2026-11-26T08:13:45+00:00",
+   "posted_history": [
+    "2026-11-26T08:13:45+00:00"
+   ],
+   "reopened": 0,
+   "title": "Sr. Director, Finance, Legal & People Business Systems",
+   "url": "https://www.okta.com/company/careers/opportunity/8411945?gh_jid=8411945"
   },
   "8415766": {
    "closed_at": null,

@@ -163,6 +163,10 @@
   {
    "date": "2026-11-28",
    "open": 3000
+  },
+  {
+   "date": "2026-11-29",
+   "open": 3000
   }
  ],
  "jobs": {
@@ -20027,7 +20031,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000151330650"
   },
   "744000151332329": {
-   "closed_at": null,
+   "closed_at": "2026-11-29T12:36:25+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -91082,7 +91086,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163282568"
   },
   "744000163283099": {
-   "closed_at": null,
+   "closed_at": "2026-11-29T12:36:25+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-24T14:17:17+00:00",
@@ -97425,6 +97429,36 @@
    "reopened": 0,
    "title": "Manufacturing Engineer – Molding (Thermoplastic Injection Process)",
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164121139"
+  },
+  "744000164164169": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-11-29T12:36:25+00:00",
+   "fp": "deputy manager eaxle emc hv safety engineer @ bengaluru, karnataka, india",
+   "location": "Bengaluru, Karnataka, India",
+   "posted_at": "2026-11-29T02:28:32+00:00",
+   "posted_history": [
+    "2026-11-29T02:28:32+00:00"
+   ],
+   "reopened": 0,
+   "title": "Deputy manager_eAxle EMC & HV safety engineer",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164164169"
+  },
+  "744000164171864": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-11-29T12:36:25+00:00",
+   "fp": "sap s4hana data migration manager @ bangalore, , india",
+   "location": "bangalore, , India",
+   "posted_at": "2026-11-29T07:12:43+00:00",
+   "posted_history": [
+    "2026-11-29T07:12:43+00:00"
+   ],
+   "reopened": 0,
+   "title": "SAP S4HANA Data Migration – Manager",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164171864"
   }
  }
 }

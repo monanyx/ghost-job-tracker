@@ -163,6 +163,10 @@
   {
    "date": "2026-11-28",
    "open": 352
+  },
+  {
+   "date": "2026-11-29",
+   "open": 352
   }
  ],
  "jobs": {
@@ -2777,7 +2781,7 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8056720"
   },
   "8063637": {
-   "closed_at": null,
+   "closed_at": "2026-11-29T12:36:25+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6137,7 +6141,7 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8301854"
   },
   "8301900": {
-   "closed_at": "2026-11-28T12:22:48+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6147,7 +6151,7 @@
    "posted_history": [
     "2026-10-19T21:14:24+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Staff ML Accelerator Architect",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8301900"
   },
@@ -7187,7 +7191,7 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8360529"
   },
   "8360600": {
-   "closed_at": null,
+   "closed_at": "2026-11-29T12:36:25+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-07T10:41:11+00:00",
@@ -7605,6 +7609,21 @@
    "reopened": 0,
    "title": "2027 Summer Intern, PhD, Driver Understanding and Evaluation, Large Model Evaluation",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8415223"
+  },
+  "8422771": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-11-29T12:36:25+00:00",
+   "fp": "senior systems engineer vehicle security @ mountain view, ca, usa",
+   "location": "Mountain View, CA, USA",
+   "posted_at": "2026-11-28T15:01:30+00:00",
+   "posted_history": [
+    "2026-11-28T15:01:30+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Systems Engineer, Vehicle Security",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8422771"
   }
  }
 }

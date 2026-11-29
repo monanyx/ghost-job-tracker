@@ -163,6 +163,10 @@
   {
    "date": "2026-11-28",
    "open": 387
+  },
+  {
+   "date": "2026-11-29",
+   "open": 387
   }
  ],
  "jobs": {
@@ -484,7 +488,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/0a3c2861-e0e0-4c37-b3a8-9b72f24234e1"
   },
   "0a8ca756-7d41-46cc-8cde-960af47658b2": {
-   "closed_at": null,
+   "closed_at": "2026-11-29T12:36:25+00:00",
    "department": "Legal",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -639,8 +643,8 @@
    "department": "Go to Market",
    "evergreen": false,
    "first_seen": "2026-11-05T11:30:12+00:00",
-   "fp": "gtm strategy and operations apac @ sydney",
-   "location": "Sydney",
+   "fp": "gtm strategy and operations apac @ singapore",
+   "location": "Singapore",
    "posted_at": "2026-11-04T22:15:35+00:00",
    "posted_history": [
     "2026-11-04T22:15:35+00:00"
@@ -5004,17 +5008,18 @@
    "url": "https://jobs.ashbyhq.com/harvey/95b0e486-e777-4435-a842-19db85d1f137"
   },
   "95d7c087-8283-4e17-937d-2ee363ec95ef": {
-   "closed_at": "2026-11-07T10:41:11+00:00",
+   "closed_at": null,
    "department": "Legal",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
    "fp": "associate commercial counsel @ munich",
    "location": "Munich",
-   "posted_at": "2026-10-08T13:50:31+00:00",
+   "posted_at": "2026-11-28T22:11:00+00:00",
    "posted_history": [
-    "2026-10-08T13:50:31+00:00"
+    "2026-10-08T13:50:31+00:00",
+    "2026-11-28T22:11:00+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Associate Commercial Counsel",
    "url": "https://jobs.ashbyhq.com/harvey/95d7c087-8283-4e17-937d-2ee363ec95ef"
   },
