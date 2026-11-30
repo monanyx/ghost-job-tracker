@@ -167,6 +167,10 @@
   {
    "date": "2026-11-29",
    "open": 532
+  },
+  {
+   "date": "2026-11-30",
+   "open": 541
   }
  ],
  "jobs": {
@@ -1146,7 +1150,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/7767743?gh_jid=7767743"
   },
   "7772239": {
-   "closed_at": null,
+   "closed_at": "2026-11-30T14:28:40+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1371,7 +1375,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/7864156?gh_jid=7864156"
   },
   "7866619": {
-   "closed_at": "2026-11-11T11:27:30+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1381,7 +1385,7 @@
    "posted_history": [
     "2026-06-03T10:16:53+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Senior Named Account Executive, Benelux",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/7866619?gh_jid=7866619"
   },
@@ -8346,7 +8350,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8332012?gh_jid=8332012"
   },
   "8332361": {
-   "closed_at": null,
+   "closed_at": "2026-11-30T14:28:40+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-30T10:28:19+00:00",
@@ -8631,7 +8635,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8345213?gh_jid=8345213"
   },
   "8345223": {
-   "closed_at": null,
+   "closed_at": "2026-11-30T14:28:40+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-03T11:21:29+00:00",
@@ -9365,6 +9369,21 @@
    "title": "Territory Account Executive, Vietnam",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8378916?gh_jid=8378916"
   },
+  "8379711": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-11-30T14:28:40+00:00",
+   "fp": "senior named account executive @ in-office",
+   "location": "In-Office",
+   "posted_at": "2026-11-30T09:20:15+00:00",
+   "posted_history": [
+    "2026-11-30T09:20:15+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Named Account Executive",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8379711?gh_jid=8379711"
+  },
   "8381749": {
    "closed_at": null,
    "department": "",
@@ -9605,6 +9624,36 @@
    "title": "People Operations Intern (2026/2027 Batch Only)",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8392302?gh_jid=8392302"
   },
+  "8392326": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-11-30T14:28:40+00:00",
+   "fp": "named account executive vietnam @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-11-30T01:47:45+00:00",
+   "posted_history": [
+    "2026-11-30T01:47:45+00:00"
+   ],
+   "reopened": 0,
+   "title": "Named Account Executive, Vietnam",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8392326?gh_jid=8392326"
+  },
+  "8392327": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-11-30T14:28:40+00:00",
+   "fp": "enterprise account executive vietnam @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-11-30T01:47:47+00:00",
+   "posted_history": [
+    "2026-11-30T01:47:47+00:00"
+   ],
+   "reopened": 0,
+   "title": "Enterprise Account Executive, Vietnam",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8392327?gh_jid=8392327"
+  },
   "8392838": {
    "closed_at": null,
    "department": "",
@@ -9649,6 +9698,21 @@
    "reopened": 0,
    "title": "Named Account Executive, Digital Natives",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8392916?gh_jid=8392916"
+  },
+  "8392921": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-11-30T14:28:40+00:00",
+   "fp": "senior customer engineer digital natives @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-11-30T12:24:22+00:00",
+   "posted_history": [
+    "2026-11-30T12:24:22+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Customer Engineer, Digital Natives",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8392921?gh_jid=8392921"
   },
   "8393538": {
    "closed_at": null,
@@ -9829,6 +9893,21 @@
    "reopened": 0,
    "title": "Principal Customer Experience Manager",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8398613?gh_jid=8398613"
+  },
+  "8398623": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-11-30T14:28:40+00:00",
+   "fp": "account executive public sector uki central government @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-11-30T09:41:02+00:00",
+   "posted_history": [
+    "2026-11-30T09:41:02+00:00"
+   ],
+   "reopened": 0,
+   "title": "Account Executive Public Sector UKI Central Government",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8398623?gh_jid=8398623"
   },
   "8398753": {
    "closed_at": null,
@@ -10175,6 +10254,21 @@
    "title": "Senior Majors Account Executive - Michigan",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8404438?gh_jid=8404438"
   },
+  "8404671": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-11-30T14:28:40+00:00",
+   "fp": "senior territory account executive web3 @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-11-30T00:18:59+00:00",
+   "posted_history": [
+    "2026-11-30T00:18:59+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Territory Account Executive, Web3",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8404671?gh_jid=8404671"
+  },
   "8404716": {
    "closed_at": null,
    "department": "",
@@ -10430,6 +10524,21 @@
    "title": "Senior Named Account Executive, New Business",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8411224?gh_jid=8411224"
   },
+  "8411710": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-11-30T14:28:40+00:00",
+   "fp": "manager of developer events @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-11-30T10:17:08+00:00",
+   "posted_history": [
+    "2026-11-30T10:17:08+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manager of Developer Events",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8411710?gh_jid=8411710"
+  },
   "8412125": {
    "closed_at": null,
    "department": "",
@@ -10505,6 +10614,36 @@
    "title": "Senior Strategic Account Executive, Central Eastern Europe",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8414218?gh_jid=8414218"
   },
+  "8414617": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-11-30T14:28:40+00:00",
+   "fp": "revenue account @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-11-30T02:12:29+00:00",
+   "posted_history": [
+    "2026-11-30T02:12:29+00:00"
+   ],
+   "reopened": 0,
+   "title": "Revenue Account",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8414617?gh_jid=8414617"
+  },
+  "8414868": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-11-30T14:28:40+00:00",
+   "fp": "senior equity technical accountant @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-11-30T14:28:54+00:00",
+   "posted_history": [
+    "2026-11-30T14:28:54+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Equity & Technical Accountant",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8414868?gh_jid=8414868"
+  },
   "8415399": {
    "closed_at": null,
    "department": "",
@@ -10564,6 +10703,21 @@
    "reopened": 0,
    "title": "Business Development Representative - Russian Speaking",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8417031?gh_jid=8417031"
+  },
+  "8417746": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-11-30T14:28:40+00:00",
+   "fp": "software engineer developer and agent tools @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-11-30T10:30:45+00:00",
+   "posted_history": [
+    "2026-11-30T10:30:45+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Engineer, Developer and Agent Tools",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8417746?gh_jid=8417746"
   },
   "8417964": {
    "closed_at": null,
@@ -10669,6 +10823,21 @@
    "reopened": 0,
    "title": "Enterprise Account Executive",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8417984?gh_jid=8417984"
+  },
+  "8418051": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-11-30T14:28:40+00:00",
+   "fp": "systems engineer ci @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-11-30T11:08:01+00:00",
+   "posted_history": [
+    "2026-11-30T11:08:01+00:00"
+   ],
+   "reopened": 0,
+   "title": "Systems Engineer - CI",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8418051?gh_jid=8418051"
   }
  }
 }

@@ -167,6 +167,10 @@
   {
    "date": "2026-11-29",
    "open": 376
+  },
+  {
+   "date": "2026-11-30",
+   "open": 372
   }
  ],
  "jobs": {
@@ -2976,7 +2980,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8156295&gh_jid=8156295"
   },
   "8156378": {
-   "closed_at": null,
+   "closed_at": "2026-11-30T14:28:40+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4026,7 +4030,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8177115&gh_jid=8177115"
   },
   "8177119": {
-   "closed_at": null,
+   "closed_at": "2026-11-30T14:28:40+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6351,7 +6355,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8274558&gh_jid=8274558"
   },
   "8276131": {
-   "closed_at": null,
+   "closed_at": "2026-11-30T14:28:40+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6366,7 +6370,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8276131&gh_jid=8276131"
   },
   "8276132": {
-   "closed_at": null,
+   "closed_at": "2026-11-30T14:28:40+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6381,7 +6385,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8276132&gh_jid=8276132"
   },
   "8276133": {
-   "closed_at": null,
+   "closed_at": "2026-11-30T14:28:40+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6396,7 +6400,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8276133&gh_jid=8276133"
   },
   "8276134": {
-   "closed_at": null,
+   "closed_at": "2026-11-30T14:28:40+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6456,7 +6460,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8281059&gh_jid=8281059"
   },
   "8281119": {
-   "closed_at": null,
+   "closed_at": "2026-11-30T14:28:40+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-21T08:53:29+00:00",
@@ -7311,7 +7315,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8312184&gh_jid=8312184"
   },
   "8313394": {
-   "closed_at": null,
+   "closed_at": "2026-11-30T14:28:40+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-28T10:01:46+00:00",
@@ -7686,7 +7690,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8325392&gh_jid=8325392"
   },
   "8327970": {
-   "closed_at": null,
+   "closed_at": "2026-11-30T14:28:40+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-29T10:25:29+00:00",
@@ -9830,6 +9834,36 @@
    "title": "Senior Software Engineer - Platform Billing Core",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8411240&gh_jid=8411240"
   },
+  "8412060": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-11-30T14:28:40+00:00",
+   "fp": "senior software engineer builder experience platform engineering productivity @ united states",
+   "location": "United States",
+   "posted_at": "2026-11-30T03:38:23+00:00",
+   "posted_history": [
+    "2026-11-30T03:38:23+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Software Engineer - Builder Experience - Platform Engineering Productivity",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8412060&gh_jid=8412060"
+  },
+  "8412110": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-11-30T14:28:40+00:00",
+   "fp": "senior software engineer node search inference platform @ greece",
+   "location": "Greece",
+   "posted_at": "2026-11-30T10:37:17+00:00",
+   "posted_history": [
+    "2026-11-30T10:37:17+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Software Engineer - Node - Search Inference - Platform",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8412110&gh_jid=8412110"
+  },
   "8412811": {
    "closed_at": null,
    "department": "",
@@ -9955,8 +9989,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-25T13:30:19+00:00",
-   "fp": "manager salesforce revenue cloud @ bangalore, india",
-   "location": "Bangalore, India",
+   "fp": "manager salesforce revenue cloud @ india",
+   "location": "India",
    "posted_at": "2026-11-24T21:24:01+00:00",
    "posted_history": [
     "2026-11-24T21:24:01+00:00"
@@ -10009,6 +10043,21 @@
    "reopened": 0,
    "title": "Senior Growth Marketing Manager (Paid Media) - Self Service Cloud",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8416659&gh_jid=8416659"
+  },
+  "8419304": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-11-30T14:28:40+00:00",
+   "fp": "senior software engineer node search inference platform @ israel",
+   "location": "Israel",
+   "posted_at": "2026-11-30T10:37:18+00:00",
+   "posted_history": [
+    "2026-11-30T10:37:18+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Software Engineer - Node - Search Inference - Platform",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8419304&gh_jid=8419304"
   },
   "8422866": {
    "closed_at": null,
@@ -10084,6 +10133,36 @@
    "reopened": 0,
    "title": "Senior Software Engineer - Serverless - Platform Control Plane",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8423011&gh_jid=8423011"
+  },
+  "8429134": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-11-30T14:28:40+00:00",
+   "fp": "senior software engineer node search inference platform @ spain",
+   "location": "Spain",
+   "posted_at": "2026-11-30T10:37:20+00:00",
+   "posted_history": [
+    "2026-11-30T10:37:20+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Software Engineer - Node - Search Inference - Platform",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8429134&gh_jid=8429134"
+  },
+  "8429139": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-11-30T14:28:40+00:00",
+   "fp": "senior software engineer node search inference platform @ united kingdom",
+   "location": "United Kingdom",
+   "posted_at": "2026-11-30T10:37:22+00:00",
+   "posted_history": [
+    "2026-11-30T10:37:22+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Software Engineer - Node - Search Inference - Platform",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8429139&gh_jid=8429139"
   }
  }
 }

@@ -167,6 +167,10 @@
   {
    "date": "2026-11-29",
    "open": 85
+  },
+  {
+   "date": "2026-11-30",
+   "open": 85
   }
  ],
  "jobs": {
@@ -816,7 +820,7 @@
    "url": "https://job-boards.greenhouse.io/vercel/jobs/6111005004"
   },
   "6111332004": {
-   "closed_at": null,
+   "closed_at": "2026-11-30T14:28:40+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1939,6 +1943,21 @@
    "reopened": 0,
    "title": "Developer Experiences Manager",
    "url": "https://job-boards.greenhouse.io/vercel/jobs/6270483004"
+  },
+  "6273062004": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-11-30T14:28:40+00:00",
+   "fp": "security software engineer detection response @ remote - united states",
+   "location": "Remote - United States",
+   "posted_at": "2026-11-30T05:05:39+00:00",
+   "posted_history": [
+    "2026-11-30T05:05:39+00:00"
+   ],
+   "reopened": 0,
+   "title": "Security Software Engineer, Detection & Response",
+   "url": "https://job-boards.greenhouse.io/vercel/jobs/6273062004"
   }
  }
 }

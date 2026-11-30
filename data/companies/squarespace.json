@@ -167,11 +167,15 @@
   {
    "date": "2026-11-29",
    "open": 20
+  },
+  {
+   "date": "2026-11-30",
+   "open": 20
   }
  ],
  "jobs": {
   "6305471": {
-   "closed_at": null,
+   "closed_at": "2026-11-30T14:28:40+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -694,6 +698,21 @@
    "reopened": 0,
    "title": "Senior Security Engineer",
    "url": "http://www.squarespace.com/about/careers?gh_jid=8372277"
+  },
+  "8378691": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-11-30T14:28:40+00:00",
+   "fp": "software engineer business systems @ dublin",
+   "location": "Dublin",
+   "posted_at": "2026-11-30T10:59:18+00:00",
+   "posted_history": [
+    "2026-11-30T10:59:18+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Engineer, Business Systems",
+   "url": "http://www.squarespace.com/about/careers?gh_jid=8378691"
   },
   "8392750": {
    "closed_at": null,

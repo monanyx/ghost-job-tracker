@@ -167,6 +167,10 @@
   {
    "date": "2026-11-29",
    "open": 256
+  },
+  {
+   "date": "2026-11-30",
+   "open": 256
   }
  ],
  "jobs": {
@@ -2376,7 +2380,7 @@
    "url": "https://job-boards.greenhouse.io/celonis/jobs/7885881003?gh_jid=7885881003"
   },
   "7885913003": {
-   "closed_at": null,
+   "closed_at": "2026-11-30T14:28:40+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2706,7 +2710,7 @@
    "url": "https://job-boards.greenhouse.io/celonis/jobs/7980155003?gh_jid=7980155003"
   },
   "7981557003": {
-   "closed_at": null,
+   "closed_at": "2026-11-30T14:28:40+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4281,7 +4285,7 @@
    "url": "https://job-boards.greenhouse.io/celonis/jobs/8044261003?gh_jid=8044261003"
   },
   "8046316003": {
-   "closed_at": "2026-11-27T13:07:58+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-21T11:47:59+00:00",
@@ -4291,7 +4295,7 @@
    "posted_history": [
     "2026-11-20T12:34:49+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Strategy & Operations Working Student",
    "url": "https://job-boards.greenhouse.io/celonis/jobs/8046316003?gh_jid=8046316003"
   },
@@ -5734,6 +5738,21 @@
    "reopened": 0,
    "title": "Intern AI Solutions & Value Engineering (Agentic Customer Journey)",
    "url": "https://job-boards.greenhouse.io/celonis/jobs/8213877003?gh_jid=8213877003"
+  },
+  "8214431003": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-11-30T14:28:40+00:00",
+   "fp": "staff accountant @ madrid, spain",
+   "location": "Madrid, Spain",
+   "posted_at": "2026-11-30T13:00:00+00:00",
+   "posted_history": [
+    "2026-11-30T13:00:00+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Accountant",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8214431003?gh_jid=8214431003"
   },
   "8215145003": {
    "closed_at": null,

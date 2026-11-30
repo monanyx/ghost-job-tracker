@@ -167,6 +167,10 @@
   {
    "date": "2026-11-29",
    "open": 352
+  },
+  {
+   "date": "2026-11-30",
+   "open": 353
   }
  ],
  "jobs": {
@@ -966,7 +970,7 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=7488596"
   },
   "7490150": {
-   "closed_at": null,
+   "closed_at": "2026-11-30T14:28:40+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-24T08:24:32+00:00",
@@ -1191,7 +1195,7 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=7625366"
   },
   "7651108": {
-   "closed_at": null,
+   "closed_at": "2026-11-30T14:28:40+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3996,7 +4000,7 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8187386"
   },
   "8188973": {
-   "closed_at": "2026-11-26T13:10:16+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4006,7 +4010,7 @@
    "posted_history": [
     "2026-09-16T18:51:18+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Facilities Market Lead, Los Angeles",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8188973"
   },
@@ -4536,7 +4540,7 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8212626"
   },
   "8213774": {
-   "closed_at": "2026-11-26T13:10:16+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4546,7 +4550,7 @@
    "posted_history": [
     "2026-09-23T23:13:03+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "System Safety Engineer, Strategic Programs & Integration",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8213774"
   },
@@ -7326,7 +7330,7 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8380137"
   },
   "8380173": {
-   "closed_at": "2026-11-28T12:22:48+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-13T11:35:01+00:00",
@@ -7336,7 +7340,7 @@
    "posted_history": [
     "2026-11-12T13:33:49+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Senior Signal Integrity and Power Integrity Engineer",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8380173"
   },
@@ -7386,7 +7390,7 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8383986"
   },
   "8386398": {
-   "closed_at": null,
+   "closed_at": "2026-11-30T14:28:40+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-14T10:56:25+00:00",
@@ -7624,6 +7628,21 @@
    "reopened": 0,
    "title": "Senior Systems Engineer, Vehicle Security",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8422771"
+  },
+  "8427947": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-11-30T14:28:40+00:00",
+   "fp": "staff vehicle controls engineer steering @ mountain view, ca, usa;novi, mi, usa",
+   "location": "Mountain View, Ca, USA;Novi, Mi, USA",
+   "posted_at": "2026-11-29T20:35:28+00:00",
+   "posted_history": [
+    "2026-11-29T20:35:28+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Vehicle Controls Engineer, Steering",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8427947"
   }
  }
 }

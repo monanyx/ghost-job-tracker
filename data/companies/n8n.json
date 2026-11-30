@@ -167,6 +167,10 @@
   {
    "date": "2026-11-29",
    "open": 77
+  },
+  {
+   "date": "2026-11-30",
+   "open": 79
   }
  ],
  "jobs": {
@@ -780,18 +784,19 @@
    "url": "https://jobs.ashbyhq.com/n8n/5705243b-2eb0-43c5-b7df-c9c18d8d3248"
   },
   "588577b5-f7c6-4b46-9f07-4250000a40ed": {
-   "closed_at": "2026-11-23T13:40:09+00:00",
+   "closed_at": null,
    "department": "Sales",
    "evergreen": false,
    "first_seen": "2026-10-31T09:57:28+00:00",
-   "fp": "low touch customer success manager @ berlin, germany",
-   "location": "Berlin, Germany",
-   "posted_at": "2026-11-09T11:12:40+00:00",
+   "fp": "low touch customer success manager @ germany",
+   "location": "Germany",
+   "posted_at": "2026-11-30T08:45:35+00:00",
    "posted_history": [
     "2026-10-30T17:03:57+00:00",
-    "2026-11-09T11:12:40+00:00"
+    "2026-11-09T11:12:40+00:00",
+    "2026-11-30T08:45:35+00:00"
    ],
-   "reopened": 1,
+   "reopened": 2,
    "title": "Low-touch Customer Success Manager (Remote - EMEA)",
    "url": "https://jobs.ashbyhq.com/n8n/588577b5-f7c6-4b46-9f07-4250000a40ed"
   },
@@ -1027,8 +1032,8 @@
    "department": "Sales",
    "evergreen": false,
    "first_seen": "2026-11-27T13:07:58+00:00",
-   "fp": "senior solutions engineer @ berlin, germany",
-   "location": "Berlin, Germany",
+   "fp": "senior solutions engineer @ germany",
+   "location": "Germany",
    "posted_at": "2026-11-26T16:16:41+00:00",
    "posted_history": [
     "2026-11-26T16:16:41+00:00"
@@ -1141,6 +1146,21 @@
    "reopened": 0,
    "title": "Sales Development Representative - Nordics + Benelux",
    "url": "https://jobs.ashbyhq.com/n8n/ab37f9f4-805b-4464-8213-2e6b782b709a"
+  },
+  "af707f90-2721-4b72-bf19-23520e3a8f2d": {
+   "closed_at": null,
+   "department": "Operations",
+   "evergreen": false,
+   "first_seen": "2026-11-30T14:28:40+00:00",
+   "fp": "gtm engineer @ germany",
+   "location": "Germany",
+   "posted_at": "2026-11-30T09:41:37+00:00",
+   "posted_history": [
+    "2026-11-30T09:41:37+00:00"
+   ],
+   "reopened": 0,
+   "title": "GTM Engineer",
+   "url": "https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d"
   },
   "b096989d-ff33-4d2e-ada3-3523f2f9a2c4": {
    "closed_at": null,
