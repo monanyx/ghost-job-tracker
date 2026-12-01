@@ -171,6 +171,10 @@
   {
    "date": "2026-11-30",
    "open": 86
+  },
+  {
+   "date": "2026-12-01",
+   "open": 80
   }
  ],
  "jobs": {
@@ -205,7 +209,7 @@
    "url": "https://job-boards.greenhouse.io/gusto/jobs/7168696"
   },
   "7254336": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -280,7 +284,7 @@
    "url": "https://job-boards.greenhouse.io/gusto/jobs/7379039"
   },
   "7441084": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -389,8 +393,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "staff software engineer core ai platforms @ san francisco, ca - hybrid; denver, co - hybrid; new york, ny - hybrid",
-   "location": "San Francisco, CA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid",
+   "fp": "staff software engineer core ai platforms @ denver, co - hybrid; new york, ny - hybrid; san francisco, ca - hybrid",
+   "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
    "posted_at": "2026-03-27T18:46:00+00:00",
    "posted_history": [
     "2026-03-27T18:46:00+00:00"
@@ -700,7 +704,7 @@
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8008902"
   },
   "8013480": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1105,7 +1109,7 @@
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8144140"
   },
   "8144242": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1210,7 +1214,7 @@
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8168064"
   },
   "8168216": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1525,7 +1529,7 @@
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8209666"
   },
   "8212233": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1540,7 +1544,7 @@
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8212233"
   },
   "8224182": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1990,7 +1994,7 @@
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8281363"
   },
   "8282084": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2234,8 +2238,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-05T11:30:12+00:00",
-   "fp": "peo sales account executive @ atlanta, ga - hybrid; denver, co - hybrid; phoenix, az - hybrid; san francisco, ca - hybrid",
-   "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid; Phoenix, AZ - Hybrid; San Francisco, CA - Hybrid",
+   "fp": "peo sales account executive @ atlanta, ga - hybrid; denver, co - hybrid; san francisco, ca - hybrid",
+   "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid; San Francisco, CA - Hybrid",
    "posted_at": "2026-11-04T19:44:25+00:00",
    "posted_history": [
     "2026-11-04T19:44:25+00:00"
@@ -2319,6 +2323,21 @@
    "title": "Expansion AE, Gusto Pro",
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8374008"
   },
+  "8394496": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "senior engineering manager agent and partner experiences @ denver, co - hybrid; new york, ny - hybrid; san francisco, ca - hybrid",
+   "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
+   "posted_at": "2026-12-01T04:51:14+00:00",
+   "posted_history": [
+    "2026-12-01T04:51:14+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Engineering Manager, Agent and Partner Experiences",
+   "url": "https://job-boards.greenhouse.io/gusto/jobs/8394496"
+  },
   "8394504": {
    "closed_at": null,
    "department": "",
@@ -2379,8 +2398,23 @@
    "title": "Senior IT Geek",
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8394541"
   },
-  "8400148": {
+  "8396208": {
    "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "senior partner manager @ atlanta, ga - hybrid; denver, co - hybrid; new york, ny - hybrid; san francisco, ca - hybrid",
+   "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
+   "posted_at": "2026-12-01T21:26:18+00:00",
+   "posted_history": [
+    "2026-12-01T21:26:18+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Partner Manager",
+   "url": "https://job-boards.greenhouse.io/gusto/jobs/8396208"
+  },
+  "8400148": {
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-21T11:47:59+00:00",
@@ -2393,6 +2427,21 @@
    "reopened": 0,
    "title": "Gusto Insights Intern",
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8400148"
+  },
+  "8415853": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "software engineer internship @ new york, ny - hybrid; san francisco, ca - hybrid",
+   "location": "New York, NY - Hybrid; San Francisco, CA - Hybrid",
+   "posted_at": "2026-11-30T18:17:11+00:00",
+   "posted_history": [
+    "2026-11-30T18:17:11+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Engineer Internship (Summer 2027)",
+   "url": "https://job-boards.greenhouse.io/gusto/jobs/8415853"
   }
  }
 }

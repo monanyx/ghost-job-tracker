@@ -171,6 +171,10 @@
   {
    "date": "2026-11-30",
    "open": 100
+  },
+  {
+   "date": "2026-12-01",
+   "open": 105
   }
  ],
  "jobs": {
@@ -235,7 +239,7 @@
    "url": "https://jobs.lever.co/spotify/080868dd-fc8c-4648-b6ab-6780d8ca3d63"
   },
   "0bbac931-32eb-4ceb-9477-41f1e8d8b01d": {
-   "closed_at": "2026-10-23T08:50:35+00:00",
+   "closed_at": null,
    "department": "Premium Business",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -245,7 +249,7 @@
    "posted_history": [
     "2026-10-08T06:14:14+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Growth Manager MENAT+",
    "url": "https://jobs.lever.co/spotify/0bbac931-32eb-4ceb-9477-41f1e8d8b01d"
   },
@@ -624,6 +628,21 @@
    "title": "Account Executive - Commercial, Spotify Technology",
    "url": "https://jobs.lever.co/spotify/2d67c471-9015-41c0-a041-b982ec4a14fd"
   },
+  "2e14b737-4949-464f-85fe-424b15bc9b32": {
+   "closed_at": null,
+   "department": "Experience",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "senior product manager core experience playback @ london",
+   "location": "London",
+   "posted_at": "2026-11-30T13:56:15+00:00",
+   "posted_history": [
+    "2026-11-30T13:56:15+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Manager - Core Experience, Playback",
+   "url": "https://jobs.lever.co/spotify/2e14b737-4949-464f-85fe-424b15bc9b32"
+  },
   "358dac9a-7d46-432e-a1f3-2660cbe26591": {
    "closed_at": null,
    "department": "Audio Books & Gated Content",
@@ -908,6 +927,21 @@
    "reopened": 1,
    "title": "Data Scientist - Music Promotion",
    "url": "https://jobs.lever.co/spotify/56ea6f2e-f20b-4e46-ab94-d3eb0a89482d"
+  },
+  "57ef7cdf-f2de-4d23-94cb-d2693b690040": {
+   "closed_at": null,
+   "department": "Platform",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "security engineering manager enterprise security @ stockholm",
+   "location": "Stockholm",
+   "posted_at": "2026-12-01T20:22:46+00:00",
+   "posted_history": [
+    "2026-12-01T20:22:46+00:00"
+   ],
+   "reopened": 0,
+   "title": "Security Engineering Manager - Enterprise Security",
+   "url": "https://jobs.lever.co/spotify/57ef7cdf-f2de-4d23-94cb-d2693b690040"
   },
   "5861816e-7ac4-4921-8e90-8e093707e27d": {
    "closed_at": null,
@@ -1764,6 +1798,21 @@
    "title": "Data Scientist  - Business Analytics",
    "url": "https://jobs.lever.co/spotify/b4f6cd01-1d5d-41a9-b287-6d10416da03c"
   },
+  "b6214bce-71f6-4368-b4eb-055ff3742e86": {
+   "closed_at": null,
+   "department": "Platform",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "security engineer incident management @ new york, ny",
+   "location": "New York, NY",
+   "posted_at": "2026-12-01T19:13:21+00:00",
+   "posted_history": [
+    "2026-12-01T19:13:21+00:00"
+   ],
+   "reopened": 0,
+   "title": "Security Engineer - Incident Management",
+   "url": "https://jobs.lever.co/spotify/b6214bce-71f6-4368-b4eb-055ff3742e86"
+  },
   "b86e68a0-cf4a-4ec9-8667-eb3a44e2ed06": {
    "closed_at": null,
    "department": "Music Marketing",
@@ -2243,6 +2292,21 @@
    "reopened": 0,
    "title": "Senior Software Engineer",
    "url": "https://jobs.lever.co/spotify/e04833c0-9cff-4b5e-b217-91a3bcb57051"
+  },
+  "e06c4730-59e6-42d0-997c-1c51d863d33b": {
+   "closed_at": null,
+   "department": "Personalization",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "senior machine learning engineer personalization @ new york, ny",
+   "location": "New York, NY",
+   "posted_at": "2026-11-30T20:51:11+00:00",
+   "posted_history": [
+    "2026-11-30T20:51:11+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Machine Learning Engineer, Personalization",
+   "url": "https://jobs.lever.co/spotify/e06c4730-59e6-42d0-997c-1c51d863d33b"
   },
   "e0ba7aee-1a0a-43ab-a4c0-d8856c6c2ce3": {
    "closed_at": "2026-11-11T11:27:30+00:00",

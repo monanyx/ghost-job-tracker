@@ -171,6 +171,10 @@
   {
    "date": "2026-11-30",
    "open": 627
+  },
+  {
+   "date": "2026-12-01",
+   "open": 640
   }
  ],
  "jobs": {
@@ -1240,7 +1244,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5076109008"
   },
   "5076754008": {
-   "closed_at": "2026-11-26T13:10:16+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1250,7 +1254,7 @@
    "posted_history": [
     "2026-01-19T19:35:18+00:00"
    ],
-   "reopened": 1,
+   "reopened": 2,
    "title": "Director, Revenue Accounting",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5076754008"
   },
@@ -1825,7 +1829,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5137183008"
   },
   "5138042008": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2474,8 +2478,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "incident response manager product engineering @ dublin, ie; london, uk; new york city, ny; remote-friendly, united states",
-   "location": "Dublin, IE; London, UK; New York City, NY; Remote-Friendly, United States",
+   "fp": "incident response manager product engineering @ remote-friendly (travel-required) | san francisco, ca | seattle, wa",
+   "location": "Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA",
    "posted_at": "2026-04-29T22:03:24+00:00",
    "posted_history": [
     "2026-04-29T22:03:24+00:00"
@@ -3209,8 +3213,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "commercial counsel sparc @ san francisco, ca | new york city, ny | seattle, wa",
-   "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+   "fp": "commercial counsel sparc @ san francisco, ca | new york city, ny",
+   "location": "San Francisco, CA | New York City, NY",
    "posted_at": "2026-06-25T01:56:44+00:00",
    "posted_history": [
     "2026-06-25T01:56:44+00:00"
@@ -3595,7 +3599,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5309917008"
   },
   "5310731008": {
-   "closed_at": "2026-11-21T11:47:59+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3605,7 +3609,7 @@
    "posted_history": [
     "2026-07-14T19:16:22+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Staff+ Software Engineer, Capacity Engineering",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5310731008"
   },
@@ -4135,7 +4139,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5358096008"
   },
   "5358098008": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4499,8 +4503,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-25T13:30:19+00:00",
-   "fp": "engineering manager labs @ san francisco, ca | new york city, ny",
-   "location": "San Francisco, CA | New York City, NY",
+   "fp": "engineering manager labs @ remote-friendly (travel-required) | san francisco, ca | seattle, wa | new york city, ny",
+   "location": "Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY",
    "posted_at": "2026-09-18T00:13:04+00:00",
    "posted_history": [
     "2026-09-18T00:13:04+00:00"
@@ -5624,8 +5628,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "ai outcomes manager financial services @ san francisco, ca | seattle, wa | new york city, ny | washington, dc",
-   "location": "San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC",
+   "fp": "ai outcomes manager financial services @ austin, tx | remote-friendly, united states; chicago, il; san francisco, ca | seattle, wa | new york city, ny | washington, dc",
+   "location": "Austin, TX | Remote-Friendly, United States; Chicago, IL; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC",
    "posted_at": "2026-08-17T14:04:09+00:00",
    "posted_history": [
     "2026-08-17T14:04:09+00:00"
@@ -5650,7 +5654,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391102008"
   },
   "5391108008": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6115,7 +6119,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391983008"
   },
   "5391999008": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6599,14 +6603,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "activation manager beneficial deployments @ san francisco, ca | new york city, ny",
+   "fp": "customer success manager beneficial deployments @ san francisco, ca | new york city, ny",
    "location": "San Francisco, CA | New York City, NY",
    "posted_at": "2026-09-11T14:35:46+00:00",
    "posted_history": [
     "2026-09-11T14:35:46+00:00"
    ],
    "reopened": 0,
-   "title": "Activation Manager, Beneficial Deployments",
+   "title": "Customer Success Manager, Beneficial Deployments",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5398438008"
   },
   "5398827008": {
@@ -6854,8 +6858,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "cyber evaluations engineer @ remote-friendly, united states; san francisco, ca | washington, dc",
-   "location": "Remote-Friendly, United States; San Francisco, CA | Washington, DC",
+   "fp": "cyber evaluations engineer @ san francisco, ca | washington, dc",
+   "location": "San Francisco, CA | Washington, DC",
    "posted_at": "2026-09-01T21:26:36+00:00",
    "posted_history": [
     "2026-09-01T21:26:36+00:00"
@@ -6959,14 +6963,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "director finance systems revenue systems engineering @ san francisco, ca | seattle, wa",
+   "fp": "director finance systems qtc @ san francisco, ca | seattle, wa",
    "location": "San Francisco, CA | Seattle, WA",
    "posted_at": "2026-08-29T06:34:37+00:00",
    "posted_history": [
     "2026-08-29T06:34:37+00:00"
    ],
    "reopened": 0,
-   "title": "Director, Finance Systems - Revenue Systems Engineering",
+   "title": "Director, Finance Systems - QTC",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5409055008"
   },
   "5409191008": {
@@ -9295,7 +9299,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5439499008"
   },
   "5439524008": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -9759,6 +9763,21 @@
    "title": "Applied AI Architect",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5443882008"
   },
+  "5443897008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "new hire onboarding operations coordinator @ san francisco, ca | new york city, ny",
+   "location": "San Francisco, CA | New York City, NY",
+   "posted_at": "2026-12-01T00:44:02+00:00",
+   "posted_history": [
+    "2026-12-01T00:44:02+00:00"
+   ],
+   "reopened": 0,
+   "title": "New Hire Onboarding Operations Coordinator",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5443897008"
+  },
   "5443900008": {
    "closed_at": "2026-11-20T12:11:54+00:00",
    "department": "",
@@ -10000,7 +10019,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5445806008"
   },
   "5445989008": {
-   "closed_at": "2026-11-05T11:30:12+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -10010,7 +10029,7 @@
    "posted_history": [
     "2026-10-08T19:04:24+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Senior Analyst, Travel & Expense",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5445989008"
   },
@@ -10105,18 +10124,18 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5446581008"
   },
   "5446607008": {
-   "closed_at": "2026-10-24T08:24:32+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "head of programmatic customer success @ san francisco, ca | new york city, ny",
-   "location": "San Francisco, CA | New York City, NY",
+   "fp": "success programs manager scaled digital success @ san francisco, ca | seattle, wa | new york city, ny | washington, dc",
+   "location": "San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC",
    "posted_at": "2026-10-09T21:20:39+00:00",
    "posted_history": [
     "2026-10-09T21:20:39+00:00"
    ],
-   "reopened": 0,
-   "title": "Head of Programmatic Customer Success",
+   "reopened": 1,
+   "title": "Success Programs Manager, Scaled Digital Success",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5446607008"
   },
   "5446641008": {
@@ -10334,8 +10353,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "cybersecurity sales specialist @ san francisco, ca | seattle, wa | new york city, ny | washington, dc",
-   "location": "San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC",
+   "fp": "cybersecurity sales specialist @ austin, tx | remote-friendly, united states; boston, ma; chicago, il; san francisco, ca | seattle, wa | new york city, ny | washington, dc",
+   "location": "Austin, TX | Remote-Friendly, United States; Boston, MA; Chicago, IL; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC",
    "posted_at": "2026-10-09T19:39:44+00:00",
    "posted_history": [
     "2026-10-09T19:39:44+00:00"
@@ -11189,8 +11208,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-21T08:53:29+00:00",
-   "fp": "manager cybersecurity sales specialist @ san francisco, ca | seattle, wa | new york city, ny | washington, dc",
-   "location": "San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC",
+   "fp": "manager cybersecurity sales specialist @ austin, tx | remote-friendly, united states; boston, ma; chicago, il; san francisco, ca | seattle, wa | new york city, ny | washington, dc",
+   "location": "Austin, TX | Remote-Friendly, United States; Boston, MA; Chicago, IL; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC",
    "posted_at": "2026-10-20T13:07:35+00:00",
    "posted_history": [
     "2026-10-20T13:07:35+00:00"
@@ -12175,7 +12194,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5467099008"
   },
   "5467153008": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-02T11:41:30+00:00",
@@ -12190,7 +12209,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5467153008"
   },
   "5467159008": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-02T11:41:30+00:00",
@@ -13094,8 +13113,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-11T11:27:30+00:00",
-   "fp": "security engineer rf and technical surveillance countermeasures @ san francisco, ca | new york city, ny",
-   "location": "San Francisco, CA | New York City, NY",
+   "fp": "security engineer rf and technical surveillance countermeasures @ remote-friendly (travel required) | san francisco, ca",
+   "location": "Remote-Friendly (Travel Required) | San Francisco, CA",
    "posted_at": "2026-11-10T19:30:58+00:00",
    "posted_history": [
     "2026-11-10T19:30:58+00:00"
@@ -13364,8 +13383,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-21T11:47:59+00:00",
-   "fp": "strategic account executive hcls @ san francisco, ca | new york city, ny",
-   "location": "San Francisco, CA | New York City, NY",
+   "fp": "strategic account executive hcls @ chicago, il; minneapolis, mn",
+   "location": "Chicago, IL; Minneapolis, MN",
    "posted_at": "2026-11-20T14:48:51+00:00",
    "posted_history": [
     "2026-11-20T14:48:51+00:00"
@@ -13403,6 +13422,21 @@
    "reopened": 0,
    "title": "Staff Software Engineer, Internal Products",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5481096008"
+  },
+  "5481221008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "gtm strategy and operations emea @ london, uk",
+   "location": "London, UK",
+   "posted_at": "2026-11-30T15:19:42+00:00",
+   "posted_history": [
+    "2026-11-30T15:19:42+00:00"
+   ],
+   "reopened": 0,
+   "title": "GTM Strategy and Operations, EMEA",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5481221008"
   },
   "5481396008": {
    "closed_at": null,
@@ -13749,6 +13783,21 @@
    "title": "Software Engineer, Model-to-Product Behavior Engineering",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5487188008"
   },
+  "5487287008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "it support engineer @ sydney, australia",
+   "location": "Sydney, Australia",
+   "posted_at": "2026-11-30T23:35:44+00:00",
+   "posted_history": [
+    "2026-11-30T23:35:44+00:00"
+   ],
+   "reopened": 0,
+   "title": "IT Support Engineer",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5487287008"
+  },
   "5489564008": {
    "closed_at": null,
    "department": "",
@@ -14019,6 +14068,36 @@
    "title": "Head of Campaign Operations",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5491578008"
   },
+  "5492812008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "engineering manager engineering trust @ san francisco, ca | new york city, ny",
+   "location": "San Francisco, CA | New York City, NY",
+   "posted_at": "2026-11-30T21:19:20+00:00",
+   "posted_history": [
+    "2026-11-30T21:19:20+00:00"
+   ],
+   "reopened": 0,
+   "title": "Engineering Manager, Engineering Trust",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5492812008"
+  },
+  "5493884008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "community engagement manager data centres @ victoria, australia | remote-friendly, australia",
+   "location": "Victoria, Australia | Remote-Friendly, Australia",
+   "posted_at": "2026-12-01T10:25:00+00:00",
+   "posted_history": [
+    "2026-12-01T10:25:00+00:00"
+   ],
+   "reopened": 0,
+   "title": "Community Engagement Manager, Data Centres (Australia)",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5493884008"
+  },
   "5494120008": {
    "closed_at": null,
    "department": "",
@@ -14048,6 +14127,171 @@
    "reopened": 0,
    "title": "Safeguards Enforcement Analyst, Targeting, Tracking & Surveillance",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5494145008"
+  },
+  "5495262008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "staff forward deployed engineer life sciences @ san francisco, ca | new york city, ny",
+   "location": "San Francisco, CA | New York City, NY",
+   "posted_at": "2026-12-01T17:21:43+00:00",
+   "posted_history": [
+    "2026-12-01T17:21:43+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Forward Deployed Engineer, Life Sciences",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5495262008"
+  },
+  "5496157008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "business development representative @ tokyo, japan",
+   "location": "Tokyo, Japan",
+   "posted_at": "2026-12-01T01:16:25+00:00",
+   "posted_history": [
+    "2026-12-01T01:16:25+00:00"
+   ],
+   "reopened": 0,
+   "title": "Business Development Representative",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5496157008"
+  },
+  "5496887008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "google cloud gtm partnerships lead @ paris, france",
+   "location": "Paris, France",
+   "posted_at": "2026-12-01T17:06:42+00:00",
+   "posted_history": [
+    "2026-12-01T17:06:42+00:00"
+   ],
+   "reopened": 0,
+   "title": "Google Cloud GTM Partnerships Lead",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5496887008"
+  },
+  "5496899008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "partner account manager dach @ munich, germany",
+   "location": "Munich, Germany",
+   "posted_at": "2026-12-01T17:09:56+00:00",
+   "posted_history": [
+    "2026-12-01T17:09:56+00:00"
+   ],
+   "reopened": 0,
+   "title": "Partner Account Manager, DACH",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5496899008"
+  },
+  "5497045008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "analyst relations lead enterprise marketing @ san francisco, ca | new york city, ny",
+   "location": "San Francisco, CA | New York City, NY",
+   "posted_at": "2026-12-01T05:56:31+00:00",
+   "posted_history": [
+    "2026-12-01T05:56:31+00:00"
+   ],
+   "reopened": 0,
+   "title": "Analyst Relations Lead, Enterprise Marketing",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497045008"
+  },
+  "5497268008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "content marketing manager enterprise @ san francisco, ca | new york city, ny",
+   "location": "San Francisco, CA | New York City, NY",
+   "posted_at": "2026-12-01T20:15:44+00:00",
+   "posted_history": [
+    "2026-12-01T20:15:44+00:00"
+   ],
+   "reopened": 0,
+   "title": "Content Marketing Manager, Enterprise",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497268008"
+  },
+  "5497271008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "customer marketing manager enterprise tech @ san francisco, ca | new york city, ny",
+   "location": "San Francisco, CA | New York City, NY",
+   "posted_at": "2026-12-01T16:22:29+00:00",
+   "posted_history": [
+    "2026-12-01T16:22:29+00:00"
+   ],
+   "reopened": 0,
+   "title": "Customer Marketing Manager, Enterprise Tech",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497271008"
+  },
+  "5497273008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "strategy operations lead marketplace and tech partnerships @ san francisco, ca | new york city, ny | seattle, wa",
+   "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+   "posted_at": "2026-12-01T16:49:44+00:00",
+   "posted_history": [
+    "2026-12-01T16:49:44+00:00"
+   ],
+   "reopened": 0,
+   "title": "Strategy & Operations Lead, Marketplace and Tech Partnerships",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497273008"
+  },
+  "5497274008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "partnership strategy operations reseller partnerships @ new york city, ny",
+   "location": "New York City, NY",
+   "posted_at": "2026-12-01T16:49:41+00:00",
+   "posted_history": [
+    "2026-12-01T16:49:41+00:00"
+   ],
+   "reopened": 0,
+   "title": "Partnership Strategy & Operations, Reseller Partnerships",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497274008"
+  },
+  "5497703008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "enterprise account executive pharma healthcare life science @ munich, germany",
+   "location": "Munich, Germany",
+   "posted_at": "2026-12-01T17:04:45+00:00",
+   "posted_history": [
+    "2026-12-01T17:04:45+00:00"
+   ],
+   "reopened": 0,
+   "title": "Enterprise Account Executive, Pharma, Healthcare & Life Science",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497703008"
+  },
+  "5497776008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "enterprise account executive financial services cee @ munich, germany",
+   "location": "Munich, Germany",
+   "posted_at": "2026-12-01T17:05:47+00:00",
+   "posted_history": [
+    "2026-12-01T17:05:47+00:00"
+   ],
+   "reopened": 0,
+   "title": "Enterprise Account Executive, Financial Services, CEE",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497776008"
   }
  }
 }

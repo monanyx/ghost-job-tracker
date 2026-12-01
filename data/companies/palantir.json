@@ -171,6 +171,10 @@
   {
    "date": "2026-11-30",
    "open": 301
+  },
+  {
+   "date": "2026-12-01",
+   "open": 303
   }
  ],
  "jobs": {
@@ -565,7 +569,7 @@
    "url": "https://jobs.lever.co/palantir/1a53939d-8ffa-4570-b31a-6d0bc53fdb59"
   },
   "1a581b97-ce5b-4b4c-84b0-dd54cf8cfe14": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "Legal",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -715,7 +719,7 @@
    "url": "https://jobs.lever.co/palantir/1f007e36-a620-4d15-bf0b-70dc3f3439d8"
   },
   "20f220d8-02bb-404f-bbf1-1022ff3df6b7": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "Finance",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1600,7 +1604,7 @@
    "url": "https://jobs.lever.co/palantir/40840cef-bbd7-4557-bb21-cbdcf4be616e"
   },
   "40d0499b-e2ec-42cc-8a19-c454ed510195": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "Technical Operations",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2035,7 +2039,7 @@
    "url": "https://jobs.lever.co/palantir/51bafe1f-2e8e-4ba7-9692-880fcb4cbabe"
   },
   "51ea4a3b-7764-4c87-96e4-310e19c856d5": {
-   "closed_at": "2026-11-18T12:16:07+00:00",
+   "closed_at": null,
    "department": "Technical Operations",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2045,7 +2049,7 @@
    "posted_history": [
     "2018-06-28T16:26:03+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "DevOps Engineer",
    "url": "https://jobs.lever.co/palantir/51ea4a3b-7764-4c87-96e4-310e19c856d5"
   },
@@ -2138,6 +2142,21 @@
    "reopened": 0,
    "title": "Regulatory Attorney",
    "url": "https://jobs.lever.co/palantir/58367f3e-1be8-4452-9282-c0d0deb69afc"
+  },
+  "58d70cd6-362a-42e8-bf89-3feb9025c0d3": {
+   "closed_at": null,
+   "department": "Finance",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "international accounting senior manager @ palo alto, ca",
+   "location": "Palo Alto, CA",
+   "posted_at": "2026-12-01T20:11:55+00:00",
+   "posted_history": [
+    "2026-12-01T20:11:55+00:00"
+   ],
+   "reopened": 0,
+   "title": "International Accounting Senior Manager",
+   "url": "https://jobs.lever.co/palantir/58d70cd6-362a-42e8-bf89-3feb9025c0d3"
   },
   "599b1907-aba1-4303-837b-66e69a521636": {
    "closed_at": "2026-10-30T10:28:19+00:00",
@@ -3009,6 +3028,21 @@
    "title": "Software Engineer - Apollo Systems",
    "url": "https://jobs.lever.co/palantir/832e4652-5088-4e5b-aeac-1e82ec3ebad4"
   },
+  "834d0720-5de4-4b46-813b-34db3b751e5c": {
+   "closed_at": null,
+   "department": "Finance",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "international accounting senior manager @ new york, ny",
+   "location": "New York, NY",
+   "posted_at": "2026-12-01T20:08:01+00:00",
+   "posted_history": [
+    "2026-12-01T20:08:01+00:00"
+   ],
+   "reopened": 0,
+   "title": "International Accounting Senior Manager",
+   "url": "https://jobs.lever.co/palantir/834d0720-5de4-4b46-813b-34db3b751e5c"
+  },
   "838bce97-415d-4cdc-95ea-904005feb131": {
    "closed_at": null,
    "department": "Technical Operations",
@@ -3415,7 +3449,7 @@
    "url": "https://jobs.lever.co/palantir/96e4295f-3af7-48e5-a2c8-74622eaf5587"
   },
   "9804d4d1-bd2f-42d5-ae3e-3e3e51aa3830": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "Legal",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3518,6 +3552,21 @@
    "reopened": 0,
    "title": "Deployment Strategist",
    "url": "https://jobs.lever.co/palantir/9ace479e-a9e4-4610-a553-122d3831863a"
+  },
+  "9ba17f4a-9288-46ab-b89d-0fb1b863e2e1": {
+   "closed_at": null,
+   "department": "Finance",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "international accounting senior manager @ washington, d.c.",
+   "location": "Washington, D.C.",
+   "posted_at": "2026-12-01T20:11:23+00:00",
+   "posted_history": [
+    "2026-12-01T20:11:23+00:00"
+   ],
+   "reopened": 0,
+   "title": "International Accounting Senior Manager",
+   "url": "https://jobs.lever.co/palantir/9ba17f4a-9288-46ab-b89d-0fb1b863e2e1"
   },
   "9d0cf52c-089a-41fd-93ee-3d501c8c14d8": {
    "closed_at": null,
@@ -3893,6 +3942,21 @@
    "reopened": 0,
    "title": "Forward Deployed Software Engineer, Internship - France",
    "url": "https://jobs.lever.co/palantir/ac0dc094-2480-43c2-8495-26ade227ff4f"
+  },
+  "ac42f0dd-c4df-44c9-895a-773f698a5c49": {
+   "closed_at": null,
+   "department": "People",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "talent program manager @ washington, d.c.",
+   "location": "Washington, D.C.",
+   "posted_at": "2025-01-28T15:54:33+00:00",
+   "posted_history": [
+    "2025-01-28T15:54:33+00:00"
+   ],
+   "reopened": 0,
+   "title": "Talent Program Manager",
+   "url": "https://jobs.lever.co/palantir/ac42f0dd-c4df-44c9-895a-773f698a5c49"
   },
   "ac978161-6f46-4f6b-ad9e-a258e642751c": {
    "closed_at": null,
@@ -4405,7 +4469,7 @@
    "url": "https://jobs.lever.co/palantir/c38bb622-6f8e-43a1-8ae7-32291da328a8"
   },
   "c3f40e41-6258-4233-a7f9-091bf67df30b": {
-   "closed_at": "2026-11-18T12:16:07+00:00",
+   "closed_at": null,
    "department": "Technical Operations",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4415,7 +4479,7 @@
    "posted_history": [
     "2018-06-28T16:02:25+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "DevOps Engineer",
    "url": "https://jobs.lever.co/palantir/c3f40e41-6258-4233-a7f9-091bf67df30b"
   },

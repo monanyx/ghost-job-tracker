@@ -171,6 +171,10 @@
   {
    "date": "2026-11-30",
    "open": 162
+  },
+  {
+   "date": "2026-12-01",
+   "open": 179
   }
  ],
  "jobs": {
@@ -2500,7 +2504,7 @@
    "url": "https://boards.greenhouse.io/robinhood/jobs/8250286?t=gh_src=&gh_jid=8250286"
   },
   "8250300": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2890,7 +2894,7 @@
    "url": "https://boards.greenhouse.io/robinhood/jobs/8278312?t=gh_src=&gh_jid=8278312"
   },
   "8286878": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-24T08:24:32+00:00",
@@ -3819,6 +3823,36 @@
    "title": "Software Engineer, Prime",
    "url": "https://boards.greenhouse.io/robinhood/jobs/8383140?t=gh_src=&gh_jid=8383140"
   },
+  "8383312": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "enterprise security intern @ menlo park, ca",
+   "location": "Menlo Park, CA",
+   "posted_at": "2026-12-01T08:00:35+00:00",
+   "posted_history": [
+    "2026-12-01T08:00:35+00:00"
+   ],
+   "reopened": 0,
+   "title": "Enterprise Security Intern (Summer 2027)",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312"
+  },
+  "8383411": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "corporate systems intern @ menlo park, ca",
+   "location": "Menlo Park, CA",
+   "posted_at": "2026-12-01T08:00:34+00:00",
+   "posted_history": [
+    "2026-12-01T08:00:34+00:00"
+   ],
+   "reopened": 0,
+   "title": "Corporate Systems Intern (Summer 2027)",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411"
+  },
   "8384079": {
    "closed_at": null,
    "department": "",
@@ -3910,7 +3944,7 @@
    "url": "https://boards.greenhouse.io/robinhood/jobs/8400286?t=gh_src=&gh_jid=8400286"
   },
   "8400293": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-24T14:17:17+00:00",
@@ -3999,6 +4033,21 @@
    "title": "Finance & Strategy Senior Manager",
    "url": "https://boards.greenhouse.io/robinhood/jobs/8404511?t=gh_src=&gh_jid=8404511"
   },
+  "8406644": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "product design intern @ new york, ny",
+   "location": "New York, NY",
+   "posted_at": "2026-12-01T08:00:35+00:00",
+   "posted_history": [
+    "2026-12-01T08:00:35+00:00"
+   ],
+   "reopened": 0,
+   "title": "Product Design Intern (Summer 2027)",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644"
+  },
   "8411973": {
    "closed_at": null,
    "department": "",
@@ -4014,6 +4063,36 @@
    "title": "Senior Performance Marketing Manager",
    "url": "https://boards.greenhouse.io/robinhood/jobs/8411973?t=gh_src=&gh_jid=8411973"
   },
+  "8412429": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "internal communications intern @ new york, ny",
+   "location": "New York, NY",
+   "posted_at": "2026-12-01T08:00:35+00:00",
+   "posted_history": [
+    "2026-12-01T08:00:35+00:00"
+   ],
+   "reopened": 0,
+   "title": "Internal Communications Intern (Summer 2027)",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8412429?t=gh_src=&gh_jid=8412429"
+  },
+  "8412547": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "internal audit intern @ chicago, il; menlo park, ca",
+   "location": "Chicago, IL; Menlo Park, CA",
+   "posted_at": "2026-12-01T08:00:35+00:00",
+   "posted_history": [
+    "2026-12-01T08:00:35+00:00"
+   ],
+   "reopened": 0,
+   "title": "Internal Audit Intern (Summer 2027)",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8412547?t=gh_src=&gh_jid=8412547"
+  },
   "8412800": {
    "closed_at": null,
    "department": "",
@@ -4028,6 +4107,231 @@
    "reopened": 0,
    "title": "Staff Software Engineer, Observability",
    "url": "https://boards.greenhouse.io/robinhood/jobs/8412800?t=gh_src=&gh_jid=8412800"
+  },
+  "8415762": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "government affairs intern @ washington, dc",
+   "location": "Washington, DC",
+   "posted_at": "2026-12-01T08:00:35+00:00",
+   "posted_history": [
+    "2026-12-01T08:00:35+00:00"
+   ],
+   "reopened": 0,
+   "title": "Government Affairs Intern (Summer 2027)",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8415762?t=gh_src=&gh_jid=8415762"
+  },
+  "8415840": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "corporate and commercial legal intern @ washington, dc",
+   "location": "Washington, DC",
+   "posted_at": "2026-12-01T08:00:35+00:00",
+   "posted_history": [
+    "2026-12-01T08:00:35+00:00"
+   ],
+   "reopened": 0,
+   "title": "Corporate and Commercial Legal Intern (Summer 2027)",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8415840?t=gh_src=&gh_jid=8415840"
+  },
+  "8417407": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "crypto operations specialist @ menlo park, ca; new york, ny",
+   "location": "Menlo Park, CA; New York, NY",
+   "posted_at": "2026-11-30T22:23:46+00:00",
+   "posted_history": [
+    "2026-11-30T22:23:46+00:00"
+   ],
+   "reopened": 0,
+   "title": "Crypto Operations Specialist",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8417407?t=gh_src=&gh_jid=8417407"
+  },
+  "8417735": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "software engineering intern ios @ menlo park, ca",
+   "location": "Menlo Park, CA",
+   "posted_at": "2026-12-01T08:00:34+00:00",
+   "posted_history": [
+    "2026-12-01T08:00:34+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Engineering Intern, iOS (Summer 2027)",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735"
+  },
+  "8417792": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "crypto legal intern @ washington, dc",
+   "location": "Washington, DC",
+   "posted_at": "2026-12-01T08:00:35+00:00",
+   "posted_history": [
+    "2026-12-01T08:00:35+00:00"
+   ],
+   "reopened": 0,
+   "title": "Crypto Legal Intern (Summer 2027)",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8417792?t=gh_src=&gh_jid=8417792"
+  },
+  "8417835": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "corporate treasury operations intern @ new york, ny; washington, dc",
+   "location": "New York, NY; Washington, DC",
+   "posted_at": "2026-12-01T08:00:35+00:00",
+   "posted_history": [
+    "2026-12-01T08:00:35+00:00"
+   ],
+   "reopened": 0,
+   "title": "Corporate Treasury Operations Intern (Summer 2027)",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8417835?t=gh_src=&gh_jid=8417835"
+  },
+  "8417892": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "capital markets intern @ new york, ny",
+   "location": "New York, NY",
+   "posted_at": "2026-12-01T08:00:35+00:00",
+   "posted_history": [
+    "2026-12-01T08:00:35+00:00"
+   ],
+   "reopened": 0,
+   "title": "Capital Markets Intern (Summer 2027)",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8417892?t=gh_src=&gh_jid=8417892"
+  },
+  "8421058": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "crypto compliance intern @ new york, ny",
+   "location": "New York, NY",
+   "posted_at": "2026-12-01T08:00:34+00:00",
+   "posted_history": [
+    "2026-12-01T08:00:34+00:00"
+   ],
+   "reopened": 0,
+   "title": "Crypto Compliance Intern (Summer 2027)",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8421058?t=gh_src=&gh_jid=8421058"
+  },
+  "8421830": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "finance and strategy intern @ menlo park, ca; new york, ny",
+   "location": "Menlo Park, CA; New York, NY",
+   "posted_at": "2026-12-01T08:00:35+00:00",
+   "posted_history": [
+    "2026-12-01T08:00:35+00:00"
+   ],
+   "reopened": 0,
+   "title": "Finance and Strategy Intern (Summer 2027)",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src=&gh_jid=8421830"
+  },
+  "8421861": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "enterprise risk management intern @ washington, dc",
+   "location": "Washington, DC",
+   "posted_at": "2026-12-01T08:00:35+00:00",
+   "posted_history": [
+    "2026-12-01T08:00:35+00:00"
+   ],
+   "reopened": 0,
+   "title": "Enterprise Risk Management Intern (Summer 2027)",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8421861?t=gh_src=&gh_jid=8421861"
+  },
+  "8421891": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "investor relations intern @ new york, ny",
+   "location": "New York, NY",
+   "posted_at": "2026-12-01T08:00:35+00:00",
+   "posted_history": [
+    "2026-12-01T08:00:35+00:00"
+   ],
+   "reopened": 0,
+   "title": "Investor Relations Intern (Summer 2027)",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8421891?t=gh_src=&gh_jid=8421891"
+  },
+  "8422091": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "product regulatory and privacy intern @ new york, ny; washington, dc",
+   "location": "New York, NY; Washington, DC",
+   "posted_at": "2026-12-01T08:00:33+00:00",
+   "posted_history": [
+    "2026-12-01T08:00:33+00:00"
+   ],
+   "reopened": 0,
+   "title": "Product Regulatory and Privacy Intern (Summer 2027)",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8422091?t=gh_src=&gh_jid=8422091"
+  },
+  "8430220": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "financial analyst intern @ new york, ny",
+   "location": "New York, NY",
+   "posted_at": "2026-12-01T17:30:00+00:00",
+   "posted_history": [
+    "2026-12-01T17:30:00+00:00"
+   ],
+   "reopened": 0,
+   "title": "Financial Analyst Intern (Summer 2027)",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8430220?t=gh_src=&gh_jid=8430220"
+  },
+  "8430292": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "external affairs intern @ new york, ny; washington, dc",
+   "location": "New York, NY; Washington, DC",
+   "posted_at": "2026-12-01T08:00:35+00:00",
+   "posted_history": [
+    "2026-12-01T08:00:35+00:00"
+   ],
+   "reopened": 0,
+   "title": "External Affairs Intern (Summer 2027)",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8430292?t=gh_src=&gh_jid=8430292"
+  },
+  "8430351": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "physical security operations lead @ new york, ny",
+   "location": "New York, NY",
+   "posted_at": "2026-11-30T19:02:29+00:00",
+   "posted_history": [
+    "2026-11-30T19:02:29+00:00"
+   ],
+   "reopened": 0,
+   "title": "Physical Security Operations Lead",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8430351?t=gh_src=&gh_jid=8430351"
   }
  }
 }

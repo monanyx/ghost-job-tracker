@@ -171,6 +171,10 @@
   {
    "date": "2026-11-30",
    "open": 138
+  },
+  {
+   "date": "2026-12-01",
+   "open": 137
   }
  ],
  "jobs": {
@@ -445,7 +449,7 @@
    "url": "https://boards.greenhouse.io/figma/jobs/5579204004?gh_jid=5579204004"
   },
   "5620034004": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -910,7 +914,7 @@
    "url": "https://boards.greenhouse.io/figma/jobs/5985397004?gh_jid=5985397004"
   },
   "5988684004": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -925,7 +929,7 @@
    "url": "https://boards.greenhouse.io/figma/jobs/5988684004?gh_jid=5988684004"
   },
   "5989185004": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1585,7 +1589,7 @@
    "url": "https://boards.greenhouse.io/figma/jobs/6149007004?gh_jid=6149007004"
   },
   "6150074004": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2320,7 +2324,7 @@
    "url": "https://boards.greenhouse.io/figma/jobs/6222861004?gh_jid=6222861004"
   },
   "6223155004": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2624,14 +2628,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-10T11:47:05+00:00",
-   "fp": "creative director brand experience @ san francisco, ca • new york, ny • united states",
+   "fp": "director creative brand expression @ san francisco, ca • new york, ny • united states",
    "location": "San Francisco, CA • New York, NY • United States",
    "posted_at": "2026-11-09T17:16:13+00:00",
    "posted_history": [
     "2026-11-09T17:16:13+00:00"
    ],
    "reopened": 0,
-   "title": "Creative Director, Brand Experience",
+   "title": "Director, Creative Brand Expression",
    "url": "https://boards.greenhouse.io/figma/jobs/6232528004?gh_jid=6232528004"
   },
   "6232541004": {
@@ -2849,8 +2853,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-04T11:35:04+00:00",
-   "fp": "people partner @ san francisco, ca • new york, ny • united states",
-   "location": "San Francisco, CA • New York, NY • United States",
+   "fp": "people partner @ san francisco, ca • united states",
+   "location": "San Francisco, CA • United States",
    "posted_at": "2026-11-03T16:18:41+00:00",
    "posted_history": [
     "2026-11-03T16:18:41+00:00"
@@ -3264,6 +3268,51 @@
    "title": "Data Scientist, Marketing",
    "url": "https://boards.greenhouse.io/figma/jobs/6265726004?gh_jid=6265726004"
   },
+  "6266096004": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "manager designer advocates figma weave @ tel aviv, israel",
+   "location": "Tel Aviv, Israel",
+   "posted_at": "2026-12-01T10:33:24+00:00",
+   "posted_history": [
+    "2026-12-01T10:33:24+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manager, Designer Advocates - Figma Weave (Tel Aviv, Israel)",
+   "url": "https://boards.greenhouse.io/figma/jobs/6266096004?gh_jid=6266096004"
+  },
+  "6266099004": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "manager brand figma weave @ tel aviv, israel",
+   "location": "Tel Aviv, Israel",
+   "posted_at": "2026-12-01T10:27:32+00:00",
+   "posted_history": [
+    "2026-12-01T10:27:32+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manager, Brand - Figma Weave (Tel Aviv, Israel)",
+   "url": "https://boards.greenhouse.io/figma/jobs/6266099004?gh_jid=6266099004"
+  },
+  "6266114004": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "motion designer figma weave @ tel aviv, israel",
+   "location": "Tel Aviv, Israel",
+   "posted_at": "2026-12-01T10:32:35+00:00",
+   "posted_history": [
+    "2026-12-01T10:32:35+00:00"
+   ],
+   "reopened": 0,
+   "title": "Motion Designer - Figma Weave (Tel Aviv, Israel)",
+   "url": "https://boards.greenhouse.io/figma/jobs/6266114004?gh_jid=6266114004"
+  },
   "6266479004": {
    "closed_at": null,
    "department": "",
@@ -3278,6 +3327,21 @@
    "reopened": 0,
    "title": "Product Manager, Billing",
    "url": "https://boards.greenhouse.io/figma/jobs/6266479004?gh_jid=6266479004"
+  },
+  "6274158004": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "executive assistant engineering @ san francisco, ca • new york, ny • united states",
+   "location": "San Francisco, CA • New York, NY • United States",
+   "posted_at": "2026-12-01T08:15:48+00:00",
+   "posted_history": [
+    "2026-12-01T08:15:48+00:00"
+   ],
+   "reopened": 0,
+   "title": "Executive Assistant, Engineering",
+   "url": "https://boards.greenhouse.io/figma/jobs/6274158004?gh_jid=6274158004"
   }
  }
 }

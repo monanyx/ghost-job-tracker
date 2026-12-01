@@ -171,6 +171,10 @@
   {
    "date": "2026-11-30",
    "open": 187
+  },
+  {
+   "date": "2026-12-01",
+   "open": 197
   }
  ],
  "jobs": {
@@ -1086,7 +1090,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/7538295"
   },
   "7547095": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1445,6 +1449,21 @@
    "title": "Radnik u prodavnici - Dorćol, Voždovac, Novi Beograd, Banovo Brdo, Centar, Vračar",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/7926130"
   },
+  "7926234": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "area representative @ patras, greece; remote",
+   "location": "Patras, Greece; Remote",
+   "posted_at": "2026-11-30T12:29:29+00:00",
+   "posted_history": [
+    "2026-11-30T12:29:29+00:00"
+   ],
+   "reopened": 0,
+   "title": "Area Representative",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/7926234"
+  },
   "7943989": {
    "closed_at": null,
    "department": "",
@@ -1504,6 +1523,21 @@
    "reopened": 0,
    "title": "Bolti munkatárs - Wolt Market Dél-Pest",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/7946494"
+  },
+  "7946499": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "bolti munkat rs wolt market lehel @ budapest, hungary",
+   "location": "Budapest, Hungary",
+   "posted_at": "2026-05-27T09:43:27+00:00",
+   "posted_history": [
+    "2026-05-27T09:43:27+00:00"
+   ],
+   "reopened": 0,
+   "title": "Bolti munkatárs - Wolt Market Lehel",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/7946499"
   },
   "7946558": {
    "closed_at": null,
@@ -1735,8 +1769,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "senior backend engineer storage platform @ berlin, germany; london, england",
-   "location": "Berlin, Germany; London, England",
+   "fp": "senior backend engineer storage platform @ berlin, germany",
+   "location": "Berlin, Germany",
    "posted_at": "2026-08-17T17:03:40+00:00",
    "posted_history": [
     "2026-08-17T17:03:40+00:00"
@@ -1836,7 +1870,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8053035"
   },
   "8053491": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2061,7 +2095,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8101711"
   },
   "8102879": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2530,8 +2564,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "fullstack engineer @ helsinki, finland; tallinn, estonia",
-   "location": "Helsinki, Finland; Tallinn, Estonia",
+   "fp": "fullstack engineer @ tallinn, estonia",
+   "location": "Tallinn, Estonia",
    "posted_at": "2026-09-04T08:15:12+00:00",
    "posted_history": [
     "2026-09-04T08:15:12+00:00"
@@ -2560,8 +2594,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-11T11:27:30+00:00",
-   "fp": "b2b demand generation specialist @ berlin, germany; helsinki, finland",
-   "location": "Berlin, Germany; Helsinki, Finland",
+   "fp": "b2b demand generation specialist @ berlin, germany",
+   "location": "Berlin, Germany",
    "posted_at": "2026-09-07T07:18:10+00:00",
    "posted_history": [
     "2026-09-07T07:18:10+00:00"
@@ -2605,8 +2639,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "sales manager @ bergen, norway; oslo, norway; stavanger, norway; trondheim, norway",
-   "location": "Bergen, Norway; OSLO, Norway; Stavanger, Norway; Trondheim, Norway",
+   "fp": "sales manager @ oslo, norway",
+   "location": "OSLO, Norway",
    "posted_at": "2026-09-11T13:51:06+00:00",
    "posted_history": [
     "2026-09-11T13:51:06+00:00"
@@ -2796,7 +2830,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8200951"
   },
   "8201361": {
-   "closed_at": "2026-11-09T12:08:42+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2806,7 +2840,7 @@
    "posted_history": [
     "2026-09-15T07:46:54+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Enterprise Sales Manager - Wolt Benefits",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8201361"
   },
@@ -2935,8 +2969,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-31T09:57:28+00:00",
-   "fp": "senior specialist market planning @ berlin, germany; helsinki, finland",
-   "location": "Berlin, Germany; Helsinki, Finland",
+   "fp": "senior specialist market planning @ berlin, germany",
+   "location": "Berlin, Germany",
    "posted_at": "2026-09-23T09:19:54+00:00",
    "posted_history": [
     "2026-09-23T09:19:54+00:00"
@@ -3865,8 +3899,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-23T08:50:35+00:00",
-   "fp": "senior associate subscription performance @ helsinki, finland; london, england",
-   "location": "Helsinki, Finland; London, England",
+   "fp": "senior associate subscription performance @ london, england",
+   "location": "London, England",
    "posted_at": "2026-10-22T17:23:31+00:00",
    "posted_history": [
     "2026-10-22T17:23:31+00:00"
@@ -3981,7 +4015,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8324647"
   },
   "8324658": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-27T09:20:56+00:00",
@@ -4551,7 +4585,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8355902"
   },
   "8355906": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-06T11:30:42+00:00",
@@ -4656,7 +4690,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8366783"
   },
   "8370786": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-11T11:27:30+00:00",
@@ -5166,7 +5200,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8411193"
   },
   "8411197": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-23T13:40:09+00:00",
@@ -5282,7 +5316,7 @@
     "2026-11-26T15:35:40+00:00"
    ],
    "reopened": 0,
-   "title": "Sales Manager, DashOS",
+   "title": "Sales Manager, DashOS (m/w/d)",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8416870"
   },
   "8417130": {
@@ -5290,14 +5324,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-26T13:10:16+00:00",
-   "fp": "enterprise sales manager @ copenhagen, denmark",
+   "fp": "sales manager @ copenhagen, denmark",
    "location": "Copenhagen, Denmark",
    "posted_at": "2026-11-25T15:54:18+00:00",
    "posted_history": [
     "2026-11-25T15:54:18+00:00"
    ],
    "reopened": 0,
-   "title": "Enterprise Sales Manager",
+   "title": "Sales Manager",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8417130"
   },
   "8417136": {
@@ -5360,6 +5394,21 @@
    "title": "DashOS Sales Manager",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8417299"
   },
+  "8417584": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "regional real estate manager @ athens, greece",
+   "location": "Athens, Greece",
+   "posted_at": "2026-11-25T17:31:14+00:00",
+   "posted_history": [
+    "2026-11-25T17:31:14+00:00"
+   ],
+   "reopened": 0,
+   "title": "Regional Real Estate Manager",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/8417584"
+  },
   "8417660": {
    "closed_at": null,
    "department": "",
@@ -5410,8 +5459,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-27T13:07:58+00:00",
-   "fp": "consumer growth strategy manager cee @ brno, czechia; prague, czechia; warsaw, poland",
-   "location": "Brno, Czechia; Prague, Czechia; Warsaw, Poland",
+   "fp": "consumer growth strategy manager cee @ warsaw, poland",
+   "location": "Warsaw, Poland",
    "posted_at": "2026-11-26T19:13:50+00:00",
    "posted_history": [
     "2026-11-26T19:13:50+00:00"
@@ -5434,6 +5483,21 @@
    "reopened": 0,
    "title": "Country Manager (WM)",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8419172"
+  },
+  "8419173": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "dashos sales manager @ copenhagen, denmark",
+   "location": "Copenhagen, Denmark",
+   "posted_at": "2026-12-01T08:57:02+00:00",
+   "posted_history": [
+    "2026-12-01T08:57:02+00:00"
+   ],
+   "reopened": 0,
+   "title": "DashOS Sales Manager",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/8419173"
   },
   "8419385": {
    "closed_at": null,
@@ -5540,6 +5604,36 @@
    "title": "Manager, Tax Technology — VAT (Wolt &amp; Deliveroo Tax Platform &amp; Business Projects)",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8419488"
   },
+  "8420322": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "dashos sales specialist @ nicosia, cyprus",
+   "location": "Nicosia, Cyprus",
+   "posted_at": "2026-12-01T18:00:56+00:00",
+   "posted_history": [
+    "2026-12-01T18:00:56+00:00"
+   ],
+   "reopened": 0,
+   "title": "DashOs Sales Specialist",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/8420322"
+  },
+  "8420375": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "store manager @ berlin, germany",
+   "location": "Berlin, Germany",
+   "posted_at": "2026-11-30T15:36:09+00:00",
+   "posted_history": [
+    "2026-11-30T15:36:09+00:00"
+   ],
+   "reopened": 0,
+   "title": "Store Manager (WM)",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/8420375"
+  },
   "8420411": {
    "closed_at": null,
    "department": "",
@@ -5570,13 +5664,28 @@
    "title": "Sales Manager, DashOS",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8420521"
   },
+  "8420675": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "software engineer i benefits @ helsinki, finland",
+   "location": "Helsinki, Finland",
+   "posted_at": "2026-12-01T15:07:08+00:00",
+   "posted_history": [
+    "2026-12-01T15:07:08+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Engineer I, Benefits",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/8420675"
+  },
   "8428798": {
    "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-30T14:28:40+00:00",
-   "fp": "retail sales manager @ dortmund, germany",
-   "location": "Dortmund, Germany",
+   "fp": "retail sales manager @ bonn, germany; dortmund, germany; essen, germany",
+   "location": "Bonn, Germany; Dortmund, Germany; Essen, Germany",
    "posted_at": "2026-11-30T08:32:02+00:00",
    "posted_history": [
     "2026-11-30T08:32:02+00:00"
@@ -5586,7 +5695,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8428798"
   },
   "8428939": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-30T14:28:40+00:00",
@@ -5614,6 +5723,156 @@
    "reopened": 0,
    "title": "Product Manager, Discovery - Germany",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8429233"
+  },
+  "8429395": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "senior dashos sales manager @ wien, austria",
+   "location": "Wien, Austria",
+   "posted_at": "2026-11-30T15:49:36+00:00",
+   "posted_history": [
+    "2026-11-30T15:49:36+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior DashOS Sales Manager",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/8429395"
+  },
+  "8429465": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "edi program manager @ berlin, germany",
+   "location": "Berlin, Germany",
+   "posted_at": "2026-12-01T14:59:26+00:00",
+   "posted_history": [
+    "2026-12-01T14:59:26+00:00"
+   ],
+   "reopened": 0,
+   "title": "EDI Program Manager (WM) (Fixed Term)",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/8429465"
+  },
+  "8430094": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "senior associate subscription performance finland @ helsinki, finland",
+   "location": "Helsinki, Finland",
+   "posted_at": "2026-10-22T17:23:31+00:00",
+   "posted_history": [
+    "2026-10-22T17:23:31+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Associate, Subscription Performance - Finland",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/8430094"
+  },
+  "8430141": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "consumer growth strategy manager cee czechia @ brno, czechia; prague, czechia",
+   "location": "Brno, Czechia; Prague, Czechia",
+   "posted_at": "2026-11-26T19:13:50+00:00",
+   "posted_history": [
+    "2026-11-26T19:13:50+00:00"
+   ],
+   "reopened": 0,
+   "title": "Consumer Growth, Strategy Manager CEE - Czechia",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/8430141"
+  },
+  "8430184": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "fullstack engineer finland @ helsinki, finland",
+   "location": "Helsinki, Finland",
+   "posted_at": "2026-09-04T08:15:12+00:00",
+   "posted_history": [
+    "2026-09-04T08:15:12+00:00"
+   ],
+   "reopened": 0,
+   "title": "FullStack Engineer - Finland",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/8430184"
+  },
+  "8430232": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "senior specialist market planning finland @ helsinki, finland",
+   "location": "Helsinki, Finland",
+   "posted_at": "2026-09-23T09:19:54+00:00",
+   "posted_history": [
+    "2026-09-23T09:19:54+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Specialist, Market Planning - Finland",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/8430232"
+  },
+  "8430322": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "b2b demand generation specialist finland @ helsinki, finland",
+   "location": "Helsinki, Finland",
+   "posted_at": "2026-09-07T07:18:10+00:00",
+   "posted_history": [
+    "2026-09-07T07:18:10+00:00"
+   ],
+   "reopened": 0,
+   "title": "B2B Demand Generation Specialist - Finland",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/8430322"
+  },
+  "8430323": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "senior backend engineer storage platform uk @ london, england",
+   "location": "London, England",
+   "posted_at": "2026-08-17T17:03:40+00:00",
+   "posted_history": [
+    "2026-08-17T17:03:40+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Backend Engineer (Go), Storage Platform - UK",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/8430323"
+  },
+  "8431104": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "area representative @ thessaloniki, greece",
+   "location": "Thessaloniki, Greece",
+   "posted_at": "2026-12-01T18:29:21+00:00",
+   "posted_history": [
+    "2026-12-01T18:29:21+00:00"
+   ],
+   "reopened": 0,
+   "title": "Area Representative",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/8431104"
+  },
+  "8432824": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "sales support specialist @ athens, greece",
+   "location": "Athens, Greece",
+   "posted_at": "2026-12-01T11:07:54+00:00",
+   "posted_history": [
+    "2026-12-01T11:07:54+00:00"
+   ],
+   "reopened": 0,
+   "title": "Sales Support Specialist",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/8432824"
   }
  }
 }

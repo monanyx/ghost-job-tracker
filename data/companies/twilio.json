@@ -171,6 +171,10 @@
   {
    "date": "2026-11-30",
    "open": 113
+  },
+  {
+   "date": "2026-12-01",
+   "open": 114
   }
  ],
  "jobs": {
@@ -685,7 +689,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8044650"
   },
   "8055481": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1390,7 +1394,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8180238"
   },
   "8185629": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1795,7 +1799,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8240487"
   },
   "8240694": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3490,7 +3494,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8394776"
   },
   "8396113": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-21T11:47:59+00:00",
@@ -3563,6 +3567,21 @@
    "reopened": 0,
    "title": "Presales Architect",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8405801"
+  },
+  "8405803": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "software development engineer 3 @ remote - us",
+   "location": "Remote - US",
+   "posted_at": "2026-12-01T21:02:29+00:00",
+   "posted_history": [
+    "2026-12-01T21:02:29+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Development Engineer 3",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8405803"
   },
   "8405805": {
    "closed_at": null,
@@ -3684,6 +3703,21 @@
    "title": "Presales Architect",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8405829"
   },
+  "8405831": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "machine learning engineer 4 @ remote - us",
+   "location": "Remote - US",
+   "posted_at": "2026-12-01T21:01:36+00:00",
+   "posted_history": [
+    "2026-12-01T21:01:36+00:00"
+   ],
+   "reopened": 0,
+   "title": "Machine Learning Engineer 4",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8405831"
+  },
   "8406753": {
    "closed_at": null,
    "department": "",
@@ -3729,8 +3763,23 @@
    "title": "Personalized Support Engineer 2",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8406763"
   },
-  "8407078": {
+  "8406767": {
    "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "senior manager software engineering @ bengaluru, india",
+   "location": "Bengaluru, India",
+   "posted_at": "2026-12-01T12:01:12+00:00",
+   "posted_history": [
+    "2026-12-01T12:01:12+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Manager, Software Engineering (L5)",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8406767"
+  },
+  "8407078": {
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-24T14:17:17+00:00",
@@ -3779,15 +3828,60 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-25T13:30:19+00:00",
-   "fp": "account executive @ remote - us",
+   "fp": "senior account executive @ remote - us",
    "location": "Remote - US",
    "posted_at": "2026-11-24T20:05:17+00:00",
    "posted_history": [
     "2026-11-24T20:05:17+00:00"
    ],
    "reopened": 0,
-   "title": "Account Executive",
+   "title": "Senior Account Executive",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8411651"
+  },
+  "8411656": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "strategic account executive @ remote - us",
+   "location": "Remote - US",
+   "posted_at": "2026-11-30T20:22:08+00:00",
+   "posted_history": [
+    "2026-11-30T20:22:08+00:00"
+   ],
+   "reopened": 0,
+   "title": "Strategic Account Executive",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8411656"
+  },
+  "8419044": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "software engineer platform access l3 @ remote - us",
+   "location": "Remote - US",
+   "posted_at": "2026-12-01T20:15:21+00:00",
+   "posted_history": [
+    "2026-12-01T20:15:21+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Engineer Platform Access L3",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8419044"
+  },
+  "8420905": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "senior executive business partner @ remote - us",
+   "location": "Remote - US",
+   "posted_at": "2026-12-01T21:04:54+00:00",
+   "posted_history": [
+    "2026-12-01T21:04:54+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Executive Business Partner",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8420905"
   }
  }
 }

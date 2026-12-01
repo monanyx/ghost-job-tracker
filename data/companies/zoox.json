@@ -171,6 +171,10 @@
   {
    "date": "2026-11-30",
    "open": 246
+  },
+  {
+   "date": "2026-12-01",
+   "open": 245
   }
  ],
  "jobs": {
@@ -696,7 +700,7 @@
     "2026-07-10T23:10:24+00:00"
    ],
    "reopened": 0,
-   "title": "Lead Analytics Engineer – Enterprise, Data & AI",
+   "title": "Lead Analytics Engineer – Enterprise Data & AI",
    "url": "https://jobs.lever.co/zoox/17b2714f-5454-48a4-bb76-d14157575498"
   },
   "1825c7df-ea96-4a2d-b57b-609a61300382": {
@@ -848,6 +852,36 @@
    "reopened": 0,
    "title": "Senior Software Engineer, Continuous Deployment",
    "url": "https://jobs.lever.co/zoox/1de7207d-2d77-44c8-b875-06b78b98e69c"
+  },
+  "1e4756a9-74a7-4406-b5d5-6c708db9d92d": {
+   "closed_at": null,
+   "department": "Software",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "phd data scientist intern @ foster city, ca",
+   "location": "Foster City, CA",
+   "posted_at": "2026-11-30T21:31:15+00:00",
+   "posted_history": [
+    "2026-11-30T21:31:15+00:00"
+   ],
+   "reopened": 0,
+   "title": "PhD Data Scientist Intern [Summer 2027]",
+   "url": "https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d"
+  },
+  "1eb508c2-2ffb-4b75-8d22-6232f1f02d2b": {
+   "closed_at": null,
+   "department": "Base Operations",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "senior vehicle test technician @ foster city, ca",
+   "location": "Foster City, CA",
+   "posted_at": "2026-12-01T16:28:14+00:00",
+   "posted_history": [
+    "2026-12-01T16:28:14+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Vehicle Test Technician",
+   "url": "https://jobs.lever.co/zoox/1eb508c2-2ffb-4b75-8d22-6232f1f02d2b"
   },
   "1f58ca3f-fedd-4156-baff-5fc2c1825112": {
    "closed_at": null,
@@ -1499,14 +1533,14 @@
    "department": "Vehicle Integration, Testing & Validation",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "energy engineer @ foster city, ca",
+   "fp": "energy attribute engineer @ foster city, ca",
    "location": "Foster City, CA",
    "posted_at": "2026-06-26T20:36:29+00:00",
    "posted_history": [
     "2026-06-26T20:36:29+00:00"
    ],
    "reopened": 0,
-   "title": "Energy Engineer",
+   "title": "Energy Attribute Engineer",
    "url": "https://jobs.lever.co/zoox/3d951aa1-611b-4abd-ae2d-447c5361a679"
   },
   "3e06c948-94f4-4c16-bc2f-a84465868e3e": {
@@ -1701,7 +1735,7 @@
     "2026-09-21T18:25:12+00:00"
    ],
    "reopened": 0,
-   "title": "Lead AI Engineer – Enterprise, Data & AI",
+   "title": "Lead AI Engineer – Enterprise Data & AI",
    "url": "https://jobs.lever.co/zoox/48a6b2ac-0dcb-4481-ab26-386ce62decab"
   },
   "48a7c3a9-3d0a-4b15-8a18-5ed786298316": {
@@ -1735,7 +1769,7 @@
    "url": "https://jobs.lever.co/zoox/4a26b266-b3b2-4a08-be0d-de81029da441"
   },
   "4b00bf61-6547-4c50-be83-5d659176090b": {
-   "closed_at": "2026-11-17T12:29:08+00:00",
+   "closed_at": null,
    "department": "Software Platforms and Product",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1745,7 +1779,7 @@
    "posted_history": [
     "2025-08-12T20:15:16+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Firmware Validation Engineer",
    "url": "https://jobs.lever.co/zoox/4b00bf61-6547-4c50-be83-5d659176090b"
   },
@@ -1975,7 +2009,7 @@
    "url": "https://jobs.lever.co/zoox/5915823a-3546-4748-b102-85e85c0dc71d"
   },
   "5981f7a6-8df4-424a-a611-692def60c34a": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "Electrical Engineering",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2770,7 +2804,7 @@
    "url": "https://jobs.lever.co/zoox/82349ccb-1e23-4124-866b-bb235a702513"
   },
   "8321d00e-9e2b-4947-a37e-fdbad7dcd637": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "Information Security",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3044,14 +3078,14 @@
    "department": "Vehicle Development",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "staff energy engineer @ foster city, ca",
+   "fp": "staff energy attribute engineer @ foster city, ca",
    "location": "Foster City, CA",
    "posted_at": "2026-10-06T18:40:26+00:00",
    "posted_history": [
     "2026-10-06T18:40:26+00:00"
    ],
    "reopened": 0,
-   "title": "Staff Energy Engineer",
+   "title": "Staff Energy Attribute Engineer",
    "url": "https://jobs.lever.co/zoox/89518ce8-5b07-4750-90c9-4988e27daa3c"
   },
   "895ed1fe-9547-40d1-aec5-ffed2a2f82e3": {
@@ -4030,7 +4064,7 @@
    "url": "https://jobs.lever.co/zoox/beeb6f55-0d41-4481-a5d8-18b1f9b6657b"
   },
   "bf983498-1063-4c02-8ea6-8f037c2b0c56": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "Information Security",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4169,14 +4203,14 @@
    "department": "Vehicle Integration, Testing & Validation",
    "evergreen": false,
    "first_seen": "2026-11-19T12:10:18+00:00",
-   "fp": "senior staff test automation engineer robot platform @ foster city, ca",
+   "fp": "senior staff hardware test automation engineer robot platform @ foster city, ca",
    "location": "Foster City, CA",
    "posted_at": "2026-11-18T16:07:00+00:00",
    "posted_history": [
     "2026-11-18T16:07:00+00:00"
    ],
    "reopened": 0,
-   "title": "Senior / Staff Test Automation Engineer, Robot Platform",
+   "title": "Senior/Staff Hardware Test Automation Engineer, Robot Platform",
    "url": "https://jobs.lever.co/zoox/c84c90b4-22f2-4d2e-9034-afee385dd0d2"
   },
   "c8894e25-83b0-4200-a2ab-9f5764bab7ae": {
@@ -5009,14 +5043,14 @@
    "department": "SDMA",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "manager technical program management system safety for cross functional initiatives @ foster city, ca",
+   "fp": "senior staff technical program manager system safety for cross functional initiatives @ foster city, ca",
    "location": "Foster City, CA",
    "posted_at": "2026-01-30T18:28:26+00:00",
    "posted_history": [
     "2026-01-30T18:28:26+00:00"
    ],
    "reopened": 0,
-   "title": "Manager, Technical Program Management - System Safety for Cross Functional Initiatives",
+   "title": "Senior/Staff Technical Program Manager - System Safety for Cross Functional Initiatives",
    "url": "https://jobs.lever.co/zoox/fa7b53e5-b6f4-4912-943c-d20155435180"
   },
   "fbc2a7a6-b916-4f3f-b825-a4b3d5d60852": {
@@ -5080,7 +5114,7 @@
    "url": "https://jobs.lever.co/zoox/fd2dfb61-b04c-4489-85ee-f55389c11126"
   },
   "fd30da7a-d7ec-49a0-b4bd-ed3a193a1e07": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "IT Infrastructure",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",

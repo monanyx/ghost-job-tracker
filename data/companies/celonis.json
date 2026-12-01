@@ -171,6 +171,10 @@
   {
    "date": "2026-11-30",
    "open": 256
+  },
+  {
+   "date": "2026-12-01",
+   "open": 256
   }
  ],
  "jobs": {
@@ -460,7 +464,7 @@
    "url": "https://job-boards.greenhouse.io/celonis/jobs/7618724003?gh_jid=7618724003"
   },
   "7627681003": {
-   "closed_at": "2026-11-25T13:30:19+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -470,7 +474,7 @@
    "posted_history": [
     "2026-02-12T15:32:09+00:00"
    ],
-   "reopened": 1,
+   "reopened": 2,
    "title": "Associate Deployment Engineer - Galaxy Graduate Program",
    "url": "https://job-boards.greenhouse.io/celonis/jobs/7627681003?gh_jid=7627681003"
   },
@@ -1450,7 +1454,7 @@
    "url": "https://job-boards.greenhouse.io/celonis/jobs/7796205003?gh_jid=7796205003"
   },
   "7798683003": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1645,7 +1649,7 @@
    "url": "https://job-boards.greenhouse.io/celonis/jobs/7812863003?gh_jid=7812863003"
   },
   "7813096003": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-13T11:35:01+00:00",
@@ -1866,7 +1870,7 @@
     "2026-07-29T19:37:33+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Value Engineer - Public Sector",
+   "title": "Senior Value Engineer — Public Sector (State & Local Government)",
    "url": "https://job-boards.greenhouse.io/celonis/jobs/7817311003?gh_jid=7817311003"
   },
   "7817377003": {
@@ -3734,8 +3738,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-23T08:50:35+00:00",
-   "fp": "senior ai applied value architect @ remote, canada",
-   "location": "Remote, Canada",
+   "fp": "senior ai applied value architect @ toronto, canada",
+   "location": "Toronto, Canada",
    "posted_at": "2026-10-22T18:45:06+00:00",
    "posted_history": [
     "2026-10-22T18:45:06+00:00"
@@ -3749,8 +3753,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-23T08:50:35+00:00",
-   "fp": "applied ai value consultant @ remote, canada",
-   "location": "Remote, Canada",
+   "fp": "applied ai value consultant @ toronto, canada",
+   "location": "Toronto, Canada",
    "posted_at": "2026-10-22T18:29:55+00:00",
    "posted_history": [
     "2026-10-22T18:29:55+00:00"
@@ -4719,6 +4723,21 @@
    "title": "Senior Management & Technology Consultant - Manufacturing/Production",
    "url": "https://job-boards.greenhouse.io/celonis/jobs/8196239003?gh_jid=8196239003"
   },
+  "8197517003": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "account executive public sector germany @ munich, germany",
+   "location": "Munich, Germany",
+   "posted_at": "2026-12-01T16:02:46+00:00",
+   "posted_history": [
+    "2026-12-01T16:02:46+00:00"
+   ],
+   "reopened": 0,
+   "title": "Account Executive - Public Sector Germany",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8197517003?gh_jid=8197517003"
+  },
   "8197525003": {
    "closed_at": null,
    "department": "",
@@ -5050,7 +5069,7 @@
    "url": "https://job-boards.greenhouse.io/celonis/jobs/8201382003?gh_jid=8201382003"
   },
   "8201389003": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-12T11:51:19+00:00",
@@ -5080,7 +5099,7 @@
    "url": "https://job-boards.greenhouse.io/celonis/jobs/8201390003?gh_jid=8201390003"
   },
   "8201393003": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-12T11:51:19+00:00",
@@ -5125,7 +5144,7 @@
    "url": "https://job-boards.greenhouse.io/celonis/jobs/8201398003?gh_jid=8201398003"
   },
   "8201403003": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-12T11:51:19+00:00",
@@ -5799,6 +5818,21 @@
    "title": "Senior Solution Engineer - Life Sciences & Pharmaceutical",
    "url": "https://job-boards.greenhouse.io/celonis/jobs/8217043003?gh_jid=8217043003"
   },
+  "8218021003": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "technical program manager data @ munich, germany",
+   "location": "Munich, Germany",
+   "posted_at": "2026-12-01T15:27:44+00:00",
+   "posted_history": [
+    "2026-12-01T15:27:44+00:00"
+   ],
+   "reopened": 0,
+   "title": "Technical Program Manager - Data",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8218021003?gh_jid=8218021003"
+  },
   "8218125003": {
    "closed_at": null,
    "department": "",
@@ -5813,6 +5847,36 @@
    "reopened": 0,
    "title": "Senior Account Executive Life Sciences & Pharma",
    "url": "https://job-boards.greenhouse.io/celonis/jobs/8218125003?gh_jid=8218125003"
+  },
+  "8219376003": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "client value partner electrical industrial manufacturing @ remote, us, ohio",
+   "location": "Remote, US, Ohio",
+   "posted_at": "2026-11-30T18:32:38+00:00",
+   "posted_history": [
+    "2026-11-30T18:32:38+00:00"
+   ],
+   "reopened": 0,
+   "title": "Client Value Partner, Electrical & Industrial Manufacturing",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8219376003?gh_jid=8219376003"
+  },
+  "8221070003": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "account executive public sector germany @ remote, germany, berlin",
+   "location": "Remote, Germany, Berlin",
+   "posted_at": "2026-12-01T16:04:05+00:00",
+   "posted_history": [
+    "2026-12-01T16:04:05+00:00"
+   ],
+   "reopened": 0,
+   "title": "Account Executive - Public Sector Germany",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8221070003?gh_jid=8221070003"
   }
  }
 }

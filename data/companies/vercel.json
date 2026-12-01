@@ -171,6 +171,10 @@
   {
    "date": "2026-11-30",
    "open": 85
+  },
+  {
+   "date": "2026-12-01",
+   "open": 85
   }
  ],
  "jobs": {
@@ -955,7 +959,7 @@
    "url": "https://job-boards.greenhouse.io/vercel/jobs/6121468004"
   },
   "6122437004": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1240,7 +1244,7 @@
    "url": "https://job-boards.greenhouse.io/vercel/jobs/6163585004"
   },
   "6179794004": {
-   "closed_at": "2026-10-27T09:20:56+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1250,7 +1254,7 @@
    "posted_history": [
     "2026-09-08T18:13:22+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "IT Operations Engineer",
    "url": "https://job-boards.greenhouse.io/vercel/jobs/6179794004"
   },
@@ -1469,14 +1473,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "software engineer scheduled tasks @ hybrid - san francisco",
+   "fp": "software engineer tasks @ hybrid - san francisco",
    "location": "Hybrid - San Francisco",
    "posted_at": "2026-09-24T17:41:55+00:00",
    "posted_history": [
     "2026-09-24T17:41:55+00:00"
    ],
    "reopened": 0,
-   "title": "Software Engineer, Scheduled Tasks",
+   "title": "Software Engineer, Tasks",
    "url": "https://job-boards.greenhouse.io/vercel/jobs/6207796004"
   },
   "6208037004": {

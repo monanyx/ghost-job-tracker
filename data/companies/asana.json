@@ -171,6 +171,10 @@
   {
    "date": "2026-11-30",
    "open": 107
+  },
+  {
+   "date": "2026-12-01",
+   "open": 103
   }
  ],
  "jobs": {
@@ -370,7 +374,7 @@
    "url": "https://www.asana.com/jobs/apply/7594694?gh_jid=7594694"
   },
   "7629129": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -443,6 +447,21 @@
    "reopened": 0,
    "title": "IT Systems Engineer - Identity",
    "url": "https://www.asana.com/jobs/apply/7839280?gh_jid=7839280"
+  },
+  "7859222": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "senior data engineer @ vancouver, bc",
+   "location": "Vancouver, BC",
+   "posted_at": "2026-04-27T20:25:58+00:00",
+   "posted_history": [
+    "2026-04-27T20:25:58+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Data Engineer",
+   "url": "https://www.asana.com/jobs/apply/7859222?gh_jid=7859222"
   },
   "7867211": {
    "closed_at": null,
@@ -610,7 +629,7 @@
    "url": "https://www.asana.com/jobs/apply/7964297?gh_jid=7964297"
   },
   "7964316": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-22T08:55:54+00:00",
@@ -625,7 +644,7 @@
    "url": "https://www.asana.com/jobs/apply/7964316?gh_jid=7964316"
   },
   "7964317": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-14T10:56:25+00:00",
@@ -1270,7 +1289,7 @@
    "url": "https://www.asana.com/jobs/apply/8177854?gh_jid=8177854"
   },
   "8180874": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1795,7 +1814,7 @@
    "url": "https://www.asana.com/jobs/apply/8257456?gh_jid=8257456"
   },
   "8257464": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2425,7 +2444,7 @@
    "url": "https://www.asana.com/jobs/apply/8335920?gh_jid=8335920"
   },
   "8335947": {
-   "closed_at": null,
+   "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-06T11:30:42+00:00",
@@ -2753,6 +2772,21 @@
    "reopened": 0,
    "title": "Workplace Lead",
    "url": "https://www.asana.com/jobs/apply/8411739?gh_jid=8411739"
+  },
+  "8415618": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-01T21:57:44+00:00",
+   "fp": "senior product designer platform @ vancouver, bc",
+   "location": "Vancouver, BC",
+   "posted_at": "2026-11-30T17:11:26+00:00",
+   "posted_history": [
+    "2026-11-30T17:11:26+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Designer, Platform (Integrations & Permissions)",
+   "url": "https://www.asana.com/jobs/apply/8415618?gh_jid=8415618"
   }
  }
 }
