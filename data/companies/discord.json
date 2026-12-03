@@ -175,6 +175,10 @@
   {
    "date": "2026-12-01",
    "open": 28
+  },
+  {
+   "date": "2026-12-03",
+   "open": 31
   }
  ],
  "jobs": {
@@ -933,8 +937,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-26T13:10:16+00:00",
-   "fp": "director of user experience research @ remote (u.s.)",
-   "location": "Remote (U.S.)",
+   "fp": "director of user experience research @ san francisco, ca",
+   "location": "San Francisco, CA",
    "posted_at": "2026-11-25T16:12:13+00:00",
    "posted_history": [
     "2026-11-25T16:12:13+00:00"
@@ -1032,6 +1036,21 @@
    "reopened": 0,
    "title": "Senior Machine Learning Engineer (Growth)",
    "url": "https://job-boards.greenhouse.io/discord/jobs/8910013002"
+  },
+  "8911662002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "workplace ops program manager lisbon @ lisbon",
+   "location": "Lisbon",
+   "posted_at": "2026-12-02T00:15:32+00:00",
+   "posted_history": [
+    "2026-12-02T00:15:32+00:00"
+   ],
+   "reopened": 0,
+   "title": "Workplace Ops Program Manager - Lisbon",
+   "url": "https://job-boards.greenhouse.io/discord/jobs/8911662002"
   },
   "8917177002": {
    "closed_at": null,
@@ -1168,6 +1187,21 @@
    "title": "Senior Manager, Developer Solutions",
    "url": "https://job-boards.greenhouse.io/discord/jobs/8950137002"
   },
+  "8953922002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "senior developer advocate gaming advertising @ san francisco bay area",
+   "location": "San Francisco Bay Area",
+   "posted_at": "2026-12-01T23:36:37+00:00",
+   "posted_history": [
+    "2026-12-01T23:36:37+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Developer Advocate, Gaming Advertising",
+   "url": "https://job-boards.greenhouse.io/discord/jobs/8953922002"
+  },
   "8958889002": {
    "closed_at": null,
    "department": "",
@@ -1182,6 +1216,21 @@
    "reopened": 0,
    "title": "Senior Software Engineer, Enterprise Platform",
    "url": "https://job-boards.greenhouse.io/discord/jobs/8958889002"
+  },
+  "8966200002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "director global legal response operations @ san francisco bay area, new york, washington, d.c.",
+   "location": "San Francisco Bay Area, New York, Washington, D.C.",
+   "posted_at": "2026-12-02T22:04:43+00:00",
+   "posted_history": [
+    "2026-12-02T22:04:43+00:00"
+   ],
+   "reopened": 0,
+   "title": "Director, Global Legal Response Operations",
+   "url": "https://job-boards.greenhouse.io/discord/jobs/8966200002"
   }
  }
 }

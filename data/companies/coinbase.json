@@ -175,6 +175,10 @@
   {
    "date": "2026-12-01",
    "open": 256
+  },
+  {
+   "date": "2026-12-03",
+   "open": 258
   }
  ],
  "jobs": {
@@ -704,7 +708,7 @@
    "url": "https://www.coinbase.com/careers/positions/7997785?gh_jid=7997785"
   },
   "8001778": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -734,7 +738,7 @@
    "url": "https://www.coinbase.com/careers/positions/8003605?gh_jid=8003605"
   },
   "8008569": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -764,18 +768,18 @@
    "url": "https://www.coinbase.com/careers/positions/8013892?gh_jid=8013892"
   },
   "8013948": {
-   "closed_at": "2026-11-19T12:10:18+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "technical program manager cx intelligence ai @ remote - usa",
+   "fp": "group technical program manager cx product experience @ remote - usa",
    "location": "Remote - USA",
    "posted_at": "2026-06-18T18:27:27+00:00",
    "posted_history": [
     "2026-06-18T18:27:27+00:00"
    ],
-   "reopened": 0,
-   "title": "Technical Program Manager, CX Intelligence & AI",
+   "reopened": 1,
+   "title": "Group Technical Program Manager, CX Product Experience",
    "url": "https://www.coinbase.com/careers/positions/8013948?gh_jid=8013948"
   },
   "8013951": {
@@ -3344,7 +3348,7 @@
    "url": "https://www.coinbase.com/careers/positions/8248766?gh_jid=8248766"
   },
   "8248775": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3408,14 +3412,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "product manager ii advanced trade @ remote - usa",
+   "fp": "product manager ii advanced trading @ remote - usa",
    "location": "Remote - USA",
    "posted_at": "2026-10-06T20:23:41+00:00",
    "posted_history": [
     "2026-10-06T20:23:41+00:00"
    ],
    "reopened": 0,
-   "title": "Product Manager II, Advanced Trade",
+   "title": "Product Manager II, Advanced Trading",
    "url": "https://www.coinbase.com/careers/positions/8258909?gh_jid=8258909"
   },
   "8259801": {
@@ -5338,6 +5342,21 @@
    "title": "Senior Product Manager, Payments & TRUST Network",
    "url": "https://www.coinbase.com/careers/positions/8360386?gh_jid=8360386"
   },
+  "8360494": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "analyst ii treasury operations @ remote - usa",
+   "location": "Remote - USA",
+   "posted_at": "2026-12-03T01:14:17+00:00",
+   "posted_history": [
+    "2026-12-03T01:14:17+00:00"
+   ],
+   "reopened": 0,
+   "title": "Analyst II, Treasury Operations",
+   "url": "https://www.coinbase.com/careers/positions/8360494?gh_jid=8360494"
+  },
   "8360760": {
    "closed_at": null,
    "department": "",
@@ -5733,14 +5752,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-29T12:36:25+00:00",
-   "fp": "senior product designer @ remote - usa",
+   "fp": "senior product designer prediction markets @ remote - usa",
    "location": "Remote - USA",
    "posted_at": "2026-11-28T23:52:19+00:00",
    "posted_history": [
     "2026-11-28T23:52:19+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Product Designer",
+   "title": "Senior Product Designer, Prediction Markets",
    "url": "https://www.coinbase.com/careers/positions/8407169?gh_jid=8407169"
   },
   "8411576": {
@@ -5968,6 +5987,21 @@
    "title": "Risk & Monitoring Analyst III",
    "url": "https://www.coinbase.com/careers/positions/8418037?gh_jid=8418037"
   },
+  "8431808": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "sr manager platform and detection engineering @ remote - usa",
+   "location": "Remote - USA",
+   "posted_at": "2026-12-02T01:33:37+00:00",
+   "posted_history": [
+    "2026-12-02T01:33:37+00:00"
+   ],
+   "reopened": 0,
+   "title": "Sr. Manager, Platform and Detection Engineering",
+   "url": "https://www.coinbase.com/careers/positions/8431808?gh_jid=8431808"
+  },
   "8434534": {
    "closed_at": null,
    "department": "",
@@ -5997,6 +6031,21 @@
    "reopened": 0,
    "title": "Complaints Analyst III",
    "url": "https://www.coinbase.com/careers/positions/8434551?gh_jid=8434551"
+  },
+  "8434558": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "complaints analyst iii @ manila, philippines",
+   "location": "Manila, Philippines",
+   "posted_at": "2026-12-01T22:00:19+00:00",
+   "posted_history": [
+    "2026-12-01T22:00:19+00:00"
+   ],
+   "reopened": 0,
+   "title": "Complaints Analyst III",
+   "url": "https://www.coinbase.com/careers/positions/8434558?gh_jid=8434558"
   },
   "8434561": {
    "closed_at": null,
@@ -6042,6 +6091,21 @@
    "reopened": 0,
    "title": "Complaints Analyst III",
    "url": "https://www.coinbase.com/careers/positions/8434567?gh_jid=8434567"
+  },
+  "8434570": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "complaints analyst iii @ manila, philippines",
+   "location": "Manila, Philippines",
+   "posted_at": "2026-12-01T22:05:36+00:00",
+   "posted_history": [
+    "2026-12-01T22:05:36+00:00"
+   ],
+   "reopened": 0,
+   "title": "Complaints Analyst III",
+   "url": "https://www.coinbase.com/careers/positions/8434570?gh_jid=8434570"
   },
   "8434599": {
    "closed_at": null,

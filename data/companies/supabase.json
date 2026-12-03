@@ -175,6 +175,10 @@
   {
    "date": "2026-12-01",
    "open": 83
+  },
+  {
+   "date": "2026-12-03",
+   "open": 82
   }
  ],
  "jobs": {
@@ -194,7 +198,7 @@
    "url": "https://jobs.ashbyhq.com/supabase/0055f731-cffa-4c74-9c00-8abfa579873d"
   },
   "05226c15-0501-4559-833d-3815fdf01f56": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "Marketing",
    "evergreen": false,
    "first_seen": "2026-10-27T09:20:56+00:00",
@@ -282,6 +286,21 @@
    "reopened": 0,
    "title": "Support Engineer (APAC)",
    "url": "https://jobs.ashbyhq.com/supabase/142135ae-a15f-4ec7-90bb-cb4e7968bc09"
+  },
+  "172bd71c-ef91-4e6c-844d-4fcd726886ba": {
+   "closed_at": null,
+   "department": "Engineering",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "engineering manager warehouse @ remote, global",
+   "location": "Remote, Global",
+   "posted_at": "2026-12-03T01:17:55+00:00",
+   "posted_history": [
+    "2026-12-03T01:17:55+00:00"
+   ],
+   "reopened": 0,
+   "title": "Engineering Manager - Warehouse",
+   "url": "https://jobs.ashbyhq.com/supabase/172bd71c-ef91-4e6c-844d-4fcd726886ba"
   },
   "180257c0-ad46-4fae-b34f-36d8ddc2fe2e": {
    "closed_at": "2026-10-21T08:53:29+00:00",
@@ -554,7 +573,7 @@
    "url": "https://jobs.ashbyhq.com/supabase/4eb14408-51e6-4c58-812a-3782d5c0b045"
   },
   "4ee6b96f-cc38-4531-aadd-7ff0f8e87e25": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "Engineering",
    "evergreen": false,
    "first_seen": "2026-11-21T11:47:59+00:00",
@@ -569,7 +588,7 @@
    "url": "https://jobs.ashbyhq.com/supabase/4ee6b96f-cc38-4531-aadd-7ff0f8e87e25"
   },
   "51da9786-43c9-446e-bb84-653b17b5d6ac": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "Engineering",
    "evergreen": false,
    "first_seen": "2026-11-12T11:51:19+00:00",
@@ -1356,10 +1375,11 @@
    "first_seen": "2026-10-21T08:53:29+00:00",
    "fp": "growth manager geo aeo @ remote, amer",
    "location": "Remote, AMER",
-   "posted_at": "2026-11-05T23:27:16+00:00",
+   "posted_at": "2026-12-02T18:42:52+00:00",
    "posted_history": [
     "2026-10-20T18:32:12+00:00",
-    "2026-11-05T23:27:16+00:00"
+    "2026-11-05T23:27:16+00:00",
+    "2026-12-02T18:42:52+00:00"
    ],
    "reopened": 0,
    "title": "Growth Manager, GEO / AEO",
@@ -1409,6 +1429,21 @@
    "reopened": 0,
    "title": "Engineering Productivity Engineer",
    "url": "https://jobs.ashbyhq.com/supabase/da282b12-4c4a-4eb1-b983-58543ed58ec5"
+  },
+  "db6ae71b-6c82-4749-812c-4e5a0e300315": {
+   "closed_at": null,
+   "department": "Operations",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "commercial counsel @ remote, usa",
+   "location": "Remote, USA",
+   "posted_at": "2026-12-02T17:25:53+00:00",
+   "posted_history": [
+    "2026-12-02T17:25:53+00:00"
+   ],
+   "reopened": 0,
+   "title": "Commercial Counsel",
+   "url": "https://jobs.ashbyhq.com/supabase/db6ae71b-6c82-4749-812c-4e5a0e300315"
   },
   "dca463e6-b6d0-4003-a30b-e0970a8dcee2": {
    "closed_at": null,
@@ -1484,6 +1519,21 @@
    "reopened": 0,
    "title": "Software Engineer - Auth",
    "url": "https://jobs.ashbyhq.com/supabase/e569b7f7-fa8f-4139-86f6-4f52b456882d"
+  },
+  "e734d69e-0fc4-4081-8c93-8de0f36f53bc": {
+   "closed_at": null,
+   "department": "Engineering",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "engineering manager data api @ remote, global",
+   "location": "Remote, Global",
+   "posted_at": "2026-12-03T01:22:44+00:00",
+   "posted_history": [
+    "2026-12-03T01:22:44+00:00"
+   ],
+   "reopened": 0,
+   "title": "Engineering Manager - Data API",
+   "url": "https://jobs.ashbyhq.com/supabase/e734d69e-0fc4-4081-8c93-8de0f36f53bc"
   },
   "ed6cedb1-b9bf-4609-ac5c-c75c33b31bf3": {
    "closed_at": null,
@@ -1562,7 +1612,7 @@
    "url": "https://jobs.ashbyhq.com/supabase/f52fd120-5fbe-4e0d-949d-01e217ec77d6"
   },
   "f6035bf8-4f44-4425-9944-d5509a3c8652": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "Engineering",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",

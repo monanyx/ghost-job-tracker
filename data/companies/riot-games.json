@@ -175,6 +175,10 @@
   {
    "date": "2026-12-01",
    "open": 192
+  },
+  {
+   "date": "2026-12-03",
+   "open": 198
   }
  ],
  "jobs": {
@@ -929,7 +933,7 @@
    "url": "https://www.riotgames.com/en/work-with-us/job/7987825?gh_jid=7987825"
   },
   "8001082": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1934,7 +1938,7 @@
    "url": "https://www.riotgames.com/en/work-with-us/job/8187605?gh_jid=8187605"
   },
   "8187620": {
-   "closed_at": "2026-11-11T11:27:30+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1944,7 +1948,7 @@
    "posted_history": [
     "2026-09-09T20:54:57+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Manager, Narrative Writing - League of Legends",
    "url": "https://www.riotgames.com/en/work-with-us/job/8187620?gh_jid=8187620"
   },
@@ -2442,6 +2446,21 @@
    "reopened": 0,
    "title": "Systems Engineer, Wild Rift",
    "url": "https://www.riotgames.com/en/work-with-us/job/8240678?gh_jid=8240678"
+  },
+  "8244016": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "director marketing creative direction unpublished r d product @ los angeles, usa",
+   "location": "Los Angeles, USA",
+   "posted_at": "2026-12-02T21:20:31+00:00",
+   "posted_history": [
+    "2026-12-02T21:20:31+00:00"
+   ],
+   "reopened": 0,
+   "title": "Director, Marketing Creative Direction - Unpublished R&D Product",
+   "url": "https://www.riotgames.com/en/work-with-us/job/8244016?gh_jid=8244016"
   },
   "8244020": {
    "closed_at": "2026-10-21T08:53:29+00:00",
@@ -3764,7 +3783,7 @@
    "url": "https://www.riotgames.com/en/work-with-us/job/8359392?gh_jid=8359392"
   },
   "8368193": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-11T11:27:30+00:00",
@@ -3867,6 +3886,21 @@
    "reopened": 0,
    "title": "Senior Partnership Manager",
    "url": "https://www.riotgames.com/en/work-with-us/job/8373583?gh_jid=8373583"
+  },
+  "8375458": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "senior software engineer publishing platform payments @ los angeles, usa",
+   "location": "Los Angeles, USA",
+   "posted_at": "2026-12-02T21:31:02+00:00",
+   "posted_history": [
+    "2026-12-02T21:31:02+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Software Engineer - Publishing Platform, Payments",
+   "url": "https://www.riotgames.com/en/work-with-us/job/8375458?gh_jid=8375458"
   },
   "8375540": {
    "closed_at": null,
@@ -4123,6 +4157,51 @@
    "title": "Software Engineer - Riot Operations Center (SRE)",
    "url": "https://www.riotgames.com/en/work-with-us/job/8397811?gh_jid=8397811"
   },
+  "8398161": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "technical artist tools pipeline unpublished r d product @ sydney, australia",
+   "location": "Sydney, Australia",
+   "posted_at": "2026-12-02T03:35:12+00:00",
+   "posted_history": [
+    "2026-12-02T03:35:12+00:00"
+   ],
+   "reopened": 0,
+   "title": "Technical Artist, Tools & Pipeline - Unpublished R&D Product",
+   "url": "https://www.riotgames.com/en/work-with-us/job/8398161?gh_jid=8398161"
+  },
+  "8400949": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "marketing creative director iii @ los angeles, usa",
+   "location": "Los Angeles, USA",
+   "posted_at": "2026-12-02T19:23:01+00:00",
+   "posted_history": [
+    "2026-12-02T19:23:01+00:00"
+   ],
+   "reopened": 0,
+   "title": "Marketing Creative Director III",
+   "url": "https://www.riotgames.com/en/work-with-us/job/8400949?gh_jid=8400949"
+  },
+  "8401280": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "manager technical art rendering league of legends @ singapore",
+   "location": "Singapore",
+   "posted_at": "2026-12-02T09:36:47+00:00",
+   "posted_history": [
+    "2026-12-02T09:36:47+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manager, Technical Art, Rendering - League of Legends",
+   "url": "https://www.riotgames.com/en/work-with-us/job/8401280?gh_jid=8401280"
+  },
   "8403074": {
    "closed_at": null,
    "department": "",
@@ -4137,6 +4216,21 @@
    "reopened": 0,
    "title": "Organized Play Market Specialist, APAC (Contract)",
    "url": "https://www.riotgames.com/en/work-with-us/job/8403074?gh_jid=8403074"
+  },
+  "8406822": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "environment concept art lead league of legends @ los angeles, usa",
+   "location": "Los Angeles, USA",
+   "posted_at": "2026-12-01T22:49:32+00:00",
+   "posted_history": [
+    "2026-12-01T22:49:32+00:00"
+   ],
+   "reopened": 0,
+   "title": "Environment Concept Art Lead - League of Legends",
+   "url": "https://www.riotgames.com/en/work-with-us/job/8406822?gh_jid=8406822"
   },
   "8406825": {
    "closed_at": null,
@@ -4182,6 +4276,21 @@
    "reopened": 0,
    "title": "Principal Product Data Scientist",
    "url": "https://www.riotgames.com/en/work-with-us/job/8415160?gh_jid=8415160"
+  },
+  "8415169": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "senior live events merchandise manager @ los angeles, usa",
+   "location": "Los Angeles, USA",
+   "posted_at": "2026-12-02T19:23:07+00:00",
+   "posted_history": [
+    "2026-12-02T19:23:07+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Live Events Merchandise Manager",
+   "url": "https://www.riotgames.com/en/work-with-us/job/8415169?gh_jid=8415169"
   }
  }
 }

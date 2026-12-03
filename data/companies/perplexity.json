@@ -175,6 +175,10 @@
   {
    "date": "2026-12-01",
    "open": 148
+  },
+  {
+   "date": "2026-12-03",
+   "open": 144
   }
  ],
  "jobs": {
@@ -1089,7 +1093,7 @@
    "url": "https://jobs.ashbyhq.com/Perplexity/4614796c-27b7-4b7f-8ccd-3711c99358d9"
   },
   "4b5e02a8-6a94-494d-9d49-037f2cfc144d": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "AI Products",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1179,7 +1183,7 @@
    "url": "https://jobs.ashbyhq.com/Perplexity/4fba58de-a168-4948-9d82-a7d4b38f45f2"
   },
   "5080dab5-7eb7-4cb2-9e2c-c61531fd3ad1": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "Finance",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1390,7 +1394,7 @@
    "url": "https://jobs.ashbyhq.com/Perplexity/69fd6a56-0050-44f7-9ed2-2c3a7320908d"
   },
   "6b2da750-51fb-4428-b682-fe2296d9aef7": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "Customer Success & Support",
    "evergreen": false,
    "first_seen": "2026-10-30T10:28:19+00:00",
@@ -1771,14 +1775,15 @@
    "department": "AI Research & Systems",
    "evergreen": false,
    "first_seen": "2026-11-20T12:11:54+00:00",
-   "fp": "research development site lead @ london",
+   "fp": "research site lead @ london",
    "location": "London",
-   "posted_at": "2026-11-19T23:32:26+00:00",
+   "posted_at": "2026-12-02T02:10:41+00:00",
    "posted_history": [
-    "2026-11-19T23:32:26+00:00"
+    "2026-11-19T23:32:26+00:00",
+    "2026-12-02T02:10:41+00:00"
    ],
    "reopened": 0,
-   "title": "Research & Development Site Lead (London)",
+   "title": "Research Site Lead (London)",
    "url": "https://jobs.ashbyhq.com/Perplexity/87344412-2db9-42e9-919b-cf18872be670"
   },
   "883bd78f-c9cd-4ae5-afbf-b21f16f06a6f": {
@@ -3018,7 +3023,7 @@
    "url": "https://jobs.ashbyhq.com/perplexity/fa088d92-b08b-43f7-9232-275b0ae08827"
   },
   "fb1815de-07d9-4933-8746-979dbcb00870": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "Sales",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",

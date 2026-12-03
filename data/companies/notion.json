@@ -175,6 +175,10 @@
   {
    "date": "2026-12-01",
    "open": 178
+  },
+  {
+   "date": "2026-12-03",
+   "open": 178
   }
  ],
  "jobs": {
@@ -329,17 +333,18 @@
    "url": "https://jobs.ashbyhq.com/notion/07ee080d-468c-4590-a82e-be806c3332d8"
   },
   "0d000633-4a69-4dae-ab5f-da19b5ab8cc0": {
-   "closed_at": "2026-12-01T21:57:44+00:00",
+   "closed_at": null,
    "department": "Finance",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
    "fp": "business operations strategy @ san francisco, california",
    "location": "San Francisco, California",
-   "posted_at": "2026-09-16T16:41:53+00:00",
+   "posted_at": "2026-12-01T22:07:40+00:00",
    "posted_history": [
-    "2026-09-16T16:41:53+00:00"
+    "2026-09-16T16:41:53+00:00",
+    "2026-12-01T22:07:40+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Business Operations & Strategy",
    "url": "https://jobs.ashbyhq.com/notion/0d000633-4a69-4dae-ab5f-da19b5ab8cc0"
   },
@@ -538,6 +543,21 @@
    "reopened": 0,
    "title": "Sales Strategy and Operations Manager, EMEA",
    "url": "https://jobs.ashbyhq.com/notion/20490f51-73af-402e-b25c-47ee10b9b055"
+  },
+  "2598a1ed-5164-40fd-be3a-28aa5e72f083": {
+   "closed_at": null,
+   "department": "Sales",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "business development manager @ tokyo, japan",
+   "location": "Tokyo, Japan ",
+   "posted_at": "2026-12-02T03:12:16+00:00",
+   "posted_history": [
+    "2026-12-02T03:12:16+00:00"
+   ],
+   "reopened": 0,
+   "title": "Business Development Manager",
+   "url": "https://jobs.ashbyhq.com/notion/2598a1ed-5164-40fd-be3a-28aa5e72f083"
   },
   "27090d0f-07d3-419b-adaa-837b5e22f947": {
    "closed_at": null,
@@ -1884,14 +1904,14 @@
    "department": "Finance",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "payroll analyst amer @ san francisco, california",
+   "fp": "payroll analyst americas @ san francisco, california",
    "location": "San Francisco, California",
    "posted_at": "2026-10-02T19:56:09+00:00",
    "posted_history": [
     "2026-10-02T19:56:09+00:00"
    ],
    "reopened": 0,
-   "title": "Payroll Analyst, AMER",
+   "title": "Payroll Analyst, Americas",
    "url": "https://jobs.ashbyhq.com/notion/92de7ece-b7d9-4b2a-b9cb-b978cc690a46"
   },
   "9392cc22-547f-4089-8677-54f0d80c77a6": {
@@ -2795,7 +2815,7 @@
    "url": "https://jobs.ashbyhq.com/notion/d65659d6-b423-4dcd-bf55-9ae4a5ba7cb4"
   },
   "d7679f6b-c58b-40e6-8a0c-18f47808f7e7": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "Sales",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
@@ -3171,7 +3191,7 @@
    "url": "https://jobs.ashbyhq.com/notion/edb12109-aa32-461a-b764-1850a2314e0d"
   },
   "eed9cbca-72a2-49b3-b80f-0d6871de7492": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "People",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",

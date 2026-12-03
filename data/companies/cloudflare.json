@@ -175,6 +175,10 @@
   {
    "date": "2026-12-01",
    "open": 534
+  },
+  {
+   "date": "2026-12-03",
+   "open": 550
   }
  ],
  "jobs": {
@@ -3284,7 +3288,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8143511?gh_jid=8143511"
   },
   "8143649": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4169,7 +4173,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8172582?gh_jid=8172582"
   },
   "8172873": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4739,7 +4743,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8188899?gh_jid=8188899"
   },
   "8189858": {
-   "closed_at": "2026-11-14T10:56:25+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4749,7 +4753,7 @@
    "posted_history": [
     "2026-09-11T14:32:21+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Solutions Architect, AI/Cloudflare Developer Platform",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8189858?gh_jid=8189858"
   },
@@ -5969,7 +5973,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8238758?gh_jid=8238758"
   },
   "8239175": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6168,14 +6172,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "senior product manager threat intel @ hybrid; in-office",
+   "fp": "principal senior product manager threat intel @ hybrid; in-office",
    "location": "Hybrid; In-Office",
    "posted_at": "2026-10-06T08:30:15+00:00",
    "posted_history": [
     "2026-10-06T08:30:15+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Product Manager - Threat Intel",
+   "title": "Principal/Senior Product Manager - Threat Intel",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8243552?gh_jid=8243552"
   },
   "8244876": {
@@ -7244,7 +7248,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8281074?gh_jid=8281074"
   },
   "8282124": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -7499,7 +7503,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8303996?gh_jid=8303996"
   },
   "8304060": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-21T08:53:29+00:00",
@@ -9598,6 +9602,21 @@
    "title": "Senior Systems Engineer, Workers Authoring & Testing; Frameworks",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8386684?gh_jid=8386684"
   },
+  "8386814": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "senior director security engineering @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-02T20:54:29+00:00",
+   "posted_history": [
+    "2026-12-02T20:54:29+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Director, Security Engineering (PSIRT)",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8386814?gh_jid=8386814"
+  },
   "8391880": {
    "closed_at": null,
    "department": "",
@@ -10138,6 +10157,21 @@
    "title": "Systems Engineer - Network Software Performance",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8401122?gh_jid=8401122"
   },
+  "8401185": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "director strategic industry lead industrials @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-02T00:51:32+00:00",
+   "posted_history": [
+    "2026-12-02T00:51:32+00:00"
+   ],
+   "reopened": 0,
+   "title": "Director, Strategic Industry Lead - Industrials",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8401185?gh_jid=8401185"
+  },
   "8402154": {
    "closed_at": null,
    "department": "",
@@ -10363,6 +10397,21 @@
    "title": "Senior Named Account Executive, Melbourne",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8405075?gh_jid=8405075"
   },
+  "8405298": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "senior business manager china to global @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-02T07:18:24+00:00",
+   "posted_history": [
+    "2026-12-02T07:18:24+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Business Manager, China-to-Global",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8405298?gh_jid=8405298"
+  },
   "8405408": {
    "closed_at": null,
    "department": "",
@@ -10468,6 +10517,36 @@
    "title": "Senior Commercial Account Executive (Los Angeles)",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8406159?gh_jid=8406159"
   },
+  "8406689": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "director strategic industry lead enterprise technology @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-02T00:56:32+00:00",
+   "posted_history": [
+    "2026-12-02T00:56:32+00:00"
+   ],
+   "reopened": 0,
+   "title": "Director, Strategic Industry Lead - Enterprise Technology",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8406689?gh_jid=8406689"
+  },
+  "8406806": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "director strategic industry lead healthcare @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-02T00:57:55+00:00",
+   "posted_history": [
+    "2026-12-02T00:57:55+00:00"
+   ],
+   "reopened": 0,
+   "title": "Director, Strategic Industry Lead - Healthcare",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8406806?gh_jid=8406806"
+  },
   "8406907": {
    "closed_at": null,
    "department": "",
@@ -10528,6 +10607,21 @@
    "title": "Network Engineer",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8407666?gh_jid=8407666"
   },
+  "8407679": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "industries solutions @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-02T01:17:43+00:00",
+   "posted_history": [
+    "2026-12-02T01:17:43+00:00"
+   ],
+   "reopened": 0,
+   "title": "Industries & Solutions",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8407679?gh_jid=8407679"
+  },
   "8410750": {
    "closed_at": null,
    "department": "",
@@ -10578,14 +10672,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-30T14:28:40+00:00",
-   "fp": "manager of developer events @ hybrid",
+   "fp": "events manager developer platform @ hybrid",
    "location": "Hybrid",
    "posted_at": "2026-11-30T10:17:08+00:00",
    "posted_history": [
     "2026-11-30T10:17:08+00:00"
    ],
    "reopened": 0,
-   "title": "Manager of Developer Events",
+   "title": "Events Manager, Developer Platform",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8411710?gh_jid=8411710"
   },
   "8411781": {
@@ -10768,6 +10862,51 @@
    "title": "Business Development Representative",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8415455?gh_jid=8415455"
   },
+  "8415925": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "head of developer gtm @ distributed",
+   "location": "Distributed",
+   "posted_at": "2026-12-02T17:27:04+00:00",
+   "posted_history": [
+    "2026-12-02T17:27:04+00:00"
+   ],
+   "reopened": 0,
+   "title": "Head of Developer GTM",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8415925?gh_jid=8415925"
+  },
+  "8415944": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "founder in residence @ in-office",
+   "location": "In-Office",
+   "posted_at": "2026-12-02T17:26:20+00:00",
+   "posted_history": [
+    "2026-12-02T17:26:20+00:00"
+   ],
+   "reopened": 0,
+   "title": "Founder in Residence",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8415944?gh_jid=8415944"
+  },
+  "8415946": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "principal strategy @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-02T18:00:07+00:00",
+   "posted_history": [
+    "2026-12-02T18:00:07+00:00"
+   ],
+   "reopened": 0,
+   "title": "Principal, Strategy",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8415946?gh_jid=8415946"
+  },
   "8416549": {
    "closed_at": null,
    "department": "",
@@ -10812,6 +10951,21 @@
    "reopened": 0,
    "title": "Business Development Representative - Russian Speaking",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8417031?gh_jid=8417031"
+  },
+  "8417466": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "senior territory account executive @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-02T21:49:57+00:00",
+   "posted_history": [
+    "2026-12-02T21:49:57+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Territory Account Executive (San Fran)",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8417466?gh_jid=8417466"
   },
   "8417746": {
    "closed_at": null,
@@ -10948,6 +11102,96 @@
    "title": "Systems Engineer - CI",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8418051?gh_jid=8418051"
   },
+  "8418607": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "network engineer @ in-office",
+   "location": "In-Office",
+   "posted_at": "2026-12-02T06:37:43+00:00",
+   "posted_history": [
+    "2026-12-02T06:37:43+00:00"
+   ],
+   "reopened": 0,
+   "title": "Network Engineer",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8418607?gh_jid=8418607"
+  },
+  "8418860": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "network engineer @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-02T05:22:02+00:00",
+   "posted_history": [
+    "2026-12-02T05:22:02+00:00"
+   ],
+   "reopened": 0,
+   "title": "Network Engineer",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8418860?gh_jid=8418860"
+  },
+  "8419482": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "territory account executive digital native @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-02T14:19:47+00:00",
+   "posted_history": [
+    "2026-12-02T14:19:47+00:00"
+   ],
+   "reopened": 0,
+   "title": "Territory Account Executive, Digital Native",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8419482?gh_jid=8419482"
+  },
+  "8419904": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "senior named account executive austin san antonio @ distributed",
+   "location": "Distributed",
+   "posted_at": "2026-12-02T17:55:42+00:00",
+   "posted_history": [
+    "2026-12-02T17:55:42+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Named Account Executive, Austin/San Antonio",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8419904?gh_jid=8419904"
+  },
+  "8419924": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "inside sales representative anz @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-01T22:41:43+00:00",
+   "posted_history": [
+    "2026-12-01T22:41:43+00:00"
+   ],
+   "reopened": 0,
+   "title": "Inside Sales Representative, ANZ",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8419924?gh_jid=8419924"
+  },
+  "8419926": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "inside sales representative asean @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-01T22:41:18+00:00",
+   "posted_history": [
+    "2026-12-01T22:41:18+00:00"
+   ],
+   "reopened": 0,
+   "title": "Inside Sales Representative, ASEAN",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8419926?gh_jid=8419926"
+  },
   "8430128": {
    "closed_at": null,
    "department": "",
@@ -11007,6 +11251,66 @@
    "reopened": 0,
    "title": "Senior Digital Native Named Account Executive (Chicago)",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8430182?gh_jid=8430182"
+  },
+  "8430515": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "senior customer engineer digital native enterprise @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-02T23:13:12+00:00",
+   "posted_history": [
+    "2026-12-02T23:13:12+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Customer Engineer, Digital Native Enterprise",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8430515?gh_jid=8430515"
+  },
+  "8430872": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "senior director global hr operations @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-02T16:41:58+00:00",
+   "posted_history": [
+    "2026-12-02T16:41:58+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Director, Global HR Operations",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8430872?gh_jid=8430872"
+  },
+  "8433972": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "senior named account executive atlanta or miami @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-01T22:38:41+00:00",
+   "posted_history": [
+    "2026-12-01T22:38:41+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Named Account Executive, Atlanta or Miami",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8433972?gh_jid=8433972"
+  },
+  "8434655": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "senior manager vulnerability management @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-02T18:19:00+00:00",
+   "posted_history": [
+    "2026-12-02T18:19:00+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Manager, Vulnerability Management",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8434655?gh_jid=8434655"
   }
  }
 }

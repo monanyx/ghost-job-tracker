@@ -175,11 +175,15 @@
   {
    "date": "2026-12-01",
    "open": 105
+  },
+  {
+   "date": "2026-12-03",
+   "open": 103
   }
  ],
  "jobs": {
   "01b41b49-7d43-4933-9ba7-06ebe0a2a749": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "Advertising Business Marketing",
    "evergreen": false,
    "first_seen": "2026-11-11T11:27:30+00:00",
@@ -674,7 +678,7 @@
    "url": "https://jobs.lever.co/spotify/35fb13f5-27fe-40e4-9ec9-61be91e73a2b"
   },
   "3616d255-dd0f-4771-a0c8-92bdc2abdccd": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "Accounting",
    "evergreen": false,
    "first_seen": "2026-11-10T11:47:05+00:00",
@@ -1064,7 +1068,7 @@
    "url": "https://jobs.lever.co/spotify/6af8894a-752f-4485-be70-a6685e5fd696"
   },
   "6ddd19d7-b4ed-4a1f-b8e9-3e6e55066d4b": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "Content Business",
    "evergreen": false,
    "first_seen": "2026-11-18T12:16:07+00:00",
@@ -1098,14 +1102,14 @@
    "department": "Music Business",
    "evergreen": false,
    "first_seen": "2026-11-24T14:17:17+00:00",
-   "fp": "studio project manager @ stockholm",
+   "fp": "studio manager @ stockholm",
    "location": "Stockholm",
    "posted_at": "2026-11-24T09:50:15+00:00",
    "posted_history": [
     "2026-11-24T09:50:15+00:00"
    ],
    "reopened": 0,
-   "title": "Studio & Project Manager",
+   "title": "Studio Manager",
    "url": "https://jobs.lever.co/spotify/6ee8557a-5161-48e6-bba6-c3f8ffe30fda"
   },
   "71eb64a0-ce99-4166-8462-bad3901a967c": {
@@ -1182,6 +1186,21 @@
    "reopened": 0,
    "title": "AV Engineer - Platform",
    "url": "https://jobs.lever.co/spotify/785989a6-b219-43b1-92d9-750a67054f24"
+  },
+  "7a7d9689-6e59-4d5b-890d-38a6b95a3ee0": {
+   "closed_at": null,
+   "department": "Platform",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "security engineer incident management @ london",
+   "location": "London",
+   "posted_at": "2026-12-01T20:13:22+00:00",
+   "posted_history": [
+    "2026-12-01T20:13:22+00:00"
+   ],
+   "reopened": 0,
+   "title": "Security Engineer - Incident Management",
+   "url": "https://jobs.lever.co/spotify/7a7d9689-6e59-4d5b-890d-38a6b95a3ee0"
   },
   "7cf725bb-99c8-4717-b7e5-4f4708fa4169": {
    "closed_at": null,
@@ -1482,6 +1501,21 @@
    "reopened": 0,
    "title": "Full Stack Engineer - Music",
    "url": "https://jobs.lever.co/spotify/9899871a-4307-4367-9f74-039569d7a650"
+  },
+  "99bb307d-40e7-4559-ab85-a7fbe6c9093f": {
+   "closed_at": null,
+   "department": "Platform",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "senior c engineer developer tools @ stockholm",
+   "location": "Stockholm",
+   "posted_at": "2026-11-24T11:48:41+00:00",
+   "posted_history": [
+    "2026-11-24T11:48:41+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior C++ Engineer - Developer Tools",
+   "url": "https://jobs.lever.co/spotify/99bb307d-40e7-4559-ab85-a7fbe6c9093f"
   },
   "9d0ac2f3-1bef-4e8d-a3cb-a3c855d2b2bd": {
    "closed_at": "2026-11-23T13:40:09+00:00",
@@ -1934,7 +1968,7 @@
    "url": "https://jobs.lever.co/spotify/c114627b-1306-4581-95a8-77d847ee9962"
   },
   "c152d042-642d-4a48-862b-8be8d6cdc819": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "PR & Communications",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",

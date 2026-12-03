@@ -175,6 +175,10 @@
   {
    "date": "2026-12-01",
    "open": 55
+  },
+  {
+   "date": "2026-12-03",
+   "open": 55
   }
  ],
  "jobs": {
@@ -224,7 +228,7 @@
    "url": "https://careers.duolingo.com/jobs/8442934002?gh_jid=8442934002"
   },
   "8474673002": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1422,6 +1426,21 @@
    "reopened": 0,
    "title": "Principal AI Research Engineer",
    "url": "https://careers.duolingo.com/jobs/8962924002?gh_jid=8962924002"
+  },
+  "8962987002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "senior product manager growth ml @ new york, ny; pittsburgh, pa",
+   "location": "New York, NY; Pittsburgh, PA",
+   "posted_at": "2026-12-02T19:24:15+00:00",
+   "posted_history": [
+    "2026-12-02T19:24:15+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Manager, Growth ML",
+   "url": "https://careers.duolingo.com/jobs/8962987002?gh_jid=8962987002"
   },
   "8967441002": {
    "closed_at": null,

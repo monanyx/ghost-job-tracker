@@ -175,11 +175,15 @@
   {
    "date": "2026-12-01",
    "open": 107
+  },
+  {
+   "date": "2026-12-03",
+   "open": 100
   }
  ],
  "jobs": {
   "00686b87-a6e2-4fbc-9dd5-b3b35ad02638": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "Operations",
    "evergreen": false,
    "first_seen": "2026-11-04T11:35:04+00:00",
@@ -226,7 +230,7 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/03e6b7b2-3337-47ac-a230-2d8390a8cb4e"
   },
   "04d1c724-466a-4520-aea1-44aee822c14b": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "Legal",
    "evergreen": false,
    "first_seen": "2026-10-29T10:25:29+00:00",
@@ -626,18 +630,19 @@
    "url": "https://jobs.ashbyhq.com/elevenlabs/22034ea4-b563-425f-b5d2-8a113e6d172d"
   },
   "24710bb7-62de-48d4-82c5-748c0d8aade2": {
-   "closed_at": "2026-11-08T10:46:34+00:00",
+   "closed_at": null,
    "department": "Revenue",
    "evergreen": false,
    "first_seen": "2026-10-24T08:24:32+00:00",
-   "fp": "gtm enablement global onboarding operations @ remote",
+   "fp": "gtm enablement onboarding operations @ remote",
    "location": "Remote",
-   "posted_at": "2026-10-23T19:47:31+00:00",
+   "posted_at": "2026-12-03T02:13:58+00:00",
    "posted_history": [
-    "2026-10-23T19:47:31+00:00"
+    "2026-10-23T19:47:31+00:00",
+    "2026-12-03T02:13:58+00:00"
    ],
-   "reopened": 0,
-   "title": "GTM Enablement - Global Onboarding & Operations",
+   "reopened": 1,
+   "title": "GTM Enablement - Onboarding & Operations",
    "url": "https://jobs.ashbyhq.com/ElevenLabs/24710bb7-62de-48d4-82c5-748c0d8aade2"
   },
   "257f24da-83db-4bad-a6dc-37793a1a0bac": {
@@ -1043,9 +1048,10 @@
    "first_seen": "2026-10-19T21:35:52+00:00",
    "fp": "direct tax lead @ remote",
    "location": "Remote",
-   "posted_at": "2026-10-07T20:11:51+00:00",
+   "posted_at": "2026-12-03T01:43:52+00:00",
    "posted_history": [
-    "2026-10-07T20:11:51+00:00"
+    "2026-10-07T20:11:51+00:00",
+    "2026-12-03T01:43:52+00:00"
    ],
    "reopened": 0,
    "title": "Direct Tax Lead",
@@ -1665,7 +1671,7 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/7209ce9f-3c69-4dbb-adbb-6c6c068ebad0"
   },
   "73818bfa-8a36-4b28-b250-5acaf72e099e": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "Growth",
    "evergreen": false,
    "first_seen": "2026-11-27T13:07:58+00:00",
@@ -2566,7 +2572,7 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/aac94946-449f-4822-8299-2c0c19cf6a7d"
   },
   "ab51c926-63fe-43ff-b7f1-7859e6032b12": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "Revenue",
    "evergreen": false,
    "first_seen": "2026-11-20T12:11:54+00:00",
@@ -2750,7 +2756,7 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/b8a111fa-9fd5-44d0-97ed-8fd1280be4ef"
   },
   "b92059ea-d71f-4eef-a184-8510265752fb": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "Revenue",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2887,7 +2893,7 @@
    "url": "https://jobs.ashbyhq.com/elevenlabs/c4e0d704-c7eb-4d6d-b71b-23bfd86fe463"
   },
   "c4f86796-2d73-4f0a-b44a-92372c80e25f": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "Engineering & Product",
    "evergreen": false,
    "first_seen": "2026-11-07T10:41:11+00:00",
@@ -3416,14 +3422,14 @@
    "department": "Revenue",
    "evergreen": false,
    "first_seen": "2026-11-20T12:11:54+00:00",
-   "fp": "strategic account executive uk i insurance @ united kingdom",
+   "fp": "strategic account executive uk i utilities @ united kingdom",
    "location": "United Kingdom",
    "posted_at": "2026-11-19T12:43:56+00:00",
    "posted_history": [
     "2026-11-19T12:43:56+00:00"
    ],
    "reopened": 0,
-   "title": "Strategic Account Executive - UK/I - Insurance",
+   "title": "Strategic Account Executive - UK/I - Utilities",
    "url": "https://jobs.ashbyhq.com/ElevenLabs/e9075e24-5dc2-4ae5-b7ce-37ccae8c4270"
   },
   "ea5ed1d0-332d-4777-ba7a-4662c6f0b4d2": {
@@ -3718,7 +3724,7 @@
    "url": "https://jobs.ashbyhq.com/elevenlabs/f8b19a29-af85-4a5d-87ae-1ba0a1b6dd9b"
   },
   "fabef09e-b84d-44a8-a987-a3cdfd99a974": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "Engineering & Product",
    "evergreen": false,
    "first_seen": "2026-11-19T12:10:18+00:00",
@@ -3750,7 +3756,7 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/fef4499d-6191-43ad-b4f4-e646544f510d"
   },
   "ff152bcd-af7d-408d-88a1-883e03502c4c": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "Legal",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",

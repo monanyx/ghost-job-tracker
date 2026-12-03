@@ -175,6 +175,10 @@
   {
    "date": "2026-12-01",
    "open": 197
+  },
+  {
+   "date": "2026-12-03",
+   "open": 200
   }
  ],
  "jobs": {
@@ -282,7 +286,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/6693501"
   },
   "6693504": {
-   "closed_at": "2026-11-19T12:10:18+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -292,7 +296,7 @@
    "posted_history": [
     "2025-05-28T09:51:15+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Support Associate - Fulltime/Student- Ljubljana",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/6693504"
   },
@@ -417,7 +421,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/6693683"
   },
   "6693690": {
-   "closed_at": "2026-10-21T08:53:29+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -427,7 +431,7 @@
    "posted_history": [
     "2025-03-28T11:54:45+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Grocery Associate",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/6693690"
   },
@@ -985,7 +989,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/7361901"
   },
   "7367106": {
-   "closed_at": "2026-11-26T13:10:16+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -995,7 +999,7 @@
    "posted_history": [
     "2025-10-30T14:26:07+00:00"
    ],
-   "reopened": 1,
+   "reopened": 2,
    "title": "Support Associate (Part-time)",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/7367106"
   },
@@ -1210,7 +1214,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/7636484"
   },
   "7649595": {
-   "closed_at": "2026-11-21T11:47:59+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-06T11:30:42+00:00",
@@ -1220,7 +1224,7 @@
    "posted_history": [
     "2026-02-26T12:31:53+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Support Associate (Full-time)",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/7649595"
   },
@@ -1463,6 +1467,21 @@
    "reopened": 0,
    "title": "Area Representative",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/7926234"
+  },
+  "7939001": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "estonian speaking support associate @ tallinn, estonia",
+   "location": "Tallinn, Estonia",
+   "posted_at": "2026-05-20T06:35:11+00:00",
+   "posted_history": [
+    "2026-05-20T06:35:11+00:00"
+   ],
+   "reopened": 0,
+   "title": "Estonian Speaking Support Associate",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/7939001"
   },
   "7943989": {
    "closed_at": null,
@@ -2965,7 +2984,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8214168"
   },
   "8219943": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-31T09:57:28+00:00",
@@ -5605,7 +5624,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8419488"
   },
   "8420322": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
@@ -5800,7 +5819,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8430184"
   },
   "8430232": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
@@ -5849,8 +5868,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
-   "fp": "area representative @ thessaloniki, greece",
-   "location": "Thessaloniki, Greece",
+   "fp": "area representative @ greece",
+   "location": "Greece",
    "posted_at": "2026-12-01T18:29:21+00:00",
    "posted_history": [
     "2026-12-01T18:29:21+00:00"
@@ -5873,6 +5892,21 @@
    "reopened": 0,
    "title": "Sales Support Specialist",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8432824"
+  },
+  "8434461": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "retail sales manager @ stuttgart, germany",
+   "location": "Stuttgart, Germany",
+   "posted_at": "2026-12-02T05:48:09+00:00",
+   "posted_history": [
+    "2026-12-02T05:48:09+00:00"
+   ],
+   "reopened": 0,
+   "title": "Retail Sales Manager",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/8434461"
   }
  }
 }

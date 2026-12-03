@@ -175,6 +175,10 @@
   {
    "date": "2026-12-01",
    "open": 60
+  },
+  {
+   "date": "2026-12-03",
+   "open": 58
   }
  ],
  "jobs": {
@@ -1336,7 +1340,7 @@
    "url": "https://jobs.ashbyhq.com/vanta/b6122b6f-1f9f-45d0-8665-b1a7e89637ef"
   },
   "b64b6e72-7c71-446f-b6ce-662330b910e8": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "Revenue",
    "evergreen": false,
    "first_seen": "2026-10-30T10:28:19+00:00",
@@ -1351,7 +1355,7 @@
    "url": "https://jobs.ashbyhq.com/vanta/b64b6e72-7c71-446f-b6ce-662330b910e8"
   },
   "bbaea4cf-1439-4996-b7b1-c10425413c3f": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "Software Engineering",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1592,7 +1596,7 @@
    "url": "https://jobs.ashbyhq.com/vanta/e4e1f472-5113-4cd0-b8f9-dd10af087f5d"
   },
   "e7370d8b-259e-402b-b494-20a0f963b215": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "Marketing",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1785,6 +1789,21 @@
    "reopened": 0,
    "title": "Staff Product Manager, Data Platform",
    "url": "https://jobs.ashbyhq.com/vanta/f7225fae-2203-4332-8ea4-8569c7e371d1"
+  },
+  "f838a661-b40f-4830-b063-5b54c7a1061b": {
+   "closed_at": null,
+   "department": "Marketing",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "group product marketing manager enterprise @ remote u.s.",
+   "location": "Remote U.S.",
+   "posted_at": "2026-12-02T15:28:25+00:00",
+   "posted_history": [
+    "2026-12-02T15:28:25+00:00"
+   ],
+   "reopened": 0,
+   "title": "Group Product Marketing Manager, Enterprise",
+   "url": "https://jobs.ashbyhq.com/vanta/f838a661-b40f-4830-b063-5b54c7a1061b"
   },
   "f987d41a-d0e1-4260-9129-f64aee6122ae": {
    "closed_at": "2026-11-25T13:30:19+00:00",

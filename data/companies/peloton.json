@@ -175,6 +175,10 @@
   {
    "date": "2026-12-01",
    "open": 40
+  },
+  {
+   "date": "2026-12-03",
+   "open": 44
   }
  ],
  "jobs": {
@@ -1229,7 +1233,7 @@
    "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8301435"
   },
   "8304455": {
-   "closed_at": "2026-10-31T09:57:28+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-24T08:24:32+00:00",
@@ -1239,12 +1243,12 @@
    "posted_history": [
     "2026-10-23T15:46:49+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Sr. Data Scientist",
    "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8304455"
   },
   "8304700": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-03T11:21:29+00:00",
@@ -1439,7 +1443,7 @@
    "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8393491"
   },
   "8393496": {
-   "closed_at": "2026-11-26T13:10:16+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-20T12:11:54+00:00",
@@ -1449,7 +1453,7 @@
    "posted_history": [
     "2026-11-20T00:21:06+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Lead Expert - Tysons Corner",
    "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8393496"
   },
@@ -1498,6 +1502,21 @@
    "title": "Product Manager",
    "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8399956"
   },
+  "8399959": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "global product marketing manager @ new york, new york",
+   "location": "New York, New York",
+   "posted_at": "2026-12-02T20:53:16+00:00",
+   "posted_history": [
+    "2026-12-02T20:53:16+00:00"
+   ],
+   "reopened": 0,
+   "title": "Global Product Marketing Manager",
+   "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8399959"
+  },
   "8399961": {
    "closed_at": null,
    "department": "",
@@ -1527,6 +1546,21 @@
    "reopened": 0,
    "title": "Sr. Director, Social Media",
    "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8399963"
+  },
+  "8399965": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "data scientist @ new york, new york",
+   "location": "New York, New York",
+   "posted_at": "2026-12-02T14:26:32+00:00",
+   "posted_history": [
+    "2026-12-02T14:26:32+00:00"
+   ],
+   "reopened": 0,
+   "title": "Data Scientist",
+   "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8399965"
   },
   "8399977": {
    "closed_at": null,
@@ -1604,7 +1638,7 @@
    "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8402161"
   },
   "8402236": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-21T11:47:59+00:00",
@@ -1662,6 +1696,36 @@
    "reopened": 0,
    "title": "Associate Production Director",
    "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8414009"
+  },
+  "8414015": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "marketing data scientist @ new york, new york",
+   "location": "New York, New York",
+   "posted_at": "2026-12-02T20:55:07+00:00",
+   "posted_history": [
+    "2026-12-02T20:55:07+00:00"
+   ],
+   "reopened": 0,
+   "title": "Marketing Data Scientist",
+   "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8414015"
+  },
+  "8435274": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "lead expert san francisco valley fair @ santa clara, california",
+   "location": "Santa Clara, California",
+   "posted_at": "2026-12-02T17:31:19+00:00",
+   "posted_history": [
+    "2026-12-02T17:31:19+00:00"
+   ],
+   "reopened": 0,
+   "title": "Lead Expert - San Francisco Valley Fair",
+   "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8435274"
   }
  }
 }

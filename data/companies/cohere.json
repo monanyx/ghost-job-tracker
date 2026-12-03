@@ -175,6 +175,10 @@
   {
    "date": "2026-12-01",
    "open": 119
+  },
+  {
+   "date": "2026-12-03",
+   "open": 118
   }
  ],
  "jobs": {
@@ -183,14 +187,14 @@
    "department": "People Operations",
    "evergreen": false,
    "first_seen": "2026-11-17T12:29:08+00:00",
-   "fp": "talent partner tech @ new york",
+   "fp": "talent partner modeling @ new york",
    "location": "New York",
    "posted_at": "2026-11-16T23:13:22+00:00",
    "posted_history": [
     "2026-11-16T23:13:22+00:00"
    ],
    "reopened": 0,
-   "title": "Talent Partner, Tech",
+   "title": "Talent Partner, Modeling",
    "url": "https://jobs.ashbyhq.com/cohere/0067eb76-92af-497e-a5f8-7521716552f9"
   },
   "01a34bc3-6421-4af2-bf5b-f42e98155dda": {
@@ -329,7 +333,7 @@
    "url": "https://jobs.ashbyhq.com/cohere/10306789-4fd5-4f1d-90aa-8132c2df2848"
   },
   "14a286d9-e415-4198-8d3b-8e0a7882a5b6": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "Revenue",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -393,8 +397,8 @@
    "department": "Revenue",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "partner development manager japan @ tokyo",
-   "location": "Tokyo",
+   "fp": "partner development manager japan @ japan",
+   "location": "Japan",
    "posted_at": "2026-09-16T10:20:03+00:00",
    "posted_history": [
     "2026-09-16T10:20:03+00:00"
@@ -1239,8 +1243,8 @@
    "department": "Revenue",
    "evergreen": false,
    "first_seen": "2026-11-06T11:30:42+00:00",
-   "fp": "revenue enablement manager apac @ japan",
-   "location": "Japan",
+   "fp": "revenue enablement manager apac @ apac",
+   "location": "APAC",
    "posted_at": "2026-11-05T13:48:36+00:00",
    "posted_history": [
     "2026-11-05T13:48:36+00:00"
@@ -1629,8 +1633,8 @@
    "department": "Revenue",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "account executive japan @ tokyo",
-   "location": "Tokyo",
+   "fp": "account executive japan @ japan",
+   "location": "Japan",
    "posted_at": "2026-09-29T12:30:37+00:00",
    "posted_history": [
     "2026-09-29T12:30:37+00:00"
@@ -2121,6 +2125,21 @@
    "title": "Senior Account Executive, SLED (East)",
    "url": "https://jobs.ashbyhq.com/cohere/baa0f719-86bf-4378-83c9-c8c8609357f0"
   },
+  "bad49011-f77b-4aa7-860f-0a988a86b55f": {
+   "closed_at": null,
+   "department": "Product & Design",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "manager of technical writing @ canada",
+   "location": "Canada",
+   "posted_at": "2026-12-02T16:20:16+00:00",
+   "posted_history": [
+    "2026-12-02T16:20:16+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manager of Technical Writing",
+   "url": "https://jobs.ashbyhq.com/cohere/bad49011-f77b-4aa7-860f-0a988a86b55f"
+  },
   "bb10d507-b8ca-4c48-a137-333b710b6908": {
    "closed_at": null,
    "department": "Business Operations",
@@ -2212,7 +2231,7 @@
    "url": "https://jobs.ashbyhq.com/cohere/c0cab8c2-7215-449b-92c8-44b48c313514"
   },
   "c12e3636-ed16-47e7-ba1f-82860f88d340": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "Engineering & Infra",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2500,7 +2519,7 @@
    "url": "https://jobs.ashbyhq.com/cohere/e0c52579-05a3-4a54-b960-258cf67eb81e"
   },
   "e2489771-1c24-4ca2-ab5b-03fc961b18b7": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "Revenue",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2682,7 +2701,7 @@
    "url": "https://jobs.ashbyhq.com/cohere/f154a1cb-b7c1-4f74-ac50-04ef9dcfc9e0"
   },
   "f161c820-ad71-4be5-adff-2c51126e96d1": {
-   "closed_at": "2026-11-13T11:35:01+00:00",
+   "closed_at": null,
    "department": "People Operations",
    "evergreen": false,
    "first_seen": "2026-11-05T11:30:12+00:00",
@@ -2692,7 +2711,7 @@
    "posted_history": [
     "2026-11-04T21:44:09+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Talent Partner, GTM",
    "url": "https://jobs.ashbyhq.com/cohere/f161c820-ad71-4be5-adff-2c51126e96d1"
   },

@@ -175,6 +175,10 @@
   {
    "date": "2026-12-01",
    "open": 256
+  },
+  {
+   "date": "2026-12-03",
+   "open": 254
   }
  ],
  "jobs": {
@@ -464,7 +468,7 @@
    "url": "https://job-boards.greenhouse.io/celonis/jobs/7618724003?gh_jid=7618724003"
   },
   "7627681003": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -674,7 +678,7 @@
    "url": "https://job-boards.greenhouse.io/celonis/jobs/7635342003?gh_jid=7635342003"
   },
   "7635358003": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2013,14 +2017,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "senior value engineer public sector @ remote, us, virginia",
+   "fp": "senior value engineer federal @ remote, us, virginia",
    "location": "Remote, US, Virginia",
    "posted_at": "2026-08-10T17:20:05+00:00",
    "posted_history": [
     "2026-08-10T17:20:05+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Value Engineer - Public Sector",
+   "title": "Senior Value Engineer — Federal",
    "url": "https://job-boards.greenhouse.io/celonis/jobs/7823937003?gh_jid=7823937003"
   },
   "7825688003": {
@@ -2519,7 +2523,7 @@
    "url": "https://job-boards.greenhouse.io/celonis/jobs/7896014003?gh_jid=7896014003"
   },
   "7925721003": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-22T08:55:54+00:00",
@@ -5823,14 +5827,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
-   "fp": "technical program manager data @ munich, germany",
+   "fp": "technical program manager data context model @ munich, germany",
    "location": "Munich, Germany",
    "posted_at": "2026-12-01T15:27:44+00:00",
    "posted_history": [
     "2026-12-01T15:27:44+00:00"
    ],
    "reopened": 0,
-   "title": "Technical Program Manager - Data",
+   "title": "Technical Program Manager - Data & Context Model",
    "url": "https://job-boards.greenhouse.io/celonis/jobs/8218021003?gh_jid=8218021003"
   },
   "8218125003": {
@@ -5877,6 +5881,21 @@
    "reopened": 0,
    "title": "Account Executive - Public Sector Germany",
    "url": "https://job-boards.greenhouse.io/celonis/jobs/8221070003?gh_jid=8221070003"
+  },
+  "8222490003": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "intern ai management consulting @ madrid, spain",
+   "location": "Madrid, Spain",
+   "posted_at": "2026-12-02T17:53:15+00:00",
+   "posted_history": [
+    "2026-12-02T17:53:15+00:00"
+   ],
+   "reopened": 0,
+   "title": "Intern AI & Management Consulting (Agentic Customer Journey)",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8222490003?gh_jid=8222490003"
   }
  }
 }

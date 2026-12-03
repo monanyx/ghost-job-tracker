@@ -175,11 +175,15 @@
   {
    "date": "2026-12-01",
    "open": 103
+  },
+  {
+   "date": "2026-12-03",
+   "open": 104
   }
  ],
  "jobs": {
   "6352958": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-05T11:30:12+00:00",
@@ -333,14 +337,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-10T11:47:05+00:00",
-   "fp": "product manager @ warsaw",
+   "fp": "product manager command @ warsaw",
    "location": "Warsaw",
    "posted_at": "2026-11-09T23:58:56+00:00",
    "posted_history": [
     "2026-11-09T23:58:56+00:00"
    ],
    "reopened": 0,
-   "title": "Product Manager",
+   "title": "Product Manager, Command",
    "url": "https://www.asana.com/jobs/apply/7586966?gh_jid=7586966"
   },
   "7587002": {
@@ -584,18 +588,18 @@
    "url": "https://www.asana.com/jobs/apply/7962348?gh_jid=7962348"
   },
   "7962412": {
-   "closed_at": "2026-11-03T11:21:29+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "software engineer data loading infrastructure @ san francisco",
+   "fp": "software engineer realtime sync infrastructure @ san francisco",
    "location": "San Francisco",
    "posted_at": "2026-09-30T18:10:01+00:00",
    "posted_history": [
     "2026-09-30T18:10:01+00:00"
    ],
-   "reopened": 0,
-   "title": "Software Engineer, Data Loading Infrastructure",
+   "reopened": 1,
+   "title": "Software Engineer, Realtime Sync Infrastructure",
    "url": "https://www.asana.com/jobs/apply/7962412?gh_jid=7962412"
   },
   "7964157": {
@@ -1563,14 +1567,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "staff software engineer data loading infrastructure @ san francisco",
+   "fp": "staff software engineer realtime sync infrastructure @ san francisco",
    "location": "San Francisco",
    "posted_at": "2026-10-19T21:23:05+00:00",
    "posted_history": [
     "2026-10-19T21:23:05+00:00"
    ],
    "reopened": 1,
-   "title": "Staff Software Engineer, Data Loading Infrastructure",
+   "title": "Staff Software Engineer, Realtime Sync Infrastructure",
    "url": "https://www.asana.com/jobs/apply/8226969?gh_jid=8226969"
   },
   "8227150": {
@@ -1587,6 +1591,21 @@
    "reopened": 0,
    "title": "Global Design & Project Manager",
    "url": "https://www.asana.com/jobs/apply/8227150?gh_jid=8227150"
+  },
+  "8227264": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "head of revenue marketing @ san francisco",
+   "location": "San Francisco",
+   "posted_at": "2026-12-02T22:09:30+00:00",
+   "posted_history": [
+    "2026-12-02T22:09:30+00:00"
+   ],
+   "reopened": 0,
+   "title": "Head of Revenue Marketing",
+   "url": "https://www.asana.com/jobs/apply/8227264?gh_jid=8227264"
   },
   "8227362": {
    "closed_at": "2026-11-21T11:47:59+00:00",
@@ -1754,7 +1773,7 @@
    "url": "https://www.asana.com/jobs/apply/8244347?gh_jid=8244347"
   },
   "8244380": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2652,6 +2671,21 @@
    "reopened": 0,
    "title": "Staff Product Designer",
    "url": "https://www.asana.com/jobs/apply/8369137?gh_jid=8369137"
+  },
+  "8369142": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "senior manager product design @ vancouver, bc",
+   "location": "Vancouver, BC",
+   "posted_at": "2026-12-02T22:36:10+00:00",
+   "posted_history": [
+    "2026-12-02T22:36:10+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Manager, Product Design",
+   "url": "https://www.asana.com/jobs/apply/8369142?gh_jid=8369142"
   },
   "8370078": {
    "closed_at": null,

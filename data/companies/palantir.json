@@ -175,6 +175,10 @@
   {
    "date": "2026-12-01",
    "open": 303
+  },
+  {
+   "date": "2026-12-03",
+   "open": 304
   }
  ],
  "jobs": {
@@ -689,7 +693,7 @@
    "url": "https://jobs.lever.co/palantir/1e77a5e8-9843-4516-a186-7c24f0ff07a0"
   },
   "1ef0cb77-03a2-4b60-b61d-ace924ef06e7": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "Legal",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4213,6 +4217,21 @@
    "title": "Deployment Strategist",
    "url": "https://jobs.lever.co/palantir/b81be534-e1d6-4946-8121-1e1360d4d030"
   },
+  "b8816fd2-d12d-41dd-8467-88748903267f": {
+   "closed_at": null,
+   "department": "Legal",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "legal counsel us government @ washington, d.c.",
+   "location": "Washington, D.C.",
+   "posted_at": "2026-07-10T18:02:29+00:00",
+   "posted_history": [
+    "2026-07-10T18:02:29+00:00"
+   ],
+   "reopened": 0,
+   "title": "Legal Counsel - US Government",
+   "url": "https://jobs.lever.co/palantir/b8816fd2-d12d-41dd-8467-88748903267f"
+  },
   "b908b3e4-81f9-47b3-9088-ee8dd3932003": {
    "closed_at": null,
    "department": "Information Security",
@@ -5157,6 +5176,21 @@
    "reopened": 0,
    "title": "Forward Deployed Software Engineer - US Government - Federal Health and Civilian",
    "url": "https://jobs.lever.co/palantir/e7100322-be11-40c8-9dba-7a21b7302c08"
+  },
+  "e72e00b7-7106-4974-8cb0-b6c150215b99": {
+   "closed_at": null,
+   "department": "Legal",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "legal counsel us government @ new york, ny",
+   "location": "New York, NY",
+   "posted_at": "2026-07-10T18:02:00+00:00",
+   "posted_history": [
+    "2026-07-10T18:02:00+00:00"
+   ],
+   "reopened": 0,
+   "title": "Legal Counsel - US Government",
+   "url": "https://jobs.lever.co/palantir/e72e00b7-7106-4974-8cb0-b6c150215b99"
   },
   "e82b696e-a085-4bbf-8bcb-6d2c4f8cf2f7": {
    "closed_at": null,

@@ -175,6 +175,10 @@
   {
    "date": "2026-12-01",
    "open": 8
+  },
+  {
+   "date": "2026-12-03",
+   "open": 7
   }
  ],
  "jobs": {
@@ -194,7 +198,7 @@
    "url": "https://job-boards.greenhouse.io/airtable/jobs/7909563002"
   },
   "8368711002": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",

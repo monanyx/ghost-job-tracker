@@ -175,6 +175,10 @@
   {
    "date": "2026-12-01",
    "open": 243
+  },
+  {
+   "date": "2026-12-03",
+   "open": 242
   }
  ],
  "jobs": {
@@ -1844,7 +1848,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8778943002"
   },
   "8781299002": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-02T11:41:30+00:00",
@@ -2054,7 +2058,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8790680002"
   },
   "8792475002": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2309,7 +2313,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8826965002"
   },
   "8827370002": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3329,7 +3333,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8871274002"
   },
   "8871406002": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4604,7 +4608,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8916753002"
   },
   "8918216002": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-31T09:57:28+00:00",
@@ -5803,6 +5807,21 @@
    "title": "Solutions Architect - SLED (East)",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8941364002"
   },
+  "8943104002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "solutions architect @ remote",
+   "location": "Remote",
+   "posted_at": "2026-12-02T19:47:51+00:00",
+   "posted_history": [
+    "2026-12-02T19:47:51+00:00"
+   ],
+   "reopened": 0,
+   "title": "Solutions Architect",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8943104002"
+  },
   "8943456002": {
    "closed_at": null,
    "department": "",
@@ -6058,6 +6077,21 @@
    "title": "Intermediate Backend Engineer, Abuse Engineering",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8950620002"
   },
+  "8950780002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "strategic account executive mexico @ remote, mexico",
+   "location": "Remote, Mexico",
+   "posted_at": "2026-12-02T21:37:23+00:00",
+   "posted_history": [
+    "2026-12-02T21:37:23+00:00"
+   ],
+   "reopened": 0,
+   "title": "Strategic Account Executive, Mexico",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8950780002"
+  },
   "8950794002": {
    "closed_at": null,
    "department": "",
@@ -6164,7 +6198,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8957054002"
   },
   "8957066002": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-21T11:47:59+00:00",
@@ -6253,6 +6287,21 @@
    "title": "Senior Recruiter, Security",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8957660002"
   },
+  "8957964002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "senior cx services program mgr @ remote",
+   "location": "Remote",
+   "posted_at": "2026-12-02T20:55:54+00:00",
+   "posted_history": [
+    "2026-12-02T20:55:54+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior CX Services Program Mgr",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8957964002"
+  },
   "8959549002": {
    "closed_at": null,
    "department": "",
@@ -6282,6 +6331,21 @@
    "reopened": 0,
    "title": "Enterprise Applications Engineer, Zendesk",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8961167002"
+  },
+  "8961873002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "professional services technical architect emea @ remote, france; remote, spain",
+   "location": "Remote, France; Remote, Spain",
+   "posted_at": "2026-12-02T10:45:56+00:00",
+   "posted_history": [
+    "2026-12-02T10:45:56+00:00"
+   ],
+   "reopened": 0,
+   "title": "Professional Services Technical Architect, EMEA",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8961873002"
   },
   "8962191002": {
    "closed_at": null,
@@ -6342,6 +6406,21 @@
    "reopened": 0,
    "title": "Data Scientist, Enterprise Analytics",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8963786002"
+  },
+  "8966976002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "senior account based marketing manager @ remote, united kingdom",
+   "location": "Remote, United Kingdom",
+   "posted_at": "2026-12-02T15:53:31+00:00",
+   "posted_history": [
+    "2026-12-02T15:53:31+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Account Based Marketing Manager",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8966976002"
   }
  }
 }

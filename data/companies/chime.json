@@ -175,6 +175,10 @@
   {
    "date": "2026-12-01",
    "open": 78
+  },
+  {
+   "date": "2026-12-03",
+   "open": 76
   }
  ],
  "jobs": {
@@ -854,7 +858,7 @@
    "url": "https://boards.greenhouse.io/chime/jobs/8786182002?gh_jid=8786182002"
   },
   "8788272002": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1589,7 +1593,7 @@
    "url": "https://boards.greenhouse.io/chime/jobs/8922004002?gh_jid=8922004002"
   },
   "8922481002": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-31T09:57:28+00:00",
@@ -1694,7 +1698,7 @@
    "url": "https://boards.greenhouse.io/chime/jobs/8932327002?gh_jid=8932327002"
   },
   "8932546002": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-17T12:29:08+00:00",
@@ -1932,6 +1936,21 @@
    "reopened": 0,
    "title": "Lead Technical Recruiter",
    "url": "https://boards.greenhouse.io/chime/jobs/8958893002?gh_jid=8958893002"
+  },
+  "8964829002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "senior data solutions analyst people analytics @ san francisco, ca, usa",
+   "location": "San Francisco, CA, USA",
+   "posted_at": "2026-12-02T00:01:16+00:00",
+   "posted_history": [
+    "2026-12-02T00:01:16+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Data Solutions Analyst, People Analytics",
+   "url": "https://boards.greenhouse.io/chime/jobs/8964829002?gh_jid=8964829002"
   }
  }
 }

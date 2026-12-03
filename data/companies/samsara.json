@@ -175,6 +175,10 @@
   {
    "date": "2026-12-01",
    "open": 301
+  },
+  {
+   "date": "2026-12-03",
+   "open": 297
   }
  ],
  "jobs": {
@@ -303,14 +307,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "associate sales engineer se desk northeast @ remote - me; remote - nh; remote - pa; remote - vt",
+   "fp": "sales engineer se desk northeast @ remote - me; remote - nh; remote - pa; remote - vt",
    "location": "Remote - ME; Remote - NH; Remote - PA; Remote - VT",
    "posted_at": "2025-10-17T19:50:13+00:00",
    "posted_history": [
     "2025-10-17T19:50:13+00:00"
    ],
    "reopened": 0,
-   "title": "Associate Sales Engineer, SE Desk - Northeast",
+   "title": "Sales Engineer, SE Desk - Northeast",
    "url": "https://www.samsara.com/company/careers/roles/7311741?gh_jid=7311741"
   },
   "7311761": {
@@ -318,14 +322,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "associate sales engineer se desk mid west @ remote - me; remote - nh; remote - pa; remote - vt",
+   "fp": "sales engineer se desk mid west @ remote - me; remote - nh; remote - pa; remote - vt",
    "location": "Remote - ME; Remote - NH; Remote - PA; Remote - VT",
    "posted_at": "2025-10-17T19:48:41+00:00",
    "posted_history": [
     "2025-10-17T19:48:41+00:00"
    ],
    "reopened": 0,
-   "title": "Associate Sales Engineer, SE Desk - Mid West",
+   "title": "Sales Engineer, SE Desk - Mid West",
    "url": "https://www.samsara.com/company/careers/roles/7311761?gh_jid=7311761"
   },
   "7423809": {
@@ -599,7 +603,7 @@
    "url": "https://www.samsara.com/company/careers/roles/7609156?gh_jid=7609156"
   },
   "7612493": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-27T09:20:56+00:00",
@@ -749,7 +753,7 @@
    "url": "https://www.samsara.com/company/careers/roles/7618026?gh_jid=7618026"
   },
   "7618028": {
-   "closed_at": "2026-12-01T21:57:44+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-20T08:53:12+00:00",
@@ -759,7 +763,7 @@
    "posted_history": [
     "2026-08-20T20:18:39+00:00"
    ],
-   "reopened": 1,
+   "reopened": 2,
    "title": "Mid-Market Account Executive - Mexico",
    "url": "https://www.samsara.com/company/careers/roles/7618028?gh_jid=7618028"
   },
@@ -783,14 +787,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "associate sales engineer se desk @ remote - az; remote - fl; remote - ga; remote - pa; remote - tx",
+   "fp": "sales engineer se desk @ remote - az; remote - fl; remote - ga; remote - pa; remote - tx",
    "location": "Remote - AZ; Remote - FL; Remote - GA; Remote - PA; Remote - TX",
    "posted_at": "2026-02-17T22:24:41+00:00",
    "posted_history": [
     "2026-02-17T22:24:41+00:00"
    ],
    "reopened": 0,
-   "title": "Associate Sales Engineer, SE Desk (French Bilingual)",
+   "title": "Sales Engineer, SE Desk (French Bilingual)",
    "url": "https://www.samsara.com/company/careers/roles/7624120?gh_jid=7624120"
   },
   "7663706": {
@@ -1023,14 +1027,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "associate sales engineer se desk tola @ remote - la; remote - ok; remote - tx",
+   "fp": "sales engineer se desk tola @ remote - la; remote - ok; remote - tx",
    "location": "Remote - LA; Remote - OK; Remote - TX",
    "posted_at": "2026-04-24T12:50:14+00:00",
    "posted_history": [
     "2026-04-24T12:50:14+00:00"
    ],
    "reopened": 0,
-   "title": "Associate Sales Engineer, SE Desk - TOLA",
+   "title": "Sales Engineer, SE Desk - TOLA",
    "url": "https://www.samsara.com/company/careers/roles/7848363?gh_jid=7848363"
   },
   "7848428": {
@@ -1248,14 +1252,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "software engineer data platform @ remote - us",
+   "fp": "senior software engineer data platform @ remote - us",
    "location": "Remote - US",
    "posted_at": "2026-06-09T15:21:07+00:00",
    "posted_history": [
     "2026-06-09T15:21:07+00:00"
    ],
    "reopened": 0,
-   "title": "Software Engineer - Data Platform",
+   "title": "Senior Software Engineer - Data Platform",
    "url": "https://www.samsara.com/company/careers/roles/7922530?gh_jid=7922530"
   },
   "7922805": {
@@ -1608,14 +1612,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "software engineer data platform @ remote - canada",
+   "fp": "senior software engineer data platform @ remote - canada",
    "location": "Remote - Canada",
    "posted_at": "2026-06-09T15:21:07+00:00",
    "posted_history": [
     "2026-06-09T15:21:07+00:00"
    ],
    "reopened": 0,
-   "title": "Software Engineer - Data Platform",
+   "title": "Senior Software Engineer - Data Platform",
    "url": "https://www.samsara.com/company/careers/roles/7992889?gh_jid=7992889"
   },
   "7993670": {
@@ -1889,7 +1893,7 @@
    "url": "https://www.samsara.com/company/careers/roles/8036863?gh_jid=8036863"
   },
   "8038153": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2778,14 +2782,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "data engineer @ remote - us",
+   "fp": "senior data engineer @ remote - us",
    "location": "Remote - US",
    "posted_at": "2026-10-05T16:47:26+00:00",
    "posted_history": [
     "2026-10-05T16:47:26+00:00"
    ],
    "reopened": 0,
-   "title": "Data Engineer",
+   "title": "Senior Data Engineer",
    "url": "https://www.samsara.com/company/careers/roles/8141959?gh_jid=8141959"
   },
   "8143242": {
@@ -3213,8 +3217,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-11T11:27:30+00:00",
-   "fp": "manager ii software engineering @ san francisco - sf9",
-   "location": "San Francisco - SF9",
+   "fp": "manager ii software engineering @ remote - us",
+   "location": "Remote - US",
    "posted_at": "2026-11-10T20:17:34+00:00",
    "posted_history": [
     "2026-11-10T20:17:34+00:00"
@@ -3344,7 +3348,7 @@
    "url": "https://www.samsara.com/company/careers/roles/8198243?gh_jid=8198243"
   },
   "8202839": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4188,14 +4192,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "data engineer @ remote - canada",
+   "fp": "senior data engineer @ remote - canada",
    "location": "Remote - Canada",
    "posted_at": "2026-10-05T16:47:28+00:00",
    "posted_history": [
     "2026-10-05T16:47:28+00:00"
    ],
    "reopened": 0,
-   "title": "Data Engineer",
+   "title": "Senior Data Engineer",
    "url": "https://www.samsara.com/company/careers/roles/8250423?gh_jid=8250423"
   },
   "8256425": {
@@ -4349,7 +4353,7 @@
    "url": "https://www.samsara.com/company/careers/roles/8263264?gh_jid=8263264"
   },
   "8264539": {
-   "closed_at": "2026-12-01T21:57:44+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-04T11:35:04+00:00",
@@ -4359,7 +4363,7 @@
    "posted_history": [
     "2026-11-03T13:33:59+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Mid Market Account Executive - Benelux",
    "url": "https://www.samsara.com/company/careers/roles/8264539?gh_jid=8264539"
   },
@@ -4604,7 +4608,7 @@
    "url": "https://www.samsara.com/company/careers/roles/8281491?gh_jid=8281491"
   },
   "8281636": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4619,7 +4623,7 @@
    "url": "https://www.samsara.com/company/careers/roles/8281636?gh_jid=8281636"
   },
   "8281650": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5339,7 +5343,7 @@
    "url": "https://www.samsara.com/company/careers/roles/8315202?gh_jid=8315202"
   },
   "8318831": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-06T11:30:42+00:00",
@@ -5577,6 +5581,21 @@
    "reopened": 0,
    "title": "Account Development Representative Intern - Atlanta",
    "url": "https://www.samsara.com/company/careers/roles/8325057?gh_jid=8325057"
+  },
+  "8325219": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "creative director @ remote - us",
+   "location": "Remote - US",
+   "posted_at": "2026-12-02T19:58:18+00:00",
+   "posted_history": [
+    "2026-12-02T19:58:18+00:00"
+   ],
+   "reopened": 0,
+   "title": "Creative Director",
+   "url": "https://www.samsara.com/company/careers/roles/8325219?gh_jid=8325219"
   },
   "8325343": {
    "closed_at": null,
@@ -6329,7 +6348,7 @@
    "url": "https://www.samsara.com/company/careers/roles/8353132?gh_jid=8353132"
   },
   "8353140": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-07T10:41:11+00:00",
@@ -6359,7 +6378,7 @@
    "url": "https://www.samsara.com/company/careers/roles/8353142?gh_jid=8353142"
   },
   "8353144": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-07T10:41:11+00:00",
@@ -6389,18 +6408,18 @@
    "url": "https://www.samsara.com/company/careers/roles/8353146?gh_jid=8353146"
   },
   "8353148": {
-   "closed_at": "2026-12-01T21:57:44+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-18T12:16:07+00:00",
-   "fp": "associate sales engineer se desk mexico @ remote - mexico",
+   "fp": "sales engineer se desk mexico @ remote - mexico",
    "location": "Remote - Mexico",
    "posted_at": "2026-11-17T19:59:05+00:00",
    "posted_history": [
     "2026-11-17T19:59:05+00:00"
    ],
-   "reopened": 0,
-   "title": "Associate Sales Engineer, SE Desk- Mexico",
+   "reopened": 1,
+   "title": "Sales Engineer, SE Desk- Mexico",
    "url": "https://www.samsara.com/company/careers/roles/8353148?gh_jid=8353148"
   },
   "8353150": {
@@ -6449,7 +6468,7 @@
    "url": "https://www.samsara.com/company/careers/roles/8353156?gh_jid=8353156"
   },
   "8353158": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-07T10:41:11+00:00",
@@ -6479,7 +6498,7 @@
    "url": "https://www.samsara.com/company/careers/roles/8353162?gh_jid=8353162"
   },
   "8353283": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-07T10:41:11+00:00",
@@ -6824,7 +6843,7 @@
    "url": "https://www.samsara.com/company/careers/roles/8358786?gh_jid=8358786"
   },
   "8358996": {
-   "closed_at": "2026-12-01T21:57:44+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-18T12:16:07+00:00",
@@ -6834,7 +6853,7 @@
    "posted_history": [
     "2026-11-17T20:19:53+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Mid-Market Account Executive - UK&I",
    "url": "https://www.samsara.com/company/careers/roles/8358996?gh_jid=8358996"
   },
@@ -7079,7 +7098,7 @@
    "url": "https://www.samsara.com/company/careers/roles/8359221?gh_jid=8359221"
   },
   "8359294": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-07T10:41:11+00:00",
@@ -7334,7 +7353,7 @@
    "url": "https://www.samsara.com/company/careers/roles/8360112?gh_jid=8360112"
   },
   "8364980": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-19T12:10:18+00:00",
@@ -7859,7 +7878,7 @@
    "url": "https://www.samsara.com/company/careers/roles/8395381?gh_jid=8395381"
   },
   "8395384": {
-   "closed_at": "2026-12-01T21:57:44+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-18T12:16:07+00:00",
@@ -7869,7 +7888,7 @@
    "posted_history": [
     "2026-11-17T14:24:38+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Account Executive, Mid-Market - DACH",
    "url": "https://www.samsara.com/company/careers/roles/8395384?gh_jid=8395384"
   },
@@ -8279,7 +8298,7 @@
    "url": "https://www.samsara.com/company/careers/roles/8417647?gh_jid=8417647"
   },
   "8429141": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-30T14:28:40+00:00",
@@ -8292,6 +8311,51 @@
    "reopened": 0,
    "title": "Customer Success Account Manager, Mid-Market",
    "url": "https://www.samsara.com/company/careers/roles/8429141?gh_jid=8429141"
+  },
+  "8431404": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "inbound adr i @ atlanta, georgia, united states; phoenix, arizona, united states",
+   "location": "Atlanta, Georgia, United States; Phoenix, Arizona, United States",
+   "posted_at": "2026-12-01T22:03:46+00:00",
+   "posted_history": [
+    "2026-12-01T22:03:46+00:00"
+   ],
+   "reopened": 0,
+   "title": "Inbound ADR I",
+   "url": "https://www.samsara.com/company/careers/roles/8431404?gh_jid=8431404"
+  },
+  "8433321": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "regional sales director enterprise select @ remote - mexico",
+   "location": "Remote - Mexico",
+   "posted_at": "2026-12-02T22:40:36+00:00",
+   "posted_history": [
+    "2026-12-02T22:40:36+00:00"
+   ],
+   "reopened": 0,
+   "title": "Regional Sales Director, Enterprise Select",
+   "url": "https://www.samsara.com/company/careers/roles/8433321?gh_jid=8433321"
+  },
+  "8433469": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "mid market sales engineer @ remote - uk",
+   "location": "Remote - UK",
+   "posted_at": "2026-12-02T17:06:02+00:00",
+   "posted_history": [
+    "2026-12-02T17:06:02+00:00"
+   ],
+   "reopened": 0,
+   "title": "Mid-Market Sales Engineer",
+   "url": "https://www.samsara.com/company/careers/roles/8433469?gh_jid=8433469"
   },
   "8435201": {
    "closed_at": null,

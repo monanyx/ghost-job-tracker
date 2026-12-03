@@ -175,6 +175,10 @@
   {
    "date": "2026-12-01",
    "open": 149
+  },
+  {
+   "date": "2026-12-03",
+   "open": 157
   }
  ],
  "jobs": {
@@ -1874,7 +1878,7 @@
    "url": "https://job-boards.greenhouse.io/reddit/jobs/8188275"
   },
   "8189395": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2624,7 +2628,7 @@
    "url": "https://job-boards.greenhouse.io/reddit/jobs/8283770"
   },
   "8287466": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-30T10:28:19+00:00",
@@ -3433,6 +3437,36 @@
    "title": "Staff Product Manager, Agentic Ads Buying",
    "url": "https://job-boards.greenhouse.io/reddit/jobs/8400056"
   },
+  "8404171": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "agency partner manager @ new york city, ny",
+   "location": "New York City, NY",
+   "posted_at": "2026-12-02T21:00:13+00:00",
+   "posted_history": [
+    "2026-12-02T21:00:13+00:00"
+   ],
+   "reopened": 0,
+   "title": "Agency Partner Manager",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8404171"
+  },
+  "8404176": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "agency partner manager @ london, united kingdom",
+   "location": "London, United Kingdom",
+   "posted_at": "2026-12-02T21:04:30+00:00",
+   "posted_history": [
+    "2026-12-02T21:04:30+00:00"
+   ],
+   "reopened": 0,
+   "title": "Agency Partner Manager",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8404176"
+  },
   "8406144": {
    "closed_at": null,
    "department": "",
@@ -3568,8 +3602,23 @@
    "title": "Lower Funnel Product Adoption Strategist",
    "url": "https://job-boards.greenhouse.io/reddit/jobs/8414836"
   },
-  "8415553": {
+  "8415139": {
    "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "full stack software engineer signals @ remote - united states",
+   "location": "Remote - United States",
+   "posted_at": "2026-12-03T00:45:26+00:00",
+   "posted_history": [
+    "2026-12-03T00:45:26+00:00"
+   ],
+   "reopened": 0,
+   "title": "Full-Stack Software Engineer, Signals",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8415139"
+  },
+  "8415553": {
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-26T13:10:16+00:00",
@@ -3597,6 +3646,126 @@
    "reopened": 0,
    "title": "Senior Manager, Revenue Strategy & Operations",
    "url": "https://job-boards.greenhouse.io/reddit/jobs/8417622"
+  },
+  "8429659": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "director mid market sales @ new york city, ny",
+   "location": "New York City, NY",
+   "posted_at": "2026-12-02T21:00:03+00:00",
+   "posted_history": [
+    "2026-12-02T21:00:03+00:00"
+   ],
+   "reopened": 0,
+   "title": "Director, Mid-Market Sales (B2B Services)",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8429659"
+  },
+  "8429663": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "director mid market sales @ new york city, ny",
+   "location": "New York City, NY",
+   "posted_at": "2026-12-02T21:00:02+00:00",
+   "posted_history": [
+    "2026-12-02T21:00:02+00:00"
+   ],
+   "reopened": 0,
+   "title": "Director, Mid-Market Sales (Signature Goods)",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8429663"
+  },
+  "8429734": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "director mid market sales @ san francisco, ca",
+   "location": "San Francisco, CA",
+   "posted_at": "2026-12-02T21:00:02+00:00",
+   "posted_history": [
+    "2026-12-02T21:00:02+00:00"
+   ],
+   "reopened": 0,
+   "title": "Director, Mid-Market Sales (B2B Services)",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8429734"
+  },
+  "8429757": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "director mid market sales @ san francisco, ca",
+   "location": "San Francisco, CA",
+   "posted_at": "2026-12-02T21:00:03+00:00",
+   "posted_history": [
+    "2026-12-02T21:00:03+00:00"
+   ],
+   "reopened": 0,
+   "title": "Director, Mid-Market Sales (Signature Goods)",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8429757"
+  },
+  "8433650": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "senior software engineer @ new york city, ny",
+   "location": "New York City, NY",
+   "posted_at": "2026-12-02T19:42:03+00:00",
+   "posted_history": [
+    "2026-12-02T19:42:03+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Software Engineer",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8433650"
+  },
+  "8433778": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "machine learning engineer @ san francisco, ca",
+   "location": "San Francisco, CA",
+   "posted_at": "2026-12-02T19:39:00+00:00",
+   "posted_history": [
+    "2026-12-02T19:39:00+00:00"
+   ],
+   "reopened": 0,
+   "title": "Machine Learning Engineer",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8433778"
+  },
+  "8433854": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "engineering manager @ san francisco, ca",
+   "location": "San Francisco, CA",
+   "posted_at": "2026-12-02T19:36:14+00:00",
+   "posted_history": [
+    "2026-12-02T19:36:14+00:00"
+   ],
+   "reopened": 0,
+   "title": "Engineering Manager",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8433854"
+  },
+  "8440092": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "senior staff engineer ads formats catalogs and safety @ remote - united states",
+   "location": "Remote - United States",
+   "posted_at": "2026-12-03T01:51:32+00:00",
+   "posted_history": [
+    "2026-12-03T01:51:32+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Staff Engineer, Ads Formats, Catalogs and Safety",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8440092"
   }
  }
 }

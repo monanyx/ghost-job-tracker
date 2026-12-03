@@ -175,6 +175,10 @@
   {
    "date": "2026-12-01",
    "open": 53
+  },
+  {
+   "date": "2026-12-03",
+   "open": 54
   }
  ],
  "jobs": {
@@ -329,7 +333,7 @@
    "url": "https://job-boards.greenhouse.io/twitch/jobs/8635694002"
   },
   "8686796002": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -689,7 +693,7 @@
    "url": "https://job-boards.greenhouse.io/twitch/jobs/8841986002"
   },
   "8843932002": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -704,7 +708,7 @@
    "url": "https://job-boards.greenhouse.io/twitch/jobs/8843932002"
   },
   "8843933002": {
-   "closed_at": null,
+   "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1437,6 +1441,66 @@
    "reopened": 0,
    "title": "Incident Manager",
    "url": "https://job-boards.greenhouse.io/twitch/jobs/8963189002"
+  },
+  "8967575002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "senior manager gtm strategy operations @ new york city",
+   "location": "New York City",
+   "posted_at": "2026-12-02T17:26:06+00:00",
+   "posted_history": [
+    "2026-12-02T17:26:06+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Manager, GTM Strategy & Operations",
+   "url": "https://job-boards.greenhouse.io/twitch/jobs/8967575002"
+  },
+  "8969110002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "senior manager gtm strategy operations @ seattle, wa",
+   "location": "Seattle, WA",
+   "posted_at": "2026-12-02T17:26:08+00:00",
+   "posted_history": [
+    "2026-12-02T17:26:08+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Manager, GTM Strategy & Operations",
+   "url": "https://job-boards.greenhouse.io/twitch/jobs/8969110002"
+  },
+  "8969114002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "senior manager gtm strategy operations @ irvine, ca",
+   "location": "Irvine, CA",
+   "posted_at": "2026-12-02T17:26:10+00:00",
+   "posted_history": [
+    "2026-12-02T17:26:10+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Manager, GTM Strategy & Operations",
+   "url": "https://job-boards.greenhouse.io/twitch/jobs/8969114002"
+  },
+  "8969122002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-03T03:08:35+00:00",
+   "fp": "senior manager gtm strategy operations @ san francisco, ca",
+   "location": "San Francisco, CA",
+   "posted_at": "2026-12-02T17:26:12+00:00",
+   "posted_history": [
+    "2026-12-02T17:26:12+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Manager, GTM Strategy & Operations",
+   "url": "https://job-boards.greenhouse.io/twitch/jobs/8969122002"
   }
  }
 }
