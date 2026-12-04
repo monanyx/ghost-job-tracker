@@ -179,6 +179,10 @@
   {
    "date": "2026-12-03",
    "open": 366
+  },
+  {
+   "date": "2026-12-04",
+   "open": 367
   }
  ],
  "jobs": {
@@ -1488,7 +1492,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8070011&gh_jid=8070011"
   },
   "8074285": {
-   "closed_at": "2026-11-26T13:10:16+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1498,7 +1502,7 @@
    "posted_history": [
     "2026-07-20T15:04:11+00:00"
    ],
-   "reopened": 1,
+   "reopened": 2,
    "title": "Senior Java Developer - Core/Infra - Elasticsearch",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8074285&gh_jid=8074285"
   },
@@ -1803,7 +1807,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8088013&gh_jid=8088013"
   },
   "8088818": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1923,7 +1927,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8092159&gh_jid=8092159"
   },
   "8093275": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1938,7 +1942,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8093275&gh_jid=8093275"
   },
   "8093933": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2268,7 +2272,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8119456&gh_jid=8119456"
   },
   "8121350": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -7803,7 +7807,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8337068&gh_jid=8337068"
   },
   "8337070": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-06T11:30:42+00:00",
@@ -8178,7 +8182,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8352171&gh_jid=8352171"
   },
   "8352180": {
-   "closed_at": "2026-11-26T13:10:16+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-04T11:35:04+00:00",
@@ -8188,7 +8192,7 @@
    "posted_history": [
     "2026-11-04T09:09:18+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Senior Java Engineer - Core/Infra - Elasticsearch",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8352180&gh_jid=8352180"
   },
@@ -8463,7 +8467,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8360384&gh_jid=8360384"
   },
   "8360665": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-17T12:29:08+00:00",
@@ -9242,6 +9246,21 @@
    "title": "Lead IT Systems Engineer",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8402308&gh_jid=8402308"
   },
+  "8405523": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "senior customer architect @ barcelona, spain",
+   "location": "Barcelona, Spain",
+   "posted_at": "2026-12-03T13:56:18+00:00",
+   "posted_history": [
+    "2026-12-03T13:56:18+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Customer Architect",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8405523&gh_jid=8405523"
+  },
   "8405578": {
    "closed_at": null,
    "department": "",
@@ -9918,7 +9937,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8412096&gh_jid=8412096"
   },
   "8412102": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
@@ -9933,7 +9952,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8412102&gh_jid=8412102"
   },
   "8412110": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-30T14:28:40+00:00",
@@ -9978,7 +9997,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8412811&gh_jid=8412811"
   },
   "8413464": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-26T13:10:16+00:00",
@@ -10143,7 +10162,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8416659&gh_jid=8416659"
   },
   "8419304": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-30T14:28:40+00:00",
@@ -10233,7 +10252,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8423011&gh_jid=8423011"
   },
   "8429134": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-30T14:28:40+00:00",
@@ -10248,7 +10267,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8429134&gh_jid=8429134"
   },
   "8429139": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-30T14:28:40+00:00",
@@ -10276,6 +10295,21 @@
    "reopened": 0,
    "title": "Area Vice President, SLED",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8429707&gh_jid=8429707"
+  },
+  "8436959": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "event marketing manager @ united states",
+   "location": "United States",
+   "posted_at": "2026-12-03T20:29:43+00:00",
+   "posted_history": [
+    "2026-12-03T20:29:43+00:00"
+   ],
+   "reopened": 0,
+   "title": "Event Marketing Manager",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8436959&gh_jid=8436959"
   },
   "8438063": {
    "closed_at": null,
@@ -10456,6 +10490,141 @@
    "reopened": 0,
    "title": "Principal Software Engineer (Java) - Security - Elasticsearch",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8438487&gh_jid=8438487"
+  },
+  "8439174": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "enterprise account executive @ canada",
+   "location": "Canada",
+   "posted_at": "2026-12-03T19:20:55+00:00",
+   "posted_history": [
+    "2026-12-03T19:20:55+00:00"
+   ],
+   "reopened": 0,
+   "title": "Enterprise Account Executive (Calgary Alberta Canada)",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8439174&gh_jid=8439174"
+  },
+  "8441086": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "senior engineering manager platform infrastructure @ united kingdom",
+   "location": "United Kingdom",
+   "posted_at": "2026-12-03T21:23:16+00:00",
+   "posted_history": [
+    "2026-12-03T21:23:16+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Engineering Manager - Platform Infrastructure",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8441086&gh_jid=8441086"
+  },
+  "8444006": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "senior engineering manager platform infrastructure @ spain",
+   "location": "Spain",
+   "posted_at": "2026-12-03T21:08:57+00:00",
+   "posted_history": [
+    "2026-12-03T21:08:57+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Engineering Manager - Platform Infrastructure",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8444006&gh_jid=8444006"
+  },
+  "8444035": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "senior engineering manager platform infrastructure @ greece",
+   "location": "Greece",
+   "posted_at": "2026-12-03T21:23:18+00:00",
+   "posted_history": [
+    "2026-12-03T21:23:18+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Engineering Manager - Platform Infrastructure",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8444035&gh_jid=8444035"
+  },
+  "8444036": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "senior engineering manager platform infrastructure @ ireland",
+   "location": "Ireland",
+   "posted_at": "2026-12-03T21:23:13+00:00",
+   "posted_history": [
+    "2026-12-03T21:23:13+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Engineering Manager - Platform Infrastructure",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8444036&gh_jid=8444036"
+  },
+  "8444037": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "senior engineering manager platform infrastructure @ portugal",
+   "location": "Portugal",
+   "posted_at": "2026-12-03T21:23:00+00:00",
+   "posted_history": [
+    "2026-12-03T21:23:00+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Engineering Manager - Platform Infrastructure",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8444037&gh_jid=8444037"
+  },
+  "8444041": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "senior engineering manager platform infrastructure @ poland",
+   "location": "Poland",
+   "posted_at": "2026-12-03T21:23:02+00:00",
+   "posted_history": [
+    "2026-12-03T21:23:02+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Engineering Manager - Platform Infrastructure",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8444041&gh_jid=8444041"
+  },
+  "8444042": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "senior engineering manager platform infrastructure @ switzerland",
+   "location": "Switzerland",
+   "posted_at": "2026-12-03T21:23:04+00:00",
+   "posted_history": [
+    "2026-12-03T21:23:04+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Engineering Manager - Platform Infrastructure",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8444042&gh_jid=8444042"
+  },
+  "8444043": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "senior engineering manager platform infrastructure @ israel",
+   "location": "Israel",
+   "posted_at": "2026-12-03T21:23:07+00:00",
+   "posted_history": [
+    "2026-12-03T21:23:07+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Engineering Manager - Platform Infrastructure",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8444043&gh_jid=8444043"
   }
  }
 }

@@ -179,6 +179,10 @@
   {
    "date": "2026-12-03",
    "open": 157
+  },
+  {
+   "date": "2026-12-04",
+   "open": 163
   }
  ],
  "jobs": {
@@ -1548,7 +1552,7 @@
    "url": "https://job-boards.greenhouse.io/reddit/jobs/8143702"
   },
   "8147559": {
-   "closed_at": "2026-11-20T12:11:54+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1558,7 +1562,7 @@
    "posted_history": [
     "2026-09-17T17:07:34+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Front End Software Engineer, Consumer Engineering",
    "url": "https://job-boards.greenhouse.io/reddit/jobs/8147559"
   },
@@ -1698,7 +1702,7 @@
    "url": "https://job-boards.greenhouse.io/reddit/jobs/8168390"
   },
   "8171546": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3272,6 +3276,21 @@
    "title": "Senior Manager, Mid-Market Sales (Signature Goods)",
    "url": "https://job-boards.greenhouse.io/reddit/jobs/8372525"
   },
+  "8373909": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "engineering manager reddit perspectives @ remote - united states",
+   "location": "Remote - United States",
+   "posted_at": "2026-12-03T21:00:46+00:00",
+   "posted_history": [
+    "2026-12-03T21:00:46+00:00"
+   ],
+   "reopened": 0,
+   "title": "Engineering Manager, Reddit Perspectives",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8373909"
+  },
   "8379092": {
    "closed_at": null,
    "department": "",
@@ -3752,6 +3771,21 @@
    "title": "Engineering Manager",
    "url": "https://job-boards.greenhouse.io/reddit/jobs/8433854"
   },
+  "8439166": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "senior privacy engineer compliance engineering @ remote - united states",
+   "location": "Remote - United States",
+   "posted_at": "2026-12-03T17:40:44+00:00",
+   "posted_history": [
+    "2026-12-03T17:40:44+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Privacy Engineer, Compliance Engineering",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8439166"
+  },
   "8440092": {
    "closed_at": null,
    "department": "",
@@ -3766,6 +3800,66 @@
    "reopened": 0,
    "title": "Senior Staff Engineer, Ads Formats, Catalogs and Safety",
    "url": "https://job-boards.greenhouse.io/reddit/jobs/8440092"
+  },
+  "8441025": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "senior client account executive mid market sales @ san francisco, ca",
+   "location": "San Francisco, CA",
+   "posted_at": "2026-12-03T23:18:38+00:00",
+   "posted_history": [
+    "2026-12-03T23:18:38+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Client Account Executive, Mid-Market Sales (Signature Goods)",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8441025"
+  },
+  "8441378": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "partner manager channel partnerships uk @ london, united kingdom",
+   "location": "London, United Kingdom",
+   "posted_at": "2026-12-03T10:11:54+00:00",
+   "posted_history": [
+    "2026-12-03T10:11:54+00:00"
+   ],
+   "reopened": 0,
+   "title": "Partner Manager (Customer Growth), Channel Partnerships - UK",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8441378"
+  },
+  "8442276": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "senior client account manager app dev enterprise @ new york city, ny",
+   "location": "New York City, NY",
+   "posted_at": "2026-12-03T16:09:21+00:00",
+   "posted_history": [
+    "2026-12-03T16:09:21+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Client Account Manager, App Dev Enterprise",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8442276"
+  },
+  "8444076": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "engineering manager ad formats foundation @ remote - united states",
+   "location": "Remote - United States",
+   "posted_at": "2026-12-03T23:13:41+00:00",
+   "posted_history": [
+    "2026-12-03T23:13:41+00:00"
+   ],
+   "reopened": 0,
+   "title": "Engineering Manager, Ad Formats Foundation",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8444076"
   }
  }
 }

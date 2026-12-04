@@ -179,6 +179,10 @@
   {
    "date": "2026-12-03",
    "open": 95
+  },
+  {
+   "date": "2026-12-04",
+   "open": 101
   }
  ],
  "jobs": {
@@ -2058,7 +2062,7 @@
    "url": "https://instacart.careers/job/?gh_jid=8281407"
   },
   "8281965": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2268,7 +2272,7 @@
    "url": "https://instacart.careers/job/?gh_jid=8304802"
   },
   "8304832": {
-   "closed_at": "2026-11-20T12:11:54+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-22T08:55:54+00:00",
@@ -2278,7 +2282,7 @@
    "posted_history": [
     "2026-10-21T20:38:36+00:00"
    ],
-   "reopened": 1,
+   "reopened": 2,
    "title": "Social Content Producer",
    "url": "https://instacart.careers/job/?gh_jid=8304832"
   },
@@ -3061,6 +3065,96 @@
    "reopened": 0,
    "title": "Senior Software Engineer II - Ads Quality",
    "url": "https://instacart.careers/job/?gh_jid=8439830"
+  },
+  "8443244": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "sales executive ii strategic @ united states - remote",
+   "location": "United States - Remote",
+   "posted_at": "2026-12-03T20:02:21+00:00",
+   "posted_history": [
+    "2026-12-03T20:02:21+00:00"
+   ],
+   "reopened": 0,
+   "title": "Sales Executive II, Strategic",
+   "url": "https://instacart.careers/job/?gh_jid=8443244"
+  },
+  "8443378": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "software engineer ii core experience growth @ (canada - remote (on, ab, bc, or ns only))",
+   "location": "(Canada - Remote (ON, AB, BC, or NS Only))",
+   "posted_at": "2026-12-03T19:04:18+00:00",
+   "posted_history": [
+    "2026-12-03T19:04:18+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Engineer II - Core Experience, Growth",
+   "url": "https://instacart.careers/job/?gh_jid=8443378"
+  },
+  "8444141": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "senior software engineer ii ads data solutions engineering @ canada - remote (on, ab, bc, or ns only)",
+   "location": "Canada - Remote (ON, AB, BC, or NS Only)",
+   "posted_at": "2026-12-03T21:53:00+00:00",
+   "posted_history": [
+    "2026-12-03T21:53:00+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Software Engineer II - Ads Data Solutions Engineering",
+   "url": "https://instacart.careers/job/?gh_jid=8444141"
+  },
+  "8444149": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "senior software engineer ii data infrastructure data governance and foundations team @ united states - remote",
+   "location": "United States - Remote",
+   "posted_at": "2026-12-03T23:01:08+00:00",
+   "posted_history": [
+    "2026-12-03T23:01:08+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Software Engineer II - Data Infrastructure, Data Governance and Foundations Team",
+   "url": "https://instacart.careers/job/?gh_jid=8444149"
+  },
+  "8444160": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "senior technical account manager @ canada - remote (on, ab, bc, or ns only)",
+   "location": "Canada - Remote (ON, AB, BC, or NS Only)",
+   "posted_at": "2026-12-03T22:45:18+00:00",
+   "posted_history": [
+    "2026-12-03T22:45:18+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Technical Account Manager",
+   "url": "https://instacart.careers/job/?gh_jid=8444160"
+  },
+  "8444238": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "global security risk management program manager @ united states - remote",
+   "location": "United States - Remote",
+   "posted_at": "2026-12-03T22:59:58+00:00",
+   "posted_history": [
+    "2026-12-03T22:59:58+00:00"
+   ],
+   "reopened": 0,
+   "title": "Global Security & Risk Management Program Manager",
+   "url": "https://instacart.careers/job/?gh_jid=8444238"
   }
  }
 }

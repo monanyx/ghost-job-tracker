@@ -179,6 +179,10 @@
   {
    "date": "2026-12-03",
    "open": 39
+  },
+  {
+   "date": "2026-12-04",
+   "open": 38
   }
  ],
  "jobs": {
@@ -545,7 +549,7 @@
    "url": "https://jobs.ashbyhq.com/replit/4df82fb0-0bcb-4034-89ce-09e679b00fe7"
   },
   "4e64e46f-f69d-4454-89b6-bd27302a464d": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "User Operations",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",

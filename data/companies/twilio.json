@@ -179,6 +179,10 @@
   {
    "date": "2026-12-03",
    "open": 110
+  },
+  {
+   "date": "2026-12-04",
+   "open": 108
   }
  ],
  "jobs": {
@@ -618,7 +622,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8026207"
   },
   "8026211": {
-   "closed_at": "2026-11-19T12:10:18+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -628,7 +632,7 @@
    "posted_history": [
     "2026-10-06T16:34:32+00:00"
    ],
-   "reopened": 1,
+   "reopened": 2,
    "title": "Software Engineer, Platform Access (L2)",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8026211"
   },
@@ -1923,7 +1927,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8246725"
   },
   "8247182": {
-   "closed_at": "2026-10-30T10:28:19+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1933,7 +1937,7 @@
    "posted_history": [
     "2026-10-13T19:12:15+00:00"
    ],
-   "reopened": 1,
+   "reopened": 2,
    "title": "Software Engineer (L2) Messaging Channels Team",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8247182"
   },
@@ -2268,7 +2272,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8261277"
   },
   "8261279": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-27T13:07:58+00:00",
@@ -2538,7 +2542,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8281078"
   },
   "8281950": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2763,7 +2767,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8319386"
   },
   "8319388": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-02T11:41:30+00:00",
@@ -2868,7 +2872,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8325734"
   },
   "8327434": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-30T10:28:19+00:00",
@@ -3183,7 +3187,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8360564"
   },
   "8362926": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-09T12:08:42+00:00",
@@ -3487,8 +3491,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-20T12:11:54+00:00",
-   "fp": "new business account executive @ remote - united kingdom",
-   "location": "Remote - United Kingdom",
+   "fp": "new business account executive @ remote - ireland",
+   "location": "Remote - Ireland",
    "posted_at": "2026-11-19T18:11:41+00:00",
    "posted_history": [
     "2026-11-19T18:11:41+00:00"
@@ -3502,8 +3506,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-21T11:47:59+00:00",
-   "fp": "new business account executive @ remote - united kingdom",
-   "location": "Remote - United Kingdom",
+   "fp": "new business account executive @ remote - ireland",
+   "location": "Remote - Ireland",
    "posted_at": "2026-11-20T14:36:09+00:00",
    "posted_history": [
     "2026-11-20T14:36:09+00:00"
@@ -3843,7 +3847,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8410800"
   },
   "8411651": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-25T13:30:19+00:00",
@@ -3888,7 +3892,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8414242"
   },
   "8419044": {
-   "closed_at": "2026-12-03T03:08:35+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
@@ -3898,7 +3902,7 @@
    "posted_history": [
     "2026-12-01T20:15:21+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Software Engineer Platform Access L3",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8419044"
   },
@@ -3916,6 +3920,21 @@
    "reopened": 0,
    "title": "Senior Executive Business Partner",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8420905"
+  },
+  "8437974": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "technical support engineer 2 @ remote - ireland",
+   "location": "Remote - Ireland",
+   "posted_at": "2026-12-03T15:45:51+00:00",
+   "posted_history": [
+    "2026-12-03T15:45:51+00:00"
+   ],
+   "reopened": 0,
+   "title": "Technical Support Engineer 2",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8437974"
   }
  }
 }

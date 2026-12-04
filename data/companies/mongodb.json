@@ -179,6 +179,10 @@
   {
    "date": "2026-12-03",
    "open": 426
+  },
+  {
+   "date": "2026-12-04",
+   "open": 428
   }
  ],
  "jobs": {
@@ -798,7 +802,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=7311234"
   },
   "7318028": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-20T12:11:54+00:00",
@@ -1128,7 +1132,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=7588895"
   },
   "7590587": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1893,7 +1897,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=7915330"
   },
   "7944023": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2373,7 +2377,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8028593"
   },
   "8035228": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3543,7 +3547,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8128855"
   },
   "8129885": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3558,7 +3562,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8129885"
   },
   "8129887": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3918,7 +3922,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8152813"
   },
   "8153054": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4083,7 +4087,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8157328"
   },
   "8158531": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4653,18 +4657,18 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8180129"
   },
   "8181144": {
-   "closed_at": "2026-10-30T10:28:19+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "consulting engineer @ berlin",
-   "location": "Berlin",
+   "fp": "senior consulting engineer @ great britain; london",
+   "location": "Great Britain; London",
    "posted_at": "2026-09-09T11:45:53+00:00",
    "posted_history": [
     "2026-09-09T11:45:53+00:00"
    ],
-   "reopened": 0,
-   "title": "Consulting Engineer",
+   "reopened": 1,
+   "title": "Senior Consulting Engineer",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8181144"
   },
   "8184637": {
@@ -4788,7 +4792,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8192216"
   },
   "8194575": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6182,6 +6186,21 @@
    "title": "Senior Enterprise Account Executive, Acquisition",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8262052"
   },
+  "8262059": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "senior solutions architect @ tokyo",
+   "location": "Tokyo",
+   "posted_at": "2026-12-03T22:38:07+00:00",
+   "posted_history": [
+    "2026-12-03T22:38:07+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Solutions Architect",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8262059"
+  },
   "8262077": {
    "closed_at": null,
    "department": "",
@@ -6502,14 +6521,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "director of global security operations @ gurugram",
+   "fp": "director of global security engineering @ gurugram",
    "location": "Gurugram",
    "posted_at": "2026-10-16T14:18:15+00:00",
    "posted_history": [
     "2026-10-16T14:18:15+00:00"
    ],
    "reopened": 0,
-   "title": "Director of Global Security Operations",
+   "title": "Director of Global Security Engineering",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8274059"
   },
   "8274765": {
@@ -6603,7 +6622,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8279464"
   },
   "8280948": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -7023,7 +7042,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8304692"
   },
   "8305331": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-21T08:53:29+00:00",
@@ -7368,7 +7387,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8328176"
   },
   "8328316": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-03T11:21:29+00:00",
@@ -7546,6 +7565,21 @@
    "reopened": 0,
    "title": "Senior Manager, Engineering",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8334108"
+  },
+  "8334817": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "customer success manager scaled @ hong kong",
+   "location": "Hong Kong",
+   "posted_at": "2026-12-03T13:21:14+00:00",
+   "posted_history": [
+    "2026-12-03T13:21:14+00:00"
+   ],
+   "reopened": 0,
+   "title": "Customer Success Manager, Scaled (Technical background required)",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8334817"
   },
   "8335237": {
    "closed_at": "2026-12-01T21:57:44+00:00",
@@ -7982,6 +8016,21 @@
    "title": "Senior Technical Project Manager",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8355268"
   },
+  "8355339": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "enterprise account executive growth @ shanghai",
+   "location": "Shanghai",
+   "posted_at": "2026-12-03T08:40:11+00:00",
+   "posted_history": [
+    "2026-12-03T08:40:11+00:00"
+   ],
+   "reopened": 0,
+   "title": "Enterprise Account Executive, Growth",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8355339"
+  },
   "8355408": {
    "closed_at": "2026-11-18T12:16:07+00:00",
    "department": "",
@@ -8326,6 +8375,21 @@
    "reopened": 0,
    "title": "Growth Marketing Lead",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8371294"
+  },
+  "8371679": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "software engineer 3 database integration and observability @ cork, ireland; dublin, ireland",
+   "location": "Cork, Ireland; Dublin, Ireland",
+   "posted_at": "2026-12-03T12:11:06+00:00",
+   "posted_history": [
+    "2026-12-03T12:11:06+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Engineer 3, Database Integration and Observability",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8371679"
   },
   "8372135": {
    "closed_at": null,
@@ -8806,6 +8870,21 @@
    "reopened": 0,
    "title": "Program Manager",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8386495"
+  },
+  "8392313": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "senior relationship account manager @ gurugram",
+   "location": "Gurugram",
+   "posted_at": "2026-12-02T05:20:29+00:00",
+   "posted_history": [
+    "2026-12-02T05:20:29+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Relationship Account Manager",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8392313"
   },
   "8393203": {
    "closed_at": null,
@@ -9482,6 +9561,21 @@
    "title": "Software Engineer 3, Identity and Access Management",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8414057"
   },
+  "8414087": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "manager recruiting @ united states",
+   "location": "United States",
+   "posted_at": "2026-12-03T18:02:22+00:00",
+   "posted_history": [
+    "2026-12-03T18:02:22+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manager, Recruiting",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8414087"
+  },
   "8414731": {
    "closed_at": null,
    "department": "",
@@ -9766,6 +9860,111 @@
    "reopened": 0,
    "title": "Account Development Representative",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8433369"
+  },
+  "8435738": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "senior software engineer @ dublin",
+   "location": "Dublin",
+   "posted_at": "2026-12-03T12:22:59+00:00",
+   "posted_history": [
+    "2026-12-03T12:22:59+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Software Engineer",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8435738"
+  },
+  "8435741": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "software engineer 3 billing platform @ dublin, ireland",
+   "location": "Dublin, Ireland",
+   "posted_at": "2026-12-03T09:59:27+00:00",
+   "posted_history": [
+    "2026-12-03T09:59:27+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Engineer 3, Billing Platform",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8435741"
+  },
+  "8438101": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "senior software engineer @ dublin, ireland",
+   "location": "Dublin, Ireland",
+   "posted_at": "2026-12-03T08:46:15+00:00",
+   "posted_history": [
+    "2026-12-03T08:46:15+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Software Engineer",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8438101"
+  },
+  "8438421": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "senior solutions architect @ dublin, ireland",
+   "location": "Dublin, Ireland",
+   "posted_at": "2026-12-03T13:31:07+00:00",
+   "posted_history": [
+    "2026-12-03T13:31:07+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Solutions Architect - (Real-Time Analytics Specialist)",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8438421"
+  },
+  "8439002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "senior director product analytics @ new york city; united states",
+   "location": "New York City; United States",
+   "posted_at": "2026-12-03T19:07:36+00:00",
+   "posted_history": [
+    "2026-12-03T19:07:36+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Director, Product Analytics",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8439002"
+  },
+  "8439758": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "senior enterprise account executive acquisition @ australian capital territory",
+   "location": "Australian Capital Territory",
+   "posted_at": "2026-12-03T08:22:09+00:00",
+   "posted_history": [
+    "2026-12-03T08:22:09+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Enterprise Account Executive, Acquisition (PubSec)",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8439758"
+  },
+  "8443388": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "senior director product analytics @ dublin",
+   "location": "Dublin",
+   "posted_at": "2026-12-03T19:07:38+00:00",
+   "posted_history": [
+    "2026-12-03T19:07:38+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Director, Product Analytics",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8443388"
   }
  }
 }

@@ -179,6 +179,10 @@
   {
    "date": "2026-12-03",
    "open": 77
+  },
+  {
+   "date": "2026-12-04",
+   "open": 76
   }
  ],
  "jobs": {
@@ -695,7 +699,7 @@
    "url": "https://jobs.ashbyhq.com/lovable/58a2e1f6-0448-4310-931e-f3c5496149f5"
   },
   "59d85cf1-104b-48cb-956c-bed73ef934c9": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "EPD",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1270,17 +1274,18 @@
    "url": "https://jobs.ashbyhq.com/lovable/ac86ab57-ff2e-4a49-83f8-51dd6bbc2cbf"
   },
   "b346e4d6-f082-4428-bb60-ce4961108dfd": {
-   "closed_at": "2026-11-21T11:47:59+00:00",
+   "closed_at": null,
    "department": "GTM",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
    "fp": "product marketing manager growth @ london",
    "location": "London",
-   "posted_at": "2026-08-04T15:21:06+00:00",
+   "posted_at": "2026-12-03T19:06:00+00:00",
    "posted_history": [
-    "2026-08-04T15:21:06+00:00"
+    "2026-08-04T15:21:06+00:00",
+    "2026-12-03T19:06:00+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Product Marketing Manager, Growth",
    "url": "https://jobs.ashbyhq.com/lovable/b346e4d6-f082-4428-bb60-ce4961108dfd"
   },
@@ -1678,7 +1683,7 @@
    "url": "https://jobs.ashbyhq.com/lovable/f16a20b6-d3a2-4507-944c-86becd975766"
   },
   "f7ffd722-a5bc-4229-9a9f-1d2c952dd7ba": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "EPD",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",

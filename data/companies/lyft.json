@@ -179,6 +179,10 @@
   {
    "date": "2026-12-03",
    "open": 142
+  },
+  {
+   "date": "2026-12-04",
+   "open": 143
   }
  ],
  "jobs": {
@@ -1068,7 +1072,7 @@
    "url": "https://app.careerpuck.com/job-board/lyft/job/8735399002?gh_jid=8735399002"
   },
   "8743132002": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1443,7 +1447,7 @@
    "url": "https://app.careerpuck.com/job-board/lyft/job/8772604002?gh_jid=8772604002"
   },
   "8777403002": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2193,7 +2197,7 @@
    "url": "https://app.careerpuck.com/job-board/lyft/job/8827588002?gh_jid=8827588002"
   },
   "8828273002": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4502,6 +4506,21 @@
    "title": "Partenaire commercial exécutif",
    "url": "https://app.careerpuck.com/job-board/lyft/job/8966127002?gh_jid=8966127002"
   },
+  "8967056002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "field trainer av repair operations @ nashville, tn",
+   "location": "Nashville, TN",
+   "posted_at": "2026-12-03T15:22:46+00:00",
+   "posted_history": [
+    "2026-12-03T15:22:46+00:00"
+   ],
+   "reopened": 0,
+   "title": "Field Trainer, AV Repair Operations",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8967056002?gh_jid=8967056002"
+  },
   "8967678002": {
    "closed_at": null,
    "department": "",
@@ -4531,6 +4550,51 @@
    "reopened": 0,
    "title": "Senior Product Manager, New Driver Experience",
    "url": "https://app.careerpuck.com/job-board/lyft/job/8968566002?gh_jid=8968566002"
+  },
+  "8969133002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "autonomous vehicle technician training manager @ nashville, tn",
+   "location": "Nashville, TN",
+   "posted_at": "2026-12-04T01:28:46+00:00",
+   "posted_history": [
+    "2026-12-04T01:28:46+00:00"
+   ],
+   "reopened": 0,
+   "title": "Autonomous Vehicle Technician Training Manager",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8969133002?gh_jid=8969133002"
+  },
+  "8971629002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "program manager av operations launch @ nashville, tn",
+   "location": "Nashville, TN",
+   "posted_at": "2026-12-04T01:36:16+00:00",
+   "posted_history": [
+    "2026-12-04T01:36:16+00:00"
+   ],
+   "reopened": 0,
+   "title": "Program Manager, AV Operations Launch",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8971629002?gh_jid=8971629002"
+  },
+  "8971632002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "autonomous vehicle service associate @ nashville, tn",
+   "location": "Nashville, TN",
+   "posted_at": "2026-12-03T23:30:23+00:00",
+   "posted_history": [
+    "2026-12-03T23:30:23+00:00"
+   ],
+   "reopened": 0,
+   "title": "Autonomous Vehicle Service Associate",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8971632002?gh_jid=8971632002"
   }
  }
 }

@@ -179,6 +179,10 @@
   {
    "date": "2026-12-03",
    "open": 144
+  },
+  {
+   "date": "2026-12-04",
+   "open": 143
   }
  ],
  "jobs": {
@@ -2208,7 +2212,7 @@
    "url": "https://jobs.ashbyhq.com/Perplexity/a5316915-559e-4839-8ea7-cb3b16b090ed"
   },
   "a5b97109-222d-49e1-b2ac-e101487a5ddd": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "Sales",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2326,6 +2330,21 @@
    "reopened": 0,
    "title": "Growth Manager, Enterprise Lifecycle",
    "url": "https://jobs.ashbyhq.com/Perplexity/b349ec0e-be02-47b0-8595-8de0dbb074c5"
+  },
+  "b36dddf5-83e6-465a-8009-01c32e284c44": {
+   "closed_at": null,
+   "department": "Security",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "member of technical staff @ remote (united states)",
+   "location": "Remote (United States)",
+   "posted_at": "2026-12-03T17:29:32+00:00",
+   "posted_history": [
+    "2026-12-03T17:29:32+00:00"
+   ],
+   "reopened": 0,
+   "title": "Member of Technical Staff (Software Engineer, Privacy)",
+   "url": "https://jobs.ashbyhq.com/Perplexity/b36dddf5-83e6-465a-8009-01c32e284c44"
   },
   "b75db90b-ca13-4a2f-aac4-c7764b631540": {
    "closed_at": "2026-10-22T08:55:54+00:00",
@@ -3098,7 +3117,7 @@
    "url": "https://jobs.ashbyhq.com/Perplexity/fdc2ea75-c198-4a9e-9c0a-df835ed61ed0"
   },
   "ffa25e26-9675-4ab1-bc98-325675879e1d": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "Customer Success & Support",
    "evergreen": false,
    "first_seen": "2026-10-24T08:24:32+00:00",

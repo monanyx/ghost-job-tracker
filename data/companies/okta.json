@@ -179,6 +179,10 @@
   {
    "date": "2026-12-03",
    "open": 363
+  },
+  {
+   "date": "2026-12-04",
+   "open": 367
   }
  ],
  "jobs": {
@@ -1387,8 +1391,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-05T11:30:12+00:00",
-   "fp": "people operations specialist @ bengaluru, india",
-   "location": "Bengaluru, India",
+   "fp": "people operations specialist @ bengaluru",
+   "location": "Bengaluru",
    "posted_at": "2026-05-28T07:44:27+00:00",
    "posted_history": [
     "2026-05-28T07:44:27+00:00"
@@ -2868,7 +2872,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/8120329?gh_jid=8120329"
   },
   "8124367": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4278,7 +4282,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/8209123?gh_jid=8209123"
   },
   "8209281": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6603,7 +6607,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/8285012?gh_jid=8285012"
   },
   "8286405": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -7713,7 +7717,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/8319285?gh_jid=8319285"
   },
   "8323977": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-30T10:28:19+00:00",
@@ -7837,8 +7841,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-29T10:25:29+00:00",
-   "fp": "senior software engineer performance @ toronto, ontario, canada",
-   "location": "Toronto, Ontario, Canada",
+   "fp": "senior software engineer performance @ toronto, on, canada",
+   "location": "Toronto, ON, Canada",
    "posted_at": "2026-10-28T15:14:00+00:00",
    "posted_history": [
     "2026-10-28T15:14:00+00:00"
@@ -8778,7 +8782,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/8379112?gh_jid=8379112"
   },
   "8382952": {
-   "closed_at": "2026-12-01T21:57:44+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-16T12:03:27+00:00",
@@ -8788,7 +8792,7 @@
    "posted_history": [
     "2026-11-16T10:53:18+00:00"
    ],
-   "reopened": 1,
+   "reopened": 2,
    "title": "Senior Software Engineer - Core Identity (Auth0)",
    "url": "https://www.okta.com/company/careers/opportunity/8382952?gh_jid=8382952"
   },
@@ -9573,7 +9577,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/8411945?gh_jid=8411945"
   },
   "8415493": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
@@ -9631,6 +9635,21 @@
    "reopened": 0,
    "title": "Customer Success Manager (Tokyo)",
    "url": "https://www.okta.com/company/careers/opportunity/8419201?gh_jid=8419201"
+  },
+  "8420184": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "principal customer success manager @ tokyo",
+   "location": "Tokyo",
+   "posted_at": "2026-12-03T08:00:21+00:00",
+   "posted_history": [
+    "2026-12-03T08:00:21+00:00"
+   ],
+   "reopened": 0,
+   "title": "Principal Customer Success Manager",
+   "url": "https://www.okta.com/company/careers/opportunity/8420184?gh_jid=8420184"
   },
   "8420186": {
    "closed_at": null,
@@ -9782,6 +9801,21 @@
    "title": "Senior Product Analyst - Finance (RTR)",
    "url": "https://www.okta.com/company/careers/opportunity/8432325?gh_jid=8432325"
   },
+  "8432329": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "senior software engineer @ bengaluru",
+   "location": "Bengaluru",
+   "posted_at": "2026-12-03T12:37:44+00:00",
+   "posted_history": [
+    "2026-12-03T12:37:44+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Software Engineer",
+   "url": "https://www.okta.com/company/careers/opportunity/8432329?gh_jid=8432329"
+  },
   "8433250": {
    "closed_at": null,
    "department": "",
@@ -9811,6 +9845,96 @@
    "reopened": 0,
    "title": "Field Enablement Manager, EMEA",
    "url": "https://www.okta.com/company/careers/opportunity/8433252?gh_jid=8433252"
+  },
+  "8438710": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "senior financial analyst @ san francisco, ca, united states",
+   "location": "San Francisco, CA, United States",
+   "posted_at": "2026-12-03T19:27:42+00:00",
+   "posted_history": [
+    "2026-12-03T19:27:42+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Financial Analyst",
+   "url": "https://www.okta.com/company/careers/opportunity/8438710?gh_jid=8438710"
+  },
+  "8439439": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "enterprise account executive @ texas remote",
+   "location": "Texas Remote",
+   "posted_at": "2026-12-03T16:10:27+00:00",
+   "posted_history": [
+    "2026-12-03T16:10:27+00:00"
+   ],
+   "reopened": 0,
+   "title": "Enterprise Account Executive",
+   "url": "https://www.okta.com/company/careers/opportunity/8439439?gh_jid=8439439"
+  },
+  "8439442": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "physical security system program manager @ san francisco, ca, united states",
+   "location": "San Francisco, CA, United States",
+   "posted_at": "2026-12-03T23:36:58+00:00",
+   "posted_history": [
+    "2026-12-03T23:36:58+00:00"
+   ],
+   "reopened": 0,
+   "title": "Physical Security System Program Manager",
+   "url": "https://www.okta.com/company/careers/opportunity/8439442?gh_jid=8439442"
+  },
+  "8440097": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "senior software engineer oin @ bellevue, wa, united states",
+   "location": "Bellevue, WA, United States",
+   "posted_at": "2026-12-03T21:17:29+00:00",
+   "posted_history": [
+    "2026-12-03T21:17:29+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Software Engineer, OIN",
+   "url": "https://www.okta.com/company/careers/opportunity/8440097?gh_jid=8440097"
+  },
+  "8441021": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "staff netsuite developer @ bengaluru",
+   "location": "Bengaluru",
+   "posted_at": "2026-12-03T17:05:14+00:00",
+   "posted_history": [
+    "2026-12-03T17:05:14+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff NetSuite Developer",
+   "url": "https://www.okta.com/company/careers/opportunity/8441021?gh_jid=8441021"
+  },
+  "8441023": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "senior software engineer @ bengaluru",
+   "location": "Bengaluru",
+   "posted_at": "2026-12-03T08:51:53+00:00",
+   "posted_history": [
+    "2026-12-03T08:51:53+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Software Engineer",
+   "url": "https://www.okta.com/company/careers/opportunity/8441023?gh_jid=8441023"
   }
  }
 }

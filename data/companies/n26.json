@@ -179,6 +179,10 @@
   {
    "date": "2026-12-03",
    "open": 22
+  },
+  {
+   "date": "2026-12-04",
+   "open": 27
   }
  ],
  "jobs": {
@@ -738,7 +742,7 @@
    "url": "https://n26.com/en-eu/careers/positions/8239608?gh_jid=8239608"
   },
   "8239610": {
-   "closed_at": "2026-12-01T21:57:44+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -748,7 +752,7 @@
    "posted_history": [
     "2026-09-30T14:27:57+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "IT Audit Manager / ICT Service Auditor",
    "url": "https://n26.com/en-eu/careers/positions/8239610?gh_jid=8239610"
   },
@@ -1132,8 +1136,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-25T13:30:19+00:00",
-   "fp": "associate product designer wealth building and lending @ berlin",
-   "location": "Berlin",
+   "fp": "associate product designer wealth building and lending @ barcelona",
+   "location": "Barcelona",
    "posted_at": "2026-11-25T09:09:11+00:00",
    "posted_history": [
     "2026-11-25T09:09:11+00:00"
@@ -1292,6 +1296,21 @@
    "title": "Senior Product Manager - Investments",
    "url": "https://n26.com/en-eu/careers/positions/8416464?gh_jid=8416464"
   },
+  "8417496": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "conversational banking conversation designer @ berlin",
+   "location": "Berlin",
+   "posted_at": "2026-12-03T15:22:44+00:00",
+   "posted_history": [
+    "2026-12-03T15:22:44+00:00"
+   ],
+   "reopened": 0,
+   "title": "Conversational Banking : Conversation Designer",
+   "url": "https://n26.com/en-eu/careers/positions/8417496?gh_jid=8417496"
+  },
   "8433551": {
    "closed_at": null,
    "department": "",
@@ -1306,6 +1325,51 @@
    "reopened": 0,
    "title": "Compliance and Prevention Associate (Complaints Management) (Fluent German)",
    "url": "https://n26.com/en-eu/careers/positions/8433551?gh_jid=8433551"
+  },
+  "8437879": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "portfolio product operations senior analyst @ berlin",
+   "location": "Berlin",
+   "posted_at": "2026-12-03T13:17:32+00:00",
+   "posted_history": [
+    "2026-12-03T13:17:32+00:00"
+   ],
+   "reopened": 0,
+   "title": "Portfolio & Product Operations Senior Analyst",
+   "url": "https://n26.com/en-eu/careers/positions/8437879?gh_jid=8437879"
+  },
+  "8441739": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "portfolio product operations senior analyst @ barcelona",
+   "location": "Barcelona",
+   "posted_at": "2026-12-03T13:17:34+00:00",
+   "posted_history": [
+    "2026-12-03T13:17:34+00:00"
+   ],
+   "reopened": 0,
+   "title": "Portfolio & Product Operations Senior Analyst",
+   "url": "https://n26.com/en-eu/careers/positions/8441739?gh_jid=8441739"
+  },
+  "8442200": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "conversational banking conversation designer @ barcelona",
+   "location": "Barcelona",
+   "posted_at": "2026-12-03T15:22:46+00:00",
+   "posted_history": [
+    "2026-12-03T15:22:46+00:00"
+   ],
+   "reopened": 0,
+   "title": "Conversational Banking : Conversation Designer",
+   "url": "https://n26.com/en-eu/careers/positions/8442200?gh_jid=8442200"
   }
  }
 }

@@ -179,6 +179,10 @@
   {
    "date": "2026-12-03",
    "open": 100
+  },
+  {
+   "date": "2026-12-04",
+   "open": 96
   }
  ],
  "jobs": {
@@ -462,7 +466,7 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/14c7802d-8e72-46b0-833c-3f0835363e48"
   },
   "14d0ad09-fa26-4aa5-9bb3-f22a7f5917b9": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "Growth",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -513,9 +517,10 @@
    "first_seen": "2026-10-19T21:35:52+00:00",
    "fp": "legal operations lead @ remote",
    "location": "Remote",
-   "posted_at": "2026-10-05T14:01:04+00:00",
+   "posted_at": "2026-12-03T18:49:21+00:00",
    "posted_history": [
-    "2026-10-05T14:01:04+00:00"
+    "2026-10-05T14:01:04+00:00",
+    "2026-12-03T18:49:21+00:00"
    ],
    "reopened": 0,
    "title": "Legal Operations Lead",
@@ -537,7 +542,7 @@
    "url": "https://jobs.ashbyhq.com/elevenlabs/1941b5f6-a89f-4f35-bc07-a123e17d011f"
   },
   "19b21930-d142-4dae-be23-751f5425b0af": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "Legal",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1181,7 +1186,7 @@
    "url": "https://jobs.ashbyhq.com/elevenlabs/3f35aa7c-92a7-45c5-96b4-55969309bbe2"
   },
   "41b892ba-b530-44cb-9ae1-178908fc324c": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "Engineering & Product",
    "evergreen": false,
    "first_seen": "2026-10-22T08:55:54+00:00",
@@ -1592,6 +1597,21 @@
    "reopened": 0,
    "title": "Application Security Engineer - Agents platform",
    "url": "https://jobs.ashbyhq.com/ElevenLabs/709b53e4-9db5-47ae-9c4b-a6fb9f33044c"
+  },
+  "70abac80-024e-4233-a7dc-667697f66976": {
+   "closed_at": null,
+   "department": "Revenue",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "head of revenue operations @ united states",
+   "location": "United States",
+   "posted_at": "2026-12-03T12:54:45+00:00",
+   "posted_history": [
+    "2026-12-03T12:54:45+00:00"
+   ],
+   "reopened": 0,
+   "title": "Head of Revenue Operations",
+   "url": "https://jobs.ashbyhq.com/ElevenLabs/70abac80-024e-4233-a7dc-667697f66976"
   },
   "71992118-5b37-4a4a-a862-99e82e02916f": {
    "closed_at": null,
@@ -2218,7 +2238,7 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/945abd50-09e6-4adb-b59b-0f0d17b9d507"
   },
   "969bbf7d-037c-4965-812e-442105ce58c1": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "Growth",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2684,7 +2704,7 @@
    "department": "Revenue",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "head of public sector us @ washington, d.c.",
+   "fp": "head of public sector us enterprise @ washington, d.c.",
    "location": "Washington, D.C.",
    "posted_at": "2026-11-02T16:56:43+00:00",
    "posted_history": [
@@ -2692,7 +2712,7 @@
     "2026-11-02T16:56:43+00:00"
    ],
    "reopened": 0,
-   "title": "Head of Public Sector, US",
+   "title": "Head of Public Sector - US Enterprise",
    "url": "https://jobs.ashbyhq.com/ElevenLabs/b43e388f-f204-41c5-a2bc-ee3bc1281e39"
   },
   "b85d7749-5b12-4f3c-87e9-61a477da77aa": {
@@ -3479,7 +3499,7 @@
    "url": "https://jobs.ashbyhq.com/elevenlabs/ec07a96a-35c1-491e-8184-4c19c999a120"
   },
   "ec95ed66-4bf5-4821-bc69-96e0b1b54c16": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "Growth",
    "evergreen": false,
    "first_seen": "2026-11-28T12:22:48+00:00",

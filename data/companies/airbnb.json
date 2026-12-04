@@ -179,6 +179,10 @@
   {
    "date": "2026-12-03",
    "open": 189
+  },
+  {
+   "date": "2026-12-04",
+   "open": 189
   }
  ],
  "jobs": {
@@ -243,7 +247,7 @@
    "url": "https://careers.airbnb.com/positions/7230257?gh_jid=7230257"
   },
   "7417293": {
-   "closed_at": "2026-11-26T13:10:16+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -253,12 +257,12 @@
    "posted_history": [
     "2025-11-25T18:46:49+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Support Specialist, Safety",
    "url": "https://careers.airbnb.com/positions/7417293?gh_jid=7417293"
   },
   "7417294": {
-   "closed_at": "2026-11-26T13:10:16+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -268,7 +272,7 @@
    "posted_history": [
     "2025-11-25T18:46:50+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Spécialiste, Sécurité",
    "url": "https://careers.airbnb.com/positions/7417294?gh_jid=7417294"
   },
@@ -1042,14 +1046,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "senior platform manager data products finance accounting @ united states",
+   "fp": "senior platform manager tech foundations @ united states",
    "location": "United States",
    "posted_at": "2026-07-20T16:54:52+00:00",
    "posted_history": [
     "2026-07-20T16:54:52+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Platform Manager, Data Products, Finance Accounting",
+   "title": "Senior Platform Manager, Tech Foundations",
    "url": "https://careers.airbnb.com/positions/8070705?gh_jid=8070705"
   },
   "8074897": {
@@ -1533,7 +1537,7 @@
    "url": "https://careers.airbnb.com/positions/8140993?gh_jid=8140993"
   },
   "8141266": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2208,7 +2212,7 @@
    "url": "https://careers.airbnb.com/positions/8232153?gh_jid=8232153"
   },
   "8232474": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2523,7 +2527,7 @@
    "url": "https://careers.airbnb.com/positions/8257909?gh_jid=8257909"
   },
   "8258743": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3123,7 +3127,7 @@
    "url": "https://careers.airbnb.com/positions/8281533?gh_jid=8281533"
   },
   "8282322": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-21T08:53:29+00:00",
@@ -4068,7 +4072,7 @@
    "url": "https://careers.airbnb.com/positions/8330167?gh_jid=8330167"
   },
   "8331899": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-05T11:30:12+00:00",
@@ -4743,7 +4747,7 @@
    "url": "https://careers.airbnb.com/positions/8360382?gh_jid=8360382"
   },
   "8360478": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-18T12:16:07+00:00",
@@ -5297,6 +5301,21 @@
    "title": "Senior Software Engineer Guest & Host",
    "url": "https://careers.airbnb.com/positions/8393912?gh_jid=8393912"
   },
+  "8393942": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "manager data science marketplace intelligence forecasting @ remote - usa",
+   "location": "Remote - USA",
+   "posted_at": "2026-12-03T19:44:47+00:00",
+   "posted_history": [
+    "2026-12-03T19:44:47+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manager, Data Science - Marketplace Intelligence & Forecasting (Inference)",
+   "url": "https://careers.airbnb.com/positions/8393942?gh_jid=8393942"
+  },
   "8394151": {
    "closed_at": "2026-11-20T12:11:54+00:00",
    "department": "",
@@ -5613,7 +5632,7 @@
    "url": "https://careers.airbnb.com/positions/8412834?gh_jid=8412834"
   },
   "8413908": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-25T13:30:19+00:00",
@@ -5671,6 +5690,21 @@
    "reopened": 0,
    "title": "Manager - Supply Operations, Gurugram",
    "url": "https://careers.airbnb.com/positions/8418573?gh_jid=8418573"
+  },
+  "8428596": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "support specialist safety @ ireland",
+   "location": "Ireland",
+   "posted_at": "2026-12-03T03:54:52+00:00",
+   "posted_history": [
+    "2026-12-03T03:54:52+00:00"
+   ],
+   "reopened": 0,
+   "title": "Support Specialist, Safety",
+   "url": "https://careers.airbnb.com/positions/8428596?gh_jid=8428596"
   },
   "8431335": {
    "closed_at": null,
@@ -5737,14 +5771,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
-   "fp": "staff software engineer service tools @ usa",
+   "fp": "staff software engineer tech foundations @ usa",
    "location": "USA",
    "posted_at": "2026-12-01T16:23:36+00:00",
    "posted_history": [
     "2026-12-01T16:23:36+00:00"
    ],
    "reopened": 0,
-   "title": "Staff Software Engineer, Service Tools",
+   "title": "Staff Software Engineer, Tech Foundations",
    "url": "https://careers.airbnb.com/positions/8431720?gh_jid=8431720"
   },
   "8432420": {
@@ -5806,6 +5840,51 @@
    "reopened": 0,
    "title": "Senior Influencer Manager",
    "url": "https://careers.airbnb.com/positions/8435497?gh_jid=8435497"
+  },
+  "8438314": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "senior integration engineer @ seattle, wa",
+   "location": "Seattle, WA",
+   "posted_at": "2026-12-03T18:01:12+00:00",
+   "posted_history": [
+    "2026-12-03T18:01:12+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Integration Engineer",
+   "url": "https://careers.airbnb.com/positions/8438314?gh_jid=8438314"
+  },
+  "8442350": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "senior communications lead spain portugal @ spain, barcelona",
+   "location": "Spain, Barcelona",
+   "posted_at": "2026-12-03T16:25:52+00:00",
+   "posted_history": [
+    "2026-12-03T16:25:52+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Communications Lead - Spain & Portugal",
+   "url": "https://careers.airbnb.com/positions/8442350?gh_jid=8442350"
+  },
+  "8443252": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "staff ios engineer app foundation @ remote, usa",
+   "location": "Remote, USA",
+   "posted_at": "2026-12-03T18:46:01+00:00",
+   "posted_history": [
+    "2026-12-03T18:46:01+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff iOS Engineer, App Foundation",
+   "url": "https://careers.airbnb.com/positions/8443252?gh_jid=8443252"
   }
  }
 }

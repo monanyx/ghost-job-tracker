@@ -179,6 +179,10 @@
   {
    "date": "2026-12-03",
    "open": 378
+  },
+  {
+   "date": "2026-12-04",
+   "open": 372
   }
  ],
  "jobs": {
@@ -1637,7 +1641,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/2a708f5d-9396-4712-9c9c-68bfbd0b8304"
   },
   "2aaa1dab-b27a-4f4d-b4ac-ca8886d37411": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "Customer Success",
    "evergreen": false,
    "first_seen": "2026-11-03T11:21:29+00:00",
@@ -1683,7 +1687,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/2afeecc1-d272-4562-a8df-50f720f5991d"
   },
   "2b574e64-b3f4-43d7-bcbf-c1210c055f59": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "Recruiting",
    "evergreen": false,
    "first_seen": "2026-11-24T14:17:17+00:00",
@@ -1803,17 +1807,18 @@
    "url": "https://jobs.ashbyhq.com/harvey/2efd8803-3b24-4271-9c86-98a8b35be9ed"
   },
   "2f35e50f-2978-44c3-a495-7cbfc1f512d4": {
-   "closed_at": "2026-12-01T21:57:44+00:00",
+   "closed_at": null,
    "department": "Security",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
    "fp": "compliance analyst @ san francisco",
    "location": "San Francisco",
-   "posted_at": "2026-06-03T22:05:25+00:00",
+   "posted_at": "2026-12-03T23:03:47+00:00",
    "posted_history": [
-    "2026-06-03T22:05:25+00:00"
+    "2026-06-03T22:05:25+00:00",
+    "2026-12-03T23:03:47+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Compliance Analyst",
    "url": "https://jobs.ashbyhq.com/harvey/2f35e50f-2978-44c3-a495-7cbfc1f512d4"
   },
@@ -1863,7 +1868,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/302a0914-2763-4e16-b044-b54de4367808"
   },
   "30df72cf-ee68-4194-864e-47745ca8b6e0": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "Engineering",
    "evergreen": false,
    "first_seen": "2026-10-31T09:57:28+00:00",
@@ -1898,14 +1903,14 @@
    "department": "Engineering",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "staff software engineer databases @ san francisco",
+   "fp": "staff software engineer postgres database reliability @ san francisco",
    "location": "San Francisco",
    "posted_at": "2026-03-20T22:09:46+00:00",
    "posted_history": [
     "2026-03-20T22:09:46+00:00"
    ],
    "reopened": 0,
-   "title": "Staff Software Engineer, Databases",
+   "title": "Staff Software Engineer, Postgres Database Reliability",
    "url": "https://jobs.ashbyhq.com/harvey/313d5aa8-bfc9-4057-b9a3-b73b4894f6a7"
   },
   "3188a79d-c5f2-40c3-8f9f-bf1c37938f9f": {
@@ -2775,7 +2780,7 @@
    "department": "Go to Market",
    "evergreen": false,
    "first_seen": "2026-11-11T11:27:30+00:00",
-   "fp": "gtm enablement partner apac @ sydney",
+   "fp": "gtm enablement manager apac @ sydney",
    "location": "Sydney",
    "posted_at": "2026-11-12T02:42:59+00:00",
    "posted_history": [
@@ -2783,7 +2788,7 @@
     "2026-11-12T02:42:59+00:00"
    ],
    "reopened": 0,
-   "title": "GTM Enablement Partner, APAC",
+   "title": "GTM Enablement Manager, APAC",
    "url": "https://jobs.ashbyhq.com/harvey/4e960819-a08a-4d3e-821d-5bea9fb2f9fc"
   },
   "4ef44ab1-e402-4799-8d7c-e83f011b591b": {
@@ -2806,7 +2811,7 @@
    "department": "Engineering",
    "evergreen": false,
    "first_seen": "2026-10-31T09:57:28+00:00",
-   "fp": "research engineer infrastructure @ london",
+   "fp": "lead research engineer infrastructure @ london",
    "location": "London",
    "posted_at": "2026-11-02T21:05:16+00:00",
    "posted_history": [
@@ -2814,7 +2819,7 @@
     "2026-11-02T21:05:16+00:00"
    ],
    "reopened": 0,
-   "title": "Research Engineer, Infrastructure",
+   "title": "Lead Research Engineer, Infrastructure",
    "url": "https://jobs.ashbyhq.com/harvey/4fc070c5-99be-459c-b5ef-63e5f4d68f8b"
   },
   "50a8df2a-c50e-4326-ae90-0c9f8ee0cf1d": {
@@ -3495,6 +3500,21 @@
    "title": "Manager, Customer Experience",
    "url": "https://jobs.ashbyhq.com/harvey/65f46384-53c0-46ab-b87a-ab228c562f55"
   },
+  "6656d86a-6ead-483b-9d61-599c249b22a8": {
+   "closed_at": null,
+   "department": "Human Resources",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "people business partner customer success @ san francisco",
+   "location": "San Francisco",
+   "posted_at": "2026-12-04T04:22:32+00:00",
+   "posted_history": [
+    "2026-12-04T04:22:32+00:00"
+   ],
+   "reopened": 0,
+   "title": "People Business Partner, Customer Success",
+   "url": "https://jobs.ashbyhq.com/harvey/6656d86a-6ead-483b-9d61-599c249b22a8"
+  },
   "667ee044-f6ae-4714-8339-ff949f8faef1": {
    "closed_at": null,
    "department": "Customer Success",
@@ -3575,7 +3595,7 @@
    "department": "Engineering",
    "evergreen": false,
    "first_seen": "2026-10-31T09:57:28+00:00",
-   "fp": "research engineer scientist data evals @ london",
+   "fp": "lead research engineer scientist data evals @ london",
    "location": "London",
    "posted_at": "2026-11-02T21:04:59+00:00",
    "posted_history": [
@@ -3583,7 +3603,7 @@
     "2026-11-02T21:04:59+00:00"
    ],
    "reopened": 0,
-   "title": "Research Engineer / Scientist, Data & Evals",
+   "title": "Lead Research Engineer / Scientist, Data & Evals",
    "url": "https://jobs.ashbyhq.com/harvey/6708bb0c-e466-44e4-a992-486ad3300fd6"
   },
   "672f45e7-0689-4a6a-92e4-712beaa2eeca": {
@@ -3772,7 +3792,7 @@
    "department": "Go to Market",
    "evergreen": false,
    "first_seen": "2026-11-11T11:27:30+00:00",
-   "fp": "gtm enablement partner apac @ singapore",
+   "fp": "gtm enablement manager apac @ singapore",
    "location": "Singapore",
    "posted_at": "2026-11-12T02:42:44+00:00",
    "posted_history": [
@@ -3780,11 +3800,11 @@
     "2026-11-12T02:42:44+00:00"
    ],
    "reopened": 0,
-   "title": "GTM Enablement Partner, APAC",
+   "title": "GTM Enablement Manager, APAC",
    "url": "https://jobs.ashbyhq.com/harvey/6c31b819-c3aa-470b-85ec-3b4c399d2a2f"
   },
   "6c87b165-99ad-484e-b34b-1cf2ab0c92d5": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "Engineering",
    "evergreen": false,
    "first_seen": "2026-10-31T09:57:28+00:00",
@@ -3874,6 +3894,21 @@
    "title": "Customer Success Manager, Enterprise, Dusseldorf",
    "url": "https://jobs.ashbyhq.com/harvey/6eac1a4e-6143-4b38-ad7e-b3f2d8c0a629"
   },
+  "6ede5e0d-4aef-42bc-b087-7b93b5aeb8c2": {
+   "closed_at": null,
+   "department": "Human Resources",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "people business partner customer success @ new york",
+   "location": "New York",
+   "posted_at": "2026-12-04T04:22:35+00:00",
+   "posted_history": [
+    "2026-12-04T04:22:35+00:00"
+   ],
+   "reopened": 0,
+   "title": "People Business Partner, Customer Success",
+   "url": "https://jobs.ashbyhq.com/harvey/6ede5e0d-4aef-42bc-b087-7b93b5aeb8c2"
+  },
   "6ef4e19f-b414-4547-be73-a573c1de4949": {
    "closed_at": null,
    "department": "Business Development",
@@ -3890,7 +3925,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/6ef4e19f-b414-4547-be73-a573c1de4949"
   },
   "6fcd8281-797e-4ce0-bbc1-72d89759bf24": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "Go to Market",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4144,6 +4179,21 @@
    "title": "Account Executive, Enterprise, EMEA",
    "url": "https://jobs.ashbyhq.com/harvey/787fe815-2f6d-4a9a-8c1e-6205bd105389"
   },
+  "78a901c0-e6be-4b02-aea6-093b701a84cf": {
+   "closed_at": null,
+   "department": "Marketing",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "field marketing coordinator @ san francisco",
+   "location": "San Francisco",
+   "posted_at": "2026-12-03T19:16:42+00:00",
+   "posted_history": [
+    "2026-12-03T19:16:42+00:00"
+   ],
+   "reopened": 0,
+   "title": "Field Marketing Coordinator",
+   "url": "https://jobs.ashbyhq.com/harvey/78a901c0-e6be-4b02-aea6-093b701a84cf"
+  },
   "78d412a6-d63a-4475-802b-934aa0e12ccb": {
    "closed_at": null,
    "department": "Engineering",
@@ -4237,7 +4287,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/7aecc883-f979-43fa-afbb-65def674f556"
   },
   "7b8f7427-4372-47a6-b46c-16ce74caa8cf": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "Marketing",
    "evergreen": false,
    "first_seen": "2026-10-22T08:55:54+00:00",
@@ -5323,7 +5373,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/9ab52bf5-0d83-418a-bf03-e7dd75359473"
   },
   "9b63e15d-2d43-4c4a-94be-75908e942ea7": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "Engineering",
    "evergreen": false,
    "first_seen": "2026-10-31T09:57:28+00:00",
@@ -5414,7 +5464,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/9ea6dcda-7869-4181-b493-2822bbc14097"
   },
   "9f47cf57-4297-4f55-ae26-4196dced1b7a": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "Customer Success",
    "evergreen": false,
    "first_seen": "2026-11-03T11:21:29+00:00",
@@ -6639,7 +6689,7 @@
    "first_seen": "2026-10-19T21:35:52+00:00",
    "fp": "strategic account executive dach @ munich",
    "location": "Munich",
-   "posted_at": "2026-11-30T14:06:41+00:00",
+   "posted_at": "2026-12-03T14:42:50+00:00",
    "posted_history": [
     "2026-10-07T16:03:20+00:00",
     "2026-10-26T10:18:35+00:00",
@@ -6647,7 +6697,8 @@
     "2026-11-02T08:38:24+00:00",
     "2026-11-19T09:08:22+00:00",
     "2026-11-27T11:02:23+00:00",
-    "2026-11-30T14:06:41+00:00"
+    "2026-11-30T14:06:41+00:00",
+    "2026-12-03T14:42:50+00:00"
    ],
    "reopened": 0,
    "title": "Strategic Account Executive, DACH",
@@ -6881,7 +6932,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/cb89e7ec-6643-4cfa-b4d6-ce34b345f46a"
   },
   "cb936e5a-1b79-4207-b68e-5a4b905fd317": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "Marketing",
    "evergreen": false,
    "first_seen": "2026-10-22T08:55:54+00:00",
@@ -7923,7 +7974,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/eab239f7-11b5-4033-aa51-001a5423e7e1"
   },
   "eace2ab4-dc64-4cdf-8dc0-ff29db4a17ac": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "Recruiting",
    "evergreen": false,
    "first_seen": "2026-11-25T13:30:19+00:00",
@@ -8108,7 +8159,7 @@
    "department": "Engineering",
    "evergreen": false,
    "first_seen": "2026-10-31T09:57:28+00:00",
-   "fp": "research engineer scientist reinforcement learning @ london",
+   "fp": "lead research engineer scientist reinforcement learning @ london",
    "location": "London",
    "posted_at": "2026-11-02T21:04:31+00:00",
    "posted_history": [
@@ -8116,7 +8167,7 @@
     "2026-11-02T21:04:31+00:00"
    ],
    "reopened": 0,
-   "title": "Research Engineer / Scientist, Reinforcement Learning",
+   "title": "Lead Research Engineer / Scientist, Reinforcement Learning",
    "url": "https://jobs.ashbyhq.com/harvey/f0e47659-1727-4fd6-af14-4dffe07b6342"
   },
   "f0e4e24a-2a7a-4fc4-8872-9a8a762fecf5": {

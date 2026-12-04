@@ -179,6 +179,10 @@
   {
    "date": "2026-12-03",
    "open": 7
+  },
+  {
+   "date": "2026-12-04",
+   "open": 9
   }
  ],
  "jobs": {
@@ -243,7 +247,7 @@
    "url": "https://job-boards.greenhouse.io/airtable/jobs/8403127002"
   },
   "8425211002": {
-   "closed_at": "2026-11-24T14:17:17+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -253,7 +257,7 @@
    "posted_history": [
     "2026-02-17T14:43:06+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Business Development Representative",
    "url": "https://job-boards.greenhouse.io/airtable/jobs/8425211002"
   },
@@ -376,6 +380,21 @@
    "reopened": 0,
    "title": "Senior Solutions Consultant",
    "url": "https://job-boards.greenhouse.io/airtable/jobs/8938456002"
+  },
+  "8970447002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "junior sales and account manager @ austin, tx",
+   "location": "Austin, TX",
+   "posted_at": "2026-12-03T16:59:05+00:00",
+   "posted_history": [
+    "2026-12-03T16:59:05+00:00"
+   ],
+   "reopened": 0,
+   "title": "Junior Sales and Account Manager",
+   "url": "https://job-boards.greenhouse.io/airtable/jobs/8970447002"
   }
  }
 }

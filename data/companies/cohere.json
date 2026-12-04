@@ -179,6 +179,10 @@
   {
    "date": "2026-12-03",
    "open": 118
+  },
+  {
+   "date": "2026-12-04",
+   "open": 113
   }
  ],
  "jobs": {
@@ -423,7 +427,7 @@
    "url": "https://jobs.ashbyhq.com/cohere/1a765f7b-ba66-43b1-8b17-86467a897ac4"
   },
   "1b909aeb-1221-476f-88fe-8300a2065975": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "Engineering & Infra",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -881,14 +885,14 @@
    "department": "Modeling",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "senior member of technical staff multimodal ai @ san francisco",
+   "fp": "member of technical staff multimodal ai @ san francisco",
    "location": "San Francisco",
    "posted_at": "2024-12-03T14:25:43+00:00",
    "posted_history": [
     "2024-12-03T14:25:43+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Member of Technical Staff, Multimodal AI",
+   "title": "Member of Technical Staff, Multimodal AI",
    "url": "https://jobs.ashbyhq.com/cohere/443368a3-6276-4b90-9671-27fed40fd6d2"
   },
   "481389bc-49c1-4cea-bc68-9e67c7ca4dd9": {
@@ -1044,7 +1048,7 @@
    "url": "https://jobs.ashbyhq.com/cohere/582c4a60-14a2-49d5-b4d3-24c4ec50508d"
   },
   "5831a16f-745b-4d49-bc7a-a371b4686ab4": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "Engineering & Infra",
    "evergreen": false,
    "first_seen": "2026-11-14T10:56:25+00:00",
@@ -1329,7 +1333,7 @@
    "url": "https://jobs.ashbyhq.com/cohere/6d0f0753-ff22-46fd-90e9-08998914a8e7"
   },
   "6d2d5e2e-46bd-4da5-9e03-573578424976": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "Analytics & Data Insights",
    "evergreen": false,
    "first_seen": "2026-11-11T11:27:30+00:00",
@@ -1389,7 +1393,7 @@
    "url": "https://jobs.ashbyhq.com/cohere/70a8dc77-ac84-4790-aff6-13b4dcd4554a"
   },
   "7133d205-5421-4336-a8e2-6037b5f55073": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "Engineering & Infra",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1524,7 +1528,7 @@
    "url": "https://jobs.ashbyhq.com/cohere/7c05d8d1-f288-404b-8142-1be372ae6354"
   },
   "7e0e08ed-4b12-4aaa-8dda-ad6292992061": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "Engineering & Infra",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",

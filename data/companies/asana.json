@@ -179,6 +179,10 @@
   {
    "date": "2026-12-03",
    "open": 104
+  },
+  {
+   "date": "2026-12-04",
+   "open": 106
   }
  ],
  "jobs": {
@@ -363,7 +367,7 @@
    "url": "https://www.asana.com/jobs/apply/7587002?gh_jid=7587002"
   },
   "7594694": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -682,14 +686,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "staff software engineer ai developer experience @ new york city",
+   "fp": "staff software engineer ai developer tooling @ new york city",
    "location": "New York City",
    "posted_at": "2026-06-08T14:56:45+00:00",
    "posted_history": [
     "2026-06-08T14:56:45+00:00"
    ],
    "reopened": 0,
-   "title": "Staff Software Engineer, AI Developer Experience",
+   "title": "Staff Software Engineer, AI Developer Tooling",
    "url": "https://www.asana.com/jobs/apply/7964388?gh_jid=7964388"
   },
   "7964420": {
@@ -1308,7 +1312,7 @@
    "url": "https://www.asana.com/jobs/apply/8180874?gh_jid=8180874"
   },
   "8188918": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2132,6 +2136,21 @@
    "title": "Commercial Counsel",
    "url": "https://www.asana.com/jobs/apply/8293698?gh_jid=8293698"
   },
+  "8293752": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "senior technical program manager security @ vancouver, bc",
+   "location": "Vancouver, BC",
+   "posted_at": "2026-12-03T15:43:46+00:00",
+   "posted_history": [
+    "2026-12-03T15:43:46+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Technical Program Manager, Security",
+   "url": "https://www.asana.com/jobs/apply/8293752?gh_jid=8293752"
+  },
   "8303385": {
    "closed_at": "2026-11-20T12:11:54+00:00",
    "department": "",
@@ -2733,7 +2752,7 @@
    "url": "https://www.asana.com/jobs/apply/8375451?gh_jid=8375451"
   },
   "8379094": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-12T11:51:19+00:00",
@@ -2807,6 +2826,21 @@
    "title": "Workplace Lead",
    "url": "https://www.asana.com/jobs/apply/8411739?gh_jid=8411739"
   },
+  "8414935": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "nonprofit account executive @ chicago",
+   "location": "Chicago",
+   "posted_at": "2026-12-03T15:56:19+00:00",
+   "posted_history": [
+    "2026-12-03T15:56:19+00:00"
+   ],
+   "reopened": 0,
+   "title": "Nonprofit Account Executive",
+   "url": "https://www.asana.com/jobs/apply/8414935?gh_jid=8414935"
+  },
   "8415618": {
    "closed_at": null,
    "department": "",
@@ -2821,6 +2855,51 @@
    "reopened": 0,
    "title": "Senior Product Designer, Platform (Integrations & Permissions)",
    "url": "https://www.asana.com/jobs/apply/8415618?gh_jid=8415618"
+  },
+  "8418131": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "manager technical services support @ chicago",
+   "location": "Chicago",
+   "posted_at": "2026-12-03T15:23:12+00:00",
+   "posted_history": [
+    "2026-12-03T15:23:12+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manager, Technical Services & Support",
+   "url": "https://www.asana.com/jobs/apply/8418131?gh_jid=8418131"
+  },
+  "8442315": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "senior security technical program manager @ vancouver, bc",
+   "location": "Vancouver, BC",
+   "posted_at": "2026-12-03T15:44:47+00:00",
+   "posted_history": [
+    "2026-12-03T15:44:47+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Security Technical Program Manager",
+   "url": "https://www.asana.com/jobs/apply/8442315?gh_jid=8442315"
+  },
+  "8442430": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "nonprofit account executive @ san francisco",
+   "location": "San Francisco",
+   "posted_at": "2026-12-03T15:56:57+00:00",
+   "posted_history": [
+    "2026-12-03T15:56:57+00:00"
+   ],
+   "reopened": 0,
+   "title": "Nonprofit Account Executive",
+   "url": "https://www.asana.com/jobs/apply/8442430?gh_jid=8442430"
   }
  }
 }

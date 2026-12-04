@@ -179,6 +179,10 @@
   {
    "date": "2026-12-03",
    "open": 82
+  },
+  {
+   "date": "2026-12-04",
+   "open": 83
   }
  ],
  "jobs": {
@@ -286,6 +290,21 @@
    "reopened": 0,
    "title": "Support Engineer (APAC)",
    "url": "https://jobs.ashbyhq.com/supabase/142135ae-a15f-4ec7-90bb-cb4e7968bc09"
+  },
+  "161645ae-4043-4af1-92c5-2bd0183dd4d6": {
+   "closed_at": null,
+   "department": "Operations",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "legal operations specialist @ remote, global",
+   "location": "Remote, Global",
+   "posted_at": "2026-12-03T19:14:01+00:00",
+   "posted_history": [
+    "2026-12-03T19:14:01+00:00"
+   ],
+   "reopened": 0,
+   "title": "Legal Operations Specialist",
+   "url": "https://jobs.ashbyhq.com/supabase/161645ae-4043-4af1-92c5-2bd0183dd4d6"
   },
   "172bd71c-ef91-4e6c-844d-4fcd726886ba": {
    "closed_at": null,
@@ -543,7 +562,7 @@
    "url": "https://jobs.ashbyhq.com/supabase/4857bb69-da99-4027-87f1-a6a4d03699b3"
   },
   "48950725-e0d9-4025-92d9-f75e1b60ce45": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "Engineering",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -764,7 +783,7 @@
     "2026-08-21T11:40:44+00:00"
    ],
    "reopened": 0,
-   "title": "Product Manager - Strategic Partner Integrations (regular travel to Bay Area)",
+   "title": "Product Manager - Strategic Partner Integrations",
    "url": "https://jobs.ashbyhq.com/supabase/68a397e7-8a1a-4566-ae41-e8c61dd6ed93"
   },
   "6b314e83-6617-49fc-8c73-021ebae9a757": {
@@ -1217,6 +1236,21 @@
    "reopened": 0,
    "title": "SDK Engineer - Python",
    "url": "https://jobs.ashbyhq.com/supabase/b65287c7-2071-4bc6-8717-58c090e2a372"
+  },
+  "b6a9e6ac-ec33-4cc6-9942-14626b80e0a2": {
+   "closed_at": null,
+   "department": "Engineering",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "detection response lead @ remote, global",
+   "location": "Remote, Global",
+   "posted_at": "2026-12-03T14:04:13+00:00",
+   "posted_history": [
+    "2026-12-03T14:04:13+00:00"
+   ],
+   "reopened": 0,
+   "title": "Detection & Response Lead",
+   "url": "https://jobs.ashbyhq.com/supabase/b6a9e6ac-ec33-4cc6-9942-14626b80e0a2"
   },
   "b75ba81e-54cc-4393-a575-bc41776b0113": {
    "closed_at": "2026-11-24T14:17:17+00:00",

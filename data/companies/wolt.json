@@ -179,6 +179,10 @@
   {
    "date": "2026-12-03",
    "open": 200
+  },
+  {
+   "date": "2026-12-04",
+   "open": 204
   }
  ],
  "jobs": {
@@ -1169,7 +1173,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/7571072"
   },
   "7618157": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-21T08:53:29+00:00",
@@ -1679,7 +1683,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/7988678"
   },
   "8000682": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-23T08:50:35+00:00",
@@ -1859,18 +1863,18 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8045935"
   },
   "8050398": {
-   "closed_at": "2026-11-23T13:40:09+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "support associate @ budapest, hungary",
+   "fp": "customer support associate @ budapest, hungary",
    "location": "Budapest, Hungary",
    "posted_at": "2026-07-10T09:41:00+00:00",
    "posted_history": [
     "2026-07-10T09:41:00+00:00"
    ],
-   "reopened": 1,
-   "title": "Support Associate (Hungarian speaking)",
+   "reopened": 2,
+   "title": "Customer Support Associate (Hungarian speaking)",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8050398"
   },
   "8053035": {
@@ -4394,7 +4398,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8344596"
   },
   "8346560": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-03T11:21:29+00:00",
@@ -4589,7 +4593,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8355824"
   },
   "8355902": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-08T10:46:34+00:00",
@@ -4619,7 +4623,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8355906"
   },
   "8355912": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-07T10:41:11+00:00",
@@ -5323,6 +5327,21 @@
    "title": "Ads & Promotions Sales Manager",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8416824"
   },
+  "8416827": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "business development associate @ ramat gan, israel",
+   "location": "Ramat Gan, Israel",
+   "posted_at": "2026-11-25T13:24:31+00:00",
+   "posted_history": [
+    "2026-11-25T13:24:31+00:00"
+   ],
+   "reopened": 0,
+   "title": "Business Development Associate",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/8416827"
+  },
   "8416870": {
    "closed_at": null,
    "department": "",
@@ -5624,17 +5643,17 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8419488"
   },
   "8420322": {
-   "closed_at": "2026-12-03T03:08:35+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
-   "fp": "dashos sales specialist @ nicosia, cyprus",
-   "location": "Nicosia, Cyprus",
+   "fp": "dashos sales specialist @ athens, greece",
+   "location": "Athens, Greece",
    "posted_at": "2026-12-01T18:00:56+00:00",
    "posted_history": [
     "2026-12-01T18:00:56+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "DashOs Sales Specialist",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8420322"
   },
@@ -5695,7 +5714,7 @@
     "2026-12-01T15:07:08+00:00"
    ],
    "reopened": 0,
-   "title": "Software Engineer I, Benefits",
+   "title": "Software Engineer I (Backend) - Benefits",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8420675"
   },
   "8428798": {
@@ -5893,6 +5912,21 @@
    "title": "Sales Support Specialist",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8432824"
   },
+  "8433138": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "senior ads promotions sales manager @ budapest, hungary",
+   "location": "Budapest, Hungary",
+   "posted_at": "2026-12-03T13:28:51+00:00",
+   "posted_history": [
+    "2026-12-03T13:28:51+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Ads & Promotions Sales Manager",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/8433138"
+  },
   "8434461": {
    "closed_at": null,
    "department": "",
@@ -5907,6 +5941,81 @@
    "reopened": 0,
    "title": "Retail Sales Manager",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8434461"
+  },
+  "8434473": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "senior internal controls specialist @ helsinki, finland",
+   "location": "Helsinki, Finland",
+   "posted_at": "2026-12-03T12:32:50+00:00",
+   "posted_history": [
+    "2026-12-03T12:32:50+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Internal Controls Specialist",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/8434473"
+  },
+  "8441740": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "software engineer iii wolt @ helsinki, finland",
+   "location": "Helsinki, Finland",
+   "posted_at": "2026-12-03T12:53:39+00:00",
+   "posted_history": [
+    "2026-12-03T12:53:39+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Engineer III (Backend) - Wolt+",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/8441740"
+  },
+  "8441755": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "software engineer iii growth platform @ helsinki, finland",
+   "location": "Helsinki, Finland",
+   "posted_at": "2026-12-03T12:53:41+00:00",
+   "posted_history": [
+    "2026-12-03T12:53:41+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Engineer III (Backend) - Growth Platform",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/8441755"
+  },
+  "8443149": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "operations associate trust and safety @ ramat gan, israel",
+   "location": "Ramat Gan, Israel",
+   "posted_at": "2026-12-03T19:21:59+00:00",
+   "posted_history": [
+    "2026-12-03T19:21:59+00:00"
+   ],
+   "reopened": 0,
+   "title": "Operations Associate, Trust and Safety",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/8443149"
+  },
+  "8443164": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "enterprise sales manager commerce platform @ berlin, germany",
+   "location": "Berlin, Germany",
+   "posted_at": "2026-12-03T19:08:27+00:00",
+   "posted_history": [
+    "2026-12-03T19:08:27+00:00"
+   ],
+   "reopened": 0,
+   "title": "Enterprise Sales Manager, Commerce Platform",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/8443164"
   }
  }
 }

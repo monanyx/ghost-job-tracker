@@ -179,6 +179,10 @@
   {
    "date": "2026-12-03",
    "open": 76
+  },
+  {
+   "date": "2026-12-04",
+   "open": 75
   }
  ],
  "jobs": {
@@ -693,7 +697,7 @@
    "url": "https://boards.greenhouse.io/chime/jobs/8724243002?gh_jid=8724243002"
   },
   "8733757002": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1008,7 +1012,7 @@
    "url": "https://boards.greenhouse.io/chime/jobs/8831472002?gh_jid=8831472002"
   },
   "8838389002": {
-   "closed_at": null,
+   "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1846,6 +1850,21 @@
    "reopened": 0,
    "title": "Senior Infrastructure Security Engineer",
    "url": "https://boards.greenhouse.io/chime/jobs/8950917002?gh_jid=8950917002"
+  },
+  "8952334002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-04T04:49:01+00:00",
+   "fp": "principal technical recruiter @ san francisco, ca, usa",
+   "location": "San Francisco, CA, USA",
+   "posted_at": "2026-12-03T16:58:37+00:00",
+   "posted_history": [
+    "2026-12-03T16:58:37+00:00"
+   ],
+   "reopened": 0,
+   "title": "Principal Technical Recruiter",
+   "url": "https://boards.greenhouse.io/chime/jobs/8952334002?gh_jid=8952334002"
   },
   "8952336002": {
    "closed_at": "2026-11-24T14:17:17+00:00",
