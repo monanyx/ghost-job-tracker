@@ -183,6 +183,10 @@
   {
    "date": "2026-12-04",
    "open": 367
+  },
+  {
+   "date": "2026-12-05",
+   "open": 364
   }
  ],
  "jobs": {
@@ -1387,7 +1391,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8067017&gh_jid=8067017"
   },
   "8067085": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1646,8 +1650,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-24T08:24:32+00:00",
-   "fp": "principal software engineer global ux application platform @ spain",
-   "location": "Spain",
+   "fp": "principal software engineer global ux application platform @ greece; portugal; spain",
+   "location": "Greece; Portugal; Spain",
    "posted_at": "2026-10-23T19:01:38+00:00",
    "posted_history": [
     "2026-10-23T19:01:38+00:00"
@@ -1837,7 +1841,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8089209&gh_jid=8089209"
   },
   "8089443": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2032,7 +2036,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8105634&gh_jid=8105634"
   },
   "8107090": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5021,8 +5025,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "senior software engineer streams observability @ spain",
-   "location": "Spain",
+   "fp": "senior software engineer streams observability @ greece; poland; portugal; spain",
+   "location": "Greece; Poland; Portugal; Spain",
    "posted_at": "2026-10-04T18:18:41+00:00",
    "posted_history": [
     "2026-10-04T18:18:41+00:00"
@@ -5392,7 +5396,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8239266&gh_jid=8239266"
   },
   "8239273": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5631,6 +5635,21 @@
    "title": "Software Engineer I - AI Observability",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8245844&gh_jid=8245844"
   },
+  "8245848": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "senior full stack engineer observability @ spain",
+   "location": "Spain",
+   "posted_at": "2026-12-04T13:42:21+00:00",
+   "posted_history": [
+    "2026-12-04T13:42:21+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Full Stack Engineer - Observability",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8245848&gh_jid=8245848"
+  },
   "8246143": {
    "closed_at": "2026-11-11T11:27:30+00:00",
    "department": "",
@@ -5782,7 +5801,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8250086&gh_jid=8250086"
   },
   "8255435": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5797,7 +5816,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8255435&gh_jid=8255435"
   },
   "8255436": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5812,7 +5831,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8255436&gh_jid=8255436"
   },
   "8255438": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6757,7 +6776,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8285465&gh_jid=8285465"
   },
   "8289151": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-10T11:47:05+00:00",
@@ -6791,8 +6810,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-23T08:50:35+00:00",
-   "fp": "software engineering manager iam team control plane platform @ spain",
-   "location": "Spain",
+   "fp": "software engineering manager iam team control plane platform @ greece; ireland; poland; portugal; spain",
+   "location": "Greece; Ireland; Poland; Portugal; Spain",
    "posted_at": "2026-10-22T16:25:29+00:00",
    "posted_history": [
     "2026-10-22T16:25:29+00:00"
@@ -6806,8 +6825,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-24T08:24:32+00:00",
-   "fp": "software engineering manager global ux applications platform @ spain",
-   "location": "Spain",
+   "fp": "software engineering manager global ux applications platform @ greece; portugal; spain",
+   "location": "Greece; Portugal; Spain",
    "posted_at": "2026-10-23T18:40:43+00:00",
    "posted_history": [
     "2026-10-23T18:40:43+00:00"
@@ -7387,7 +7406,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8314141&gh_jid=8314141"
   },
   "8314209": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-23T08:50:35+00:00",
@@ -7402,7 +7421,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8314209&gh_jid=8314209"
   },
   "8314211": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-23T08:50:35+00:00",
@@ -7507,7 +7526,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8316745&gh_jid=8316745"
   },
   "8317778": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-24T08:24:32+00:00",
@@ -7522,7 +7541,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8317778&gh_jid=8317778"
   },
   "8317779": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-24T08:24:32+00:00",
@@ -7597,7 +7616,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8318605&gh_jid=8318605"
   },
   "8319081": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-24T08:24:32+00:00",
@@ -7612,7 +7631,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8319081&gh_jid=8319081"
   },
   "8319082": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-24T08:24:32+00:00",
@@ -7627,7 +7646,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8319082&gh_jid=8319082"
   },
   "8319140": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-24T08:24:32+00:00",
@@ -7642,7 +7661,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8319140&gh_jid=8319140"
   },
   "8319141": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-24T08:24:32+00:00",
@@ -8000,6 +8019,21 @@
    "reopened": 0,
    "title": "Senior Engineering Manager - Agents and Context - Platform",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8346196&gh_jid=8346196"
+  },
+  "8346198": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "full stack engineer ii observability @ spain",
+   "location": "Spain",
+   "posted_at": "2026-12-04T11:18:56+00:00",
+   "posted_history": [
+    "2026-12-04T11:18:56+00:00"
+   ],
+   "reopened": 0,
+   "title": "Full Stack Engineer II - Observability",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8346198&gh_jid=8346198"
   },
   "8346201": {
    "closed_at": null,
@@ -9952,7 +9986,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8412102&gh_jid=8412102"
   },
   "8412110": {
-   "closed_at": "2026-12-04T04:49:01+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-30T14:28:40+00:00",
@@ -9962,9 +9996,24 @@
    "posted_history": [
     "2026-11-30T10:37:17+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Senior Software Engineer - Node - Search Inference - Platform",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8412110&gh_jid=8412110"
+  },
+  "8412112": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "software engineer ii observability integrations @ spain",
+   "location": "Spain",
+   "posted_at": "2026-12-04T11:09:01+00:00",
+   "posted_history": [
+    "2026-12-04T11:09:01+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Engineer II (Go) - Observability - Integrations",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8412112&gh_jid=8412112"
   },
   "8412114": {
    "closed_at": null,
@@ -10162,7 +10211,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8416659&gh_jid=8416659"
   },
   "8419304": {
-   "closed_at": "2026-12-04T04:49:01+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-30T14:28:40+00:00",
@@ -10172,7 +10221,7 @@
    "posted_history": [
     "2026-11-30T10:37:18+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Senior Software Engineer - Node - Search Inference - Platform",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8419304&gh_jid=8419304"
   },
@@ -10252,7 +10301,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8423011&gh_jid=8423011"
   },
   "8429134": {
-   "closed_at": "2026-12-04T04:49:01+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-30T14:28:40+00:00",
@@ -10262,12 +10311,12 @@
    "posted_history": [
     "2026-11-30T10:37:20+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Senior Software Engineer - Node - Search Inference - Platform",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8429134&gh_jid=8429134"
   },
   "8429139": {
-   "closed_at": "2026-12-04T04:49:01+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-30T14:28:40+00:00",
@@ -10277,7 +10326,7 @@
    "posted_history": [
     "2026-11-30T10:37:22+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Senior Software Engineer - Node - Search Inference - Platform",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8429139&gh_jid=8429139"
   },
@@ -10295,6 +10344,21 @@
    "reopened": 0,
    "title": "Area Vice President, SLED",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8429707&gh_jid=8429707"
+  },
+  "8435432": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "associate marketing operations @ bangalore, india",
+   "location": "Bangalore, India",
+   "posted_at": "2026-12-04T07:30:07+00:00",
+   "posted_history": [
+    "2026-12-04T07:30:07+00:00"
+   ],
+   "reopened": 0,
+   "title": "Associate, Marketing Operations",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8435432&gh_jid=8435432"
   },
   "8436959": {
    "closed_at": null,
@@ -10521,6 +10585,21 @@
    "title": "Senior Engineering Manager - Platform Infrastructure",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8441086&gh_jid=8441086"
   },
+  "8442528": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "consulting architect security @ singapore",
+   "location": "Singapore",
+   "posted_at": "2026-12-04T10:12:27+00:00",
+   "posted_history": [
+    "2026-12-04T10:12:27+00:00"
+   ],
+   "reopened": 0,
+   "title": "Consulting Architect - Security",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8442528&gh_jid=8442528"
+  },
   "8444006": {
    "closed_at": null,
    "department": "",
@@ -10597,7 +10676,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8444041&gh_jid=8444041"
   },
   "8444042": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-04T04:49:01+00:00",
@@ -10625,6 +10704,81 @@
    "reopened": 0,
    "title": "Senior Engineering Manager - Platform Infrastructure",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8444043&gh_jid=8444043"
+  },
+  "8446115": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "software engineer ii observability integrations @ greece",
+   "location": "Greece",
+   "posted_at": "2026-12-04T11:11:47+00:00",
+   "posted_history": [
+    "2026-12-04T11:11:47+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Engineer II (Go) - Observability - Integrations",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8446115&gh_jid=8446115"
+  },
+  "8446116": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "software engineer ii observability integrations @ portugal",
+   "location": "Portugal",
+   "posted_at": "2026-12-04T11:12:45+00:00",
+   "posted_history": [
+    "2026-12-04T11:12:45+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Engineer II (Go) - Observability - Integrations",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8446116&gh_jid=8446116"
+  },
+  "8446123": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "full stack engineer ii observability @ greece",
+   "location": "Greece",
+   "posted_at": "2026-12-04T11:20:29+00:00",
+   "posted_history": [
+    "2026-12-04T11:20:29+00:00"
+   ],
+   "reopened": 0,
+   "title": "Full Stack Engineer II - Observability",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8446123&gh_jid=8446123"
+  },
+  "8446124": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "full stack engineer ii observability @ portugal",
+   "location": "Portugal",
+   "posted_at": "2026-12-04T11:20:32+00:00",
+   "posted_history": [
+    "2026-12-04T11:20:32+00:00"
+   ],
+   "reopened": 0,
+   "title": "Full Stack Engineer II - Observability",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8446124&gh_jid=8446124"
+  },
+  "8446448": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "senior full stack engineer observability @ greece",
+   "location": "Greece",
+   "posted_at": "2026-12-04T13:42:51+00:00",
+   "posted_history": [
+    "2026-12-04T13:42:51+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Full Stack Engineer - Observability",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8446448&gh_jid=8446448"
   }
  }
 }

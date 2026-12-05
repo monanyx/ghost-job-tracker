@@ -183,6 +183,10 @@
   {
    "date": "2026-12-04",
    "open": 304
+  },
+  {
+   "date": "2026-12-05",
+   "open": 302
   }
  ],
  "jobs": {
@@ -352,7 +356,7 @@
    "url": "https://jobs.lever.co/palantir/1198d36e-8163-4205-9492-effd3c86896c"
   },
   "12d13a31-5764-4678-8835-809f0deae49b": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "Mission Operations",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1190,6 +1194,21 @@
    "reopened": 0,
    "title": "Forward Deployed Software Engineer, Internship - US Government",
    "url": "https://jobs.lever.co/palantir/315f695d-04d1-4a9a-848e-cb2bec7a997e"
+  },
+  "320bc538-d707-4976-9ad1-44568c0a8ab9": {
+   "closed_at": null,
+   "department": "Mission Operations",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "industrial security specialist @ washington, d.c.",
+   "location": "Washington, D.C.",
+   "posted_at": "2024-03-13T19:26:00+00:00",
+   "posted_history": [
+    "2024-03-13T19:26:00+00:00"
+   ],
+   "reopened": 0,
+   "title": "Industrial Security Specialist",
+   "url": "https://jobs.lever.co/palantir/320bc538-d707-4976-9ad1-44568c0a8ab9"
   },
   "32295454-6629-4f47-b11e-bbd7f5d41acb": {
    "closed_at": null,
@@ -2332,7 +2351,7 @@
    "url": "https://jobs.lever.co/palantir/5f39f83b-ef08-4ee8-afda-a2c77440598f"
   },
   "5f3f9547-2aea-4ac2-995d-e8fa53b16e39": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "Business Development",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2947,7 +2966,7 @@
    "url": "https://jobs.lever.co/palantir/7d91ca36-1e23-4603-b0f1-82a835e27d3f"
   },
   "7dc7e7c3-39bf-4f4e-a8eb-e38a4a0af238": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "Finance",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4897,7 +4916,7 @@
    "url": "https://jobs.lever.co/palantir/d83fac1c-353e-4b77-a586-3276b1090b6e"
   },
   "d879b190-b6a1-41e1-9eca-bf94d36037e1": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "Finance",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5047,7 +5066,7 @@
    "url": "https://jobs.lever.co/palantir/e27af7ab-41fc-40c9-b31d-02c6cb1c505c"
   },
   "e2a3c133-7964-4e64-ba17-84a8b0b19506": {
-   "closed_at": "2026-12-04T04:49:01+00:00",
+   "closed_at": null,
    "department": "Echo",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5057,7 +5076,7 @@
    "posted_history": [
     "2026-09-02T20:46:05+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Deployment Strategist - US Government",
    "url": "https://jobs.lever.co/palantir/e2a3c133-7964-4e64-ba17-84a8b0b19506"
   },

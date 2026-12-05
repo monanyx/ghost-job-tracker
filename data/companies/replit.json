@@ -183,6 +183,10 @@
   {
    "date": "2026-12-04",
    "open": 38
+  },
+  {
+   "date": "2026-12-05",
+   "open": 38
   }
  ],
  "jobs": {
@@ -369,7 +373,7 @@
    "url": "https://jobs.ashbyhq.com/replit/2b296184-4ef9-4587-98ec-cd20f39e003e"
   },
   "2b4e24d0-7410-4641-9618-77db328ed761": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "G&A",
    "evergreen": false,
    "first_seen": "2026-10-30T10:28:19+00:00",
@@ -670,6 +674,21 @@
    "reopened": 1,
    "title": "Senior Software Engineer, Compute Platform",
    "url": "https://jobs.ashbyhq.com/replit/659a8e1e-69ba-44c0-a632-96665051a3e8"
+  },
+  "673adeda-0d98-47a2-b737-071b2382d86b": {
+   "closed_at": null,
+   "department": "GTM",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "senior field event marketing manager @ remote - us",
+   "location": "Remote - US",
+   "posted_at": "2026-12-05T01:01:39+00:00",
+   "posted_history": [
+    "2026-12-05T01:01:39+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Field & Event Marketing Manager",
+   "url": "https://jobs.ashbyhq.com/replit/673adeda-0d98-47a2-b737-071b2382d86b"
   },
   "6b9b25d2-cf44-446e-8e1f-dacb5ade7b6c": {
    "closed_at": "2026-11-05T11:30:12+00:00",

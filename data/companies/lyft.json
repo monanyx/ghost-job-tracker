@@ -183,6 +183,10 @@
   {
    "date": "2026-12-04",
    "open": 143
+  },
+  {
+   "date": "2026-12-05",
+   "open": 147
   }
  ],
  "jobs": {
@@ -2977,7 +2981,7 @@
    "url": "https://app.careerpuck.com/job-board/lyft/job/8896685002?gh_jid=8896685002"
   },
   "8900188002": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-21T08:53:29+00:00",
@@ -4566,6 +4570,51 @@
    "title": "Autonomous Vehicle Technician Training Manager",
    "url": "https://app.careerpuck.com/job-board/lyft/job/8969133002?gh_jid=8969133002"
   },
+  "8971149002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "staff engineer luxury @ mexico city, mexico",
+   "location": "Mexico City, Mexico",
+   "posted_at": "2026-12-04T22:33:42+00:00",
+   "posted_history": [
+    "2026-12-04T22:33:42+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Engineer, Luxury",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8971149002?gh_jid=8971149002"
+  },
+  "8971623002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "senior program manager scc @ new york, ny",
+   "location": "New York, NY",
+   "posted_at": "2026-12-04T17:22:08+00:00",
+   "posted_history": [
+    "2026-12-04T17:22:08+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Program Manager, SCC",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8971623002?gh_jid=8971623002"
+  },
+  "8971624002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "data engineer corporate data analytics ai @ toronto, canada",
+   "location": "Toronto, Canada",
+   "posted_at": "2026-12-04T15:26:20+00:00",
+   "posted_history": [
+    "2026-12-04T15:26:20+00:00"
+   ],
+   "reopened": 0,
+   "title": "Data Engineer - Corporate Data, Analytics & AI",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8971624002?gh_jid=8971624002"
+  },
   "8971629002": {
    "closed_at": null,
    "department": "",
@@ -4595,6 +4644,36 @@
    "reopened": 0,
    "title": "Autonomous Vehicle Service Associate",
    "url": "https://app.careerpuck.com/job-board/lyft/job/8971632002?gh_jid=8971632002"
+  },
+  "8971779002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "senior product manager customer care platform data @ san francisco, ca",
+   "location": "San Francisco, CA",
+   "posted_at": "2026-12-04T16:39:01+00:00",
+   "posted_history": [
+    "2026-12-04T16:39:01+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Manager, Customer Care Platform & Data",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8971779002?gh_jid=8971779002"
+  },
+  "8971800002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "senior product manager customer care platform data @ new york, ny",
+   "location": "New York, NY",
+   "posted_at": "2026-12-04T16:39:03+00:00",
+   "posted_history": [
+    "2026-12-04T16:39:03+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Manager, Customer Care Platform & Data",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8971800002?gh_jid=8971800002"
   }
  }
 }

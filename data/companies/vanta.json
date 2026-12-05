@@ -183,6 +183,10 @@
   {
    "date": "2026-12-04",
    "open": 56
+  },
+  {
+   "date": "2026-12-05",
+   "open": 56
   }
  ],
  "jobs": {
@@ -230,6 +234,21 @@
    "reopened": 0,
    "title": "Account Executive, SLED Government - Mountain West",
    "url": "https://jobs.ashbyhq.com/vanta/03199be5-023c-46b6-97c8-6c568afe9514"
+  },
+  "034d22e8-523e-4bc8-b6b4-13df39e2ea54": {
+   "closed_at": null,
+   "department": "Marketing",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "product marketing manager technical @ remote u.s.",
+   "location": "Remote U.S.",
+   "posted_at": "2026-12-04T16:10:45+00:00",
+   "posted_history": [
+    "2026-12-04T16:10:45+00:00"
+   ],
+   "reopened": 0,
+   "title": "Product Marketing Manager, Technical",
+   "url": "https://jobs.ashbyhq.com/vanta/034d22e8-523e-4bc8-b6b4-13df39e2ea54"
   },
   "06fbe631-946a-4628-a3f8-9d5d523b9fb2": {
    "closed_at": null,
@@ -502,7 +521,7 @@
    "url": "https://jobs.ashbyhq.com/vanta/1989a49f-227e-4928-b068-8ff24af88541"
   },
   "1d927532-02f2-45dc-a0b8-3d4242dcc38b": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "Revenue",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -547,7 +566,7 @@
    "url": "https://jobs.ashbyhq.com/vanta/1fb75eb1-739a-4394-9f9b-ca684a61dfd3"
   },
   "20d2c9aa-19da-4370-9378-491312f6f98a": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "Product Management",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -983,17 +1002,18 @@
    "url": "https://jobs.ashbyhq.com/vanta/795ab93b-57d9-4387-9cc1-ea7615721ec6"
   },
   "7bdf410b-882e-4795-844b-44bc751a3ab2": {
-   "closed_at": "2026-11-25T13:30:19+00:00",
+   "closed_at": null,
    "department": "Revenue",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
    "fp": "account executive early stage dach @ dublin, ireland",
    "location": "Dublin, Ireland",
-   "posted_at": "2025-11-25T18:09:45+00:00",
+   "posted_at": "2026-12-04T14:40:40+00:00",
    "posted_history": [
-    "2025-11-25T18:09:45+00:00"
+    "2025-11-25T18:09:45+00:00",
+    "2026-12-04T14:40:40+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Account Executive, Early Stage - DACH",
    "url": "https://jobs.ashbyhq.com/vanta/7bdf410b-882e-4795-844b-44bc751a3ab2"
   },

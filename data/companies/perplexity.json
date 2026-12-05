@@ -183,6 +183,10 @@
   {
    "date": "2026-12-04",
    "open": 143
+  },
+  {
+   "date": "2026-12-05",
+   "open": 143
   }
  ],
  "jobs": {
@@ -1653,7 +1657,7 @@
    "url": "https://jobs.ashbyhq.com/Perplexity/78675022-c4a7-41d2-9259-7c59be4de93c"
   },
   "7ae341c4-411e-468c-bc26-bbdd8e55d388": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "Design",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1834,6 +1838,21 @@
    "reopened": 0,
    "title": "Member of Technical Staff (Search Core, Indexing & Data Pipeline Stream)",
    "url": "https://jobs.ashbyhq.com/Perplexity/89750227-f7fe-4e9f-bcdd-eada353163fd"
+  },
+  "89c2706a-e39e-4731-9224-6646a753c77b": {
+   "closed_at": null,
+   "department": "Design",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "design communications editor @ san francisco",
+   "location": "San Francisco",
+   "posted_at": "2026-12-04T17:50:27+00:00",
+   "posted_history": [
+    "2026-12-04T17:50:27+00:00"
+   ],
+   "reopened": 0,
+   "title": "Design Communications Editor",
+   "url": "https://jobs.ashbyhq.com/Perplexity/89c2706a-e39e-4731-9224-6646a753c77b"
   },
   "8a976851-9bef-4b07-8d36-567fa9540aef": {
    "closed_at": null,

@@ -183,6 +183,10 @@
   {
    "date": "2026-12-04",
    "open": 372
+  },
+  {
+   "date": "2026-12-05",
+   "open": 367
   }
  ],
  "jobs": {
@@ -1183,7 +1187,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/1f0af901-144e-402e-8b42-297020c0b9a1"
   },
   "1f43fbbb-14b5-45ab-a579-72a86522274e": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "Legal",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2433,14 +2437,14 @@
    "department": "Recruiting",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "senior technical recruiter product @ san francisco",
+   "fp": "recruiter product @ san francisco",
    "location": "San Francisco",
    "posted_at": "2026-10-09T15:21:00+00:00",
    "posted_history": [
     "2026-10-09T15:21:00+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Technical Recruiter, Product",
+   "title": "Recruiter, Product",
    "url": "https://jobs.ashbyhq.com/harvey/45f16834-5b6a-469d-b7ac-94e4e0773e0a"
   },
   "463bac67-20c1-49c5-8835-a64ca0e94c73": {
@@ -2669,6 +2673,21 @@
    "reopened": 0,
    "title": "Senior Business Recruiter, G&A",
    "url": "https://jobs.ashbyhq.com/harvey/4b9b1e85-c82a-4944-a6c5-b41ec4bf8210"
+  },
+  "4bbebfc4-9508-416b-99c3-49198633a2ef": {
+   "closed_at": null,
+   "department": "Solutions Architect",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "senior solutions architect @ toronto",
+   "location": "Toronto",
+   "posted_at": "2026-12-04T19:34:28+00:00",
+   "posted_history": [
+    "2026-12-04T19:34:28+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Solutions Architect",
+   "url": "https://jobs.ashbyhq.com/harvey/4bbebfc4-9508-416b-99c3-49198633a2ef"
   },
   "4ce3cb99-deea-4f64-8666-b897a3dc6775": {
    "closed_at": null,
@@ -3155,7 +3174,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/5a27de6d-c40e-4504-92f3-e116cd3518b0"
   },
   "5a8864a6-0252-4749-bfb0-766efc39604a": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "Legal",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4589,7 +4608,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/859b90d6-a371-42ba-a5a2-a4a4ca2ab4a7"
   },
   "85b1e377-4328-4802-88cc-2fe7162e6051": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "Legal",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4980,7 +4999,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/8eae5589-ecad-496e-9163-ef8611320afa"
   },
   "8eb10df5-5af8-4538-921a-da5299df21db": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "Go to Market",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5190,6 +5209,21 @@
    "reopened": 1,
    "title": "Associate Commercial Counsel",
    "url": "https://jobs.ashbyhq.com/harvey/95d7c087-8283-4e17-937d-2ee363ec95ef"
+  },
+  "963c030b-8f61-4fd9-bb4c-f3f45a4ed594": {
+   "closed_at": null,
+   "department": "Go to Market",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "gtm product enablement manager @ san francisco",
+   "location": "San Francisco",
+   "posted_at": "2026-12-04T22:55:26+00:00",
+   "posted_history": [
+    "2026-12-04T22:55:26+00:00"
+   ],
+   "reopened": 0,
+   "title": "GTM Product Enablement Manager",
+   "url": "https://jobs.ashbyhq.com/harvey/963c030b-8f61-4fd9-bb4c-f3f45a4ed594"
   },
   "963db922-ea97-47f1-9731-ed0ec1dc026a": {
    "closed_at": null,
@@ -5600,7 +5634,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/a35efd1c-e5ad-4556-bfa4-d2e13f8b7f1c"
   },
   "a3981433-9f7c-46f7-8245-7b1013a0f9f0": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "Go to Market",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6825,7 +6859,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/c783c19b-1d81-45bd-9f45-87175f7ece78"
   },
   "c7ee8a85-2483-4325-842e-137a9d6f2011": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "Go to Market",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -7764,7 +7798,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/e3d380e5-e376-44a2-93cd-e4f9983cd4d6"
   },
   "e45ecdab-c619-4918-acd9-5706734bd001": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "Legal",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",

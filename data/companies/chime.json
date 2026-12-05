@@ -183,6 +183,10 @@
   {
    "date": "2026-12-04",
    "open": 75
+  },
+  {
+   "date": "2026-12-05",
+   "open": 77
   }
  ],
  "jobs": {
@@ -472,18 +476,18 @@
    "url": "https://boards.greenhouse.io/chime/jobs/8609153002?gh_jid=8609153002"
   },
   "8609159002": {
-   "closed_at": "2026-12-01T21:57:44+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "tech lead manager cards @ san francisco, ca, usa",
+   "fp": "senior software engineer cards @ san francisco, ca, usa",
    "location": "San Francisco, CA, USA",
    "posted_at": "2026-07-30T18:12:14+00:00",
    "posted_history": [
     "2026-07-30T18:12:14+00:00"
    ],
-   "reopened": 1,
-   "title": "Tech Lead Manager, Cards",
+   "reopened": 2,
+   "title": "Senior Software Engineer, Cards",
    "url": "https://boards.greenhouse.io/chime/jobs/8609159002?gh_jid=8609159002"
   },
   "8612037002": {
@@ -1162,7 +1166,7 @@
    "url": "https://boards.greenhouse.io/chime/jobs/8866651002?gh_jid=8866651002"
   },
   "8868948002": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-31T09:57:28+00:00",
@@ -1791,6 +1795,21 @@
    "title": "Sr. Growth Product Marketing Manager",
    "url": "https://boards.greenhouse.io/chime/jobs/8943054002?gh_jid=8943054002"
   },
+  "8944925002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "software engineer @ san francisco, ca, usa",
+   "location": "San Francisco, CA, USA",
+   "posted_at": "2026-12-04T18:49:58+00:00",
+   "posted_history": [
+    "2026-12-04T18:49:58+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Engineer",
+   "url": "https://boards.greenhouse.io/chime/jobs/8944925002?gh_jid=8944925002"
+  },
   "8945757002": {
    "closed_at": null,
    "department": "",
@@ -1856,8 +1875,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-04T04:49:01+00:00",
-   "fp": "principal technical recruiter @ san francisco, ca, usa",
-   "location": "San Francisco, CA, USA",
+   "fp": "principal technical recruiter @ chicago, il, usa; new york, ny, usa; san francisco, ca, usa",
+   "location": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
    "posted_at": "2026-12-03T16:58:37+00:00",
    "posted_history": [
     "2026-12-03T16:58:37+00:00"
@@ -1970,6 +1989,21 @@
    "reopened": 0,
    "title": "Senior Data Solutions Analyst, People Analytics",
    "url": "https://boards.greenhouse.io/chime/jobs/8964829002?gh_jid=8964829002"
+  },
+  "8967439002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "senior manager people technology @ san francisco, ca, usa",
+   "location": "San Francisco, CA, USA",
+   "posted_at": "2026-12-04T19:32:43+00:00",
+   "posted_history": [
+    "2026-12-04T19:32:43+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Manager, People Technology",
+   "url": "https://boards.greenhouse.io/chime/jobs/8967439002?gh_jid=8967439002"
   }
  }
 }

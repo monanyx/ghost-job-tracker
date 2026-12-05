@@ -183,6 +183,10 @@
   {
    "date": "2026-12-04",
    "open": 73
+  },
+  {
+   "date": "2026-12-05",
+   "open": 78
   }
  ],
  "jobs": {
@@ -1132,7 +1136,7 @@
    "url": "https://jobs.dropbox.com/listing/8353167?gh_jid=8353167"
   },
   "8356282": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-06T11:30:42+00:00",
@@ -1656,6 +1660,36 @@
    "title": "Technical Account Manager",
    "url": "https://jobs.dropbox.com/listing/8411611?gh_jid=8411611"
   },
+  "8411745": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "senior field event marketing manager @ remote - us: select locations",
+   "location": "Remote - US: Select locations",
+   "posted_at": "2026-12-04T22:03:52+00:00",
+   "posted_history": [
+    "2026-12-04T22:03:52+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Field Event Marketing Manager",
+   "url": "https://jobs.dropbox.com/listing/8411745?gh_jid=8411745"
+  },
+  "8411746": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "senior field event marketing manager @ remote - canada: select locations",
+   "location": "Remote - Canada: Select locations",
+   "posted_at": "2026-12-04T22:03:50+00:00",
+   "posted_history": [
+    "2026-12-04T22:03:50+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Field Event Marketing Manager",
+   "url": "https://jobs.dropbox.com/listing/8411746?gh_jid=8411746"
+  },
   "8412492": {
    "closed_at": null,
    "department": "",
@@ -1766,8 +1800,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-03T03:08:35+00:00",
-   "fp": "senior business development manager @ remote - us: all locations",
-   "location": "Remote - US: All locations",
+   "fp": "senior business development manager @ remote - us: san francisco, ca",
+   "location": "Remote - US: San Francisco, CA",
    "posted_at": "2026-12-02T15:19:51+00:00",
    "posted_history": [
     "2026-12-02T15:19:51+00:00"
@@ -1775,6 +1809,36 @@
    "reopened": 0,
    "title": "Senior Business Development Manager",
    "url": "https://jobs.dropbox.com/listing/8430013?gh_jid=8430013"
+  },
+  "8430025": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "senior developer support engineer object storage @ remote - us: select locations",
+   "location": "Remote - US: Select locations",
+   "posted_at": "2026-12-04T16:44:12+00:00",
+   "posted_history": [
+    "2026-12-04T16:44:12+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Developer Support Engineer, Object Storage",
+   "url": "https://jobs.dropbox.com/listing/8430025?gh_jid=8430025"
+  },
+  "8430026": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "senior developer support engineer object storage @ remote - canada: select locations",
+   "location": "Remote - Canada: Select locations",
+   "posted_at": "2026-12-04T16:44:10+00:00",
+   "posted_history": [
+    "2026-12-04T16:44:10+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Developer Support Engineer, Object Storage",
+   "url": "https://jobs.dropbox.com/listing/8430026?gh_jid=8430026"
   },
   "8430062": {
    "closed_at": null,
@@ -1805,6 +1869,36 @@
    "reopened": 0,
    "title": "Senior Product Manager, Web Experience",
    "url": "https://jobs.dropbox.com/listing/8430063?gh_jid=8430063"
+  },
+  "8430106": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "strategic account executive dbx platform @ remote - us: all locations",
+   "location": "Remote - US: All locations",
+   "posted_at": "2026-12-04T14:09:31+00:00",
+   "posted_history": [
+    "2026-12-04T14:09:31+00:00"
+   ],
+   "reopened": 0,
+   "title": "Strategic Account Executive, DBX Platform",
+   "url": "https://jobs.dropbox.com/listing/8430106?gh_jid=8430106"
+  },
+  "8431856": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "compliance program manager @ remote - us: select locations",
+   "location": "Remote - US: Select locations",
+   "posted_at": "2026-12-04T17:04:20+00:00",
+   "posted_history": [
+    "2026-12-04T17:04:20+00:00"
+   ],
+   "reopened": 0,
+   "title": "Compliance Program Manager",
+   "url": "https://jobs.dropbox.com/listing/8431856?gh_jid=8431856"
   }
  }
 }

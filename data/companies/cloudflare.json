@@ -183,6 +183,10 @@
   {
    "date": "2026-12-04",
    "open": 538
+  },
+  {
+   "date": "2026-12-05",
+   "open": 539
   }
  ],
  "jobs": {
@@ -562,7 +566,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/7446310?gh_jid=7446310"
   },
   "7462504": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1042,7 +1046,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/7735836?gh_jid=7735836"
   },
   "7735965": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5016,8 +5020,23 @@
    "title": "Senior Territory Account Executive, the Baltics",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8203700?gh_jid=8203700"
   },
-  "8203740": {
+  "8203730": {
    "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "senior territory account executive central eastern europe digital natives @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-04T14:33:48+00:00",
+   "posted_history": [
+    "2026-12-04T14:33:48+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Territory Account Executive, Central Eastern Europe - Digital Natives",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8203730?gh_jid=8203730"
+  },
+  "8203740": {
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-11T11:27:30+00:00",
@@ -5062,7 +5081,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8203794?gh_jid=8203794"
   },
   "8204256": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5227,7 +5246,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8212088?gh_jid=8212088"
   },
   "8212352": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6862,7 +6881,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8268259?gh_jid=8268259"
   },
   "8268432": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -8302,7 +8321,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8331153?gh_jid=8331153"
   },
   "8331522": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-03T11:21:29+00:00",
@@ -9052,7 +9071,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8360491?gh_jid=8360491"
   },
   "8360609": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-07T10:41:11+00:00",
@@ -9333,7 +9352,7 @@
     "2026-11-13T04:23:43+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Response Engineer (Application & network security)",
+   "title": "Senior Response Engineer (SOC - Application & Network Security)",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8376867?gh_jid=8376867"
   },
   "8378849": {
@@ -9485,6 +9504,21 @@
    "reopened": 0,
    "title": "Director, Growth Sales (AI & Digital Natives)",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8383781?gh_jid=8383781"
+  },
+  "8384204": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "senior growth marketing manager @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-04T23:52:53+00:00",
+   "posted_history": [
+    "2026-12-04T23:52:53+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Growth Marketing Manager",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8384204?gh_jid=8384204"
   },
   "8384276": {
    "closed_at": null,
@@ -10642,7 +10676,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8410750?gh_jid=8410750"
   },
   "8411146": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-27T13:07:58+00:00",
@@ -10760,6 +10794,36 @@
    "reopened": 0,
    "title": "Senior Account Executive, FedCiv",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8413294?gh_jid=8413294"
+  },
+  "8413959": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "senior customer engineer shanghai @ distributed",
+   "location": "Distributed",
+   "posted_at": "2026-12-04T06:51:01+00:00",
+   "posted_history": [
+    "2026-12-04T06:51:01+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Customer Engineer (Pre-sales), Shanghai",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8413959?gh_jid=8413959"
+  },
+  "8413992": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "senior customer engineer south china @ distributed",
+   "location": "Distributed",
+   "posted_at": "2026-12-04T06:50:11+00:00",
+   "posted_history": [
+    "2026-12-04T06:50:11+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Customer Engineer (Pre-sales), South China",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8413992?gh_jid=8413992"
   },
   "8414193": {
    "closed_at": null,
@@ -11376,6 +11440,21 @@
    "title": "Procurement Sourcing Specialist",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8436642?gh_jid=8436642"
   },
+  "8437033": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "senior customer engineer strategic pursuits anz @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-04T10:08:27+00:00",
+   "posted_history": [
+    "2026-12-04T10:08:27+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Customer Engineer, Strategic Pursuits, ANZ (Based in Melbourne)",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8437033?gh_jid=8437033"
+  },
   "8438792": {
    "closed_at": null,
    "department": "",
@@ -11405,6 +11484,81 @@
    "reopened": 0,
    "title": "Senior Customer Engineer, Digital Natives",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8441875?gh_jid=8441875"
+  },
+  "8442777": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "senior enterprise account executive brazil @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-04T21:57:54+00:00",
+   "posted_history": [
+    "2026-12-04T21:57:54+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Enterprise Account Executive - Brazil",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8442777?gh_jid=8442777"
+  },
+  "8446083": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "senior network engineer @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-05T02:51:43+00:00",
+   "posted_history": [
+    "2026-12-05T02:51:43+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Network Engineer",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8446083?gh_jid=8446083"
+  },
+  "8446858": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "senior customer engineer denver las vegas utah @ distributed",
+   "location": "Distributed",
+   "posted_at": "2026-12-04T19:37:31+00:00",
+   "posted_history": [
+    "2026-12-04T19:37:31+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Customer Engineer, Denver/Las Vegas/Utah",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8446858?gh_jid=8446858"
+  },
+  "8447364": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "senior customer engineer enterprise nyc metro @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-04T19:17:43+00:00",
+   "posted_history": [
+    "2026-12-04T19:17:43+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Customer Engineer, Enterprise - NYC Metro",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8447364?gh_jid=8447364"
+  },
+  "8447642": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "senior customer engineer enterprise philadelphia @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-04T19:19:17+00:00",
+   "posted_history": [
+    "2026-12-04T19:19:17+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Customer Engineer, Enterprise - Philadelphia",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8447642?gh_jid=8447642"
   }
  }
 }

@@ -183,6 +183,10 @@
   {
    "date": "2026-12-04",
    "open": 31
+  },
+  {
+   "date": "2026-12-05",
+   "open": 30
   }
  ],
  "jobs": {
@@ -397,7 +401,7 @@
    "url": "https://jobs.ashbyhq.com/linear/6dd5500a-4bd4-4f57-ba09-7b07acefecf4"
   },
   "7ee0355b-85dd-4019-8e7f-8f3f38dc17cb": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "GTM",
    "evergreen": false,
    "first_seen": "2026-11-07T10:41:11+00:00",

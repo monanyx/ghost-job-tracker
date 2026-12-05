@@ -183,6 +183,10 @@
   {
    "date": "2026-12-04",
    "open": 428
+  },
+  {
+   "date": "2026-12-05",
+   "open": 432
   }
  ],
  "jobs": {
@@ -4897,7 +4901,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8200824"
   },
   "8201176": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5872,7 +5876,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8239148"
   },
   "8239745": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -8886,6 +8890,21 @@
    "title": "Senior Relationship Account Manager",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8392313"
   },
+  "8393141": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "senior financial analyst @ austin; new york city; palo alto",
+   "location": "Austin; New York City; Palo Alto",
+   "posted_at": "2026-12-04T21:50:51+00:00",
+   "posted_history": [
+    "2026-12-04T21:50:51+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Financial Analyst",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8393141"
+  },
   "8393203": {
    "closed_at": null,
    "department": "",
@@ -9221,8 +9240,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-21T11:47:59+00:00",
-   "fp": "senior solutions architect application modernisation @ cork, ireland; dublin",
-   "location": "Cork, Ireland; Dublin",
+   "fp": "senior solutions architect application modernisation @ cork, ireland; dublin; london",
+   "location": "Cork, Ireland; Dublin; London",
    "posted_at": "2026-11-20T12:42:14+00:00",
    "posted_history": [
     "2026-11-20T12:42:14+00:00"
@@ -9656,8 +9675,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
-   "fp": "manager solutions architecture @ mumbai",
-   "location": "Mumbai",
+   "fp": "manager solutions architecture @ bengaluru",
+   "location": "Bengaluru",
    "posted_at": "2026-11-30T15:25:37+00:00",
    "posted_history": [
     "2026-11-30T15:25:37+00:00"
@@ -9861,6 +9880,21 @@
    "title": "Account Development Representative",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8433369"
   },
+  "8433616": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "senior solutions architect @ barcelona",
+   "location": "Barcelona",
+   "posted_at": "2026-12-04T16:10:36+00:00",
+   "posted_history": [
+    "2026-12-04T16:10:36+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Solutions Architect",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8433616"
+  },
   "8435738": {
    "closed_at": null,
    "department": "",
@@ -9951,6 +9985,21 @@
    "title": "Senior Enterprise Account Executive, Acquisition (PubSec)",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8439758"
   },
+  "8440363": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "manager executive assistant product technology @ united states",
+   "location": "United States",
+   "posted_at": "2026-12-04T21:52:48+00:00",
+   "posted_history": [
+    "2026-12-04T21:52:48+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manager, Executive Assistant, Product & Technology",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8440363"
+  },
   "8443388": {
    "closed_at": null,
    "department": "",
@@ -9965,6 +10014,51 @@
    "reopened": 0,
    "title": "Senior Director, Product Analytics",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8443388"
+  },
+  "8446535": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "commercial account manager french speaking @ dublin, ireland",
+   "location": "Dublin, Ireland",
+   "posted_at": "2026-12-04T15:49:27+00:00",
+   "posted_history": [
+    "2026-12-04T15:49:27+00:00"
+   ],
+   "reopened": 0,
+   "title": "Commercial Account Manager - French Speaking",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8446535"
+  },
+  "8447084": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "associate solutions architect @ dublin, ireland",
+   "location": "Dublin, Ireland",
+   "posted_at": "2026-12-04T18:38:38+00:00",
+   "posted_history": [
+    "2026-12-04T18:38:38+00:00"
+   ],
+   "reopened": 0,
+   "title": "Associate Solutions Architect",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8447084"
+  },
+  "8447129": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "regional director commercial account management @ dublin, ireland",
+   "location": "Dublin, Ireland",
+   "posted_at": "2026-12-04T17:08:17+00:00",
+   "posted_history": [
+    "2026-12-04T17:08:17+00:00"
+   ],
+   "reopened": 0,
+   "title": "Regional Director, Commercial Account Management",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8447129"
   }
  }
 }

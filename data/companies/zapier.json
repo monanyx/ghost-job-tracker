@@ -183,6 +183,10 @@
   {
    "date": "2026-12-04",
    "open": 7
+  },
+  {
+   "date": "2026-12-05",
+   "open": 6
   }
  ],
  "jobs": {
@@ -233,7 +237,7 @@
    "url": "https://jobs.ashbyhq.com/zapier/3d1b1dbc-36ae-4acc-afff-e83fdf4d0280"
   },
   "45b2c110-f8e0-497a-914c-72fddf447ed0": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "Sales",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",

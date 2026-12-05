@@ -183,9 +183,28 @@
   {
    "date": "2026-12-04",
    "open": 27
+  },
+  {
+   "date": "2026-12-05",
+   "open": 27
   }
  ],
  "jobs": {
+  "7758690": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "senior business audit manager @ berlin",
+   "location": "Berlin",
+   "posted_at": "2026-03-26T16:48:29+00:00",
+   "posted_history": [
+    "2026-03-26T16:48:29+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Business Audit Manager",
+   "url": "https://n26.com/en-eu/careers/positions/7758690?gh_jid=7758690"
+  },
   "7768035": {
    "closed_at": "2026-10-28T10:01:46+00:00",
    "department": "",
@@ -1132,7 +1151,7 @@
    "url": "https://n26.com/en-eu/careers/positions/8355016?gh_jid=8355016"
   },
   "8355849": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-25T13:30:19+00:00",

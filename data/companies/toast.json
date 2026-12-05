@@ -183,6 +183,10 @@
   {
    "date": "2026-12-04",
    "open": 292
+  },
+  {
+   "date": "2026-12-05",
+   "open": 293
   }
  ],
  "jobs": {
@@ -922,7 +926,7 @@
    "url": "https://careers.toasttab.com/jobs?gh_jid=7819344"
   },
   "7822496": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1237,7 +1241,7 @@
    "url": "https://careers.toasttab.com/jobs?gh_jid=7851539"
   },
   "7861725": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2632,7 +2636,7 @@
    "url": "https://careers.toasttab.com/jobs?gh_jid=8109211"
   },
   "8109795": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2662,7 +2666,7 @@
    "url": "https://careers.toasttab.com/jobs?gh_jid=8111787"
   },
   "8118757": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3215,6 +3219,21 @@
    "reopened": 0,
    "title": "Principal Software Engineer, International Integrations",
    "url": "https://careers.toasttab.com/jobs?gh_jid=8165076"
+  },
+  "8167216": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "software engineer toast delivery services @ remote, us",
+   "location": "Remote, US",
+   "posted_at": "2026-12-04T20:17:13+00:00",
+   "posted_history": [
+    "2026-12-04T20:17:13+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Engineer, Toast Delivery Services",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8167216"
   },
   "8167218": {
    "closed_at": "2026-11-12T11:51:19+00:00",
@@ -5152,7 +5171,7 @@
    "url": "https://careers.toasttab.com/jobs?gh_jid=8258811"
   },
   "8259169": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5587,7 +5606,7 @@
    "url": "https://careers.toasttab.com/jobs?gh_jid=8265668"
   },
   "8267000": {
-   "closed_at": "2026-11-17T12:29:08+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-21T08:53:29+00:00",
@@ -5597,7 +5616,7 @@
    "posted_history": [
     "2026-10-20T21:41:55+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Staff Engineer, Cloud Security",
    "url": "https://careers.toasttab.com/jobs?gh_jid=8267000"
   },
@@ -6427,7 +6446,7 @@
    "url": "https://careers.toasttab.com/jobs?gh_jid=8300834"
   },
   "8301214": {
-   "closed_at": "2026-11-10T11:47:05+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-07T10:41:11+00:00",
@@ -6437,7 +6456,7 @@
    "posted_history": [
     "2026-11-06T16:47:20+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Senior Software Engineer, Business Map",
    "url": "https://careers.toasttab.com/jobs?gh_jid=8301214"
   },
@@ -6922,7 +6941,7 @@
    "url": "https://careers.toasttab.com/jobs?gh_jid=8311088"
   },
   "8311872": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-23T08:50:35+00:00",
@@ -7882,7 +7901,7 @@
    "url": "https://careers.toasttab.com/jobs?gh_jid=8345739"
   },
   "8345741": {
-   "closed_at": "2026-11-16T12:03:27+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-06T11:30:42+00:00",
@@ -7892,7 +7911,7 @@
    "posted_history": [
     "2026-11-06T10:53:41+00:00"
    ],
-   "reopened": 2,
+   "reopened": 3,
    "title": "Senior Software Engineer, Applied AI",
    "url": "https://careers.toasttab.com/jobs?gh_jid=8345741"
   },
@@ -9502,7 +9521,7 @@
    "url": "https://careers.toasttab.com/jobs?gh_jid=8383075"
   },
   "8383535": {
-   "closed_at": "2026-11-20T12:11:54+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-14T10:56:25+00:00",
@@ -9512,7 +9531,7 @@
    "posted_history": [
     "2026-11-13T22:27:28+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Principal Product Manager - Catering & Events",
    "url": "https://careers.toasttab.com/jobs?gh_jid=8383535"
   },
@@ -10732,7 +10751,7 @@
    "url": "https://careers.toasttab.com/jobs?gh_jid=8412192"
   },
   "8412205": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-24T14:17:17+00:00",
@@ -11066,14 +11085,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-03T03:08:35+00:00",
-   "fp": "territory account executive smb easton pa @ easton, pa",
-   "location": "Easton, PA ",
+   "fp": "territory account executive smb allentown pa @ allentown, pa",
+   "location": "Allentown, PA ",
    "posted_at": "2026-12-02T18:08:36+00:00",
    "posted_history": [
     "2026-12-02T18:08:36+00:00"
    ],
    "reopened": 0,
-   "title": "Territory Account Executive, SMB - Easton, PA",
+   "title": "Territory Account Executive, SMB - Allentown, PA",
    "url": "https://careers.toasttab.com/jobs?gh_jid=8437988"
   },
   "8438081": {
@@ -11241,6 +11260,21 @@
    "title": "Territory Account Executive, Retail - Springfield, OR",
    "url": "https://careers.toasttab.com/jobs?gh_jid=8442255"
   },
+  "8442991": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "senior product manager segment lead @ remote, us",
+   "location": "Remote, US ",
+   "posted_at": "2026-12-04T20:12:06+00:00",
+   "posted_history": [
+    "2026-12-04T20:12:06+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Manager - Segment Lead",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8442991"
+  },
   "8443042": {
    "closed_at": null,
    "department": "",
@@ -11285,6 +11319,36 @@
    "reopened": 0,
    "title": "Bilingual Strategic Cuisines Inside Account Executive (Mandarin)",
    "url": "https://careers.toasttab.com/jobs?gh_jid=8444176"
+  },
+  "8446475": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "senior software engineer application infrastructure @ dublin, ireland",
+   "location": "Dublin, Ireland",
+   "posted_at": "2026-12-04T14:08:30+00:00",
+   "posted_history": [
+    "2026-12-04T14:08:30+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Software Engineer, Application Infrastructure",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8446475"
+  },
+  "8447367": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "territory account executive retail staunton va @ staunton, va",
+   "location": "Staunton, VA",
+   "posted_at": "2026-12-04T17:39:19+00:00",
+   "posted_history": [
+    "2026-12-04T17:39:19+00:00"
+   ],
+   "reopened": 0,
+   "title": "Territory Account Executive, Retail- Staunton, VA",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8447367"
   }
  }
 }

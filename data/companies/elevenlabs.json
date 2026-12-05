@@ -183,6 +183,10 @@
   {
    "date": "2026-12-04",
    "open": 96
+  },
+  {
+   "date": "2026-12-05",
+   "open": 95
   }
  ],
  "jobs": {
@@ -1660,7 +1664,7 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/71cf2fcc-ec19-45dd-b6c6-439f702779bb"
   },
   "71fe2339-de89-41f6-afd3-e1daa05e7fa1": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "Legal",
    "evergreen": false,
    "first_seen": "2026-11-20T12:11:54+00:00",
@@ -2255,7 +2259,7 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/969bbf7d-037c-4965-812e-442105ce58c1"
   },
   "974c2288-d49d-4f05-8d74-0feb08445637": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "Growth",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2515,6 +2519,21 @@
    "title": "Account Manager - India",
    "url": "https://jobs.ashbyhq.com/ElevenLabs/a571b8e4-8176-4e31-aab6-2287ee810236"
   },
+  "a58cd00b-3bc3-4c2b-a1ee-cf6c36068a77": {
+   "closed_at": null,
+   "department": "Revenue",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "account executive brazil mid market @ brazil",
+   "location": "Brazil",
+   "posted_at": "2026-12-04T14:19:20+00:00",
+   "posted_history": [
+    "2026-12-04T14:19:20+00:00"
+   ],
+   "reopened": 0,
+   "title": "Account Executive - Brazil - Mid Market",
+   "url": "https://jobs.ashbyhq.com/ElevenLabs/a58cd00b-3bc3-4c2b-a1ee-cf6c36068a77"
+  },
   "a5a999e3-17f6-4f1f-aef3-bab73518244a": {
    "closed_at": "2026-11-05T11:30:12+00:00",
    "department": "Revenue",
@@ -2577,17 +2596,18 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/a89a7892-3d9d-40ab-a3f1-1c6ed1f7b84f"
   },
   "aac94946-449f-4822-8299-2c0c19cf6a7d": {
-   "closed_at": "2026-11-27T13:07:58+00:00",
+   "closed_at": null,
    "department": "Revenue",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
    "fp": "sales development anz @ australia",
    "location": "Australia",
-   "posted_at": "2026-09-03T06:10:35+00:00",
+   "posted_at": "2026-12-04T13:48:22+00:00",
    "posted_history": [
-    "2026-09-03T06:10:35+00:00"
+    "2026-09-03T06:10:35+00:00",
+    "2026-12-04T13:48:22+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Sales Development - ANZ",
    "url": "https://jobs.ashbyhq.com/ElevenLabs/aac94946-449f-4822-8299-2c0c19cf6a7d"
   },
@@ -3620,7 +3640,7 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/f090d901-2305-4e72-b09d-32b7e2e0ca49"
   },
   "f0d1e869-4874-45af-9bc3-81479d88565b": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "Revenue",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",

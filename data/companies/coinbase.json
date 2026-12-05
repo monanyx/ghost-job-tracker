@@ -183,6 +183,10 @@
   {
    "date": "2026-12-04",
    "open": 265
+  },
+  {
+   "date": "2026-12-05",
+   "open": 259
   }
  ],
  "jobs": {
@@ -637,7 +641,7 @@
    "url": "https://www.coinbase.com/careers/positions/7984814?gh_jid=7984814"
   },
   "7985187": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1522,7 +1526,7 @@
    "url": "https://www.coinbase.com/careers/positions/8114684?gh_jid=8114684"
   },
   "8114877": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1717,7 +1721,7 @@
    "url": "https://www.coinbase.com/careers/positions/8147663?gh_jid=8147663"
   },
   "8147693": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-26T13:10:16+00:00",
@@ -3142,7 +3146,7 @@
    "url": "https://www.coinbase.com/careers/positions/8238602?gh_jid=8238602"
   },
   "8238630": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3502,7 +3506,7 @@
    "url": "https://www.coinbase.com/careers/positions/8260302?gh_jid=8260302"
   },
   "8260306": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3892,18 +3896,18 @@
    "url": "https://www.coinbase.com/careers/positions/8301285?gh_jid=8301285"
   },
   "8302189": {
-   "closed_at": "2026-11-21T11:47:59+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-20T08:53:12+00:00",
-   "fp": "staff software enginer backend payments platform @ remote - usa",
+   "fp": "staff software engineer backend finhub @ remote - usa",
    "location": "Remote - USA",
    "posted_at": "2026-10-19T22:14:33+00:00",
    "posted_history": [
     "2026-10-19T22:14:33+00:00"
    ],
-   "reopened": 0,
-   "title": "Staff Software Enginer, Backend - Payments Platform",
+   "reopened": 1,
+   "title": "Staff Software Engineer, Backend - FinHub (Financial & Compliance Control)",
    "url": "https://www.coinbase.com/careers/positions/8302189?gh_jid=8302189"
   },
   "8304034": {
@@ -4046,14 +4050,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-29T10:25:29+00:00",
-   "fp": "senior enterprise product manager fp a @ remote - usa",
+   "fp": "product manager ii fp a @ remote - usa",
    "location": "Remote - USA",
    "posted_at": "2026-10-28T16:42:11+00:00",
    "posted_history": [
     "2026-10-28T16:42:11+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Enterprise Product Manager, FP&A",
+   "title": "Product Manager II, FP&A",
    "url": "https://www.coinbase.com/careers/positions/8318557?gh_jid=8318557"
   },
   "8318599": {
@@ -4942,7 +4946,7 @@
    "url": "https://www.coinbase.com/careers/positions/8346073?gh_jid=8346073"
   },
   "8346266": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-03T11:21:29+00:00",
@@ -5167,7 +5171,7 @@
    "url": "https://www.coinbase.com/careers/positions/8351165?gh_jid=8351165"
   },
   "8351170": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-05T11:30:12+00:00",
@@ -5827,7 +5831,7 @@
    "url": "https://www.coinbase.com/careers/positions/8412539?gh_jid=8412539"
   },
   "8414888": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-26T13:10:16+00:00",
@@ -5992,7 +5996,7 @@
    "url": "https://www.coinbase.com/careers/positions/8417630?gh_jid=8417630"
   },
   "8417917": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-26T13:10:16+00:00",
@@ -6065,6 +6069,21 @@
    "reopened": 0,
    "title": "Staff Software Engineer, Security Platform",
    "url": "https://www.coinbase.com/careers/positions/8431811?gh_jid=8431811"
+  },
+  "8432022": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "counsel institutional @ remote - usa",
+   "location": "Remote - USA",
+   "posted_at": "2026-12-04T21:06:14+00:00",
+   "posted_history": [
+    "2026-12-04T21:06:14+00:00"
+   ],
+   "reopened": 0,
+   "title": "Counsel, Institutional",
+   "url": "https://www.coinbase.com/careers/positions/8432022?gh_jid=8432022"
   },
   "8434534": {
    "closed_at": null,
@@ -6290,6 +6309,21 @@
    "reopened": 0,
    "title": "Staff Product Designer, Equities & Options",
    "url": "https://www.coinbase.com/careers/positions/8439583?gh_jid=8439583"
+  },
+  "8443733": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "software engineer @ remote - usa",
+   "location": "Remote - USA",
+   "posted_at": "2026-12-04T16:46:04+00:00",
+   "posted_history": [
+    "2026-12-04T16:46:04+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Engineer",
+   "url": "https://www.coinbase.com/careers/positions/8443733?gh_jid=8443733"
   }
  }
 }

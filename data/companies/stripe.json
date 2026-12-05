@@ -183,6 +183,10 @@
   {
    "date": "2026-12-04",
    "open": 761
+  },
+  {
+   "date": "2026-12-05",
+   "open": 750
   }
  ],
  "jobs": {
@@ -1057,7 +1061,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=7553098"
   },
   "7554002": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2227,18 +2231,18 @@
    "url": "https://stripe.com/jobs/search?gh_jid=7930343"
   },
   "7939868": {
-   "closed_at": "2026-10-24T08:24:32+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "staff software engineer machine learning platform @ san francisco, seattle",
-   "location": "San Francisco, Seattle",
+   "fp": "staff engineer ml platform @ san francisco, seattle, new york city",
+   "location": "San Francisco, Seattle, New York City",
    "posted_at": "2026-06-02T14:50:40+00:00",
    "posted_history": [
     "2026-06-02T14:50:40+00:00"
    ],
-   "reopened": 0,
-   "title": "Staff Software Engineer, Machine Learning Platform",
+   "reopened": 1,
+   "title": "Staff Engineer, ML Platform",
    "url": "https://stripe.com/jobs/search?gh_jid=7939868"
   },
   "7943804": {
@@ -3952,7 +3956,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8077887"
   },
   "8077971": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-07T10:41:11+00:00",
@@ -4597,7 +4601,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8112959"
   },
   "8113100": {
-   "closed_at": "2026-11-14T10:56:25+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4607,7 +4611,7 @@
    "posted_history": [
     "2026-08-06T20:31:14+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Data Scientist, Fraud",
    "url": "https://stripe.com/jobs/search?gh_jid=8113100"
   },
@@ -6877,7 +6881,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8172508"
   },
   "8172510": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -8032,7 +8036,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8189015"
   },
   "8189018": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -8692,7 +8696,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8196283"
   },
   "8196288": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -10897,7 +10901,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8241288"
   },
   "8241292": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -12412,7 +12416,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8275556"
   },
   "8275558": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-29T10:25:29+00:00",
@@ -13011,6 +13015,21 @@
    "title": "Sales Manager, Platforms - UK & Ireland",
    "url": "https://stripe.com/jobs/search?gh_jid=8289414"
   },
+  "8289422": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "frontend engineer payments risk @ n/a",
+   "location": "N/A",
+   "posted_at": "2026-12-04T16:33:00+00:00",
+   "posted_history": [
+    "2026-12-04T16:33:00+00:00"
+   ],
+   "reopened": 0,
+   "title": "Frontend Engineer, Payments & Risk",
+   "url": "https://stripe.com/jobs/search?gh_jid=8289422"
+  },
   "8289847": {
    "closed_at": "2026-11-03T11:21:29+00:00",
    "department": "",
@@ -13040,6 +13059,21 @@
    "reopened": 0,
    "title": "Staff Software Engineer, Code Forge",
    "url": "https://stripe.com/jobs/search?gh_jid=8293644"
+  },
+  "8293768": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "manager professional services @ mexico city",
+   "location": "Mexico City",
+   "posted_at": "2026-11-10T21:51:09+00:00",
+   "posted_history": [
+    "2026-11-10T21:51:09+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manager, Professional Services",
+   "url": "https://stripe.com/jobs/search?gh_jid=8293768"
   },
   "8293770": {
    "closed_at": null,
@@ -13267,7 +13301,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8303870"
   },
   "8304725": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-22T08:55:54+00:00",
@@ -13537,7 +13571,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8315954"
   },
   "8315956": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-11T11:27:30+00:00",
@@ -13732,7 +13766,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8319459"
   },
   "8319461": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-11T11:27:30+00:00",
@@ -14002,7 +14036,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8326098"
   },
   "8326105": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-04T11:35:04+00:00",
@@ -15067,7 +15101,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8346417"
   },
   "8346778": {
-   "closed_at": "2026-11-24T14:17:17+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-03T11:21:29+00:00",
@@ -15077,12 +15111,12 @@
    "posted_history": [
     "2026-11-02T18:49:07+00:00"
    ],
-   "reopened": 1,
+   "reopened": 2,
    "title": "Data Scientist, FX Quantitative Research",
    "url": "https://stripe.com/jobs/search?gh_jid=8346778"
   },
   "8346831": {
-   "closed_at": "2026-11-24T14:17:17+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-03T11:21:29+00:00",
@@ -15092,7 +15126,7 @@
    "posted_history": [
     "2026-11-02T18:54:08+00:00"
    ],
-   "reopened": 1,
+   "reopened": 2,
    "title": "Data Scientist, FX Quantitative Research",
    "url": "https://stripe.com/jobs/search?gh_jid=8346831"
   },
@@ -15547,7 +15581,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8354566"
   },
   "8354572": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-12T11:51:19+00:00",
@@ -15877,7 +15911,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8360332"
   },
   "8361184": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-10T11:47:05+00:00",
@@ -16222,7 +16256,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8383460"
   },
   "8383464": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-19T12:10:18+00:00",
@@ -16370,6 +16404,21 @@
    "reopened": 0,
    "title": "Payment Advisory Partnerships Lead, Americas",
    "url": "https://stripe.com/jobs/search?gh_jid=8386606"
+  },
+  "8386608": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "people process optimization specialist @ us-remote; us-chicago; us-illinois; ca-remote; ca-toronto",
+   "location": "US-Remote; US-Chicago; US-Illinois; CA-Remote; CA-Toronto",
+   "posted_at": "2026-12-04T17:55:46+00:00",
+   "posted_history": [
+    "2026-12-04T17:55:46+00:00"
+   ],
+   "reopened": 0,
+   "title": "People Process Optimization Specialist",
+   "url": "https://stripe.com/jobs/search?gh_jid=8386608"
   },
   "8386610": {
    "closed_at": null,
@@ -17227,7 +17276,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8417067"
   },
   "8417785": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-26T13:10:16+00:00",
@@ -17302,7 +17351,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8420599"
   },
   "8421000": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-28T12:22:48+00:00",
@@ -17317,7 +17366,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8421000"
   },
   "8421091": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-28T12:22:48+00:00",
@@ -17377,7 +17426,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8421263"
   },
   "8421367": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-28T12:22:48+00:00",
@@ -17392,7 +17441,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8421367"
   },
   "8421387": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-28T12:22:48+00:00",
@@ -17422,7 +17471,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8421413"
   },
   "8421434": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-28T12:22:48+00:00",
@@ -17510,6 +17559,21 @@
    "reopened": 0,
    "title": "Executive Briefing Manager",
    "url": "https://stripe.com/jobs/search?gh_jid=8430966"
+  },
+  "8431441": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "technical program manager security @ nyc-privy",
+   "location": "NYC-Privy",
+   "posted_at": "2026-12-04T18:13:21+00:00",
+   "posted_history": [
+    "2026-12-04T18:13:21+00:00"
+   ],
+   "reopened": 0,
+   "title": "Technical Program Manager, Security",
+   "url": "https://stripe.com/jobs/search?gh_jid=8431441"
   },
   "8432344": {
    "closed_at": null,
@@ -17600,6 +17664,21 @@
    "reopened": 0,
    "title": "Administrative Coordinator",
    "url": "https://stripe.com/jobs/search?gh_jid=8442867"
+  },
+  "8447249": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "product lead authorization boost @ new york, seattle, san francisco, us - remote",
+   "location": "New York, Seattle, San Francisco, US - Remote",
+   "posted_at": "2026-12-04T19:44:20+00:00",
+   "posted_history": [
+    "2026-12-04T19:44:20+00:00"
+   ],
+   "reopened": 0,
+   "title": "Product Lead, Authorization Boost",
+   "url": "https://stripe.com/jobs/search?gh_jid=8447249"
   }
  }
 }

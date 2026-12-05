@@ -183,6 +183,10 @@
   {
    "date": "2026-12-04",
    "open": 48
+  },
+  {
+   "date": "2026-12-05",
+   "open": 48
   }
  ],
  "jobs": {
@@ -667,7 +671,7 @@
    "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8177488"
   },
   "8177490": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1581,6 +1585,21 @@
    "title": "Data Scientist",
    "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8399965"
   },
+  "8399975": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "field quality engineer iii @ new york, new york",
+   "location": "New York, New York",
+   "posted_at": "2026-12-04T20:46:31+00:00",
+   "posted_history": [
+    "2026-12-04T20:46:31+00:00"
+   ],
+   "reopened": 0,
+   "title": "Field Quality Engineer III",
+   "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8399975"
+  },
   "8399977": {
    "closed_at": null,
    "department": "",
@@ -1612,7 +1631,7 @@
    "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8399981"
   },
   "8401009": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-20T12:11:54+00:00",
@@ -1730,6 +1749,21 @@
    "reopened": 0,
    "title": "Associate Production Director",
    "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8414009"
+  },
+  "8414013": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "data scientist @ new york, new york",
+   "location": "New York, New York",
+   "posted_at": "2026-12-04T18:37:02+00:00",
+   "posted_history": [
+    "2026-12-04T18:37:02+00:00"
+   ],
+   "reopened": 0,
+   "title": "Data Scientist",
+   "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8414013"
   },
   "8414015": {
    "closed_at": null,

@@ -183,6 +183,10 @@
   {
    "date": "2026-12-04",
    "open": 249
+  },
+  {
+   "date": "2026-12-05",
+   "open": 247
   }
  ],
  "jobs": {
@@ -382,7 +386,7 @@
    "url": "https://jobs.lever.co/zoox/06f146c2-25f6-40fd-8393-4f92ce518929"
   },
   "07f0834f-06ec-44c7-a24b-3efa08589d38": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "Software Platforms and Product",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3277,7 +3281,7 @@
    "url": "https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20"
   },
   "8befaec7-bb9f-4cf3-a48c-46b5e3886bf3": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "Product and Experience",
    "evergreen": false,
    "first_seen": "2026-10-22T08:55:54+00:00",

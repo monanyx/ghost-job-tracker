@@ -183,6 +183,10 @@
   {
    "date": "2026-12-04",
    "open": 58
+  },
+  {
+   "date": "2026-12-05",
+   "open": 58
   }
  ],
  "jobs": {
@@ -1192,7 +1196,7 @@
    "url": "https://careers.duolingo.com/jobs/8922037002?gh_jid=8922037002"
   },
   "8927565002": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-04T11:35:04+00:00",
@@ -1520,6 +1524,21 @@
    "reopened": 0,
    "title": "Learning Designer, Indian Languages",
    "url": "https://careers.duolingo.com/jobs/8971749002?gh_jid=8971749002"
+  },
+  "8973067002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "staff product manager conversational ai @ new york, ny; pittsburgh, pa",
+   "location": "New York, NY; Pittsburgh, PA",
+   "posted_at": "2026-12-04T20:52:06+00:00",
+   "posted_history": [
+    "2026-12-04T20:52:06+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Product Manager, Conversational AI",
+   "url": "https://careers.duolingo.com/jobs/8973067002?gh_jid=8973067002"
   }
  }
 }

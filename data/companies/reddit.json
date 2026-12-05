@@ -183,6 +183,10 @@
   {
    "date": "2026-12-04",
    "open": 163
+  },
+  {
+   "date": "2026-12-05",
+   "open": 171
   }
  ],
  "jobs": {
@@ -307,7 +311,7 @@
    "url": "https://job-boards.greenhouse.io/reddit/jobs/7131934"
   },
   "7330347": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -697,7 +701,7 @@
    "url": "https://job-boards.greenhouse.io/reddit/jobs/8010425"
   },
   "8011428": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-04T11:35:04+00:00",
@@ -1286,15 +1290,30 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-22T08:55:54+00:00",
-   "fp": "senior data scientist safety enforcement @ remote - united states",
+   "fp": "senior data scientist safety @ remote - united states",
    "location": "Remote - United States",
    "posted_at": "2026-10-21T23:07:25+00:00",
    "posted_history": [
     "2026-10-21T23:07:25+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Data Scientist, Safety Enforcement",
+   "title": "Senior Data Scientist, Safety",
    "url": "https://job-boards.greenhouse.io/reddit/jobs/8110339"
+  },
+  "8114666": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "client partner startups @ san francisco, ca",
+   "location": "San Francisco, CA",
+   "posted_at": "2026-08-10T20:03:50+00:00",
+   "posted_history": [
+    "2026-08-10T20:03:50+00:00"
+   ],
+   "reopened": 0,
+   "title": "Client Partner, Startups",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8114666"
   },
   "8120503": {
    "closed_at": "2026-11-04T11:35:04+00:00",
@@ -1702,18 +1721,18 @@
    "url": "https://job-boards.greenhouse.io/reddit/jobs/8168390"
   },
   "8171546": {
-   "closed_at": "2026-12-04T04:49:01+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "senior client account manager app dev enterprise @ new york city, ny",
+   "fp": "senior client account executive @ new york city, ny",
    "location": "New York City, NY",
    "posted_at": "2026-09-09T21:26:15+00:00",
    "posted_history": [
     "2026-09-09T21:26:15+00:00"
    ],
-   "reopened": 0,
-   "title": "Senior Client Account Manager, App Dev Enterprise",
+   "reopened": 1,
+   "title": "Senior Client Account Executive (B2C Services)",
    "url": "https://job-boards.greenhouse.io/reddit/jobs/8171546"
   },
   "8172457": {
@@ -2016,6 +2035,21 @@
    "title": "Lead Client Partner, Global Strategic Accounts (Tech)",
    "url": "https://job-boards.greenhouse.io/reddit/jobs/8196302"
   },
+  "8196990": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "senior client partner startups @ san francisco, ca",
+   "location": "San Francisco, CA",
+   "posted_at": "2026-09-14T19:22:46+00:00",
+   "posted_history": [
+    "2026-09-14T19:22:46+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Client Partner, Startups",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8196990"
+  },
   "8198102": {
    "closed_at": "2026-11-20T12:11:54+00:00",
    "department": "",
@@ -2197,7 +2231,7 @@
    "url": "https://job-boards.greenhouse.io/reddit/jobs/8226397"
   },
   "8234154": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2703,7 +2737,7 @@
     "2026-10-19T18:38:16+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Client Partner, Mid-Market Sales (Goods)",
+   "title": "Senior Client Partner, Mid-Market Sales (Signature Goods)",
    "url": "https://job-boards.greenhouse.io/reddit/jobs/8293700"
   },
   "8299781": {
@@ -2917,18 +2951,18 @@
    "url": "https://job-boards.greenhouse.io/reddit/jobs/8319764"
   },
   "8329278": {
-   "closed_at": "2026-11-13T11:35:01+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-29T10:25:29+00:00",
-   "fp": "client partner mid market sales @ san francisco, ca",
+   "fp": "client account manager startups @ san francisco, ca",
    "location": "San Francisco, CA",
    "posted_at": "2026-10-28T20:27:12+00:00",
    "posted_history": [
     "2026-10-28T20:27:12+00:00"
    ],
-   "reopened": 0,
-   "title": "Client Partner, Mid-Market Sales (B2B Services - Acquisitions)",
+   "reopened": 1,
+   "title": "Client Account Manager, Startups",
    "url": "https://job-boards.greenhouse.io/reddit/jobs/8329278"
   },
   "8329520": {
@@ -3187,7 +3221,7 @@
    "url": "https://job-boards.greenhouse.io/reddit/jobs/8359289"
   },
   "8360267": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-07T10:41:11+00:00",
@@ -3860,6 +3894,126 @@
    "reopened": 0,
    "title": "Engineering Manager, Ad Formats Foundation",
    "url": "https://job-boards.greenhouse.io/reddit/jobs/8444076"
+  },
+  "8444116": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "client account executive mid market @ new york city, ny",
+   "location": "New York City, NY",
+   "posted_at": "2026-12-04T23:24:14+00:00",
+   "posted_history": [
+    "2026-12-04T23:24:14+00:00"
+   ],
+   "reopened": 0,
+   "title": "Client Account Executive, Mid-Market (B2C Services)",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8444116"
+  },
+  "8444505": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "senior client account executive mid market @ new york city, ny",
+   "location": "New York City, NY",
+   "posted_at": "2026-12-04T18:58:48+00:00",
+   "posted_history": [
+    "2026-12-04T18:58:48+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Client Account Executive, Mid-Market (Shopping Goods)",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8444505"
+  },
+  "8446490": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "senior account executive app dev apac @ remote - singapore",
+   "location": "Remote - Singapore",
+   "posted_at": "2026-12-04T15:02:33+00:00",
+   "posted_history": [
+    "2026-12-04T15:02:33+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Account Executive App Dev, APAC",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8446490"
+  },
+  "8446492": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "senior client account manager app dev apac @ remote - singapore",
+   "location": "Remote - Singapore",
+   "posted_at": "2026-12-04T14:48:44+00:00",
+   "posted_history": [
+    "2026-12-04T14:48:44+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Client Account Manager App Dev, APAC",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8446492"
+  },
+  "8446496": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "senior client partner app dev apac @ remote - singapore",
+   "location": "Remote - Singapore",
+   "posted_at": "2026-12-04T14:43:05+00:00",
+   "posted_history": [
+    "2026-12-04T14:43:05+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Client Partner App Dev, APAC",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8446496"
+  },
+  "8446502": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "senior manager app dev apac @ remote - singapore",
+   "location": "Remote - Singapore",
+   "posted_at": "2026-12-04T14:34:57+00:00",
+   "posted_history": [
+    "2026-12-04T14:34:57+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Manager App Dev, APAC",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8446502"
+  },
+  "8446546": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "senior manager growth marketing strategy analytics @ remote - united states",
+   "location": "Remote - United States",
+   "posted_at": "2026-12-04T14:40:55+00:00",
+   "posted_history": [
+    "2026-12-04T14:40:55+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Manager, Growth Marketing Strategy & Analytics",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8446546"
+  },
+  "8448397": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "senior client account executive mid market @ los angeles, ca",
+   "location": "Los Angeles, CA",
+   "posted_at": "2026-12-04T22:46:29+00:00",
+   "posted_history": [
+    "2026-12-04T22:46:29+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Client Account Executive, Mid-Market (B2C Services)",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8448397"
   }
  }
 }

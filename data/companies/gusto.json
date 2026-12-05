@@ -183,6 +183,10 @@
   {
    "date": "2026-12-04",
    "open": 83
+  },
+  {
+   "date": "2026-12-05",
+   "open": 84
   }
  ],
  "jobs": {
@@ -862,7 +866,7 @@
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8077301"
   },
   "8078212": {
-   "closed_at": null,
+   "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1282,7 +1286,7 @@
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8168907"
   },
   "8174849": {
-   "closed_at": "2026-11-11T11:27:30+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1292,7 +1296,7 @@
    "posted_history": [
     "2026-09-09T18:39:49+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Senior Compensation Manager",
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8174849"
   },
@@ -2531,8 +2535,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-04T04:49:01+00:00",
-   "fp": "cx business recruiter @ scottsdale, az - hybrid",
-   "location": "Scottsdale, AZ - Hybrid",
+   "fp": "cx business recruiter @ atlanta, ga - hybrid; scottsdale, az - hybrid",
+   "location": "Atlanta, GA - Hybrid; Scottsdale, AZ - Hybrid",
    "posted_at": "2026-12-04T03:46:23+00:00",
    "posted_history": [
     "2026-12-04T03:46:23+00:00"
@@ -2555,6 +2559,21 @@
    "reopened": 0,
    "title": "Future Opportunities: Health Insurance Sales",
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8435379"
+  },
+  "8435397": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-05T12:38:14+00:00",
+   "fp": "content strategy leader @ atlanta, ga - hybrid; denver, co - hybrid; new york, ny - hybrid; san francisco, ca - hybrid; toronto, ontario - remote",
+   "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Toronto, Ontario - Remote",
+   "posted_at": "2026-12-04T22:59:47+00:00",
+   "posted_history": [
+    "2026-12-04T22:59:47+00:00"
+   ],
+   "reopened": 0,
+   "title": "Content Strategy Leader",
+   "url": "https://job-boards.greenhouse.io/gusto/jobs/8435397"
   }
  }
 }
