@@ -187,6 +187,10 @@
   {
    "date": "2026-12-05",
    "open": 364
+  },
+  {
+   "date": "2026-12-06",
+   "open": 366
   }
  ],
  "jobs": {
@@ -5516,7 +5520,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8240098&gh_jid=8240098"
   },
   "8240105": {
-   "closed_at": "2026-11-25T13:30:19+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5526,7 +5530,7 @@
    "posted_history": [
     "2026-10-09T21:35:46+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Principal Software Engineer I - CI/CD - Platform Engineering Productivity",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8240105&gh_jid=8240105"
   },
@@ -9941,18 +9945,18 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8411319&gh_jid=8411319"
   },
   "8412060": {
-   "closed_at": "2026-12-01T21:57:44+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-30T14:28:40+00:00",
-   "fp": "senior software engineer builder experience platform engineering productivity @ united states",
+   "fp": "senior platform engineer developer productivity @ united states",
    "location": "United States",
    "posted_at": "2026-11-30T03:38:23+00:00",
    "posted_history": [
     "2026-11-30T03:38:23+00:00"
    ],
-   "reopened": 0,
-   "title": "Senior Software Engineer - Builder Experience - Platform Engineering Productivity",
+   "reopened": 1,
+   "title": "Senior Platform Engineer - Developer Productivity",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8412060&gh_jid=8412060"
   },
   "8412096": {

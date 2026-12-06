@@ -187,6 +187,10 @@
   {
    "date": "2026-12-05",
    "open": 367
+  },
+  {
+   "date": "2026-12-06",
+   "open": 366
   }
  ],
  "jobs": {
@@ -1217,7 +1221,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/201ed7d8-0e04-4e0e-a012-1b9200b989b4"
   },
   "20716838-7013-42d7-b1d1-df8929dac347": {
-   "closed_at": null,
+   "closed_at": "2026-12-06T12:38:10+00:00",
    "department": "Go to Market",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",

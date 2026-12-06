@@ -187,6 +187,10 @@
   {
    "date": "2026-12-05",
    "open": 293
+  },
+  {
+   "date": "2026-12-06",
+   "open": 294
   }
  ],
  "jobs": {
@@ -6056,7 +6060,7 @@
    "url": "https://careers.toasttab.com/jobs?gh_jid=8282701"
   },
   "8284248": {
-   "closed_at": "2026-12-04T04:49:01+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-04T11:35:04+00:00",
@@ -6066,7 +6070,7 @@
    "posted_history": [
     "2026-11-04T07:24:40+00:00"
    ],
-   "reopened": 1,
+   "reopened": 2,
    "title": "Staff Software Engineer",
    "url": "https://careers.toasttab.com/jobs?gh_jid=8284248"
   },

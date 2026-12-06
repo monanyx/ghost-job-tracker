@@ -187,6 +187,10 @@
   {
    "date": "2026-12-05",
    "open": 3000
+  },
+  {
+   "date": "2026-12-06",
+   "open": 3000
   }
  ],
  "jobs": {
@@ -22781,7 +22785,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000152065179"
   },
   "744000152065860": {
-   "closed_at": null,
+   "closed_at": "2026-12-06T12:38:10+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -22856,7 +22860,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000152074439"
   },
   "744000152074521": {
-   "closed_at": null,
+   "closed_at": "2026-12-06T12:38:10+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -68786,7 +68790,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160127819"
   },
   "744000160129529": {
-   "closed_at": null,
+   "closed_at": "2026-12-06T12:38:10+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-06T11:30:42+00:00",
@@ -105564,6 +105568,51 @@
    "reopened": 0,
    "title": "Asst Manager- Supply chain Eelctronics",
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165377908"
+  },
+  "744000165385813": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-06T12:38:10+00:00",
+   "fp": "associate project manager @ bengaluru, , india",
+   "location": "bengaluru, , India",
+   "posted_at": "2026-12-05T15:18:34+00:00",
+   "posted_history": [
+    "2026-12-05T15:18:34+00:00"
+   ],
+   "reopened": 0,
+   "title": "Associate project Manager",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165385813"
+  },
+  "744000165387458": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-06T12:38:10+00:00",
+   "fp": "associate project manager @ bangalore, , india",
+   "location": "bangalore, , India",
+   "posted_at": "2026-12-05T15:19:50+00:00",
+   "posted_history": [
+    "2026-12-05T15:19:50+00:00"
+   ],
+   "reopened": 0,
+   "title": "Associate Project Manager",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165387458"
+  },
+  "744000165535449": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-06T12:38:10+00:00",
+   "fp": "embedded sw developer @ bangalore, , india",
+   "location": "bangalore, , India",
+   "posted_at": "2026-12-06T08:41:10+00:00",
+   "posted_history": [
+    "2026-12-06T08:41:10+00:00"
+   ],
+   "reopened": 0,
+   "title": "Embedded SW Developer",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165535449"
   }
  }
 }
