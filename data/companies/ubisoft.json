@@ -191,6 +191,10 @@
   {
    "date": "2026-12-06",
    "open": 238
+  },
+  {
+   "date": "2026-12-07",
+   "open": 238
   }
  ],
  "jobs": {
@@ -10170,7 +10174,7 @@
    "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000162345149"
   },
   "744000162496479": {
-   "closed_at": null,
+   "closed_at": "2026-12-07T14:13:44+00:00",
    "department": "Ubisoft",
    "evergreen": false,
    "first_seen": "2026-11-19T12:10:18+00:00",
@@ -12088,6 +12092,21 @@
    "reopened": 0,
    "title": "Coordonnateur·trice administratif·ve",
    "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000165328800"
+  },
+  "744000165679613": {
+   "closed_at": null,
+   "department": "Ubisoft",
+   "evergreen": false,
+   "first_seen": "2026-12-07T14:13:44+00:00",
+   "fp": "associate director quality @ pune, mh, india",
+   "location": "Pune, MH, India",
+   "posted_at": "2026-12-07T06:38:24+00:00",
+   "posted_history": [
+    "2026-12-07T06:38:24+00:00"
+   ],
+   "reopened": 0,
+   "title": "Associate Director Quality",
+   "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000165679613"
   }
  }
 }

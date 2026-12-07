@@ -191,6 +191,10 @@
   {
    "date": "2026-12-06",
    "open": 539
+  },
+  {
+   "date": "2026-12-07",
+   "open": 540
   }
  ],
  "jobs": {
@@ -3255,7 +3259,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8142261?gh_jid=8142261"
   },
   "8143252": {
-   "closed_at": "2026-10-28T10:01:46+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3265,7 +3269,7 @@
    "posted_history": [
     "2026-08-21T00:33:55+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Business Development Representative (Cantonese Speaking)",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8143252?gh_jid=8143252"
   },
@@ -4125,7 +4129,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8172246?gh_jid=8172246"
   },
   "8172404": {
-   "closed_at": null,
+   "closed_at": "2026-12-07T14:13:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -9659,6 +9663,21 @@
    "title": "Senior Director, Security Engineering (PSIRT)",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8386814?gh_jid=8386814"
   },
+  "8387744": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-07T14:13:44+00:00",
+   "fp": "manager customer engineering @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-06T14:12:00+00:00",
+   "posted_history": [
+    "2026-12-06T14:12:00+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manager, Customer Engineering (China)",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8387744?gh_jid=8387744"
+  },
   "8391880": {
    "closed_at": null,
    "department": "",
@@ -9960,7 +9979,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8398448?gh_jid=8398448"
   },
   "8398613": {
-   "closed_at": null,
+   "closed_at": "2026-12-07T14:13:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-19T12:10:18+00:00",
@@ -10678,6 +10697,21 @@
    "reopened": 0,
    "title": "Marketing Manager, ANZ",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8410750?gh_jid=8410750"
+  },
+  "8411035": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-07T14:13:44+00:00",
+   "fp": "senior customer engineer named france @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-07T09:23:59+00:00",
+   "posted_history": [
+    "2026-12-07T09:23:59+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Customer Engineer - Named, France",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8411035?gh_jid=8411035"
   },
   "8411146": {
    "closed_at": "2026-12-05T12:38:14+00:00",

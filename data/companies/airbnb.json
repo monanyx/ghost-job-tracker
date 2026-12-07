@@ -191,6 +191,10 @@
   {
    "date": "2026-12-06",
    "open": 191
+  },
+  {
+   "date": "2026-12-07",
+   "open": 192
   }
  ],
  "jobs": {
@@ -5820,7 +5824,7 @@
    "url": "https://careers.airbnb.com/positions/8432420?gh_jid=8432420"
   },
   "8432986": {
-   "closed_at": "2026-12-03T03:08:35+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
@@ -5830,7 +5834,7 @@
    "posted_history": [
     "2026-12-01T13:30:29+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Operations Manager",
    "url": "https://careers.airbnb.com/positions/8432986?gh_jid=8432986"
   },

@@ -191,6 +191,10 @@
   {
    "date": "2026-12-06",
    "open": 392
+  },
+  {
+   "date": "2026-12-07",
+   "open": 390
   }
  ],
  "jobs": {
@@ -1650,7 +1654,7 @@
    "url": "https://careers.datadoghq.com/detail/7442122/?gh_jid=7442122"
   },
   "7452669": {
-   "closed_at": null,
+   "closed_at": "2026-12-07T14:13:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6210,7 +6214,7 @@
    "url": "https://careers.datadoghq.com/detail/8238655/?gh_jid=8238655"
   },
   "8238714": {
-   "closed_at": null,
+   "closed_at": "2026-12-07T14:13:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -8160,7 +8164,7 @@
    "url": "https://careers.datadoghq.com/detail/8352757/?gh_jid=8352757"
   },
   "8354556": {
-   "closed_at": null,
+   "closed_at": "2026-12-07T14:13:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-07T10:41:11+00:00",
@@ -8175,7 +8179,7 @@
    "url": "https://careers.datadoghq.com/detail/8354556/?gh_jid=8354556"
   },
   "8355189": {
-   "closed_at": "2026-11-20T12:11:54+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-06T11:30:42+00:00",
@@ -8185,7 +8189,7 @@
    "posted_history": [
     "2026-11-05T14:05:33+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Technical Escalations Engineer 2 (Alerting) - EMEA",
    "url": "https://careers.datadoghq.com/detail/8355189/?gh_jid=8355189"
   },

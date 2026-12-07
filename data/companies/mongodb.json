@@ -191,6 +191,10 @@
   {
    "date": "2026-12-06",
    "open": 432
+  },
+  {
+   "date": "2026-12-07",
+   "open": 430
   }
  ],
  "jobs": {
@@ -870,7 +874,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=7318558"
   },
   "7334938": {
-   "closed_at": null,
+   "closed_at": "2026-12-07T14:13:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -885,7 +889,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=7334938"
   },
   "7335205": {
-   "closed_at": null,
+   "closed_at": "2026-12-07T14:13:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-05T11:30:12+00:00",
@@ -900,7 +904,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=7335205"
   },
   "7335567": {
-   "closed_at": null,
+   "closed_at": "2026-12-07T14:13:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-03T11:21:29+00:00",
@@ -2764,14 +2768,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "manager sales development french @ dublin, ireland",
+   "fp": "manager sales development @ dublin, ireland",
    "location": "Dublin, Ireland",
    "posted_at": "2026-07-17T07:55:36+00:00",
    "posted_history": [
     "2026-07-17T07:55:36+00:00"
    ],
    "reopened": 0,
-   "title": "Manager, Sales Development - French",
+   "title": "Manager, Sales Development",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8069203"
   },
   "8069976": {
@@ -3210,7 +3214,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8106167"
   },
   "8107301": {
-   "closed_at": null,
+   "closed_at": "2026-12-07T14:13:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4228,6 +4232,21 @@
    "reopened": 0,
    "title": "Marketing Manager",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8167173"
+  },
+  "8168865": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-07T14:13:44+00:00",
+   "fp": "senior engineering manager atlas agent engine @ gurugram",
+   "location": "Gurugram",
+   "posted_at": "2026-12-07T08:33:57+00:00",
+   "posted_history": [
+    "2026-12-07T08:33:57+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Engineering Manager, Atlas Agent Engine",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8168865"
   },
   "8168951": {
    "closed_at": "2026-10-30T10:28:19+00:00",
@@ -5895,7 +5914,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8239745"
   },
   "8240010": {
-   "closed_at": null,
+   "closed_at": "2026-12-07T14:13:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -9929,6 +9948,21 @@
    "title": "Software Engineer 3, Billing Platform",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8435741"
   },
+  "8437321": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-07T14:13:44+00:00",
+   "fp": "consulting engineer @ singapore",
+   "location": "Singapore",
+   "posted_at": "2026-12-07T08:50:30+00:00",
+   "posted_history": [
+    "2026-12-07T08:50:30+00:00"
+   ],
+   "reopened": 0,
+   "title": "Consulting Engineer",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8437321"
+  },
   "8438101": {
    "closed_at": null,
    "department": "",
@@ -9945,7 +9979,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8438101"
   },
   "8438421": {
-   "closed_at": null,
+   "closed_at": "2026-12-07T14:13:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-04T04:49:01+00:00",
@@ -10033,6 +10067,36 @@
    "reopened": 0,
    "title": "Commercial Account Manager - French Speaking",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8446535"
+  },
+  "8446977": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-07T14:13:44+00:00",
+   "fp": "commercial account manager german speaking @ dublin, ireland",
+   "location": "Dublin, Ireland",
+   "posted_at": "2026-12-07T14:02:55+00:00",
+   "posted_history": [
+    "2026-12-07T14:02:55+00:00"
+   ],
+   "reopened": 0,
+   "title": "Commercial Account Manager - German Speaking",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8446977"
+  },
+  "8447081": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-07T14:13:44+00:00",
+   "fp": "associate solutions architect @ barcelona",
+   "location": "Barcelona",
+   "posted_at": "2026-12-07T09:08:03+00:00",
+   "posted_history": [
+    "2026-12-07T09:08:03+00:00"
+   ],
+   "reopened": 0,
+   "title": "Associate Solutions Architect",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8447081"
   },
   "8447084": {
    "closed_at": null,

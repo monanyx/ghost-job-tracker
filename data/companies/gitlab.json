@@ -191,6 +191,10 @@
   {
    "date": "2026-12-06",
    "open": 231
+  },
+  {
+   "date": "2026-12-07",
+   "open": 230
   }
  ],
  "jobs": {
@@ -2175,7 +2179,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8806017002"
   },
   "8808549002": {
-   "closed_at": null,
+   "closed_at": "2026-12-07T14:13:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4980,7 +4984,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8926435002"
   },
   "8926443002": {
-   "closed_at": null,
+   "closed_at": "2026-12-07T14:13:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-16T12:03:27+00:00",
@@ -6478,6 +6482,21 @@
    "reopened": 0,
    "title": "Senior Account Based Marketing Manager",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8966976002"
+  },
+  "8968064002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-07T14:13:44+00:00",
+   "fp": "incident escalation lead enterprise customers @ remote, australia",
+   "location": "Remote, Australia",
+   "posted_at": "2026-12-07T04:15:15+00:00",
+   "posted_history": [
+    "2026-12-07T04:15:15+00:00"
+   ],
+   "reopened": 0,
+   "title": "Incident & Escalation Lead- Enterprise Customers",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8968064002"
   },
   "8968272002": {
    "closed_at": null,

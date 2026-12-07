@@ -191,6 +191,10 @@
   {
    "date": "2026-12-06",
    "open": 401
+  },
+  {
+   "date": "2026-12-07",
+   "open": 402
   }
  ],
  "jobs": {
@@ -255,7 +259,7 @@
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/4441674"
   },
   "4441676": {
-   "closed_at": "2026-11-04T11:35:04+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -265,7 +269,7 @@
    "posted_history": [
     "2022-07-28T05:01:33+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Shift Lead - Cherry Hill",
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/4441676"
   },

@@ -191,6 +191,10 @@
   {
    "date": "2026-12-06",
    "open": 27
+  },
+  {
+   "date": "2026-12-07",
+   "open": 26
   }
  ],
  "jobs": {
@@ -720,7 +724,7 @@
    "url": "https://n26.com/en-eu/careers/positions/8211088?gh_jid=8211088"
   },
   "8219953": {
-   "closed_at": null,
+   "closed_at": "2026-12-07T14:13:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-24T08:24:32+00:00",
@@ -1245,7 +1249,7 @@
    "url": "https://n26.com/en-eu/careers/positions/8377964?gh_jid=8377964"
   },
   "8378357": {
-   "closed_at": null,
+   "closed_at": "2026-12-07T14:13:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-12T11:51:19+00:00",
@@ -1349,8 +1353,23 @@
    "title": "Compliance and Prevention Associate (Complaints Management) (Fluent German)",
    "url": "https://n26.com/en-eu/careers/positions/8433551?gh_jid=8433551"
   },
-  "8437879": {
+  "8436991": {
    "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-07T14:13:44+00:00",
+   "fp": "legal counsel banking law litigation @ berlin",
+   "location": "Berlin",
+   "posted_at": "2026-12-07T09:40:42+00:00",
+   "posted_history": [
+    "2026-12-07T09:40:42+00:00"
+   ],
+   "reopened": 0,
+   "title": "Legal Counsel Banking Law & Litigation",
+   "url": "https://n26.com/en-eu/careers/positions/8436991?gh_jid=8436991"
+  },
+  "8437879": {
+   "closed_at": "2026-12-07T14:13:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-04T04:49:01+00:00",
@@ -1365,7 +1384,7 @@
    "url": "https://n26.com/en-eu/careers/positions/8437879?gh_jid=8437879"
   },
   "8441739": {
-   "closed_at": null,
+   "closed_at": "2026-12-07T14:13:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-04T04:49:01+00:00",
@@ -1393,6 +1412,36 @@
    "reopened": 0,
    "title": "Conversational Banking : Conversation Designer",
    "url": "https://n26.com/en-eu/careers/positions/8442200?gh_jid=8442200"
+  },
+  "8455968": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-07T14:13:44+00:00",
+   "fp": "head of cloud ai risk @ berlin",
+   "location": "Berlin",
+   "posted_at": "2026-12-07T10:21:29+00:00",
+   "posted_history": [
+    "2026-12-07T10:21:29+00:00"
+   ],
+   "reopened": 0,
+   "title": "Head of Cloud & AI Risk",
+   "url": "https://n26.com/en-eu/careers/positions/8455968?gh_jid=8455968"
+  },
+  "8456143": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-07T14:13:44+00:00",
+   "fp": "head of cloud ai risk @ madrid",
+   "location": "Madrid",
+   "posted_at": "2026-12-07T10:23:06+00:00",
+   "posted_history": [
+    "2026-12-07T10:23:06+00:00"
+   ],
+   "reopened": 0,
+   "title": "Head of Cloud & AI Risk",
+   "url": "https://n26.com/en-eu/careers/positions/8456143?gh_jid=8456143"
   }
  }
 }

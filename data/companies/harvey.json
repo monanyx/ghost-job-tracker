@@ -191,6 +191,10 @@
   {
    "date": "2026-12-06",
    "open": 366
+  },
+  {
+   "date": "2026-12-07",
+   "open": 368
   }
  ],
  "jobs": {
@@ -678,7 +682,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/0f28d396-8240-4caf-a8aa-18bb8c6d35bf"
   },
   "0f979347-a9f9-4aa3-8689-b2a14a7675bf": {
-   "closed_at": null,
+   "closed_at": "2026-12-07T14:13:44+00:00",
    "department": "Go to Market",
    "evergreen": false,
    "first_seen": "2026-11-05T11:30:12+00:00",
@@ -948,6 +952,21 @@
    "reopened": 0,
    "title": "Deal Operations Analyst",
    "url": "https://jobs.ashbyhq.com/harvey/16b67976-02a3-4179-9eca-afc86c551b8a"
+  },
+  "17c2e1da-6d41-42b8-80c6-3043685209ee": {
+   "closed_at": null,
+   "department": "Security",
+   "evergreen": false,
+   "first_seen": "2026-12-07T14:13:44+00:00",
+   "fp": "staff product security engineer @ new york",
+   "location": "New York",
+   "posted_at": "2026-12-07T01:44:04+00:00",
+   "posted_history": [
+    "2026-12-07T01:44:04+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Product Security Engineer",
+   "url": "https://jobs.ashbyhq.com/harvey/17c2e1da-6d41-42b8-80c6-3043685209ee"
   },
   "18454695-e72d-40a5-a6c1-99677ef516ad": {
    "closed_at": "2026-11-05T11:30:12+00:00",
@@ -2239,7 +2258,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/3dddfa17-83f1-47d9-8777-aead971ea23c"
   },
   "3dec0326-43dd-47a3-beed-5ecebecd3591": {
-   "closed_at": null,
+   "closed_at": "2026-12-07T14:13:44+00:00",
    "department": "Recruiting",
    "evergreen": false,
    "first_seen": "2026-11-14T10:56:25+00:00",
@@ -2852,9 +2871,10 @@
    "first_seen": "2026-10-19T21:35:52+00:00",
    "fp": "senior product security engineer @ san francisco",
    "location": "San Francisco",
-   "posted_at": "2026-08-21T21:29:29+00:00",
+   "posted_at": "2026-12-06T23:32:08+00:00",
    "posted_history": [
-    "2026-08-21T21:29:29+00:00"
+    "2026-08-21T21:29:29+00:00",
+    "2026-12-06T23:32:08+00:00"
    ],
    "reopened": 0,
    "title": "Senior Product Security Engineer",
@@ -3696,9 +3716,10 @@
    "first_seen": "2026-10-24T08:24:32+00:00",
    "fp": "staff infrastructure security engineer @ san francisco",
    "location": "San Francisco",
-   "posted_at": "2026-10-23T22:22:40+00:00",
+   "posted_at": "2026-12-07T01:36:51+00:00",
    "posted_history": [
-    "2026-10-23T22:22:40+00:00"
+    "2026-10-23T22:22:40+00:00",
+    "2026-12-07T01:36:51+00:00"
    ],
    "reopened": 0,
    "title": "Staff Infrastructure Security Engineer",
@@ -5024,9 +5045,10 @@
    "first_seen": "2026-10-24T08:24:32+00:00",
    "fp": "staff infrastructure security engineer @ new york",
    "location": "New York",
-   "posted_at": "2026-10-23T22:22:37+00:00",
+   "posted_at": "2026-12-07T01:36:56+00:00",
    "posted_history": [
-    "2026-10-23T22:22:37+00:00"
+    "2026-10-23T22:22:37+00:00",
+    "2026-12-07T01:36:56+00:00"
    ],
    "reopened": 0,
    "title": "Staff Infrastructure Security Engineer",
@@ -5221,9 +5243,10 @@
    "first_seen": "2026-12-05T12:38:14+00:00",
    "fp": "gtm product enablement manager @ san francisco",
    "location": "San Francisco",
-   "posted_at": "2026-12-04T22:55:26+00:00",
+   "posted_at": "2026-12-06T20:50:44+00:00",
    "posted_history": [
-    "2026-12-04T22:55:26+00:00"
+    "2026-12-04T22:55:26+00:00",
+    "2026-12-06T20:50:44+00:00"
    ],
    "reopened": 0,
    "title": "GTM Product Enablement Manager",
@@ -6406,17 +6429,18 @@
    "url": "https://jobs.ashbyhq.com/harvey/b8e8a8a6-9609-4095-af49-ba7dcf82dbe1"
   },
   "ba1dd03d-f8fa-4097-8aa1-757fe17b2166": {
-   "closed_at": "2026-11-13T11:35:01+00:00",
+   "closed_at": null,
    "department": "Go to Market",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
    "fp": "account executive mid market anz @ sydney",
    "location": "Sydney",
-   "posted_at": "2026-08-21T08:06:40+00:00",
+   "posted_at": "2026-12-06T22:26:48+00:00",
    "posted_history": [
-    "2026-08-21T08:06:40+00:00"
+    "2026-08-21T08:06:40+00:00",
+    "2026-12-06T22:26:48+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Account Executive, Mid-Market - ANZ",
    "url": "https://jobs.ashbyhq.com/harvey/ba1dd03d-f8fa-4097-8aa1-757fe17b2166"
   },
@@ -7221,10 +7245,11 @@
    "first_seen": "2026-10-19T21:35:52+00:00",
    "fp": "staff product security engineer @ san francisco",
    "location": "San Francisco",
-   "posted_at": "2026-10-28T13:40:27+00:00",
+   "posted_at": "2026-12-07T01:44:13+00:00",
    "posted_history": [
     "2026-08-21T21:27:31+00:00",
-    "2026-10-28T13:40:27+00:00"
+    "2026-10-28T13:40:27+00:00",
+    "2026-12-07T01:44:13+00:00"
    ],
    "reopened": 0,
    "title": "Staff Product Security Engineer",
@@ -7951,6 +7976,21 @@
    "title": "CX Data Analyst",
    "url": "https://jobs.ashbyhq.com/harvey/e69f2050-b4c0-4fbb-9852-2c60d2adbb45"
   },
+  "e791e8a0-10dc-4f6e-bcbd-8945c6884ed3": {
+   "closed_at": null,
+   "department": "Security",
+   "evergreen": false,
+   "first_seen": "2026-12-07T14:13:44+00:00",
+   "fp": "senior product security engineer @ new york",
+   "location": "New York",
+   "posted_at": "2026-12-06T23:32:30+00:00",
+   "posted_history": [
+    "2026-12-06T23:32:30+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Security Engineer",
+   "url": "https://jobs.ashbyhq.com/harvey/e791e8a0-10dc-4f6e-bcbd-8945c6884ed3"
+  },
   "e8696182-927b-4a66-a058-be39ab583e7b": {
    "closed_at": null,
    "department": "Go to Market",
@@ -8115,6 +8155,21 @@
    "reopened": 0,
    "title": "Legal Product Architect",
    "url": "https://jobs.ashbyhq.com/harvey/ec074cbf-8d48-4661-b26c-1fdfb01df783"
+  },
+  "ec3d3b54-226c-450f-ac0a-842126d91309": {
+   "closed_at": null,
+   "department": "Go to Market",
+   "evergreen": false,
+   "first_seen": "2026-12-07T14:13:44+00:00",
+   "fp": "gtm product enablement manager @ new york",
+   "location": "New York",
+   "posted_at": "2026-12-06T20:53:35+00:00",
+   "posted_history": [
+    "2026-12-06T20:53:35+00:00"
+   ],
+   "reopened": 0,
+   "title": "GTM Product Enablement Manager",
+   "url": "https://jobs.ashbyhq.com/harvey/ec3d3b54-226c-450f-ac0a-842126d91309"
   },
   "ec9e2cd5-af31-4f9c-8b12-d2088a83753a": {
    "closed_at": "2026-11-03T11:21:29+00:00",

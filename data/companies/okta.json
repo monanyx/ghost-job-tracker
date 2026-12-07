@@ -191,6 +191,10 @@
   {
    "date": "2026-12-06",
    "open": 358
+  },
+  {
+   "date": "2026-12-07",
+   "open": 354
   }
  ],
  "jobs": {
@@ -210,7 +214,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/5772061?gh_jid=5772061"
   },
   "6629089": {
-   "closed_at": null,
+   "closed_at": "2026-12-07T14:13:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-28T10:01:46+00:00",
@@ -270,7 +274,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/6839581?gh_jid=6839581"
   },
   "6841832": {
-   "closed_at": null,
+   "closed_at": "2026-12-07T14:13:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-27T09:20:56+00:00",
@@ -1245,7 +1249,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/7892783?gh_jid=7892783"
   },
   "7893046": {
-   "closed_at": null,
+   "closed_at": "2026-12-07T14:13:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-11T11:27:30+00:00",
@@ -2580,7 +2584,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/8095459?gh_jid=8095459"
   },
   "8095974": {
-   "closed_at": null,
+   "closed_at": "2026-12-07T14:13:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5340,7 +5344,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/8242301?gh_jid=8242301"
   },
   "8242317": {
-   "closed_at": null,
+   "closed_at": "2026-12-07T14:13:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5940,7 +5944,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/8258420?gh_jid=8258420"
   },
   "8258803": {
-   "closed_at": null,
+   "closed_at": "2026-12-07T14:13:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -9914,6 +9918,21 @@
    "title": "Field Enablement Manager, EMEA",
    "url": "https://www.okta.com/company/careers/opportunity/8433252?gh_jid=8433252"
   },
+  "8437968": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-07T14:13:44+00:00",
+   "fp": "enterprise account executive @ tokyo",
+   "location": "Tokyo",
+   "posted_at": "2026-12-07T02:43:09+00:00",
+   "posted_history": [
+    "2026-12-07T02:43:09+00:00"
+   ],
+   "reopened": 0,
+   "title": "Enterprise Account Executive",
+   "url": "https://www.okta.com/company/careers/opportunity/8437968?gh_jid=8437968"
+  },
   "8438710": {
    "closed_at": null,
    "department": "",
@@ -10005,7 +10024,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/8440234?gh_jid=8440234"
   },
   "8441021": {
-   "closed_at": null,
+   "closed_at": "2026-12-07T14:13:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-04T04:49:01+00:00",
@@ -10020,7 +10039,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/8441021?gh_jid=8441021"
   },
   "8441023": {
-   "closed_at": null,
+   "closed_at": "2026-12-07T14:13:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-04T04:49:01+00:00",
@@ -10034,13 +10053,43 @@
    "title": "Senior Software Engineer",
    "url": "https://www.okta.com/company/careers/opportunity/8441023?gh_jid=8441023"
   },
+  "8441027": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-07T14:13:44+00:00",
+   "fp": "senior software engineer @ bengaluru",
+   "location": "Bengaluru",
+   "posted_at": "2026-12-03T16:46:26+00:00",
+   "posted_history": [
+    "2026-12-03T16:46:26+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Software Engineer",
+   "url": "https://www.okta.com/company/careers/opportunity/8441027?gh_jid=8441027"
+  },
+  "8446246": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-07T14:13:44+00:00",
+   "fp": "solutions engineer auth0 @ london, united kingdom",
+   "location": "London, United Kingdom",
+   "posted_at": "2026-12-07T12:18:53+00:00",
+   "posted_history": [
+    "2026-12-07T12:18:53+00:00"
+   ],
+   "reopened": 0,
+   "title": "Solutions Engineer, Auth0",
+   "url": "https://www.okta.com/company/careers/opportunity/8446246?gh_jid=8446246"
+  },
   "8447261": {
    "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-05T12:38:14+00:00",
-   "fp": "lead technical recruiter federal @ san francisco, ca, united states",
-   "location": "San Francisco, CA, United States",
+   "fp": "lead technical recruiter federal @ washington, district of columbia, united states",
+   "location": "Washington, District of Columbia, United States",
    "posted_at": "2026-12-04T18:13:55+00:00",
    "posted_history": [
     "2026-12-04T18:13:55+00:00"
@@ -10063,6 +10112,21 @@
    "reopened": 0,
    "title": "Software Engineer II, Streaming Foundations",
    "url": "https://www.okta.com/company/careers/opportunity/8447941?gh_jid=8447941"
+  },
+  "8450547": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-07T14:13:44+00:00",
+   "fp": "senior business technology analyst @ bengaluru",
+   "location": "Bengaluru",
+   "posted_at": "2026-12-07T10:46:08+00:00",
+   "posted_history": [
+    "2026-12-07T10:46:08+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Business Technology Analyst",
+   "url": "https://www.okta.com/company/careers/opportunity/8450547?gh_jid=8450547"
   }
  }
 }

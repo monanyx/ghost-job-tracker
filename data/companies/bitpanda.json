@@ -191,6 +191,10 @@
   {
    "date": "2026-12-06",
    "open": 26
+  },
+  {
+   "date": "2026-12-07",
+   "open": 25
   }
  ],
  "jobs": {
@@ -634,8 +638,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-03T11:21:29+00:00",
-   "fp": "senior performance marketing specialist @ barcelona, spain",
-   "location": "Barcelona, Spain",
+   "fp": "senior performance marketing specialist @ berlin, berlin, germany",
+   "location": "Berlin, Berlin, Germany",
    "posted_at": "2026-09-25T09:14:08+00:00",
    "posted_history": [
     "2026-09-25T09:14:08+00:00"
@@ -690,7 +694,7 @@
    "url": "https://job-boards.eu.greenhouse.io/bitpanda/jobs/4988645101"
   },
   "4989603101": {
-   "closed_at": null,
+   "closed_at": "2026-12-07T14:13:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1114,8 +1118,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-05T11:30:12+00:00",
-   "fp": "crm campaign manager @ kraków, lesser poland voivodeship, poland",
-   "location": "Kraków, Lesser Poland Voivodeship, Poland",
+   "fp": "crm campaign manager @ vienna, vienna, austria",
+   "location": "Vienna, Vienna, Austria",
    "posted_at": "2026-11-04T16:48:56+00:00",
    "posted_history": [
     "2026-11-04T16:48:56+00:00"
@@ -1320,7 +1324,7 @@
    "url": "https://job-boards.eu.greenhouse.io/bitpanda/jobs/5039100101"
   },
   "5041007101": {
-   "closed_at": null,
+   "closed_at": "2026-12-07T14:13:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-20T12:11:54+00:00",
@@ -1408,6 +1412,21 @@
    "reopened": 0,
    "title": "Intern, Engineering",
    "url": "https://job-boards.eu.greenhouse.io/bitpanda/jobs/5055922101"
+  },
+  "5059998101": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-07T14:13:44+00:00",
+   "fp": "senior product manager securities commodities @ vienna, vienna, austria",
+   "location": "Vienna, Vienna, Austria",
+   "posted_at": "2026-12-07T13:54:02+00:00",
+   "posted_history": [
+    "2026-12-07T13:54:02+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Manager, Securities & Commodities",
+   "url": "https://job-boards.eu.greenhouse.io/bitpanda/jobs/5059998101"
   }
  }
 }
