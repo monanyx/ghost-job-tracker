@@ -195,6 +195,10 @@
   {
    "date": "2026-12-07",
    "open": 92
+  },
+  {
+   "date": "2026-12-08",
+   "open": 92
   }
  ],
  "jobs": {
@@ -400,7 +404,7 @@
    "url": "https://jobs.ashbyhq.com/elevenlabs/0e690a2f-0a1a-4c4e-adf6-4dc3c6cbc3bd"
   },
   "108c99e6-ba2b-44a0-b830-7d535e14a152": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "Engineering & Product",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -678,18 +682,19 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/257f24da-83db-4bad-a6dc-37793a1a0bac"
   },
   "258de005-ab84-4cc7-9a59-1df0c74a12b8": {
-   "closed_at": "2026-11-27T13:07:58+00:00",
+   "closed_at": null,
    "department": "Growth",
    "evergreen": false,
    "first_seen": "2026-10-30T10:28:19+00:00",
    "fp": "b2b marketing india @ remote",
    "location": "Remote",
-   "posted_at": "2026-11-16T11:23:43+00:00",
+   "posted_at": "2026-12-08T06:23:07+00:00",
    "posted_history": [
     "2026-10-29T16:29:43+00:00",
-    "2026-11-16T11:23:43+00:00"
+    "2026-11-16T11:23:43+00:00",
+    "2026-12-08T06:23:07+00:00"
    ],
-   "reopened": 1,
+   "reopened": 2,
    "title": "B2B Marketing - India",
    "url": "https://jobs.ashbyhq.com/ElevenLabs/258de005-ab84-4cc7-9a59-1df0c74a12b8"
   },
@@ -1611,7 +1616,7 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/709b53e4-9db5-47ae-9c4b-a6fb9f33044c"
   },
   "70abac80-024e-4233-a7dc-667697f66976": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "Revenue",
    "evergreen": false,
    "first_seen": "2026-12-04T04:49:01+00:00",
@@ -1979,6 +1984,21 @@
    "title": "Account Manager - DACH",
    "url": "https://jobs.ashbyhq.com/ElevenLabs/830e66a8-892c-4c68-b61c-494591236eef"
   },
+  "84447286-6ea6-4c13-a7f2-4857baf11b48": {
+   "closed_at": null,
+   "department": "Engineering & Product",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "content operations audiobooks @ united states",
+   "location": "United States",
+   "posted_at": "2026-12-08T13:59:29+00:00",
+   "posted_history": [
+    "2026-12-08T13:59:29+00:00"
+   ],
+   "reopened": 0,
+   "title": "Content Operations - Audiobooks",
+   "url": "https://jobs.ashbyhq.com/ElevenLabs/84447286-6ea6-4c13-a7f2-4857baf11b48"
+  },
   "84641293-96a2-47dc-b3c4-487f33f1485d": {
    "closed_at": "2026-11-13T11:35:01+00:00",
    "department": "Operations",
@@ -2235,7 +2255,7 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/93a9916a-1fd7-48aa-937e-bc086d95f4e1"
   },
   "945abd50-09e6-4adb-b59b-0f0d17b9d507": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "Growth",
    "evergreen": false,
    "first_seen": "2026-11-27T13:07:58+00:00",
@@ -2465,19 +2485,20 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/a1dba952-6682-431c-ac7f-a40b5d4f9ccb"
   },
   "a2910e63-1dcc-4da2-a8ee-bc2a044e4613": {
-   "closed_at": "2026-12-07T14:13:44+00:00",
+   "closed_at": null,
    "department": "Finance",
    "evergreen": false,
    "first_seen": "2026-11-06T11:30:42+00:00",
    "fp": "billing operations manager @ london",
    "location": "London",
-   "posted_at": "2026-11-30T20:13:57+00:00",
+   "posted_at": "2026-12-07T21:17:13+00:00",
    "posted_history": [
     "2026-11-05T15:22:28+00:00",
     "2026-11-10T14:54:25+00:00",
-    "2026-11-30T20:13:57+00:00"
+    "2026-11-30T20:13:57+00:00",
+    "2026-12-07T21:17:13+00:00"
    ],
-   "reopened": 1,
+   "reopened": 2,
    "title": "Billing Operations Manager",
    "url": "https://jobs.ashbyhq.com/ElevenLabs/a2910e63-1dcc-4da2-a8ee-bc2a044e4613"
   },

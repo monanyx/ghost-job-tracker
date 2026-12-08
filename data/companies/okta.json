@@ -195,6 +195,10 @@
   {
    "date": "2026-12-07",
    "open": 354
+  },
+  {
+   "date": "2026-12-08",
+   "open": 349
   }
  ],
  "jobs": {
@@ -814,17 +818,17 @@
    "url": "https://www.okta.com/company/careers/opportunity/7658254?gh_jid=7658254"
   },
   "7660357": {
-   "closed_at": "2026-11-06T11:30:42+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "vice president of enterprise sales east @ georgia; massachusetts; new york, new york; washington, dc",
-   "location": "Georgia; Massachusetts; New York, New York; Washington, DC",
+   "fp": "vice president of enterprise sales east @ massachusetts remote; new york, new york, united states; washington, district of columbia, united states",
+   "location": "Massachusetts Remote; New York, New York, United States; Washington, District of Columbia, United States",
    "posted_at": "2026-02-27T18:25:27+00:00",
    "posted_history": [
     "2026-02-27T18:25:27+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Vice President of Enterprise Sales, East",
    "url": "https://www.okta.com/company/careers/opportunity/7660357?gh_jid=7660357"
   },
@@ -1234,18 +1238,18 @@
    "url": "https://www.okta.com/company/careers/opportunity/7882676?gh_jid=7882676"
   },
   "7892783": {
-   "closed_at": "2026-11-20T12:11:54+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-10T11:47:05+00:00",
-   "fp": "staff software engineer @ bengaluru, india",
-   "location": "Bengaluru, India",
+   "fp": "senior software engineer @ bengaluru",
+   "location": "Bengaluru",
    "posted_at": "2026-05-05T15:46:47+00:00",
    "posted_history": [
     "2026-05-05T15:46:47+00:00"
    ],
-   "reopened": 0,
-   "title": "Staff Software Engineer",
+   "reopened": 1,
+   "title": "Senior Software Engineer",
    "url": "https://www.okta.com/company/careers/opportunity/7892783?gh_jid=7892783"
   },
   "7893046": {
@@ -1669,7 +1673,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/8021037?gh_jid=8021037"
   },
   "8021682": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1924,7 +1928,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/8041857?gh_jid=8041857"
   },
   "8045905": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-23T08:50:35+00:00",
@@ -2408,8 +2412,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "staff software engineer core infrastructure @ san francisco, california",
-   "location": "San Francisco, California",
+   "fp": "staff software engineer core infrastructure @ san francisco, ca, united states",
+   "location": "San Francisco, CA, United States",
    "posted_at": "2026-07-24T00:17:09+00:00",
    "posted_history": [
     "2026-07-24T00:17:09+00:00"
@@ -3154,7 +3158,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/8139694?gh_jid=8139694"
   },
   "8139696": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3259,7 +3263,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/8143141?gh_jid=8143141"
   },
   "8143733": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
@@ -4594,7 +4598,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/8220226?gh_jid=8220226"
   },
   "8220634": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4834,7 +4838,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/8233336?gh_jid=8233336"
   },
   "8234036": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4973,8 +4977,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "engineering manager governance intelligence @ bellevue, washington; san francisco, california",
-   "location": "Bellevue, Washington; San Francisco, California",
+   "fp": "engineering manager governance intelligence @ san francisco, ca, united states",
+   "location": "San Francisco, CA, United States",
    "posted_at": "2026-09-28T19:03:38+00:00",
    "posted_history": [
     "2026-09-28T19:03:38+00:00"
@@ -5329,7 +5333,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/8242296?gh_jid=8242296"
   },
   "8242301": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5839,7 +5843,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/8256066?gh_jid=8256066"
   },
   "8256688": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6394,7 +6398,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/8278232?gh_jid=8278232"
   },
   "8278594": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6889,7 +6893,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/8289127?gh_jid=8289127"
   },
   "8289576": {
-   "closed_at": "2026-12-03T03:08:35+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6899,7 +6903,7 @@
    "posted_history": [
     "2026-10-16T18:41:19+00:00"
    ],
-   "reopened": 1,
+   "reopened": 2,
    "title": "Strategic Account Executive",
    "url": "https://www.okta.com/company/careers/opportunity/8289576?gh_jid=8289576"
   },
@@ -6979,7 +6983,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/8289693?gh_jid=8289693"
   },
   "8289745": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -7024,7 +7028,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/8289819?gh_jid=8289819"
   },
   "8289869": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -7969,7 +7973,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/8332602?gh_jid=8332602"
   },
   "8332999": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-29T10:25:29+00:00",
@@ -7984,7 +7988,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/8332999?gh_jid=8332999"
   },
   "8333118": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-29T10:25:29+00:00",
@@ -8044,7 +8048,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/8333990?gh_jid=8333990"
   },
   "8334856": {
-   "closed_at": "2026-12-06T12:38:10+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-05T12:38:14+00:00",
@@ -8054,7 +8058,7 @@
    "posted_history": [
     "2026-11-20T17:14:12+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Sr. Executive Assistant",
    "url": "https://www.okta.com/company/careers/opportunity/8334856?gh_jid=8334856"
   },
@@ -8689,7 +8693,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/8359934?gh_jid=8359934"
   },
   "8359949": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
@@ -9518,14 +9522,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
-   "fp": "director business critical and crises communications @ san francisco, ca, united states",
+   "fp": "director corporate reputation crisis communications @ san francisco, ca, united states",
    "location": "San Francisco, CA, United States",
    "posted_at": "2026-11-30T17:58:17+00:00",
    "posted_history": [
     "2026-11-30T17:58:17+00:00"
    ],
    "reopened": 0,
-   "title": "Director, Business Critical and Crises Communications",
+   "title": "Director, Corporate Reputation & Crisis Communications",
    "url": "https://www.okta.com/company/careers/opportunity/8407529?gh_jid=8407529"
   },
   "8407531": {
@@ -9617,6 +9621,21 @@
    "reopened": 0,
    "title": "Senior Software Engineer (Java & System design)",
    "url": "https://www.okta.com/company/careers/opportunity/8411579?gh_jid=8411579"
+  },
+  "8411878": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "staff technical program manager @ toronto, on, canada",
+   "location": "Toronto, ON, Canada",
+   "posted_at": "2026-12-07T16:35:18+00:00",
+   "posted_history": [
+    "2026-12-07T16:35:18+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Technical Program Manager",
+   "url": "https://www.okta.com/company/careers/opportunity/8411878?gh_jid=8411878"
   },
   "8411945": {
    "closed_at": "2026-12-01T21:57:44+00:00",
@@ -9842,6 +9861,21 @@
    "reopened": 0,
    "title": "Renewals Strategy and Operations Manager",
    "url": "https://www.okta.com/company/careers/opportunity/8431566?gh_jid=8431566"
+  },
+  "8431725": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "workplace sustainability project manager @ san francisco, ca, united states",
+   "location": "San Francisco, CA, United States",
+   "posted_at": "2026-12-07T20:59:00+00:00",
+   "posted_history": [
+    "2026-12-07T20:59:00+00:00"
+   ],
+   "reopened": 0,
+   "title": "Workplace Sustainability Project Manager",
+   "url": "https://www.okta.com/company/careers/opportunity/8431725?gh_jid=8431725"
   },
   "8432323": {
    "closed_at": null,
@@ -10113,6 +10147,36 @@
    "title": "Software Engineer II, Streaming Foundations",
    "url": "https://www.okta.com/company/careers/opportunity/8447941?gh_jid=8447941"
   },
+  "8450541": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "staff software engineer @ bengaluru",
+   "location": "Bengaluru",
+   "posted_at": "2026-12-08T08:46:50+00:00",
+   "posted_history": [
+    "2026-12-08T08:46:50+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Software Engineer",
+   "url": "https://www.okta.com/company/careers/opportunity/8450541?gh_jid=8450541"
+  },
+  "8450545": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "staff software engineer @ bengaluru",
+   "location": "Bengaluru",
+   "posted_at": "2026-12-08T11:53:59+00:00",
+   "posted_history": [
+    "2026-12-08T11:53:59+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Software Engineer",
+   "url": "https://www.okta.com/company/careers/opportunity/8450545?gh_jid=8450545"
+  },
   "8450547": {
    "closed_at": null,
    "department": "",
@@ -10127,6 +10191,21 @@
    "reopened": 0,
    "title": "Senior Business Technology Analyst",
    "url": "https://www.okta.com/company/careers/opportunity/8450547?gh_jid=8450547"
+  },
+  "8458365": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "federal sales manager civilian @ washington d.c.",
+   "location": "Washington D.C.",
+   "posted_at": "2026-12-08T14:42:54+00:00",
+   "posted_history": [
+    "2026-12-08T14:42:54+00:00"
+   ],
+   "reopened": 0,
+   "title": "Federal Sales Manager - Civilian",
+   "url": "https://www.okta.com/company/careers/opportunity/8458365?gh_jid=8458365"
   }
  }
 }

@@ -195,6 +195,10 @@
   {
    "date": "2026-12-07",
    "open": 147
+  },
+  {
+   "date": "2026-12-08",
+   "open": 144
   }
  ],
  "jobs": {
@@ -799,7 +803,7 @@
    "url": "https://app.careerpuck.com/job-board/lyft/job/8662378002?gh_jid=8662378002"
   },
   "8662388002": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1099,7 +1103,7 @@
    "url": "https://app.careerpuck.com/job-board/lyft/job/8743132002?gh_jid=8743132002"
   },
   "8743231002": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2884,7 +2888,7 @@
    "url": "https://app.careerpuck.com/job-board/lyft/job/8894909002?gh_jid=8894909002"
   },
   "8894912002": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4039,7 +4043,7 @@
    "url": "https://app.careerpuck.com/job-board/lyft/job/8938627002?gh_jid=8938627002"
   },
   "8940409002": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-13T11:35:01+00:00",
@@ -4114,7 +4118,7 @@
    "url": "https://app.careerpuck.com/job-board/lyft/job/8944658002?gh_jid=8944658002"
   },
   "8944659002": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-18T12:16:07+00:00",
@@ -4443,6 +4447,21 @@
    "title": "Policy Manager, Citi Bike",
    "url": "https://app.careerpuck.com/job-board/lyft/job/8965937002?gh_jid=8965937002"
   },
+  "8965996002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "people business partner @ toronto, canada",
+   "location": "Toronto, Canada",
+   "posted_at": "2026-12-07T18:27:56+00:00",
+   "posted_history": [
+    "2026-12-07T18:27:56+00:00"
+   ],
+   "reopened": 0,
+   "title": "People Business Partner",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8965996002?gh_jid=8965996002"
+  },
   "8966023002": {
    "closed_at": null,
    "department": "",
@@ -4593,8 +4612,23 @@
    "title": "Staff Engineer, Luxury",
    "url": "https://app.careerpuck.com/job-board/lyft/job/8971149002?gh_jid=8971149002"
   },
-  "8971623002": {
+  "8971621002": {
    "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "operations manager autonomous vehicle support @ nashville, tn",
+   "location": "Nashville, TN",
+   "posted_at": "2026-12-07T20:37:38+00:00",
+   "posted_history": [
+    "2026-12-07T20:37:38+00:00"
+   ],
+   "reopened": 0,
+   "title": "Operations Manager, Autonomous Vehicle Support",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8971621002?gh_jid=8971621002"
+  },
+  "8971623002": {
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-05T12:38:14+00:00",
@@ -4622,6 +4656,21 @@
    "reopened": 0,
    "title": "Data Engineer - Corporate Data, Analytics & AI",
    "url": "https://app.careerpuck.com/job-board/lyft/job/8971624002?gh_jid=8971624002"
+  },
+  "8971627002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "program manager workforce planning vendor management @ nashville, tn",
+   "location": "Nashville, TN",
+   "posted_at": "2026-12-07T18:16:03+00:00",
+   "posted_history": [
+    "2026-12-07T18:16:03+00:00"
+   ],
+   "reopened": 0,
+   "title": "Program Manager, Workforce Planning & Vendor Management",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8971627002?gh_jid=8971627002"
   },
   "8971629002": {
    "closed_at": null,

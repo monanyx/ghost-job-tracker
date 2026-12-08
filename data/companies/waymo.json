@@ -195,6 +195,10 @@
   {
    "date": "2026-12-07",
    "open": 333
+  },
+  {
+   "date": "2026-12-08",
+   "open": 330
   }
  ],
  "jobs": {
@@ -1594,7 +1598,7 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=7848842"
   },
   "7851742": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3349,7 +3353,7 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8124243"
   },
   "8125600": {
-   "closed_at": "2026-11-17T12:29:08+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-29T10:25:29+00:00",
@@ -3359,7 +3363,7 @@
    "posted_history": [
     "2026-10-28T16:52:42+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "International Readiness Ride-Hail, Program Manager",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8125600"
   },
@@ -3664,7 +3668,7 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8157298"
   },
   "8157441": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4624,7 +4628,7 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8214519"
   },
   "8214729": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5944,7 +5948,7 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8279903"
   },
   "8281628": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-30T10:28:19+00:00",
@@ -6529,7 +6533,7 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8328202"
   },
   "8328913": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-04T11:35:04+00:00",
@@ -6649,7 +6653,7 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8346963"
   },
   "8347682": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-10T11:47:05+00:00",
@@ -6754,7 +6758,7 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8348399"
   },
   "8348700": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-10T11:47:05+00:00",
@@ -7054,18 +7058,18 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8354804"
   },
   "8355814": {
-   "closed_at": "2026-11-19T12:10:18+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-10T11:47:05+00:00",
-   "fp": "preconstruction manager europe @ london, united kingdom, uk",
+   "fp": "construction project executive europe @ london, united kingdom, uk",
    "location": "London, United Kingdom, UK",
    "posted_at": "2026-11-09T22:29:34+00:00",
    "posted_history": [
     "2026-11-09T22:29:34+00:00"
    ],
-   "reopened": 0,
-   "title": "PreConstruction Manager, Europe",
+   "reopened": 1,
+   "title": "Construction Project Executive, Europe",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8355814"
   },
   "8357254": {
@@ -7847,6 +7851,36 @@
    "reopened": 0,
    "title": "Machine Learning Engineer, DRV, Scenes",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8435392"
+  },
+  "8458009": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "2027 summer intern ms phd waymo planner technology machine learning engineer @ mountain view, california",
+   "location": "Mountain View, California",
+   "posted_at": "2026-12-07T19:47:50+00:00",
+   "posted_history": [
+    "2026-12-07T19:47:50+00:00"
+   ],
+   "reopened": 0,
+   "title": "2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8458009"
+  },
+  "8458106": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "systems engineer motion safety @ mountain view, ca, us",
+   "location": "Mountain View, CA, US",
+   "posted_at": "2026-12-07T21:19:02+00:00",
+   "posted_history": [
+    "2026-12-07T21:19:02+00:00"
+   ],
+   "reopened": 0,
+   "title": "Systems Engineer, Motion Safety",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8458106"
   }
  }
 }

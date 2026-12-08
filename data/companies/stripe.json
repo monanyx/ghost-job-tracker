@@ -195,6 +195,10 @@
   {
    "date": "2026-12-07",
    "open": 750
+  },
+  {
+   "date": "2026-12-08",
+   "open": 737
   }
  ],
  "jobs": {
@@ -1474,7 +1478,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=7718947"
   },
   "7728618": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1654,7 +1658,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=7776179"
   },
   "7789539": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2209,7 +2213,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=7927324"
   },
   "7927330": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3094,7 +3098,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8029043"
   },
   "8029128": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3844,7 +3848,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8074892"
   },
   "8075570": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4114,7 +4118,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8081754"
   },
   "8082149": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4489,7 +4493,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8106775"
   },
   "8107136": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-05T11:30:12+00:00",
@@ -4538,8 +4542,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "enterprise account executive hunter @ auckland",
-   "location": "Auckland",
+   "fp": "enterprise account executive hunter @ auckland, new zealand",
+   "location": "Auckland, New Zealand",
    "posted_at": "2026-08-11T00:42:07+00:00",
    "posted_history": [
     "2026-08-11T00:42:07+00:00"
@@ -4988,14 +4992,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "staff program manager event design @ us",
+   "fp": "senior program manager event design @ us",
    "location": "US",
    "posted_at": "2026-08-25T15:58:25+00:00",
    "posted_history": [
     "2026-08-25T15:58:25+00:00"
    ],
    "reopened": 0,
-   "title": "Staff Program Manager, Event Design",
+   "title": "Senior Program Manager, Event Design",
    "url": "https://stripe.com/jobs/search?gh_jid=8127894"
   },
   "8128496": {
@@ -5299,7 +5303,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8130927"
   },
   "8130930": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5822,6 +5826,21 @@
    "reopened": 0,
    "title": "Staff Software Engineer, Startup Products",
    "url": "https://stripe.com/jobs/search?gh_jid=8146271"
+  },
+  "8146604": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "specialist solutions architect billing @ amer",
+   "location": "AMER",
+   "posted_at": "2026-12-07T21:53:11+00:00",
+   "posted_history": [
+    "2026-12-07T21:53:11+00:00"
+   ],
+   "reopened": 0,
+   "title": "Specialist Solutions Architect, Billing",
+   "url": "https://stripe.com/jobs/search?gh_jid=8146604"
   },
   "8147491": {
    "closed_at": null,
@@ -8944,7 +8963,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8202836"
   },
   "8203201": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-30T10:28:19+00:00",
@@ -9709,7 +9728,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8214618"
   },
   "8214620": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -9968,14 +9987,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "global industry lead healthcare @ san francisco; new york city; seattle",
+   "fp": "healthcare industry lead americas @ san francisco; new york city; seattle",
    "location": "San Francisco; New York City; Seattle",
    "posted_at": "2026-10-06T20:17:12+00:00",
    "posted_history": [
     "2026-10-06T20:17:12+00:00"
    ],
    "reopened": 0,
-   "title": "Global Industry Lead, Healthcare",
+   "title": "Healthcare Industry Lead, Americas",
    "url": "https://stripe.com/jobs/search?gh_jid=8224607"
   },
   "8224614": {
@@ -10159,7 +10178,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8227570"
   },
   "8227572": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -10894,7 +10913,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8241260"
   },
   "8241288": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -11029,7 +11048,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8241571"
   },
   "8241855": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -11119,7 +11138,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8243621"
   },
   "8244505": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -11239,7 +11258,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8247127"
   },
   "8248086": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -11538,6 +11557,21 @@
    "title": "Partner Marketing Leader, Alliances & Channel",
    "url": "https://stripe.com/jobs/search?gh_jid=8257500"
   },
+  "8257502": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "growth marketing manager lifecycle @ remote, us",
+   "location": "Remote, US",
+   "posted_at": "2026-12-08T03:08:22+00:00",
+   "posted_history": [
+    "2026-12-08T03:08:22+00:00"
+   ],
+   "reopened": 0,
+   "title": "Growth Marketing Manager, Lifecycle",
+   "url": "https://stripe.com/jobs/search?gh_jid=8257502"
+  },
   "8257892": {
    "closed_at": null,
    "department": "",
@@ -11764,7 +11798,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8261213"
   },
   "8262027": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -12424,7 +12458,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8275556"
   },
   "8275558": {
-   "closed_at": "2026-12-05T12:38:14+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-29T10:25:29+00:00",
@@ -12434,7 +12468,7 @@
    "posted_history": [
     "2026-10-28T14:28:34+00:00"
    ],
-   "reopened": 2,
+   "reopened": 3,
    "title": "Customer Support Specialist, Clerky",
    "url": "https://stripe.com/jobs/search?gh_jid=8275558"
   },
@@ -12769,7 +12803,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8286649"
   },
   "8286655": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -13654,7 +13688,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8317306"
   },
   "8317310": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-20T12:11:54+00:00",
@@ -13744,7 +13778,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8318719"
   },
   "8319452": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-05T11:30:12+00:00",
@@ -15233,8 +15267,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-04T11:35:04+00:00",
-   "fp": "account executive startups ai new zealand @ new zealand",
-   "location": "New Zealand",
+   "fp": "account executive startups ai new zealand @ auckland, new zealand",
+   "location": "Auckland, New Zealand",
    "posted_at": "2026-11-04T08:29:03+00:00",
    "posted_history": [
     "2026-11-04T08:29:03+00:00"
@@ -16369,7 +16403,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8384567"
   },
   "8384780": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-21T11:47:59+00:00",
@@ -16728,6 +16762,36 @@
    "title": "Administrative Business Partner, Office of the CEO",
    "url": "https://stripe.com/jobs/search?gh_jid=8397260"
   },
+  "8397979": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "gtm program manager pricing product changes @ remote us",
+   "location": "Remote US",
+   "posted_at": "2026-12-08T02:15:38+00:00",
+   "posted_history": [
+    "2026-12-08T02:15:38+00:00"
+   ],
+   "reopened": 0,
+   "title": "GTM Program Manager, Pricing & Product Changes",
+   "url": "https://stripe.com/jobs/search?gh_jid=8397979"
+  },
+  "8397983": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "deal pricing lead @ sf, nyc, seattle, chicago, remote",
+   "location": "SF, NYC, Seattle, Chicago, Remote",
+   "posted_at": "2026-12-08T03:14:21+00:00",
+   "posted_history": [
+    "2026-12-08T03:14:21+00:00"
+   ],
+   "reopened": 0,
+   "title": "Deal Pricing Lead",
+   "url": "https://stripe.com/jobs/search?gh_jid=8397983"
+  },
   "8397987": {
    "closed_at": null,
    "department": "",
@@ -16832,6 +16896,21 @@
    "reopened": 0,
    "title": "AI Solutions Program Manager, Finance",
    "url": "https://stripe.com/jobs/search?gh_jid=8404118"
+  },
+  "8404120": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "recruiting business operations analyst @ us-remote, chicago, atlanta",
+   "location": "US-Remote, Chicago, Atlanta",
+   "posted_at": "2026-12-07T21:21:25+00:00",
+   "posted_history": [
+    "2026-12-07T21:21:25+00:00"
+   ],
+   "reopened": 0,
+   "title": "Recruiting Business Operations Analyst",
+   "url": "https://stripe.com/jobs/search?gh_jid=8404120"
   },
   "8404125": {
    "closed_at": null,
@@ -16954,7 +17033,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8405752"
   },
   "8406140": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-21T11:47:59+00:00",
@@ -16984,7 +17063,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8406660"
   },
   "8406995": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-21T11:47:59+00:00",
@@ -17329,7 +17408,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8419418"
   },
   "8420283": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
@@ -17583,6 +17662,21 @@
    "title": "Technical Program Manager, Security",
    "url": "https://stripe.com/jobs/search?gh_jid=8431441"
   },
+  "8431967": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "account executive enterprise @ us-san francisco",
+   "location": "US-San Francisco",
+   "posted_at": "2026-12-07T16:14:44+00:00",
+   "posted_history": [
+    "2026-12-07T16:14:44+00:00"
+   ],
+   "reopened": 0,
+   "title": "Account Executive, Enterprise (Grower)",
+   "url": "https://stripe.com/jobs/search?gh_jid=8431967"
+  },
   "8432344": {
    "closed_at": null,
    "department": "",
@@ -17627,6 +17721,21 @@
    "reopened": 0,
    "title": "Product Operations Manager",
    "url": "https://stripe.com/jobs/search?gh_jid=8435342"
+  },
+  "8439330": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "support process program manager @ mexico city",
+   "location": "Mexico City",
+   "posted_at": "2026-12-07T16:33:07+00:00",
+   "posted_history": [
+    "2026-12-07T16:33:07+00:00"
+   ],
+   "reopened": 0,
+   "title": "Support Process Program Manager",
+   "url": "https://stripe.com/jobs/search?gh_jid=8439330"
   },
   "8439340": {
    "closed_at": null,
@@ -17688,6 +17797,21 @@
    "title": "Administrative Coordinator",
    "url": "https://stripe.com/jobs/search?gh_jid=8442867"
   },
+  "8443028": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "security grc analyst bbsa @ luxembourg",
+   "location": "Luxembourg",
+   "posted_at": "2026-12-07T21:01:17+00:00",
+   "posted_history": [
+    "2026-12-07T21:01:17+00:00"
+   ],
+   "reopened": 0,
+   "title": "Security GRC Analyst, BBSA",
+   "url": "https://stripe.com/jobs/search?gh_jid=8443028"
+  },
   "8444693": {
    "closed_at": null,
    "department": "",
@@ -17717,6 +17841,21 @@
    "reopened": 0,
    "title": "Product Lead, Authorization Boost",
    "url": "https://stripe.com/jobs/search?gh_jid=8447249"
+  },
+  "8456595": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "account executive startups @ dublin",
+   "location": "Dublin",
+   "posted_at": "2026-12-07T20:24:14+00:00",
+   "posted_history": [
+    "2026-12-07T20:24:14+00:00"
+   ],
+   "reopened": 0,
+   "title": "Account Executive, Startups (Grower - France)",
+   "url": "https://stripe.com/jobs/search?gh_jid=8456595"
   }
  }
 }

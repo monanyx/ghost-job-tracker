@@ -195,6 +195,10 @@
   {
    "date": "2026-12-07",
    "open": 179
+  },
+  {
+   "date": "2026-12-08",
+   "open": 177
   }
  ],
  "jobs": {
@@ -649,7 +653,7 @@
    "url": "https://boards.greenhouse.io/robinhood/jobs/7943204?t=gh_src=&gh_jid=7943204"
   },
   "7950769": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-24T14:17:17+00:00",
@@ -1354,7 +1358,7 @@
    "url": "https://boards.greenhouse.io/robinhood/jobs/8131201?t=gh_src=&gh_jid=8131201"
   },
   "8142278": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1474,7 +1478,7 @@
    "url": "https://boards.greenhouse.io/robinhood/jobs/8164459?t=gh_src=&gh_jid=8164459"
   },
   "8164884": {
-   "closed_at": "2026-11-06T11:30:42+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1484,7 +1488,7 @@
    "posted_history": [
     "2026-09-01T19:04:38+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Financial Operations Manager",
    "url": "https://boards.greenhouse.io/robinhood/jobs/8164884?t=gh_src=&gh_jid=8164884"
   },
@@ -1849,7 +1853,7 @@
    "url": "https://boards.greenhouse.io/robinhood/jobs/8198241?t=gh_src=&gh_jid=8198241"
   },
   "8202146": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2779,7 +2783,7 @@
    "url": "https://boards.greenhouse.io/robinhood/jobs/8262110?t=gh_src=&gh_jid=8262110"
   },
   "8262776": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4088,14 +4092,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-25T13:30:19+00:00",
-   "fp": "senior finance strategy senior manager @ menlo park, ca",
+   "fp": "finance strategy senior manager @ menlo park, ca",
    "location": "Menlo Park, CA",
    "posted_at": "2026-11-24T19:25:41+00:00",
    "posted_history": [
     "2026-11-24T19:25:41+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Finance & Strategy Senior Manager",
+   "title": "Finance & Strategy Senior Manager",
    "url": "https://boards.greenhouse.io/robinhood/jobs/8404511?t=gh_src=&gh_jid=8404511"
   },
   "8406591": {
@@ -4472,6 +4476,21 @@
    "reopened": 0,
    "title": "Investor Relations, Senior Manager",
    "url": "https://boards.greenhouse.io/robinhood/jobs/8447883?t=gh_src=&gh_jid=8447883"
+  },
+  "8457531": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "senior product designer banking @ menlo park, ca; new york, ny",
+   "location": "Menlo Park, CA; New York, NY",
+   "posted_at": "2026-12-07T20:35:05+00:00",
+   "posted_history": [
+    "2026-12-07T20:35:05+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Designer, Banking",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8457531?t=gh_src=&gh_jid=8457531"
   }
  }
 }

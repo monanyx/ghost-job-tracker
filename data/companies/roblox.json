@@ -195,6 +195,10 @@
   {
    "date": "2026-12-07",
    "open": 259
+  },
+  {
+   "date": "2026-12-08",
+   "open": 258
   }
  ],
  "jobs": {
@@ -379,7 +383,7 @@
    "url": "https://careers.roblox.com/jobs/7540219?gh_jid=7540219"
   },
   "7545202": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -964,7 +968,7 @@
    "url": "https://careers.roblox.com/jobs/7905464?gh_jid=7905464"
   },
   "7913665": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1519,7 +1523,7 @@
    "url": "https://careers.roblox.com/jobs/8036892?gh_jid=8036892"
   },
   "8036943": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2884,7 +2888,7 @@
    "url": "https://careers.roblox.com/jobs/8171039?gh_jid=8171039"
   },
   "8171283": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3919,7 +3923,7 @@
    "url": "https://careers.roblox.com/jobs/8233354?gh_jid=8233354"
   },
   "8233482": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-30T10:28:19+00:00",
@@ -5224,7 +5228,7 @@
    "url": "https://careers.roblox.com/jobs/8328261?gh_jid=8328261"
   },
   "8330559": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-29T10:25:29+00:00",
@@ -5333,14 +5337,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-05T11:30:12+00:00",
-   "fp": "senior software engineer ledger @ san mateo, ca, united states",
+   "fp": "senior software engineer payments foundation @ san mateo, ca, united states",
    "location": "San Mateo, CA, United States",
    "posted_at": "2026-11-04T23:36:02+00:00",
    "posted_history": [
     "2026-11-04T23:36:02+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Software Engineer - Ledger",
+   "title": "Senior Software Engineer - Payments Foundation",
    "url": "https://careers.roblox.com/jobs/8335608?gh_jid=8335608"
   },
   "8338120": {
@@ -5659,18 +5663,18 @@
    "url": "https://careers.roblox.com/jobs/8359456?gh_jid=8359456"
   },
   "8359458": {
-   "closed_at": "2026-12-04T04:49:01+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-13T11:35:01+00:00",
-   "fp": "senior director tools automation creator relations @ san mateo, ca, united states",
+   "fp": "director tools automation creator relations @ san mateo, ca, united states",
    "location": "San Mateo, CA, United States",
    "posted_at": "2026-11-12T23:04:59+00:00",
    "posted_history": [
     "2026-11-12T23:04:59+00:00"
    ],
-   "reopened": 0,
-   "title": "Senior Director, Tools & Automation, Creator Relations",
+   "reopened": 1,
+   "title": "Director, Tools & Automation, Creator Relations",
    "url": "https://careers.roblox.com/jobs/8359458?gh_jid=8359458"
   },
   "8359634": {
@@ -5808,6 +5812,21 @@
    "title": "[Summer 2027 Canada] Software Engineer Intern, Engine",
    "url": "https://careers.roblox.com/jobs/8386080?gh_jid=8386080"
   },
+  "8386818": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "principal software engineer communication safety @ san mateo, ca, united states",
+   "location": "San Mateo, CA, United States",
+   "posted_at": "2026-12-07T18:58:35+00:00",
+   "posted_history": [
+    "2026-12-07T18:58:35+00:00"
+   ],
+   "reopened": 0,
+   "title": "Principal Software Engineer - Communication Safety",
+   "url": "https://careers.roblox.com/jobs/8386818?gh_jid=8386818"
+  },
   "8386848": {
    "closed_at": null,
    "department": "",
@@ -5897,6 +5916,21 @@
    "reopened": 0,
    "title": "Senior Enterprise Security Engineer",
    "url": "https://careers.roblox.com/jobs/8397868?gh_jid=8397868"
+  },
+  "8407613": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "senior principal ai platform engineer foundation ai @ san mateo, ca, united states",
+   "location": "San Mateo, CA, United States",
+   "posted_at": "2026-12-07T21:10:01+00:00",
+   "posted_history": [
+    "2026-12-07T21:10:01+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior/Principal AI Platform Engineer, Foundation AI",
+   "url": "https://careers.roblox.com/jobs/8407613?gh_jid=8407613"
   },
   "8411864": {
    "closed_at": null,
@@ -6124,7 +6158,7 @@
    "url": "https://careers.roblox.com/jobs/8434985?gh_jid=8434985"
   },
   "8439436": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-05T12:38:14+00:00",
@@ -6137,6 +6171,21 @@
    "reopened": 0,
    "title": "Senior Product Manager, Wallets",
    "url": "https://careers.roblox.com/jobs/8439436?gh_jid=8439436"
+  },
+  "8440674": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "senior network engineer ai infra @ san mateo, ca, united states",
+   "location": "San Mateo, CA, United States",
+   "posted_at": "2026-12-07T17:46:45+00:00",
+   "posted_history": [
+    "2026-12-07T17:46:45+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Network Engineer, AI Infra",
+   "url": "https://careers.roblox.com/jobs/8440674?gh_jid=8440674"
   },
   "8440678": {
    "closed_at": null,
@@ -6212,6 +6261,36 @@
    "reopened": 0,
    "title": "Senior Network Engineer, Backbone/ Edge Network",
    "url": "https://careers.roblox.com/jobs/8448466?gh_jid=8448466"
+  },
+  "8456855": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "senior product support specialist @ gurugram, haryana, india",
+   "location": "Gurugram, Haryana, India",
+   "posted_at": "2026-12-07T14:24:23+00:00",
+   "posted_history": [
+    "2026-12-07T14:24:23+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Support Specialist",
+   "url": "https://careers.roblox.com/jobs/8456855?gh_jid=8456855"
+  },
+  "8457757": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "director strategy operations @ san mateo, ca, united states",
+   "location": "San Mateo, CA, United States",
+   "posted_at": "2026-12-08T00:36:58+00:00",
+   "posted_history": [
+    "2026-12-08T00:36:58+00:00"
+   ],
+   "reopened": 0,
+   "title": "Director, Strategy & Operations",
+   "url": "https://careers.roblox.com/jobs/8457757?gh_jid=8457757"
   }
  }
 }

@@ -195,6 +195,10 @@
   {
    "date": "2026-12-07",
    "open": 302
+  },
+  {
+   "date": "2026-12-08",
+   "open": 303
   }
  ],
  "jobs": {
@@ -3859,7 +3863,7 @@
    "url": "https://jobs.lever.co/palantir/a8174f9c-6f46-46b4-8e15-d1ff9e37c9eb"
   },
   "a8eb96f4-e39b-4c0f-b42e-610165b88f34": {
-   "closed_at": "2026-10-30T10:28:19+00:00",
+   "closed_at": null,
    "department": "Delta",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3869,7 +3873,7 @@
    "posted_history": [
     "2021-02-12T23:39:20+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Forward Deployed Software Engineer",
    "url": "https://jobs.lever.co/palantir/a8eb96f4-e39b-4c0f-b42e-610165b88f34"
   },

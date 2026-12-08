@@ -195,6 +195,10 @@
   {
    "date": "2026-12-07",
    "open": 185
+  },
+  {
+   "date": "2026-12-08",
+   "open": 184
   }
  ],
  "jobs": {
@@ -355,10 +359,11 @@
    "first_seen": "2026-10-19T21:35:52+00:00",
    "fp": "customer experience associate london @ london, uk",
    "location": "London, UK",
-   "posted_at": "2026-12-02T20:46:21+00:00",
+   "posted_at": "2026-12-07T17:09:03+00:00",
    "posted_history": [
     "2026-10-01T18:38:56+00:00",
-    "2026-12-02T20:46:21+00:00"
+    "2026-12-02T20:46:21+00:00",
+    "2026-12-07T17:09:03+00:00"
    ],
    "reopened": 1,
    "title": "Customer Experience Associate - London",
@@ -1482,14 +1487,14 @@
    "department": "Sales",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "sales development representative smb @ new york, ny (hq)",
+   "fp": "sales development representative commercial @ new york, ny (hq)",
    "location": "New York, NY (HQ)",
    "posted_at": "2026-09-03T23:11:53+00:00",
    "posted_history": [
     "2026-09-03T23:11:53+00:00"
    ],
    "reopened": 0,
-   "title": "Sales Development Representative, SMB",
+   "title": "Sales Development Representative | Commercial",
    "url": "https://jobs.ashbyhq.com/ramp/60d6aef5-b60d-4163-82b7-00bad89c6d3f"
   },
   "60ed4fac-3833-4495-9b0f-75e6dfe4b36c": {
@@ -1778,7 +1783,7 @@
    "url": "https://jobs.ashbyhq.com/ramp/707d5f91-bcf7-42b2-a0e6-8130bf13e56b"
   },
   "70958953-f10f-4dba-a606-80a10f80a8f6": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "Sales",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1984,7 +1989,7 @@
     "2026-09-25T20:21:55+00:00"
    ],
    "reopened": 0,
-   "title": "Sales Development Representative, Strategic Accounts",
+   "title": "Sales Development Representative | Strategic Accounts",
    "url": "https://jobs.ashbyhq.com/ramp/7c55aa7c-90a5-46af-9ce7-134fbf370284"
   },
   "7cd46077-05fe-4cd7-816f-5528638342f1": {
@@ -2213,7 +2218,7 @@
    "url": "https://jobs.ashbyhq.com/ramp/8baec095-2235-41ab-ab64-9abc57823b4b"
   },
   "8be15a12-b918-4653-a631-834db164a146": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "Compliance",
    "evergreen": false,
    "first_seen": "2026-10-27T09:20:56+00:00",
@@ -2465,7 +2470,7 @@
     "2026-08-10T20:47:02+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Customer Activation Manager | Partnerships",
+   "title": "Senior Customer Activation Manager, Partnerships",
    "url": "https://jobs.ashbyhq.com/ramp/97898101-f97b-47c8-a991-267afc517ae5"
   },
   "9916e9da-7491-4c99-afd1-e4b8158fa58b": {
@@ -2783,6 +2788,21 @@
    "reopened": 0,
    "title": "Senior Channel Partner Manager, Canada",
    "url": "https://jobs.ashbyhq.com/ramp/ad9d3118-1ab4-488a-a6e8-3784082f92a4"
+  },
+  "adcef3bb-54a8-48e1-a63f-5a22051f2917": {
+   "closed_at": null,
+   "department": "Marketing",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "web design manager @ new york, ny (hq)",
+   "location": "New York, NY (HQ)",
+   "posted_at": "2026-12-07T19:41:18+00:00",
+   "posted_history": [
+    "2026-12-07T19:41:18+00:00"
+   ],
+   "reopened": 0,
+   "title": "Web Design Manager",
+   "url": "https://jobs.ashbyhq.com/ramp/adcef3bb-54a8-48e1-a63f-5a22051f2917"
   },
   "af262319-1c4f-4a36-93bd-ef260cb02aed": {
    "closed_at": null,
@@ -3680,14 +3700,14 @@
    "department": "Sales",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "procurement product activation manager @ new york, ny (hq)",
+   "fp": "senior customer activation manager procurement @ new york, ny (hq)",
    "location": "New York, NY (HQ)",
    "posted_at": "2026-07-01T14:12:47+00:00",
    "posted_history": [
     "2026-07-01T14:12:47+00:00"
    ],
    "reopened": 0,
-   "title": "Procurement Product Activation Manager",
+   "title": "Senior Customer Activation Manager, Procurement",
    "url": "https://jobs.ashbyhq.com/ramp/f0e3a8bb-5f86-4ce1-b345-80d8912f9ddc"
   },
   "f0f95d20-fb64-4c06-86ff-6142e937fe0b": {

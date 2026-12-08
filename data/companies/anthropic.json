@@ -195,6 +195,10 @@
   {
    "date": "2026-12-07",
    "open": 672
+  },
+  {
+   "date": "2026-12-08",
+   "open": 679
   }
  ],
  "jobs": {
@@ -1007,6 +1011,21 @@
    "reopened": 0,
    "title": "Staff Software Engineer, Product",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5026097008"
+  },
+  "5041174008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "recruiting coordinator @ remote-friendly, united states",
+   "location": "Remote-Friendly, United States",
+   "posted_at": "2025-12-18T18:53:40+00:00",
+   "posted_history": [
+    "2025-12-18T18:53:40+00:00"
+   ],
+   "reopened": 0,
+   "title": "Recruiting Coordinator [contract]",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5041174008"
   },
   "5041299008": {
    "closed_at": null,
@@ -2513,8 +2532,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "director technical revenue accounting @ san francisco, ca",
-   "location": "San Francisco, CA",
+   "fp": "director technical revenue accounting @ san francisco, ca; seattle, wa",
+   "location": "San Francisco, CA; Seattle, WA",
    "posted_at": "2026-09-04T14:55:50+00:00",
    "posted_history": [
     "2026-09-04T14:55:50+00:00"
@@ -3558,6 +3577,21 @@
    "title": "Technical Program Manager, Enterprise Commerce",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5301958008"
   },
+  "5302966008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "forward deployed engineer @ new york city, ny; san francisco, ca; seattle, wa",
+   "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+   "posted_at": "2026-08-12T20:21:16+00:00",
+   "posted_history": [
+    "2026-08-12T20:21:16+00:00"
+   ],
+   "reopened": 0,
+   "title": "Forward Deployed Engineer",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5302966008"
+  },
   "5305476008": {
    "closed_at": "2026-11-21T11:47:59+00:00",
    "department": "",
@@ -3619,7 +3653,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5309917008"
   },
   "5310731008": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4159,7 +4193,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5358090008"
   },
   "5358096008": {
-   "closed_at": "2026-11-21T11:47:59+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-06T11:30:42+00:00",
@@ -4169,7 +4203,7 @@
    "posted_history": [
     "2026-09-18T21:08:22+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Product Finance & Strategy, Claude Platform, Forecasting & Rhythms",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5358096008"
   },
@@ -4187,6 +4221,21 @@
    "reopened": 0,
    "title": "Finance & Strategy, Compute",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5358098008"
+  },
+  "5358100008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "head of deal desk international @ dublin, ie",
+   "location": "Dublin, IE",
+   "posted_at": "2026-07-24T13:58:11+00:00",
+   "posted_history": [
+    "2026-07-24T13:58:11+00:00"
+   ],
+   "reopened": 0,
+   "title": "Head of Deal Desk - International",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5358100008"
   },
   "5358104008": {
    "closed_at": "2026-10-24T08:24:32+00:00",
@@ -5303,14 +5352,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "senior product engineer education @ san francisco, ca",
+   "fp": "software engineer education @ san francisco, ca",
    "location": "San Francisco, CA",
    "posted_at": "2026-08-13T17:54:58+00:00",
    "posted_history": [
     "2026-08-13T17:54:58+00:00"
    ],
    "reopened": 1,
-   "title": "Senior Product Engineer, Education",
+   "title": "Software Engineer, Education",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5389305008"
   },
   "5389773008": {
@@ -6034,7 +6083,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391356008"
   },
   "5391372008": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -8269,7 +8318,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5426631008"
   },
   "5426651008": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -8464,7 +8513,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5428790008"
   },
   "5428898008": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -10864,7 +10913,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5453809008"
   },
   "5454142008": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-21T08:53:29+00:00",
@@ -11063,8 +11112,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-04T11:35:04+00:00",
-   "fp": "applied ai architect public sector @ new york city, ny; san francisco, ca; washington, dc",
-   "location": "New York City, NY; San Francisco, CA; Washington, DC",
+   "fp": "applied ai architect public sector @ boston, ma; new york city, ny; remote-friendly (travel required), united states; san francisco, ca; seattle, wa; washington, dc",
+   "location": "Boston, MA; New York City, NY; Remote-Friendly (Travel Required), United States; San Francisco, CA; Seattle, WA; Washington, DC",
    "posted_at": "2026-11-03T20:24:13+00:00",
    "posted_history": [
     "2026-11-03T20:24:13+00:00"
@@ -11078,8 +11127,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-23T08:50:35+00:00",
-   "fp": "applied ai architect public sector @ washington, dc",
-   "location": "Washington, DC",
+   "fp": "applied ai architect public sector @ new york city, ny; san francisco, ca; washington, dc",
+   "location": "New York City, NY; San Francisco, CA; Washington, DC",
    "posted_at": "2026-10-23T01:53:49+00:00",
    "posted_history": [
     "2026-10-23T01:53:49+00:00"
@@ -11588,8 +11637,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-23T08:50:35+00:00",
-   "fp": "applied ai architect public sector @ washington, dc",
-   "location": "Washington, DC",
+   "fp": "applied ai architect public sector @ boston, ma; new york city, ny; remote-friendly, united states; san francisco, ca; seattle, wa; washington, dc",
+   "location": "Boston, MA; New York City, NY; Remote-Friendly, United States; San Francisco, CA; Seattle, WA; Washington, DC",
    "posted_at": "2026-10-23T01:53:09+00:00",
    "posted_history": [
     "2026-10-23T01:53:09+00:00"
@@ -11974,7 +12023,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5462972008"
   },
   "5463187008": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-04T11:35:04+00:00",
@@ -12469,7 +12518,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5468548008"
   },
   "5468875008": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-03T11:21:29+00:00",
@@ -12769,7 +12818,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5471361008"
   },
   "5471539008": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-05T11:30:12+00:00",
@@ -13039,7 +13088,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5474544008"
   },
   "5474559008": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-07T10:41:11+00:00",
@@ -13699,7 +13748,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5484144008"
   },
   "5484171008": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-17T12:29:08+00:00",
@@ -14059,7 +14108,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5490978008"
   },
   "5490979008": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-21T11:47:59+00:00",
@@ -14093,8 +14142,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-26T13:10:16+00:00",
-   "fp": "area lead data center security operations @ new york city, ny",
-   "location": "New York City, NY",
+   "fp": "area lead data center security operations @ buffalo, ny; rochester, ny",
+   "location": "Buffalo, NY; Rochester, NY",
    "posted_at": "2026-11-25T19:04:37+00:00",
    "posted_history": [
     "2026-11-25T19:04:37+00:00"
@@ -14854,7 +14903,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499034008"
   },
   "5499333008": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-03T03:08:35+00:00",
@@ -14884,7 +14933,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499334008"
   },
   "5499340008": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-03T03:08:35+00:00",
@@ -14899,7 +14948,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499340008"
   },
   "5499346008": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-03T03:08:35+00:00",
@@ -14914,7 +14963,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499346008"
   },
   "5499347008": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-07T14:13:44+00:00",
@@ -14942,6 +14991,21 @@
    "reopened": 0,
    "title": "Policy Communications Manager, DC",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499471008"
+  },
+  "5499504008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "area lead data center security @ dallas, tx",
+   "location": "Dallas, TX",
+   "posted_at": "2026-12-07T20:16:33+00:00",
+   "posted_history": [
+    "2026-12-07T20:16:33+00:00"
+   ],
+   "reopened": 0,
+   "title": "Area Lead, Data Center Security - (Texas East)",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499504008"
   },
   "5499848008": {
    "closed_at": null,
@@ -15068,8 +15132,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-05T12:38:14+00:00",
-   "fp": "global partner community engagement lead @ new york city, ny; san francisco, ca",
-   "location": "New York City, NY; San Francisco, CA",
+   "fp": "global partner community engagement lead @ new york city, ny; san francisco, ca; seattle, wa",
+   "location": "New York City, NY; San Francisco, CA; Seattle, WA",
    "posted_at": "2026-12-05T03:18:38+00:00",
    "posted_history": [
     "2026-12-05T03:18:38+00:00"
@@ -15122,6 +15186,51 @@
    "reopened": 0,
    "title": "Red Team Engineer, Safeguards",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501564008"
+  },
+  "5501579008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "compute infrastructure counsel networks datacenter operations @ new york city, ny; san francisco, ca; seattle, wa; washington, dc",
+   "location": "New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+   "posted_at": "2026-12-07T23:54:12+00:00",
+   "posted_history": [
+    "2026-12-07T23:54:12+00:00"
+   ],
+   "reopened": 0,
+   "title": "Compute & Infrastructure Counsel, Networks & Datacenter Operations",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501579008"
+  },
+  "5501601008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "security technology consultant @ remote-friendly (travel required), united states",
+   "location": "Remote-Friendly (Travel Required), United States",
+   "posted_at": "2026-12-08T08:07:54+00:00",
+   "posted_history": [
+    "2026-12-08T08:07:54+00:00"
+   ],
+   "reopened": 0,
+   "title": "Security Technology Consultant",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501601008"
+  },
+  "5501622008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "legal operations specialist @ san francisco, ca",
+   "location": "San Francisco, CA",
+   "posted_at": "2026-12-08T00:06:12+00:00",
+   "posted_history": [
+    "2026-12-08T00:06:12+00:00"
+   ],
+   "reopened": 0,
+   "title": "Legal Operations Specialist",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501622008"
   },
   "5501692008": {
    "closed_at": null,
@@ -15273,6 +15382,21 @@
    "title": "Head of Digital Natives & Startups, ASEAN",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502037008"
   },
+  "5502405008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "platform security engineering robotics security researcher @ san francisco, ca; seattle, wa",
+   "location": "San Francisco, CA; Seattle, WA",
+   "posted_at": "2026-12-07T20:56:56+00:00",
+   "posted_history": [
+    "2026-12-07T20:56:56+00:00"
+   ],
+   "reopened": 0,
+   "title": "Platform Security Engineering — Robotics Security Researcher",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502405008"
+  },
   "5502425008": {
    "closed_at": null,
    "department": "",
@@ -15302,6 +15426,81 @@
    "reopened": 0,
    "title": "Applied AI Architect, Beneficial Deployments (Global Education)",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502942008"
+  },
+  "5503126008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "insider risk investigator @ boston, ma; new york city, ny; washington, dc",
+   "location": "Boston, MA; New York City, NY; Washington, DC",
+   "posted_at": "2026-12-08T07:53:20+00:00",
+   "posted_history": [
+    "2026-12-08T07:53:20+00:00"
+   ],
+   "reopened": 0,
+   "title": "Insider Risk Investigator",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503126008"
+  },
+  "5503134008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "sales use tax lead infrastructure @ remote-friendly (travel required), united states; san francisco, ca",
+   "location": "Remote-Friendly (Travel Required), United States; San Francisco, CA",
+   "posted_at": "2026-12-08T01:31:31+00:00",
+   "posted_history": [
+    "2026-12-08T01:31:31+00:00"
+   ],
+   "reopened": 0,
+   "title": "Sales & Use Tax Lead, Infrastructure",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503134008"
+  },
+  "5503145008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "audio producer @ san francisco, ca | new york city, ny",
+   "location": "San Francisco, CA | New York City, NY",
+   "posted_at": "2026-12-07T23:59:28+00:00",
+   "posted_history": [
+    "2026-12-07T23:59:28+00:00"
+   ],
+   "reopened": 0,
+   "title": "Audio Producer",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503145008"
+  },
+  "5503155008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "procurement operations business partner compute infrastructure @ san francisco, ca; seattle, wa",
+   "location": "San Francisco, CA; Seattle, WA",
+   "posted_at": "2026-12-07T16:44:39+00:00",
+   "posted_history": [
+    "2026-12-07T16:44:39+00:00"
+   ],
+   "reopened": 0,
+   "title": "Procurement Operations Business Partner, Compute Infrastructure",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503155008"
+  },
+  "5503159008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "filmmaker editorial creative @ san francisco, ca | new york city, ny",
+   "location": "San Francisco, CA | New York City, NY",
+   "posted_at": "2026-12-07T23:26:54+00:00",
+   "posted_history": [
+    "2026-12-07T23:26:54+00:00"
+   ],
+   "reopened": 0,
+   "title": "Filmmaker, Editorial Creative",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503159008"
   },
   "5503211008": {
    "closed_at": null,
@@ -15333,6 +15532,21 @@
    "title": "Safeguards Enforcement Analyst, Elections",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503213008"
   },
+  "5503229008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "audio technical director and producer @ san francisco, ca | new york city, ny",
+   "location": "San Francisco, CA | New York City, NY",
+   "posted_at": "2026-12-08T00:00:19+00:00",
+   "posted_history": [
+    "2026-12-08T00:00:19+00:00"
+   ],
+   "reopened": 0,
+   "title": "Audio Technical Director and Producer",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503229008"
+  },
   "5503243008": {
    "closed_at": null,
    "department": "",
@@ -15347,6 +15561,111 @@
    "reopened": 0,
    "title": "Administrative Business Partner, Reinforcement Learning",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503243008"
+  },
+  "5503250008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "community marketing manager @ san francisco, ca | new york city, ny",
+   "location": "San Francisco, CA | New York City, NY",
+   "posted_at": "2026-12-07T16:51:56+00:00",
+   "posted_history": [
+    "2026-12-07T16:51:56+00:00"
+   ],
+   "reopened": 0,
+   "title": "Community Marketing Manager",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503250008"
+  },
+  "5503602008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "research engineer visual safety @ new york city, ny; san francisco, ca; seattle, wa",
+   "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+   "posted_at": "2026-12-07T22:43:11+00:00",
+   "posted_history": [
+    "2026-12-07T22:43:11+00:00"
+   ],
+   "reopened": 0,
+   "title": "Research Engineer, Visual Safety",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503602008"
+  },
+  "5503755008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "product engineer finetuning @ new york city, ny; san francisco, ca; seattle, wa",
+   "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+   "posted_at": "2026-12-07T14:57:15+00:00",
+   "posted_history": [
+    "2026-12-07T14:57:15+00:00"
+   ],
+   "reopened": 0,
+   "title": "Product Engineer, Finetuning",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503755008"
+  },
+  "5504201008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "supplier industrialization engineer @ san francisco, ca | new york city, ny",
+   "location": "San Francisco, CA | New York City, NY",
+   "posted_at": "2026-12-07T20:20:07+00:00",
+   "posted_history": [
+    "2026-12-07T20:20:07+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supplier Industrialization Engineer",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504201008"
+  },
+  "5504262008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "partner enablement manager gsi @ san francisco, ca | new york city, ny",
+   "location": "San Francisco, CA | New York City, NY",
+   "posted_at": "2026-12-07T22:37:04+00:00",
+   "posted_history": [
+    "2026-12-07T22:37:04+00:00"
+   ],
+   "reopened": 0,
+   "title": "Partner Enablement Manager GSI",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504262008"
+  },
+  "5504497008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "engineering manager commerce platform @ new york city, ny; san francisco, ca; seattle, wa",
+   "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+   "posted_at": "2026-12-07T23:32:37+00:00",
+   "posted_history": [
+    "2026-12-07T23:32:37+00:00"
+   ],
+   "reopened": 0,
+   "title": "Engineering Manager, Commerce Platform",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504497008"
+  },
+  "5504571008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "product manager platform intelligence @ san francisco, ca | new york city, ny",
+   "location": "San Francisco, CA | New York City, NY",
+   "posted_at": "2026-12-08T00:55:16+00:00",
+   "posted_history": [
+    "2026-12-08T00:55:16+00:00"
+   ],
+   "reopened": 0,
+   "title": "Product Manager, Platform Intelligence",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504571008"
   }
  }
 }

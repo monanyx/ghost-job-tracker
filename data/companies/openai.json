@@ -195,6 +195,10 @@
   {
    "date": "2026-12-07",
    "open": 886
+  },
+  {
+   "date": "2026-12-08",
+   "open": 888
   }
  ],
  "jobs": {
@@ -353,14 +357,14 @@
    "department": "Applied AI",
    "evergreen": false,
    "first_seen": "2026-11-04T11:35:04+00:00",
-   "fp": "staff backend engineer financial engineering @ san francisco",
+   "fp": "staff backend software engineer financial engineering @ san francisco",
    "location": "San Francisco",
    "posted_at": "2026-11-04T00:02:33+00:00",
    "posted_history": [
     "2026-11-04T00:02:33+00:00"
    ],
    "reopened": 0,
-   "title": "Staff Backend Engineer, Financial Engineering",
+   "title": "Staff Backend Software Engineer, Financial Engineering",
    "url": "https://jobs.ashbyhq.com/openai/02b170ae-de32-46f5-8ef1-844b268681fe"
   },
   "02ec1893-17df-420c-8d19-48eca8edd884": {
@@ -649,7 +653,7 @@
    "url": "https://jobs.ashbyhq.com/openai/07fb9365-8e80-48fe-86df-08d60dd46f43"
   },
   "07fddd60-30a7-45fb-8564-f0ad1cd75716": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "Go To Market",
    "evergreen": false,
    "first_seen": "2026-11-25T13:30:19+00:00",
@@ -1644,6 +1648,21 @@
    "title": "Protection Scientist Engineer, Integrity",
    "url": "https://jobs.ashbyhq.com/openai/13ade8a3-701f-4449-85f7-62319ce0f3ec"
   },
+  "13aea5c2-b971-48a7-8e8a-c105afd6c2ef": {
+   "closed_at": null,
+   "department": "Scaling",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "controls engineer power generation microgrid @ us - remote",
+   "location": "US - Remote",
+   "posted_at": "2026-12-07T15:02:42+00:00",
+   "posted_history": [
+    "2026-12-07T15:02:42+00:00"
+   ],
+   "reopened": 0,
+   "title": "Controls Engineer, Power Generation & Microgrid",
+   "url": "https://jobs.ashbyhq.com/openai/13aea5c2-b971-48a7-8e8a-c105afd6c2ef"
+  },
   "13cdb1b1-8c21-4bff-8201-f7ca904e181d": {
    "closed_at": "2026-11-10T11:47:05+00:00",
    "department": "Scaling",
@@ -1771,14 +1790,14 @@
    "department": "Go To Market",
    "evergreen": false,
    "first_seen": "2026-11-05T11:30:12+00:00",
-   "fp": "sales development leader singapore @ singapore",
-   "location": "Singapore",
+   "fp": "sales development leader sydney @ sydney, australia",
+   "location": "Sydney, Australia",
    "posted_at": "2026-11-05T05:50:29+00:00",
    "posted_history": [
     "2026-11-05T05:50:29+00:00"
    ],
    "reopened": 0,
-   "title": "Sales Development Leader,  Singapore",
+   "title": "Sales Development Leader,  Sydney",
    "url": "https://jobs.ashbyhq.com/openai/16596d69-1e40-499b-9d62-13e6f6a498de"
   },
   "167e2ee5-7280-4153-9490-5e7a8372e1dc": {
@@ -2170,6 +2189,21 @@
    "reopened": 0,
    "title": "Senior Manager, Accounts Payable - Payments",
    "url": "https://jobs.ashbyhq.com/openai/1b62655e-87e5-4dfb-ad92-03dabeb8304f"
+  },
+  "1b6a1087-e4fd-4cc3-8097-b3075511c184": {
+   "closed_at": null,
+   "department": "Marketing",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "marketing technology operations lead emea @ dublin, ireland",
+   "location": "Dublin, Ireland",
+   "posted_at": "2026-12-07T19:45:46+00:00",
+   "posted_history": [
+    "2026-12-07T19:45:46+00:00"
+   ],
+   "reopened": 0,
+   "title": "Marketing Technology & Operations Lead, EMEA",
+   "url": "https://jobs.ashbyhq.com/openai/1b6a1087-e4fd-4cc3-8097-b3075511c184"
   },
   "1baad891-43b8-4e2a-9e6c-f68741e718a4": {
    "closed_at": null,
@@ -2699,17 +2733,18 @@
    "url": "https://jobs.ashbyhq.com/openai/1fec5ecd-5b7b-45bc-bc8c-ac7184565551"
   },
   "201224fb-6d5f-4e3a-b183-25931d5c776d": {
-   "closed_at": "2026-11-19T12:10:18+00:00",
+   "closed_at": null,
    "department": "Finance",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
    "fp": "senior manager financial reporting @ san francisco",
    "location": "San Francisco",
-   "posted_at": "2026-09-21T12:54:01+00:00",
+   "posted_at": "2026-12-07T19:40:11+00:00",
    "posted_history": [
-    "2026-09-21T12:54:01+00:00"
+    "2026-09-21T12:54:01+00:00",
+    "2026-12-07T19:40:11+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Senior Manager, Financial Reporting",
    "url": "https://jobs.ashbyhq.com/openai/201224fb-6d5f-4e3a-b183-25931d5c776d"
   },
@@ -3495,7 +3530,7 @@
    "url": "https://jobs.ashbyhq.com/openai/2b87bb06-ba33-4cab-b950-0df12ca85dcf"
   },
   "2b9fa1aa-d844-4aa5-a762-6ac9bbb27d33": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "Applied AI",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3764,6 +3799,21 @@
    "title": "B2B Marketing Lead, India",
    "url": "https://jobs.ashbyhq.com/openai/2e127590-8604-4901-ac38-8dfd8e9e255f"
   },
+  "2eb52315-a00b-4322-a3c8-dc722f08f8ad": {
+   "closed_at": null,
+   "department": "XYZ - Exec",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "engineering leader agent kernel @ san francisco",
+   "location": "San Francisco",
+   "posted_at": "2026-12-08T00:40:34+00:00",
+   "posted_history": [
+    "2026-12-08T00:40:34+00:00"
+   ],
+   "reopened": 0,
+   "title": "Engineering Leader, Agent Kernel",
+   "url": "https://jobs.ashbyhq.com/openai/2eb52315-a00b-4322-a3c8-dc722f08f8ad"
+  },
   "2ee19240-419a-479a-a00e-72436ae2b27a": {
    "closed_at": null,
    "department": "Product Design",
@@ -3855,7 +3905,7 @@
    "url": "https://jobs.ashbyhq.com/openai/2ff3536b-633d-4d02-b492-f6ed92b823b4"
   },
   "2ffdcfea-7a7c-46a1-a3d7-e9a2c598258b": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "Marketing",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3990,7 +4040,7 @@
    "url": "https://jobs.ashbyhq.com/openai/30e3b7b2-1fe4-49a4-a82f-9c34626f0441"
   },
   "30f81604-869b-44f3-bc3a-93b38d5dcf55": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "People",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
@@ -4050,7 +4100,7 @@
    "url": "https://jobs.ashbyhq.com/openai/31b9754b-6ed1-4ee1-80ad-d087cba053c4"
   },
   "31df540f-4062-46e8-918f-b747a90c7052": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "People",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4275,6 +4325,21 @@
    "title": "Account Director, Enterprise | ANZ",
    "url": "https://jobs.ashbyhq.com/openai/3397617d-19dd-49d1-bf8f-57e02a9ebb63"
   },
+  "339fccac-b6ad-4663-b62f-ecaebd32fa8a": {
+   "closed_at": null,
+   "department": "People",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "senior employee relations partner @ london, uk",
+   "location": "London, UK",
+   "posted_at": "2026-12-08T14:51:28+00:00",
+   "posted_history": [
+    "2026-12-08T14:51:28+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Employee Relations Partner",
+   "url": "https://jobs.ashbyhq.com/openai/339fccac-b6ad-4663-b62f-ecaebd32fa8a"
+  },
   "33acf0e2-5c11-46d7-9dc9-417f5537139b": {
    "closed_at": null,
    "department": "Research",
@@ -4409,6 +4474,21 @@
    "reopened": 0,
    "title": "Partner Programs: Services Lead",
    "url": "https://jobs.ashbyhq.com/openai/34d31401-4bf5-4c2b-9759-4e6dc51c9fd8"
+  },
+  "34fdab9b-0b07-44ae-a924-b700afdcde1d": {
+   "closed_at": null,
+   "department": "User Operations",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "support delivery lead @ san francisco",
+   "location": "San Francisco",
+   "posted_at": "2026-12-07T23:42:53+00:00",
+   "posted_history": [
+    "2026-12-07T23:42:53+00:00"
+   ],
+   "reopened": 0,
+   "title": "Support Delivery Lead",
+   "url": "https://jobs.ashbyhq.com/openai/34fdab9b-0b07-44ae-a924-b700afdcde1d"
   },
   "356c5dca-472d-458e-826e-51d923e93eaa": {
    "closed_at": null,
@@ -5090,7 +5170,7 @@
    "url": "https://jobs.ashbyhq.com/openai/4070d52e-0263-4cd5-9107-052b4ecc1209"
   },
   "40b24015-76ad-4013-b52c-313defd6f9bd": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "Go To Market",
    "evergreen": false,
    "first_seen": "2026-11-10T11:47:05+00:00",
@@ -5178,6 +5258,21 @@
    "reopened": 0,
    "title": "Applied AI Architect, Retail",
    "url": "https://jobs.ashbyhq.com/openai/4167047e-33c2-4be4-b693-71c6c039bc56"
+  },
+  "417f06ec-a0fb-4041-a9f4-5f312155ef4c": {
+   "closed_at": null,
+   "department": "Go To Market",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "executive engagement manager office of the cro @ san francisco",
+   "location": "San Francisco",
+   "posted_at": "2026-12-07T23:27:43+00:00",
+   "posted_history": [
+    "2026-12-07T23:27:43+00:00"
+   ],
+   "reopened": 0,
+   "title": "Executive Engagement Manager, Office of the CRO",
+   "url": "https://jobs.ashbyhq.com/openai/417f06ec-a0fb-4041-a9f4-5f312155ef4c"
   },
   "4197587e-c0d0-46e4-b86a-25a87d22b056": {
    "closed_at": "2026-11-14T10:56:25+00:00",
@@ -5494,6 +5589,21 @@
    "title": "Applied AI Engineer - Tokyo",
    "url": "https://jobs.ashbyhq.com/openai/4762783e-61e1-4d36-af1d-8dee3c5f70e2"
   },
+  "484da208-177b-4625-a490-01beb68bf63a": {
+   "closed_at": null,
+   "department": "Strategic Finance",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "strategic finance lead gtm @ san francisco",
+   "location": "San Francisco",
+   "posted_at": "2026-12-07T20:54:31+00:00",
+   "posted_history": [
+    "2026-12-07T20:54:31+00:00"
+   ],
+   "reopened": 0,
+   "title": "Strategic Finance Lead, GTM",
+   "url": "https://jobs.ashbyhq.com/openai/484da208-177b-4625-a490-01beb68bf63a"
+  },
   "485cda77-5d8f-4aaa-bca5-916b011477e6": {
    "closed_at": null,
    "department": "OpenAI for Gov",
@@ -5598,6 +5708,21 @@
    "reopened": 0,
    "title": "Software Engineer, Healthcare",
    "url": "https://jobs.ashbyhq.com/openai/4923fd3e-acf2-4551-91ad-5a92ca81455b"
+  },
+  "495e46c2-a621-46a8-b343-392c8e64bbf4": {
+   "closed_at": null,
+   "department": "Scaling",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "manufacturing optical engineer @ san francisco",
+   "location": "San Francisco",
+   "posted_at": "2026-12-07T19:55:32+00:00",
+   "posted_history": [
+    "2026-12-07T19:55:32+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manufacturing Optical Engineer",
+   "url": "https://jobs.ashbyhq.com/openai/495e46c2-a621-46a8-b343-392c8e64bbf4"
   },
   "49ae54dc-3d33-4107-8112-63fac1ee86ca": {
    "closed_at": "2026-11-24T14:17:17+00:00",
@@ -7374,7 +7499,7 @@
    "url": "https://jobs.ashbyhq.com/openai/5f0c6579-0bfb-4a06-8a43-1dd371499e10"
   },
   "5f1b5dc5-8b89-4df0-8b34-e381ea976a68": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "Marketing",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
@@ -9188,7 +9313,7 @@
    "url": "https://jobs.ashbyhq.com/openai/7447dd43-9bf5-445f-bb8c-ba57756c8d04"
   },
   "744844e1-f426-463c-b615-91823f0cd867": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "Marketing",
    "evergreen": false,
    "first_seen": "2026-10-23T08:50:35+00:00",
@@ -9340,6 +9465,21 @@
    "title": "Software Engineer, Compute - Storage",
    "url": "https://jobs.ashbyhq.com/openai/7649205e-20dc-4bb4-9358-69474a851132"
   },
+  "76526c4a-9154-4c03-98ee-687fdae924b8": {
+   "closed_at": null,
+   "department": "People",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "senior labor relations partner @ london, uk",
+   "location": "London, UK",
+   "posted_at": "2026-12-08T14:52:12+00:00",
+   "posted_history": [
+    "2026-12-08T14:52:12+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Labor Relations Partner",
+   "url": "https://jobs.ashbyhq.com/openai/76526c4a-9154-4c03-98ee-687fdae924b8"
+  },
   "76583c87-78ea-4886-906d-81b0a9c05bfe": {
    "closed_at": "2026-10-20T08:53:12+00:00",
    "department": "User Operations",
@@ -9382,7 +9522,7 @@
     "2026-09-24T17:45:59+00:00"
    ],
    "reopened": 0,
-   "title": "Mobile / Full Stack Staff & Software Engineer, Consumer Monetization",
+   "title": "Mobile Full-Stack Staff Software Engineer, Consumer Monetization",
    "url": "https://jobs.ashbyhq.com/openai/76c2a136-4e93-4e1a-bbdf-de4268498838"
   },
   "770d5c3f-4e72-4b49-aec4-d444e8ad7a64": {
@@ -9444,6 +9584,21 @@
    "reopened": 0,
    "title": "Audio Engineer, Live Video",
    "url": "https://jobs.ashbyhq.com/openai/775ef7de-c9aa-423e-b00c-a43124068bdb"
+  },
+  "77671f04-f14c-44e1-a3a6-e5ab6de27ee5": {
+   "closed_at": null,
+   "department": "Marketing",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "event design lead @ new york city",
+   "location": "New York City",
+   "posted_at": "2026-12-07T23:33:39+00:00",
+   "posted_history": [
+    "2026-12-07T23:33:39+00:00"
+   ],
+   "reopened": 0,
+   "title": "Event Design Lead",
+   "url": "https://jobs.ashbyhq.com/openai/77671f04-f14c-44e1-a3a6-e5ab6de27ee5"
   },
   "77a73c98-cdc9-4cc2-9cf8-ec49ef952856": {
    "closed_at": null,
@@ -9656,7 +9811,7 @@
    "url": "https://jobs.ashbyhq.com/openai/7ad26793-3f0d-4336-91e8-1aaf800cfdae"
   },
   "7ad77c42-4fc5-4e03-86d3-aaa99d6f2fe9": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "Finance",
    "evergreen": false,
    "first_seen": "2026-10-27T09:20:56+00:00",
@@ -10711,7 +10866,7 @@
    "url": "https://jobs.ashbyhq.com/openai/88a57561-561b-4a14-bc43-78bc7f144164"
   },
   "88d4dce1-a3ef-495f-b711-54988812336b": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "OpenAI for Gov",
    "evergreen": false,
    "first_seen": "2026-10-30T10:28:19+00:00",
@@ -11403,7 +11558,7 @@
    "url": "https://jobs.ashbyhq.com/openai/91cf75be-a3c6-4f39-9623-f72186fd8553"
   },
   "923eebc8-5591-4057-892f-5825de1a5460": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "People",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -12800,6 +12955,21 @@
    "title": "Software Engineer, Privacy Engineering (Lawful Access)",
    "url": "https://jobs.ashbyhq.com/openai/a0ccedf1-2bb7-4f10-8be8-db50f9ae02c3"
   },
+  "a10e9a97-90e5-4dc0-8c0e-17e1cfbeb6f9": {
+   "closed_at": null,
+   "department": "Scaling",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "geotechnical engineer data center development @ us - remote",
+   "location": "US - Remote",
+   "posted_at": "2026-12-07T15:03:09+00:00",
+   "posted_history": [
+    "2026-12-07T15:03:09+00:00"
+   ],
+   "reopened": 0,
+   "title": "Geotechnical Engineer, Data Center Development",
+   "url": "https://jobs.ashbyhq.com/openai/a10e9a97-90e5-4dc0-8c0e-17e1cfbeb6f9"
+  },
   "a12c3c93-51df-437d-862f-4892367fea32": {
    "closed_at": null,
    "department": "Forward Deployed Engineering",
@@ -12831,17 +13001,18 @@
    "url": "https://jobs.ashbyhq.com/openai/a14780e7-0316-478c-8e6a-d7629c31c49d"
   },
   "a19c76b4-f4ed-424b-afb0-c711ed7d9e2d": {
-   "closed_at": "2026-11-19T12:10:18+00:00",
+   "closed_at": null,
    "department": "Marketing",
    "evergreen": false,
    "first_seen": "2026-11-10T11:47:05+00:00",
    "fp": "head of community emea @ london, uk",
    "location": "London, UK",
-   "posted_at": "2026-11-09T18:15:25+00:00",
+   "posted_at": "2026-12-08T11:33:09+00:00",
    "posted_history": [
-    "2026-11-09T18:15:25+00:00"
+    "2026-11-09T18:15:25+00:00",
+    "2026-12-08T11:33:09+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Head of Community, EMEA",
    "url": "https://jobs.ashbyhq.com/openai/a19c76b4-f4ed-424b-afb0-c711ed7d9e2d"
   },
@@ -13925,7 +14096,7 @@
     "2026-09-24T17:46:25+00:00"
    ],
    "reopened": 0,
-   "title": "Staff & Software Engineer, Payments & Billing, Consumer Monetization",
+   "title": "Staff Software Engineer, Payments & Billing, Consumer Monetization",
    "url": "https://jobs.ashbyhq.com/openai/b3fcdad3-abcb-4612-8fd9-a69e17210f0f"
   },
   "b40efa93-da3c-4593-bc98-03d203cd0488": {
@@ -14426,7 +14597,7 @@
    "url": "https://jobs.ashbyhq.com/openai/bb1f0e3f-71fa-4697-ae52-93dfc4713de6"
   },
   "bb214940-46ad-4441-9d8d-d8df894a6c49": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "Marketing",
    "evergreen": false,
    "first_seen": "2026-12-04T04:49:01+00:00",
@@ -15418,6 +15589,21 @@
    "reopened": 0,
    "title": "Software Engineer, Monetization Product & Platform",
    "url": "https://jobs.ashbyhq.com/openai/c51e48ce-31ad-4176-a6d5-4a785b44ab73"
+  },
+  "c551e10f-08b1-4f49-9a7b-cf45f14488ca": {
+   "closed_at": null,
+   "department": "People",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "senior employment investigations partner @ london, uk",
+   "location": "London, UK",
+   "posted_at": "2026-12-08T14:51:51+00:00",
+   "posted_history": [
+    "2026-12-08T14:51:51+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Employment Investigations Partner",
+   "url": "https://jobs.ashbyhq.com/openai/c551e10f-08b1-4f49-9a7b-cf45f14488ca"
   },
   "c58aecd7-b306-4c06-9648-8090d0a93217": {
    "closed_at": null,
@@ -16696,7 +16882,7 @@
     "2026-09-24T17:42:19+00:00"
    ],
    "reopened": 0,
-   "title": "Full Stack Staff & Software Engineer, Consumer Monetization",
+   "title": "Full-Stack Staff Software Engineer, Consumer Monetization",
    "url": "https://jobs.ashbyhq.com/openai/d4cd5172-d4bc-4f9e-956e-c6bcaef1c355"
   },
   "d4dcd344-40cf-44d6-a7dd-172118eb0842": {
@@ -17271,6 +17457,21 @@
    "reopened": 0,
    "title": "Technical Program Manager, Cloud AI Partnerships",
    "url": "https://jobs.ashbyhq.com/openai/db993e24-ce4f-4f55-9187-403726bcb957"
+  },
+  "dba4155b-700d-43da-b838-57e7d551f8c0": {
+   "closed_at": null,
+   "department": "Go To Market",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "gtm strategy operations specialist ops manager @ san francisco",
+   "location": "San Francisco",
+   "posted_at": "2026-12-08T00:23:57+00:00",
+   "posted_history": [
+    "2026-12-08T00:23:57+00:00"
+   ],
+   "reopened": 0,
+   "title": "GTM Strategy & Operations – Specialist Ops Manager",
+   "url": "https://jobs.ashbyhq.com/openai/dba4155b-700d-43da-b838-57e7d551f8c0"
   },
   "dbd5ae8a-7c01-4f17-be39-b8caa8fd95d5": {
    "closed_at": null,
@@ -19201,7 +19402,7 @@
    "url": "https://jobs.ashbyhq.com/openai/f568de05-d557-4e70-aa12-256c637c7ef5"
   },
   "f56ab5d8-9f0c-4622-906b-554ca28bd0ff": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "Go To Market",
    "evergreen": false,
    "first_seen": "2026-11-13T11:35:01+00:00",
@@ -19606,7 +19807,7 @@
    "url": "https://jobs.ashbyhq.com/openai/fa5114ae-c6ff-4bbd-9e21-5dcfafd032f7"
   },
   "faaf4418-8fea-4781-95b7-8cfc40f8c818": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "Legal",
    "evergreen": false,
    "first_seen": "2026-11-25T13:30:19+00:00",
@@ -19619,6 +19820,21 @@
    "reopened": 0,
    "title": "Associate General Counsel, Security & National Security",
    "url": "https://jobs.ashbyhq.com/openai/faaf4418-8fea-4781-95b7-8cfc40f8c818"
+  },
+  "fab04f0a-42b2-4a96-9f03-db4819b5acd7": {
+   "closed_at": null,
+   "department": "Forward Deployed Engineering",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "deployment lead uae @ abu dhabi, uae",
+   "location": "Abu Dhabi, UAE",
+   "posted_at": "2026-12-07T23:30:37+00:00",
+   "posted_history": [
+    "2026-12-07T23:30:37+00:00"
+   ],
+   "reopened": 0,
+   "title": "Deployment Lead - UAE",
+   "url": "https://jobs.ashbyhq.com/openai/fab04f0a-42b2-4a96-9f03-db4819b5acd7"
   },
   "fab4e858-fe9b-4f84-bf33-e41f1455bdb9": {
    "closed_at": null,

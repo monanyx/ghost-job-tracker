@@ -195,6 +195,10 @@
   {
    "date": "2026-12-07",
    "open": 77
+  },
+  {
+   "date": "2026-12-08",
+   "open": 76
   }
  ],
  "jobs": {
@@ -529,7 +533,7 @@
    "url": "https://boards.greenhouse.io/chime/jobs/8612045002?gh_jid=8612045002"
   },
   "8614188002": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1774,7 +1778,7 @@
    "url": "https://boards.greenhouse.io/chime/jobs/8940707002?gh_jid=8940707002"
   },
   "8941673002": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-17T12:29:08+00:00",
@@ -1808,14 +1812,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-05T12:38:14+00:00",
-   "fp": "software engineer @ san francisco, ca, usa",
+   "fp": "software engineer deposits insights @ san francisco, ca, usa",
    "location": "San Francisco, CA, USA",
    "posted_at": "2026-12-04T18:49:58+00:00",
    "posted_history": [
     "2026-12-04T18:49:58+00:00"
    ],
    "reopened": 0,
-   "title": "Software Engineer",
+   "title": "Software Engineer, Deposits & Insights",
    "url": "https://boards.greenhouse.io/chime/jobs/8944925002?gh_jid=8944925002"
   },
   "8945757002": {
@@ -1997,6 +2001,21 @@
    "reopened": 0,
    "title": "Senior Data Solutions Analyst, People Analytics",
    "url": "https://boards.greenhouse.io/chime/jobs/8964829002?gh_jid=8964829002"
+  },
+  "8967435002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "program manager dispute experience @ chicago, il, usa; new york, ny, usa; san francisco, ca, usa",
+   "location": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
+   "posted_at": "2026-12-07T14:29:07+00:00",
+   "posted_history": [
+    "2026-12-07T14:29:07+00:00"
+   ],
+   "reopened": 0,
+   "title": "Program Manager, Dispute Experience",
+   "url": "https://boards.greenhouse.io/chime/jobs/8967435002?gh_jid=8967435002"
   },
   "8967439002": {
    "closed_at": null,

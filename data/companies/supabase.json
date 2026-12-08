@@ -195,6 +195,10 @@
   {
    "date": "2026-12-07",
    "open": 82
+  },
+  {
+   "date": "2026-12-08",
+   "open": 81
   }
  ],
  "jobs": {
@@ -274,7 +278,7 @@
    "url": "https://jobs.ashbyhq.com/supabase/11beb619-0c25-4b11-9818-3f18e278c65b"
   },
   "13478d3f-0093-458f-9f84-af71e66db03f": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "Engineering",
    "evergreen": false,
    "first_seen": "2026-10-22T08:55:54+00:00",

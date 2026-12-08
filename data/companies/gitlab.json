@@ -195,6 +195,10 @@
   {
    "date": "2026-12-07",
    "open": 230
+  },
+  {
+   "date": "2026-12-08",
+   "open": 229
   }
  ],
  "jobs": {
@@ -1219,18 +1223,18 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8697043002"
   },
   "8698330002": {
-   "closed_at": "2026-11-25T13:30:19+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "fullstack engineer ai engineering duo client sdk @ remote, canada",
+   "fp": "fullsatck engineer ai engineering duo client sdk @ remote, canada",
    "location": "Remote, Canada",
    "posted_at": "2026-08-21T01:22:41+00:00",
    "posted_history": [
     "2026-08-21T01:22:41+00:00"
    ],
-   "reopened": 0,
-   "title": "Fullstack Engineer (TypeScript), AI Engineering: Duo Client SDK",
+   "reopened": 1,
+   "title": "Fullsatck Engineer (Typescript), AI Engineering: Duo Client SDK",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8698330002"
   },
   "8700245002": {
@@ -2104,7 +2108,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8795736002"
   },
   "8799044002": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2164,7 +2168,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8802261002"
   },
   "8806017002": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3829,7 +3833,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8885535002"
   },
   "8886426002": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4444,7 +4448,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8907130002"
   },
   "8907680002": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-23T08:50:35+00:00",
@@ -5224,7 +5228,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8929468002"
   },
   "8929477002": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-05T11:30:12+00:00",
@@ -6319,7 +6323,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8957660002"
   },
   "8957964002": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-03T03:08:35+00:00",
@@ -6424,7 +6428,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8962940002"
   },
   "8963537002": {
-   "closed_at": "2026-12-05T12:38:14+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
@@ -6434,7 +6438,7 @@
    "posted_history": [
     "2026-11-30T18:38:09+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Manager, SMB Regional Sales",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8963537002"
   },
@@ -6512,6 +6516,21 @@
    "reopened": 0,
    "title": "Senior Solutions Architect",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8968272002"
+  },
+  "8970034002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "staff security engineer iam @ remote, canada; remote, united states",
+   "location": "Remote, Canada; Remote, United States",
+   "posted_at": "2026-12-07T21:21:02+00:00",
+   "posted_history": [
+    "2026-12-07T21:21:02+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Security Engineer, IAM",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8970034002"
   },
   "8970731002": {
    "closed_at": null,
@@ -6602,6 +6621,36 @@
    "reopened": 0,
    "title": "Site Reliability Engineer, Infrastructure Platforms (Intermediate to Staff)",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973337002"
+  },
+  "8974092002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "senior program manager enterprise technology ai @ remote, united states",
+   "location": "Remote, United States",
+   "posted_at": "2026-12-07T22:32:46+00:00",
+   "posted_history": [
+    "2026-12-07T22:32:46+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Program Manager, Enterprise Technology & AI",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974092002"
+  },
+  "8974924002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "senior manager global events @ remote, united kingdom",
+   "location": "Remote, United Kingdom",
+   "posted_at": "2026-12-07T23:19:36+00:00",
+   "posted_history": [
+    "2026-12-07T23:19:36+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Manager, Global Events",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974924002"
   }
  }
 }

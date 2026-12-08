@@ -195,11 +195,15 @@
   {
    "date": "2026-12-07",
    "open": 247
+  },
+  {
+   "date": "2026-12-08",
+   "open": 247
   }
  ],
  "jobs": {
   "000392a0-3844-47c4-b580-d56d9a97620c": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "Software Systems",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -368,14 +372,14 @@
    "department": "Robotaxi Operations",
    "evergreen": false,
    "first_seen": "2026-11-18T12:16:07+00:00",
-   "fp": "shift team lead readiness response @ san francisco, ca",
+   "fp": "team lead readiness response @ san francisco, ca",
    "location": "San Francisco, CA",
    "posted_at": "2026-11-17T22:24:32+00:00",
    "posted_history": [
     "2026-11-17T22:24:32+00:00"
    ],
    "reopened": 0,
-   "title": "Shift / Team Lead, Readiness & Response (2nd Shift)",
+   "title": "Team Lead, Readiness & Response (2nd Shift)",
    "url": "https://jobs.lever.co/zoox/066512a6-d034-4a56-8228-4789fbd5bf7f"
   },
   "06f146c2-25f6-40fd-8393-4f92ce518929": {
@@ -1594,7 +1598,7 @@
    "url": "https://jobs.lever.co/zoox/3921a393-27c0-4a62-bb4d-2e88d80e45e0"
   },
   "3d951aa1-611b-4abd-ae2d-447c5361a679": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "Vehicle Integration, Testing & Validation",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2372,6 +2376,21 @@
    "reopened": 0,
    "title": "UX Designer Intern [Summer 2027]",
    "url": "https://jobs.lever.co/zoox/6a2a0d85-f466-4177-8236-eac6e2df2e93"
+  },
+  "6af17e3a-65d2-41ba-8cb6-2c1a8e4d92d3": {
+   "closed_at": null,
+   "department": "EHS",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "ehs engineer @ atlanta, ga",
+   "location": "Atlanta, GA",
+   "posted_at": "2026-12-05T00:51:56+00:00",
+   "posted_history": [
+    "2026-12-05T00:51:56+00:00"
+   ],
+   "reopened": 0,
+   "title": "EHS Engineer",
+   "url": "https://jobs.lever.co/zoox/6af17e3a-65d2-41ba-8cb6-2c1a8e4d92d3"
   },
   "6d975a67-c0ec-4eb5-99b5-5ba4a455e5bd": {
    "closed_at": null,
@@ -3153,6 +3172,21 @@
    "title": "Software Engineer Intern, Software Platforms & Product [Summer 2027]",
    "url": "https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520"
   },
+  "894881b8-3b4d-405b-bb77-d11fd0ce4583": {
+   "closed_at": null,
+   "department": "Software Platforms and Product",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "senior software engineer software core tools @ san diego, ca",
+   "location": "San Diego, CA",
+   "posted_at": "2026-12-03T21:49:47+00:00",
+   "posted_history": [
+    "2026-12-03T21:49:47+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Software Engineer - Software Core Tools",
+   "url": "https://jobs.lever.co/zoox/894881b8-3b4d-405b-bb77-d11fd0ce4583"
+  },
   "89518ce8-5b07-4750-90c9-4988e27daa3c": {
    "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "Vehicle Development",
@@ -3724,7 +3758,7 @@
    "url": "https://jobs.lever.co/zoox/a30574c9-8ef3-408f-bc85-39aad54ad115"
   },
   "a3f526bf-2417-4596-be1f-479c5c079367": {
-   "closed_at": null,
+   "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "Base Operations",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4337,6 +4371,21 @@
    "reopened": 0,
    "title": "Senior/Staff Technical Program Manager - Autonomy Behaviors",
    "url": "https://jobs.lever.co/zoox/c8894e25-83b0-4200-a2ab-9f5764bab7ae"
+  },
+  "c8bf3861-22f7-4c78-a055-f173dbdaf452": {
+   "closed_at": null,
+   "department": "Autonomy Software",
+   "evergreen": false,
+   "first_seen": "2026-12-08T14:54:53+00:00",
+   "fp": "software engineer perception metrics platform @ foster city, ca",
+   "location": "Foster City, CA",
+   "posted_at": "2026-12-07T20:39:48+00:00",
+   "posted_history": [
+    "2026-12-07T20:39:48+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Engineer - Perception Metrics Platform",
+   "url": "https://jobs.lever.co/zoox/c8bf3861-22f7-4c78-a055-f173dbdaf452"
   },
   "cb334597-ba6b-4d39-ba50-035c3a359c8e": {
    "closed_at": null,
