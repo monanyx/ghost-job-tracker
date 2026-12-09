@@ -199,6 +199,10 @@
   {
    "date": "2026-12-08",
    "open": 435
+  },
+  {
+   "date": "2026-12-09",
+   "open": 440
   }
  ],
  "jobs": {
@@ -578,7 +582,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=7157100"
   },
   "7172630": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-13T11:35:01+00:00",
@@ -1797,14 +1801,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-08T14:54:53+00:00",
-   "fp": "senior account executive acquisition digital native accounts @ bengaluru",
+   "fp": "account executive acquisition digital native accounts @ bengaluru",
    "location": "Bengaluru",
    "posted_at": "2026-05-04T08:09:40+00:00",
    "posted_history": [
     "2026-05-04T08:09:40+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Account Executive, Acquisition — Digital Native Accounts (India)",
+   "title": "Account Executive, Acquisition — Digital Native Accounts (India)",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=7870623"
   },
   "7870848": {
@@ -2468,7 +2472,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8044218"
   },
   "8046751": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2708,7 +2712,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8064448"
   },
   "8065483": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3027,8 +3031,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "manager travel @ new york city; palo alto; seattle",
-   "location": "New York City; Palo Alto; Seattle",
+   "fp": "manager travel @ atlanta; austin; boston; chicago; dallas; florida; new york city; washington dc",
+   "location": "Atlanta; Austin; Boston; Chicago; Dallas; Florida; New York City; Washington DC",
    "posted_at": "2026-07-29T14:11:33+00:00",
    "posted_history": [
     "2026-07-29T14:11:33+00:00"
@@ -3036,6 +3040,21 @@
    "reopened": 0,
    "title": "Manager, Travel",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8083437"
+  },
+  "8083689": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "staff engineer @ dublin, ireland",
+   "location": "Dublin, Ireland",
+   "posted_at": "2026-12-09T16:24:39+00:00",
+   "posted_history": [
+    "2026-12-09T16:24:39+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Engineer",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8083689"
   },
   "8089859": {
    "closed_at": null,
@@ -3638,7 +3657,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8130589"
   },
   "8135458": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4043,7 +4062,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8153173"
   },
   "8153218": {
-   "closed_at": "2026-12-08T14:54:53+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4053,7 +4072,7 @@
    "posted_history": [
     "2026-09-08T09:18:55+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Strategic Customer Success Manager",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8153218"
   },
@@ -4463,7 +4482,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8173737"
   },
   "8173745": {
-   "closed_at": "2026-11-10T11:47:05+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4473,7 +4492,7 @@
    "posted_history": [
     "2026-09-11T16:03:54+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Senior Recruiter",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8173745"
   },
@@ -4932,8 +4951,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "senior leadership development manager @ atlanta; austin; chicago; dallas; denver; philadelphia; raleigh",
-   "location": "Atlanta; Austin; Chicago; Dallas; Denver; Philadelphia; Raleigh",
+   "fp": "senior leadership development manager @ atlanta; austin; chicago; dallas; denver; philadelphia; raleigh; united states",
+   "location": "Atlanta; Austin; Chicago; Dallas; Denver; Philadelphia; Raleigh; United States",
    "posted_at": "2026-09-15T19:26:42+00:00",
    "posted_history": [
     "2026-09-15T19:26:42+00:00"
@@ -5708,7 +5727,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8230800"
   },
   "8230883": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5738,7 +5757,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8231010"
   },
   "8231370": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6473,7 +6492,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8267982"
   },
   "8268264": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -7103,7 +7122,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8305331"
   },
   "8305915": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-22T08:55:54+00:00",
@@ -7253,7 +7272,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8314053"
   },
   "8318370": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-29T10:25:29+00:00",
@@ -7898,7 +7917,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8349265"
   },
   "8350841": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-04T11:35:04+00:00",
@@ -8723,7 +8742,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8383063"
   },
   "8383089": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-13T11:35:01+00:00",
@@ -9117,14 +9136,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-20T12:11:54+00:00",
-   "fp": "program manager public sector compliance @ united states",
+   "fp": "program manager fedramp @ united states",
    "location": "United States",
    "posted_at": "2026-11-19T15:45:59+00:00",
    "posted_history": [
     "2026-11-19T15:45:59+00:00"
    ],
    "reopened": 0,
-   "title": "Program Manager, Public Sector Compliance",
+   "title": "Program Manager, FedRamp",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8397251"
   },
   "8397699": {
@@ -9231,6 +9250,21 @@
    "reopened": 0,
    "title": "Regional Director, Enterprise, Growth",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8400062"
+  },
+  "8400504": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "commercial growth account executive @ boston",
+   "location": "Boston",
+   "posted_at": "2026-12-09T15:34:48+00:00",
+   "posted_history": [
+    "2026-12-09T15:34:48+00:00"
+   ],
+   "reopened": 0,
+   "title": "Commercial Growth Account Executive",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8400504"
   },
   "8400945": {
    "closed_at": null,
@@ -9612,8 +9646,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-08T14:54:53+00:00",
-   "fp": "senior program manager @ california",
-   "location": "California",
+   "fp": "senior program manager @ united states",
+   "location": "United States",
    "posted_at": "2026-12-07T18:43:56+00:00",
    "posted_history": [
     "2026-12-07T18:43:56+00:00"
@@ -9682,6 +9716,21 @@
    "title": "Manager, Engineering",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8414731"
   },
+  "8415234": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "engineering manager @ gurugram",
+   "location": "Gurugram",
+   "posted_at": "2026-12-09T11:39:19+00:00",
+   "posted_history": [
+    "2026-12-09T11:39:19+00:00"
+   ],
+   "reopened": 0,
+   "title": "Engineering Manager",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8415234"
+  },
   "8415246": {
    "closed_at": null,
    "department": "",
@@ -9696,6 +9745,21 @@
    "reopened": 0,
    "title": "Senior Software Engineer",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8415246"
+  },
+  "8415284": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "software engineer 3 @ gurugram",
+   "location": "Gurugram",
+   "posted_at": "2026-12-09T14:44:14+00:00",
+   "posted_history": [
+    "2026-12-09T14:44:14+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Engineer 3",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8415284"
   },
   "8417337": {
    "closed_at": "2026-12-08T14:54:53+00:00",
@@ -9757,6 +9821,21 @@
    "title": "Account Executive - Mid Market (Spanish Speaker)",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8418808"
   },
+  "8418896": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "deal strategy manager @ singapore",
+   "location": "Singapore",
+   "posted_at": "2026-12-09T04:22:18+00:00",
+   "posted_history": [
+    "2026-12-09T04:22:18+00:00"
+   ],
+   "reopened": 0,
+   "title": "Deal Strategy Manager",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8418896"
+  },
   "8418985": {
    "closed_at": null,
    "department": "",
@@ -9773,7 +9852,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8418985"
   },
   "8419289": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-27T13:07:58+00:00",
@@ -9997,6 +10076,21 @@
    "title": "Senior Solutions Architect",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8433616"
   },
+  "8435729": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "software engineer 3 billing platform @ new york city",
+   "location": "New York City",
+   "posted_at": "2026-12-09T12:18:34+00:00",
+   "posted_history": [
+    "2026-12-09T12:18:34+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Engineer 3, Billing Platform",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8435729"
+  },
   "8435738": {
    "closed_at": null,
    "department": "",
@@ -10047,8 +10141,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-04T04:49:01+00:00",
-   "fp": "senior software engineer @ dublin, ireland",
-   "location": "Dublin, Ireland",
+   "fp": "senior software engineer @ ireland",
+   "location": "Ireland",
    "posted_at": "2026-12-03T08:46:15+00:00",
    "posted_history": [
     "2026-12-03T08:46:15+00:00"
@@ -10073,17 +10167,17 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8438104"
   },
   "8438421": {
-   "closed_at": "2026-12-07T14:13:44+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-04T04:49:01+00:00",
-   "fp": "senior solutions architect @ dublin, ireland",
-   "location": "Dublin, Ireland",
+   "fp": "senior solutions architect @ london",
+   "location": "London",
    "posted_at": "2026-12-03T13:31:07+00:00",
    "posted_history": [
     "2026-12-03T13:31:07+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Senior Solutions Architect - (Real-Time Analytics Specialist)",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8438421"
   },
@@ -10132,6 +10226,21 @@
    "title": "Manager, Executive Assistant, Product & Technology",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8440363"
   },
+  "8440513": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "senior product security engineer assessments @ new york city; seattle; united states",
+   "location": "New York City; Seattle; United States",
+   "posted_at": "2026-12-09T14:53:33+00:00",
+   "posted_history": [
+    "2026-12-09T14:53:33+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Security Engineer, Assessments",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8440513"
+  },
   "8443331": {
    "closed_at": null,
    "department": "",
@@ -10167,8 +10276,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-08T14:54:53+00:00",
-   "fp": "associate solutions architect @ austin; boston",
-   "location": "Austin; Boston",
+   "fp": "associate solutions architect @ boston",
+   "location": "Boston",
    "posted_at": "2026-12-07T16:03:20+00:00",
    "posted_history": [
     "2026-12-07T16:03:20+00:00"
@@ -10176,6 +10285,21 @@
    "reopened": 0,
    "title": "Associate Solutions Architect",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8443438"
+  },
+  "8443961": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "senior tax analyst @ dublin, ireland",
+   "location": "Dublin, Ireland",
+   "posted_at": "2026-12-08T16:44:53+00:00",
+   "posted_history": [
+    "2026-12-08T16:44:53+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Tax Analyst",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8443961"
   },
   "8445058": {
    "closed_at": null,
@@ -10282,6 +10406,21 @@
    "title": "Regional Director, Commercial Account Management",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8447129"
   },
+  "8447621": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "manager treasury @ raleigh",
+   "location": "Raleigh",
+   "posted_at": "2026-12-08T19:20:10+00:00",
+   "posted_history": [
+    "2026-12-08T19:20:10+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manager, Treasury",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8447621"
+  },
   "8455619": {
    "closed_at": null,
    "department": "",
@@ -10296,6 +10435,36 @@
    "reopened": 0,
    "title": "Staff Engineer",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8455619"
+  },
+  "8456753": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "inside sales account executive @ paris",
+   "location": "Paris",
+   "posted_at": "2026-12-09T15:50:58+00:00",
+   "posted_history": [
+    "2026-12-09T15:50:58+00:00"
+   ],
+   "reopened": 0,
+   "title": "Inside Sales Account Executive",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8456753"
+  },
+  "8456862": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "director analytics @ bengaluru",
+   "location": "Bengaluru",
+   "posted_at": "2026-12-08T16:50:16+00:00",
+   "posted_history": [
+    "2026-12-08T16:50:16+00:00"
+   ],
+   "reopened": 0,
+   "title": "Director, Analytics",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8456862"
   },
   "8458372": {
    "closed_at": null,
@@ -10566,6 +10735,51 @@
    "reopened": 0,
    "title": "Senior Vice President, Global Partner Ecosystem",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8463016"
+  },
+  "8464509": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "commercial account manager @ austin; boston",
+   "location": "Austin; Boston",
+   "posted_at": "2026-12-08T20:08:29+00:00",
+   "posted_history": [
+    "2026-12-08T20:08:29+00:00"
+   ],
+   "reopened": 0,
+   "title": "Commercial Account Manager",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8464509"
+  },
+  "8466524": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "director analytics @ gurugram",
+   "location": "Gurugram",
+   "posted_at": "2026-12-09T04:26:22+00:00",
+   "posted_history": [
+    "2026-12-09T04:26:22+00:00"
+   ],
+   "reopened": 0,
+   "title": "Director, Analytics",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8466524"
+  },
+  "8468225": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "manager sales development gcp @ dublin, ireland",
+   "location": "Dublin, Ireland",
+   "posted_at": "2026-12-09T12:26:51+00:00",
+   "posted_history": [
+    "2026-12-09T12:26:51+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manager, Sales Development - GCP",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8468225"
   }
  }
 }

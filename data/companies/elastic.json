@@ -199,6 +199,10 @@
   {
    "date": "2026-12-08",
    "open": 364
+  },
+  {
+   "date": "2026-12-09",
+   "open": 353
   }
  ],
  "jobs": {
@@ -1178,7 +1182,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8041210&gh_jid=8041210"
   },
   "8041211": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1703,7 +1707,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8079636&gh_jid=8079636"
   },
   "8079640": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-03T03:08:35+00:00",
@@ -4327,6 +4331,21 @@
    "title": "Regional Vice President - Financial Services, Strategic Accounts",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8201974&gh_jid=8201974"
   },
+  "8203528": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "senior product manager self service cloud @ poland",
+   "location": "Poland",
+   "posted_at": "2026-12-08T18:19:21+00:00",
+   "posted_history": [
+    "2026-12-08T18:19:21+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Manager - Self service cloud",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8203528&gh_jid=8203528"
+  },
   "8204379": {
    "closed_at": null,
    "department": "",
@@ -4523,7 +4542,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8207941&gh_jid=8207941"
   },
   "8209779": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5588,7 +5607,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8244496&gh_jid=8244496"
   },
   "8245815": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6398,7 +6417,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8274523&gh_jid=8274523"
   },
   "8274546": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-24T14:17:17+00:00",
@@ -6533,7 +6552,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8281059&gh_jid=8281059"
   },
   "8281119": {
-   "closed_at": "2026-11-30T14:28:40+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-21T08:53:29+00:00",
@@ -6543,7 +6562,7 @@
    "posted_history": [
     "2026-10-21T08:22:24+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Mid Market Account Executive",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8281119&gh_jid=8281119"
   },
@@ -7043,7 +7062,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8303741&gh_jid=8303741"
   },
   "8303806": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-21T08:53:29+00:00",
@@ -7448,7 +7467,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8314211&gh_jid=8314211"
   },
   "8314336": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-28T10:01:46+00:00",
@@ -7823,7 +7842,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8336443&gh_jid=8336443"
   },
   "8337068": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-11T11:27:30+00:00",
@@ -7943,7 +7962,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8338305&gh_jid=8338305"
   },
   "8344335": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-17T12:29:08+00:00",
@@ -8397,8 +8416,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-05T11:30:12+00:00",
-   "fp": "senior java engineer security elasticsearch @ united kingdom",
-   "location": "United Kingdom",
+   "fp": "senior java engineer security elasticsearch @ poland; spain; united kingdom",
+   "location": "Poland; Spain; United Kingdom",
    "posted_at": "2026-11-05T10:48:45+00:00",
    "posted_history": [
     "2026-11-05T10:48:45+00:00"
@@ -8408,7 +8427,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8355157&gh_jid=8355157"
   },
   "8355158": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-05T11:30:12+00:00",
@@ -8423,7 +8442,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8355158&gh_jid=8355158"
   },
   "8355159": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-05T11:30:12+00:00",
@@ -8528,7 +8547,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8360665&gh_jid=8360665"
   },
   "8362973": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-08T10:46:34+00:00",
@@ -8618,7 +8637,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8371794&gh_jid=8371794"
   },
   "8372378": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-20T12:11:54+00:00",
@@ -8678,18 +8697,18 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8374090&gh_jid=8374090"
   },
   "8377579": {
-   "closed_at": "2026-11-20T12:11:54+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-14T10:56:25+00:00",
-   "fp": "senior principal regional services partner @ singapore",
-   "location": "Singapore",
+   "fp": "security consulting architect @ germany",
+   "location": "Germany",
    "posted_at": "2026-11-13T15:35:51+00:00",
    "posted_history": [
     "2026-11-13T15:35:51+00:00"
    ],
-   "reopened": 0,
-   "title": "Senior Principal Regional Services Partner",
+   "reopened": 1,
+   "title": "Security Consulting Architect (Public sector)",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8377579&gh_jid=8377579"
   },
   "8377597": {
@@ -9308,7 +9327,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8405523&gh_jid=8405523"
   },
   "8405578": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-20T12:11:54+00:00",
@@ -9323,7 +9342,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8405578&gh_jid=8405578"
   },
   "8405579": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-20T12:11:54+00:00",
@@ -9863,7 +9882,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8407578&gh_jid=8407578"
   },
   "8411234": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-24T14:17:17+00:00",
@@ -9878,7 +9897,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8411234&gh_jid=8411234"
   },
   "8411235": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-24T14:17:17+00:00",
@@ -9893,7 +9912,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8411235&gh_jid=8411235"
   },
   "8411238": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-24T14:17:17+00:00",
@@ -9908,7 +9927,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8411238&gh_jid=8411238"
   },
   "8411239": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-24T14:17:17+00:00",
@@ -9923,7 +9942,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8411239&gh_jid=8411239"
   },
   "8411240": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-24T14:17:17+00:00",
@@ -9968,7 +9987,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8412060&gh_jid=8412060"
   },
   "8412096": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
@@ -9996,6 +10015,21 @@
    "reopened": 0,
    "title": "Senior Security Research Engineer, MLOps",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8412102&gh_jid=8412102"
+  },
+  "8412108": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "senior product designer search @ spain",
+   "location": "Spain",
+   "posted_at": "2026-12-09T14:15:52+00:00",
+   "posted_history": [
+    "2026-12-09T14:15:52+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Designer - Search",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8412108&gh_jid=8412108"
   },
   "8412110": {
    "closed_at": null,
@@ -10372,6 +10406,21 @@
    "title": "Senior Software Engineer - Node - Search Inference - Platform",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8419304&gh_jid=8419304"
   },
+  "8420620": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "mid market account executive @ sweden",
+   "location": "Sweden",
+   "posted_at": "2026-12-08T16:33:40+00:00",
+   "posted_history": [
+    "2026-12-08T16:33:40+00:00"
+   ],
+   "reopened": 0,
+   "title": "Mid-Market Account Executive",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8420620&gh_jid=8420620"
+  },
   "8422866": {
    "closed_at": null,
    "department": "",
@@ -10492,6 +10541,21 @@
    "title": "Area Vice President, SLED",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8429707&gh_jid=8429707"
   },
+  "8433032": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "senior partner solutions architect @ singapore",
+   "location": "Singapore",
+   "posted_at": "2026-12-09T09:58:57+00:00",
+   "posted_history": [
+    "2026-12-09T09:58:57+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Partner Solutions Architect",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8433032&gh_jid=8433032"
+  },
   "8433057": {
    "closed_at": null,
    "department": "",
@@ -10553,7 +10617,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8436959&gh_jid=8436959"
   },
   "8438063": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-03T03:08:35+00:00",
@@ -10568,7 +10632,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8438063&gh_jid=8438063"
   },
   "8438064": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-03T03:08:35+00:00",
@@ -10583,7 +10647,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8438064&gh_jid=8438064"
   },
   "8438065": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-03T03:08:35+00:00",
@@ -10598,7 +10662,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8438065&gh_jid=8438065"
   },
   "8438066": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-03T03:08:35+00:00",
@@ -10613,7 +10677,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8438066&gh_jid=8438066"
   },
   "8438067": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-03T03:08:35+00:00",
@@ -10628,7 +10692,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8438067&gh_jid=8438067"
   },
   "8438068": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-03T03:08:35+00:00",
@@ -10643,7 +10707,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8438068&gh_jid=8438068"
   },
   "8438072": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-03T03:08:35+00:00",
@@ -10658,7 +10722,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8438072&gh_jid=8438072"
   },
   "8438073": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-03T03:08:35+00:00",
@@ -11001,6 +11065,186 @@
    "reopened": 0,
    "title": "Software Engineer, Platform Infrastructure",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8462274&gh_jid=8462274"
+  },
+  "8464079": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "senior product manager self service cloud @ canada",
+   "location": "Canada",
+   "posted_at": "2026-12-08T18:19:24+00:00",
+   "posted_history": [
+    "2026-12-08T18:19:24+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Manager - Self service cloud",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8464079&gh_jid=8464079"
+  },
+  "8464080": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "senior product manager self service cloud @ united states",
+   "location": "United States",
+   "posted_at": "2026-12-08T18:19:26+00:00",
+   "posted_history": [
+    "2026-12-08T18:19:26+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Manager - Self service cloud",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8464080&gh_jid=8464080"
+  },
+  "8468694": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "senior product designer search @ poland",
+   "location": "Poland",
+   "posted_at": "2026-12-09T14:16:54+00:00",
+   "posted_history": [
+    "2026-12-09T14:16:54+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Designer - Search",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8468694&gh_jid=8468694"
+  },
+  "8468709": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "senior product designer search @ greece",
+   "location": "Greece",
+   "posted_at": "2026-12-09T14:21:28+00:00",
+   "posted_history": [
+    "2026-12-09T14:21:28+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Designer - Search",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8468709&gh_jid=8468709"
+  },
+  "8468719": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "senior product designer search @ ireland",
+   "location": "Ireland",
+   "posted_at": "2026-12-09T14:21:09+00:00",
+   "posted_history": [
+    "2026-12-09T14:21:09+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Designer - Search",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8468719&gh_jid=8468719"
+  },
+  "8468720": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "senior product designer search @ israel",
+   "location": "Israel",
+   "posted_at": "2026-12-09T14:21:11+00:00",
+   "posted_history": [
+    "2026-12-09T14:21:11+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Designer - Search",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8468720&gh_jid=8468720"
+  },
+  "8468721": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "senior product designer search @ norway",
+   "location": "Norway",
+   "posted_at": "2026-12-09T14:21:13+00:00",
+   "posted_history": [
+    "2026-12-09T14:21:13+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Designer - Search",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8468721&gh_jid=8468721"
+  },
+  "8468722": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "senior product designer search @ portugal",
+   "location": "Portugal",
+   "posted_at": "2026-12-09T14:21:15+00:00",
+   "posted_history": [
+    "2026-12-09T14:21:15+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Designer - Search",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8468722&gh_jid=8468722"
+  },
+  "8468723": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "senior product designer search @ romania",
+   "location": "Romania",
+   "posted_at": "2026-12-09T14:21:17+00:00",
+   "posted_history": [
+    "2026-12-09T14:21:17+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Designer - Search",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8468723&gh_jid=8468723"
+  },
+  "8468725": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "senior product designer search @ switzerland",
+   "location": "Switzerland",
+   "posted_at": "2026-12-09T14:21:20+00:00",
+   "posted_history": [
+    "2026-12-09T14:21:20+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Designer - Search",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8468725&gh_jid=8468725"
+  },
+  "8468730": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "senior product designer search @ united kingdom",
+   "location": "United Kingdom",
+   "posted_at": "2026-12-09T14:21:22+00:00",
+   "posted_history": [
+    "2026-12-09T14:21:22+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Designer - Search",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8468730&gh_jid=8468730"
+  },
+  "8468827": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "software engineering manager search relevance elasticsearch @ greece; ireland; norway; poland; portugal; romania; spain; switzerland; united kingdom",
+   "location": "Greece; Ireland; Norway; Poland; Portugal; Romania; Spain; Switzerland; United Kingdom",
+   "posted_at": "2026-12-09T14:41:31+00:00",
+   "posted_history": [
+    "2026-12-09T14:41:31+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Engineering Manager - Search Relevance - Elasticsearch",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8468827&gh_jid=8468827"
   }
  }
 }

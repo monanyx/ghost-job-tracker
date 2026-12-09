@@ -199,6 +199,10 @@
   {
    "date": "2026-12-08",
    "open": 173
+  },
+  {
+   "date": "2026-12-09",
+   "open": 172
   }
  ],
  "jobs": {
@@ -1229,7 +1233,7 @@
    "url": "https://jobs.ashbyhq.com/notion/510088c9-5ba6-44df-bef1-1d83c027f730"
   },
   "54e710df-914d-4d41-a611-0dea4d0356ea": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "Finance",
    "evergreen": false,
    "first_seen": "2026-10-23T08:50:35+00:00",
@@ -1304,7 +1308,7 @@
    "url": "https://jobs.ashbyhq.com/notion/59f2246d-9cb5-4e97-879e-46c902dc276a"
   },
   "5a7fce72-6fbd-4ccd-b559-db5ca2578361": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "Sales",
    "evergreen": false,
    "first_seen": "2026-11-06T11:30:42+00:00",
@@ -2309,6 +2313,21 @@
    "title": "Onboarding Enablement Manager, APAC",
    "url": "https://jobs.ashbyhq.com/notion/a356be47-4b45-41c8-9fc9-9e3754d337bc"
   },
+  "a44f0b68-2840-4fe6-ab39-72fa3797ece4": {
+   "closed_at": null,
+   "department": "Data Science ",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "data scientist growth marketing @ san francisco, california",
+   "location": "San Francisco, California",
+   "posted_at": "2026-12-09T16:53:24+00:00",
+   "posted_history": [
+    "2026-12-09T16:53:24+00:00"
+   ],
+   "reopened": 0,
+   "title": "Data Scientist, Growth Marketing",
+   "url": "https://jobs.ashbyhq.com/notion/a44f0b68-2840-4fe6-ab39-72fa3797ece4"
+  },
   "a59ae31e-059e-4f6b-84a7-0fa9db88c72b": {
    "closed_at": "2026-12-04T04:49:01+00:00",
    "department": "Sales",
@@ -2700,7 +2719,7 @@
    "url": "https://jobs.ashbyhq.com/notion/c413d063-add4-4c55-aebd-704d49fb54c1"
   },
   "c5c69246-74db-4960-a0e0-7945be6c30ae": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "Sales",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2721,9 +2740,10 @@
    "first_seen": "2026-10-19T21:35:52+00:00",
    "fp": "business development representative @ tokyo, japan",
    "location": "Tokyo, Japan ",
-   "posted_at": "2025-07-25T22:00:31+00:00",
+   "posted_at": "2026-12-09T09:42:37+00:00",
    "posted_history": [
-    "2025-07-25T22:00:31+00:00"
+    "2025-07-25T22:00:31+00:00",
+    "2026-12-09T09:42:37+00:00"
    ],
    "reopened": 0,
    "title": "Business Development Representative",
@@ -3043,6 +3063,21 @@
    "reopened": 0,
    "title": "People Operations Generalist",
    "url": "https://jobs.ashbyhq.com/notion/dccc45ce-b143-4e30-bba7-28f1cfd414ae"
+  },
+  "dece89c1-a9b0-4dff-81ba-14f1b248a4de": {
+   "closed_at": null,
+   "department": "Revenue Operations & Strategy ",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "central sales strategy operations lead @ san francisco, california",
+   "location": "San Francisco, California",
+   "posted_at": "2026-12-08T17:34:39+00:00",
+   "posted_history": [
+    "2026-12-08T17:34:39+00:00"
+   ],
+   "reopened": 0,
+   "title": "Central Sales Strategy & Operations Lead",
+   "url": "https://jobs.ashbyhq.com/notion/dece89c1-a9b0-4dff-81ba-14f1b248a4de"
   },
   "def3f337-5593-491c-b34d-e0b53f2a5cac": {
    "closed_at": null,

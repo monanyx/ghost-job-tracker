@@ -199,6 +199,10 @@
   {
    "date": "2026-12-08",
    "open": 76
+  },
+  {
+   "date": "2026-12-09",
+   "open": 77
   }
  ],
  "jobs": {
@@ -1388,7 +1392,7 @@
    "url": "https://boards.greenhouse.io/chime/jobs/8882465002?gh_jid=8882465002"
   },
   "8892857002": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2017,6 +2021,21 @@
    "title": "Program Manager, Dispute Experience",
    "url": "https://boards.greenhouse.io/chime/jobs/8967435002?gh_jid=8967435002"
   },
+  "8967437002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "technical implementation specialist systems engagements team @ chicago, il, usa; new york, ny, usa; san francisco, ca, usa",
+   "location": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
+   "posted_at": "2026-12-08T19:53:39+00:00",
+   "posted_history": [
+    "2026-12-08T19:53:39+00:00"
+   ],
+   "reopened": 0,
+   "title": "Technical Implementation Specialist, Systems Engagements Team",
+   "url": "https://boards.greenhouse.io/chime/jobs/8967437002?gh_jid=8967437002"
+  },
   "8967439002": {
    "closed_at": null,
    "department": "",
@@ -2031,6 +2050,21 @@
    "reopened": 0,
    "title": "Senior Manager, People Technology",
    "url": "https://boards.greenhouse.io/chime/jobs/8967439002?gh_jid=8967439002"
+  },
+  "8975337002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "senior manager learning programs training delivery @ remote, usa",
+   "location": "Remote, USA",
+   "posted_at": "2026-12-08T20:20:21+00:00",
+   "posted_history": [
+    "2026-12-08T20:20:21+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Manager, Learning Programs & Training Delivery",
+   "url": "https://boards.greenhouse.io/chime/jobs/8975337002?gh_jid=8975337002"
   }
  }
 }

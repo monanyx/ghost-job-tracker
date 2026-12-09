@@ -199,6 +199,10 @@
   {
    "date": "2026-12-08",
    "open": 229
+  },
+  {
+   "date": "2026-12-09",
+   "open": 236
   }
  ],
  "jobs": {
@@ -323,7 +327,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8532274002"
   },
   "8533016002": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-05T11:30:12+00:00",
@@ -368,7 +372,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8565469002"
   },
   "8586632002": {
-   "closed_at": "2026-12-04T04:49:01+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -378,7 +382,7 @@
    "posted_history": [
     "2026-07-13T11:33:45+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Engineering Manager, Switchboard",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8586632002"
   },
@@ -1227,14 +1231,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "fullsatck engineer ai engineering duo client sdk @ remote, canada",
+   "fp": "fullstack engineer ai engineering duo client sdk @ remote, canada",
    "location": "Remote, Canada",
    "posted_at": "2026-08-21T01:22:41+00:00",
    "posted_history": [
     "2026-08-21T01:22:41+00:00"
    ],
    "reopened": 1,
-   "title": "Fullsatck Engineer (Typescript), AI Engineering: Duo Client SDK",
+   "title": "Fullstack Engineer (Typescript), AI Engineering: Duo Client SDK",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8698330002"
   },
   "8700245002": {
@@ -1433,7 +1437,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8729451002"
   },
   "8730125002": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2618,7 +2622,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8846277002"
   },
   "8846304002": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2993,7 +2997,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8860219002"
   },
   "8860248002": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3728,7 +3732,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8882367002"
   },
   "8882519002": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4343,7 +4347,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8899972002"
   },
   "8904961002": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-23T08:50:35+00:00",
@@ -4433,7 +4437,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8907111002"
   },
   "8907130002": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-23T08:50:35+00:00",
@@ -4973,7 +4977,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8926105002"
   },
   "8926435002": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-03T11:21:29+00:00",
@@ -5168,7 +5172,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8928711002"
   },
   "8928762002": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-05T11:30:12+00:00",
@@ -6157,6 +6161,21 @@
    "title": "Business Development Representative, Japan",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8950909002"
   },
+  "8952867002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "intermediate backend engineer @ remote, canada; remote, united states",
+   "location": "Remote, Canada; Remote, United States",
+   "posted_at": "2026-12-08T21:24:49+00:00",
+   "posted_history": [
+    "2026-12-08T21:24:49+00:00"
+   ],
+   "reopened": 0,
+   "title": "Intermediate Backend Engineer",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8952867002"
+  },
   "8954207002": {
    "closed_at": null,
    "department": "",
@@ -6186,6 +6205,81 @@
    "reopened": 0,
    "title": "Senior Professional Services Engineer - PubSec - Chantilly, VA",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955422002"
+  },
+  "8955470002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "intermediate backend engineer @ remote, united kingdom",
+   "location": "Remote, United Kingdom",
+   "posted_at": "2026-12-09T00:03:01+00:00",
+   "posted_history": [
+    "2026-12-09T00:03:01+00:00"
+   ],
+   "reopened": 0,
+   "title": "Intermediate Backend Engineer",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955470002"
+  },
+  "8955472002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "senior backend engineer @ remote, united kingdom",
+   "location": "Remote, United Kingdom",
+   "posted_at": "2026-12-09T15:57:21+00:00",
+   "posted_history": [
+    "2026-12-09T15:57:21+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Backend Engineer",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955472002"
+  },
+  "8955474002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "associate backend engineer @ remote, united kingdom",
+   "location": "Remote, United Kingdom",
+   "posted_at": "2026-12-09T00:03:42+00:00",
+   "posted_history": [
+    "2026-12-09T00:03:42+00:00"
+   ],
+   "reopened": 0,
+   "title": "Associate Backend Engineer",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955474002"
+  },
+  "8955478002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "intermediate backend engineer @ remote, poland",
+   "location": "Remote, Poland",
+   "posted_at": "2026-12-09T00:03:15+00:00",
+   "posted_history": [
+    "2026-12-09T00:03:15+00:00"
+   ],
+   "reopened": 0,
+   "title": "Intermediate Backend Engineer",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955478002"
+  },
+  "8955480002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "senior backend engineer @ remote, poland",
+   "location": "Remote, Poland",
+   "posted_at": "2026-12-09T15:37:11+00:00",
+   "posted_history": [
+    "2026-12-09T15:37:11+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Backend Engineer",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955480002"
   },
   "8955887002": {
    "closed_at": null,
@@ -6472,6 +6566,36 @@
    "title": "Strategic Account Executive, Financial Services - US West",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8965167002"
   },
+  "8965449002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "staff backend engineer unified search and query api @ remote, united states",
+   "location": "Remote, United States",
+   "posted_at": "2026-12-09T17:07:18+00:00",
+   "posted_history": [
+    "2026-12-09T17:07:18+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Backend Engineer, Unified Search and Query API",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8965449002"
+  },
+  "8965472002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "staff backend engineer sf extensibility and ecosystem @ remote, united kingdom",
+   "location": "Remote, United Kingdom",
+   "posted_at": "2026-12-09T17:04:00+00:00",
+   "posted_history": [
+    "2026-12-09T17:04:00+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Backend Engineer, SF Extensibility and Ecosystem",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8965472002"
+  },
   "8966976002": {
    "closed_at": null,
    "department": "",
@@ -6516,6 +6640,21 @@
    "reopened": 0,
    "title": "Senior Solutions Architect",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8968272002"
+  },
+  "8968436002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "customer success engineer mea @ remote, ksa",
+   "location": "Remote, KSA",
+   "posted_at": "2026-12-08T16:02:40+00:00",
+   "posted_history": [
+    "2026-12-08T16:02:40+00:00"
+   ],
+   "reopened": 0,
+   "title": "Customer Success Engineer, MEA",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8968436002"
   },
   "8970034002": {
    "closed_at": null,
@@ -6576,6 +6715,81 @@
    "reopened": 0,
    "title": "Senior Solutions Architect - PL",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8970755002"
+  },
+  "8970783002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "manager solutions architects latam @ remote, brazil",
+   "location": "Remote, Brazil",
+   "posted_at": "2026-12-08T19:36:10+00:00",
+   "posted_history": [
+    "2026-12-08T19:36:10+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manager, Solutions Architects LATAM",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8970783002"
+  },
+  "8970804002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "quality assurance engineer @ bangalore, india",
+   "location": "Bangalore, India",
+   "posted_at": "2026-12-09T10:42:50+00:00",
+   "posted_history": [
+    "2026-12-09T10:42:50+00:00"
+   ],
+   "reopened": 0,
+   "title": "Quality Assurance Engineer",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8970804002"
+  },
+  "8972492002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "solutions architect nl @ remote, netherlands",
+   "location": "Remote, Netherlands",
+   "posted_at": "2026-12-08T16:39:25+00:00",
+   "posted_history": [
+    "2026-12-08T16:39:25+00:00"
+   ],
+   "reopened": 0,
+   "title": "Solutions Architect - NL",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8972492002"
+  },
+  "8972513002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "solutions architect isr @ remote, israel",
+   "location": "Remote, Israel",
+   "posted_at": "2026-12-08T16:37:00+00:00",
+   "posted_history": [
+    "2026-12-08T16:37:00+00:00"
+   ],
+   "reopened": 0,
+   "title": "Solutions Architect - ISR",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8972513002"
+  },
+  "8973111002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "intermediate backend engineer @ remote, israel",
+   "location": "Remote, Israel",
+   "posted_at": "2026-12-09T00:02:28+00:00",
+   "posted_history": [
+    "2026-12-09T00:02:28+00:00"
+   ],
+   "reopened": 0,
+   "title": "Intermediate Backend Engineer",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973111002"
   },
   "8973239002": {
    "closed_at": null,
@@ -6651,6 +6865,21 @@
    "reopened": 0,
    "title": "Senior Manager, Global Events",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974924002"
+  },
+  "8976546002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "director ecosystem operations @ remote, united states",
+   "location": "Remote, United States",
+   "posted_at": "2026-12-08T17:11:30+00:00",
+   "posted_history": [
+    "2026-12-08T17:11:30+00:00"
+   ],
+   "reopened": 0,
+   "title": "Director, Ecosystem Operations",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8976546002"
   }
  }
 }

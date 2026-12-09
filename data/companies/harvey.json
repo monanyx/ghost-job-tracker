@@ -199,6 +199,10 @@
   {
    "date": "2026-12-08",
    "open": 356
+  },
+  {
+   "date": "2026-12-09",
+   "open": 349
   }
  ],
  "jobs": {
@@ -430,7 +434,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/06f19e6b-f817-41ea-9c54-94d865f88428"
   },
   "0879ab97-7ed2-49e0-b5d6-4565ce63f273": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "Human Resources",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2322,7 +2326,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/400a2ac7-4e79-492b-b742-a0c3315b0c16"
   },
   "414b36bd-f099-4c00-9502-4558051e1c28": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "Go to Market",
    "evergreen": false,
    "first_seen": "2026-12-08T14:54:53+00:00",
@@ -2415,7 +2419,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/42e57a87-9dcb-4858-b840-ed607003d8fc"
   },
   "43c6e218-ea85-4519-b2fe-dd188ff3234f": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "Go to Market",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2660,8 +2664,8 @@
    "department": "Product",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "senior staff product manager spaces @ san francisco",
-   "location": "San Francisco",
+   "fp": "senior staff product manager spaces @ new york",
+   "location": "New York",
    "posted_at": "2026-11-18T23:28:51+00:00",
    "posted_history": [
     "2026-09-09T22:23:14+00:00",
@@ -2900,7 +2904,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/50a8df2a-c50e-4326-ae90-0c9f8ee0cf1d"
   },
   "514b90b4-5b4c-4e64-bc9a-2ab2ca6cf456": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "Product",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3353,7 +3357,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/5d596cb2-2fc9-4862-9fe8-55362cad90a2"
   },
   "5e68f8ed-1e00-4bd4-acfd-54405f553a0e": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "Product",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3549,7 +3553,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/637d5f7d-759d-40f3-868d-f3a45d37ff10"
   },
   "65f46384-53c0-46ab-b87a-ab228c562f55": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "Customer Experience",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4243,6 +4247,21 @@
    "title": "Enterprise Customer Success Manager",
    "url": "https://jobs.ashbyhq.com/harvey/77c480a0-e507-46a4-a417-335903381904"
   },
+  "77d6a3d7-8704-4cd6-8d00-cdb269575c34": {
+   "closed_at": null,
+   "department": "Go to Market",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "account executive mid market @ milan",
+   "location": "Milan",
+   "posted_at": "2026-12-08T16:40:53+00:00",
+   "posted_history": [
+    "2026-12-08T16:40:53+00:00"
+   ],
+   "reopened": 0,
+   "title": "Account Executive, Mid Market",
+   "url": "https://jobs.ashbyhq.com/harvey/77d6a3d7-8704-4cd6-8d00-cdb269575c34"
+  },
   "787fe815-2f6d-4a9a-8c1e-6205bd105389": {
    "closed_at": null,
    "department": "Go to Market",
@@ -4288,6 +4307,21 @@
    "reopened": 1,
    "title": "Engineering Manager",
    "url": "https://jobs.ashbyhq.com/harvey/78d412a6-d63a-4475-802b-934aa0e12ccb"
+  },
+  "78dc1747-7426-455d-992a-9cf4f251c11a": {
+   "closed_at": null,
+   "department": "Go to Market",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "account executive mid market @ paris",
+   "location": "Paris",
+   "posted_at": "2026-12-08T16:43:02+00:00",
+   "posted_history": [
+    "2026-12-08T16:43:02+00:00"
+   ],
+   "reopened": 0,
+   "title": "Account Executive, Mid Market",
+   "url": "https://jobs.ashbyhq.com/harvey/78dc1747-7426-455d-992a-9cf4f251c11a"
   },
   "799df8d8-2d4c-459a-884b-61a7c9824ad8": {
    "closed_at": null,
@@ -6449,7 +6483,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/b8a48279-6b24-45c2-b101-3ae322ba5fb5"
   },
   "b8a9dded-d9f4-4295-8216-fdc93beec6d1": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "Go to Market",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6720,7 +6754,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/c0823904-f401-4cba-9611-71fd8d0d803e"
   },
   "c0d56938-468a-43dc-b8ec-84f17b04338a": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "Design",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6735,7 +6769,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/c0d56938-468a-43dc-b8ec-84f17b04338a"
   },
   "c143ce81-2b61-428b-a275-391514bd4eb4": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "Design",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6816,7 +6850,7 @@
    "first_seen": "2026-10-19T21:35:52+00:00",
    "fp": "strategic account executive dach @ munich",
    "location": "Munich",
-   "posted_at": "2026-12-03T14:42:50+00:00",
+   "posted_at": "2026-12-09T11:23:44+00:00",
    "posted_history": [
     "2026-10-07T16:03:20+00:00",
     "2026-10-26T10:18:35+00:00",
@@ -6825,7 +6859,8 @@
     "2026-11-19T09:08:22+00:00",
     "2026-11-27T11:02:23+00:00",
     "2026-11-30T14:06:41+00:00",
-    "2026-12-03T14:42:50+00:00"
+    "2026-12-03T14:42:50+00:00",
+    "2026-12-09T11:23:44+00:00"
    ],
    "reopened": 0,
    "title": "Strategic Account Executive, DACH",

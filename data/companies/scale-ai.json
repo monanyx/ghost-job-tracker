@@ -199,6 +199,10 @@
   {
    "date": "2026-12-08",
    "open": 159
+  },
+  {
+   "date": "2026-12-09",
+   "open": 160
   }
  ],
  "jobs": {
@@ -2232,18 +2236,18 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "senior software engineer ai operations gps @ doha, qatar",
+   "fp": "site reliability engineer ai systems @ doha, qatar",
    "location": "Doha, Qatar ",
    "posted_at": "2026-08-20T18:17:48+00:00",
    "posted_history": [
     "2026-08-20T18:17:48+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Software Engineer, AI Operations, GPS",
+   "title": "Site Reliability Engineer, AI Systems",
    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4725133005"
   },
   "4725451005": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2273,7 +2277,7 @@
    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4725509005"
   },
   "4725926005": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3627,14 +3631,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-03T03:08:35+00:00",
-   "fp": "executive assistant enterprise gtm @ san francisco, ca",
+   "fp": "executive assistant enterprise @ san francisco, ca",
    "location": "San Francisco, CA",
    "posted_at": "2026-12-02T21:14:43+00:00",
    "posted_history": [
     "2026-12-02T21:14:43+00:00"
    ],
    "reopened": 0,
-   "title": "Executive Assistant, Enterprise GTM",
+   "title": "Executive Assistant, Enterprise",
    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4760224005"
   },
   "4760481005": {
@@ -3651,6 +3655,51 @@
    "reopened": 0,
    "title": "NeurIPS 2026 - Job Application",
    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4760481005"
+  },
+  "4761121005": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "program manager ethics compliance @ san francisco, ca",
+   "location": "San Francisco, CA",
+   "posted_at": "2026-12-08T17:49:28+00:00",
+   "posted_history": [
+    "2026-12-08T17:49:28+00:00"
+   ],
+   "reopened": 0,
+   "title": "Program Manager, Ethics & Compliance",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4761121005"
+  },
+  "4761519005": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "account executive federal civilian @ washington, dc",
+   "location": "Washington, DC",
+   "posted_at": "2026-12-08T21:21:40+00:00",
+   "posted_history": [
+    "2026-12-08T21:21:40+00:00"
+   ],
+   "reopened": 0,
+   "title": "Account Executive, Federal Civilian",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4761519005"
+  },
+  "4761821005": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "site reliability engineer infrastructure security @ washington, dc",
+   "location": "Washington, DC",
+   "posted_at": "2026-12-08T20:44:39+00:00",
+   "posted_history": [
+    "2026-12-08T20:44:39+00:00"
+   ],
+   "reopened": 0,
+   "title": "Site Reliability Engineer, Infrastructure & Security",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4761821005"
   }
  }
 }

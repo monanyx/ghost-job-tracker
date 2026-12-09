@@ -199,6 +199,10 @@
   {
    "date": "2026-12-08",
    "open": 104
+  },
+  {
+   "date": "2026-12-09",
+   "open": 106
   }
  ],
  "jobs": {
@@ -353,7 +357,7 @@
    "url": "https://instacart.careers/job/?gh_jid=7778693"
   },
   "7793089": {
-   "closed_at": "2026-12-05T12:38:14+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -363,7 +367,7 @@
    "posted_history": [
     "2026-04-09T17:10:11+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Senior Machine Learning Engineer, Operations Research",
    "url": "https://instacart.careers/job/?gh_jid=7793089"
   },
@@ -2033,7 +2037,7 @@
    "url": "https://instacart.careers/job/?gh_jid=8275263"
   },
   "8275403": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2213,7 +2217,7 @@
    "url": "https://instacart.careers/job/?gh_jid=8292840"
   },
   "8302177": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-20T08:53:12+00:00",
@@ -2693,7 +2697,7 @@
    "url": "https://instacart.careers/job/?gh_jid=8379682"
   },
   "8383331": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-13T11:35:01+00:00",
@@ -2708,7 +2712,7 @@
    "url": "https://instacart.careers/job/?gh_jid=8383331"
   },
   "8383333": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-13T11:35:01+00:00",
@@ -3027,14 +3031,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-26T13:10:16+00:00",
-   "fp": "ads ops off platform manager @ united states - remote",
+   "fp": "manager off platform ad ops @ united states - remote",
    "location": "United States - Remote",
    "posted_at": "2026-11-25T19:38:02+00:00",
    "posted_history": [
     "2026-11-25T19:38:02+00:00"
    ],
    "reopened": 0,
-   "title": "Ads Ops, Off Platform, Manager",
+   "title": "Manager, Off Platform Ad Ops",
    "url": "https://instacart.careers/job/?gh_jid=8417827"
   },
   "8435070": {
@@ -3068,7 +3072,7 @@
    "url": "https://instacart.careers/job/?gh_jid=8439295"
   },
   "8439829": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-03T03:08:35+00:00",
@@ -3083,7 +3087,7 @@
    "url": "https://instacart.careers/job/?gh_jid=8439829"
   },
   "8439830": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-03T03:08:35+00:00",
@@ -3321,6 +3325,111 @@
    "reopened": 0,
    "title": "Manager, Workforce Planning",
    "url": "https://instacart.careers/job/?gh_jid=8460522"
+  },
+  "8464663": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "manager policy communications @ united states - remote",
+   "location": "United States - Remote",
+   "posted_at": "2026-12-08T21:41:48+00:00",
+   "posted_history": [
+    "2026-12-08T21:41:48+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manager, Policy Communications (West, Canada & Social Impact)",
+   "url": "https://instacart.careers/job/?gh_jid=8464663"
+  },
+  "8465037": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "counsel digital media ads @ united states - remote",
+   "location": "United States - Remote",
+   "posted_at": "2026-12-08T21:41:34+00:00",
+   "posted_history": [
+    "2026-12-08T21:41:34+00:00"
+   ],
+   "reopened": 0,
+   "title": "Counsel, Digital Media & Ads",
+   "url": "https://instacart.careers/job/?gh_jid=8465037"
+  },
+  "8465233": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "government affairs manager i northeast region @ united states - remote",
+   "location": "United States - Remote",
+   "posted_at": "2026-12-08T22:29:40+00:00",
+   "posted_history": [
+    "2026-12-08T22:29:40+00:00"
+   ],
+   "reopened": 0,
+   "title": "Government Affairs Manager I, Northeast Region",
+   "url": "https://instacart.careers/job/?gh_jid=8465233"
+  },
+  "8465330": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "corporate legal manager @ united states - remote",
+   "location": "United States - Remote",
+   "posted_at": "2026-12-09T00:05:24+00:00",
+   "posted_history": [
+    "2026-12-09T00:05:24+00:00"
+   ],
+   "reopened": 0,
+   "title": "Corporate Legal Manager",
+   "url": "https://instacart.careers/job/?gh_jid=8465330"
+  },
+  "8465676": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "senior manager integrated growth marketing gtm lead @ united states - remote",
+   "location": "United States - Remote",
+   "posted_at": "2026-12-09T00:05:13+00:00",
+   "posted_history": [
+    "2026-12-09T00:05:13+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Manager, Integrated Growth Marketing: GTM Lead",
+   "url": "https://instacart.careers/job/?gh_jid=8465676"
+  },
+  "8465746": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "senior manager integrated growth marketing gtm lead @ canada - remote (on, ab, bc, or ns only)",
+   "location": "Canada - Remote (ON, AB, BC, or NS Only)",
+   "posted_at": "2026-12-09T00:05:15+00:00",
+   "posted_history": [
+    "2026-12-09T00:05:15+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Manager, Integrated Growth Marketing: GTM Lead",
+   "url": "https://instacart.careers/job/?gh_jid=8465746"
+  },
+  "8469590": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "manager policy communications @ canada - remote (on, ab, bc, or ns only)",
+   "location": "Canada - Remote (ON, AB, BC, or NS Only)",
+   "posted_at": "2026-12-09T17:21:55+00:00",
+   "posted_history": [
+    "2026-12-09T17:21:55+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manager, Policy Communications (West, Canada & Social Impact)",
+   "url": "https://instacart.careers/job/?gh_jid=8469590"
   }
  }
 }

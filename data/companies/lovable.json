@@ -199,6 +199,10 @@
   {
    "date": "2026-12-08",
    "open": 76
+  },
+  {
+   "date": "2026-12-09",
+   "open": 80
   }
  ],
  "jobs": {
@@ -1167,18 +1171,19 @@
    "url": "https://jobs.ashbyhq.com/lovable/8e09291b-304a-4b73-b786-95e498a301e6"
   },
   "8fa6170d-847d-4059-b49a-a27a941ee9bc": {
-   "closed_at": "2026-12-06T12:38:10+00:00",
+   "closed_at": null,
    "department": "FDN",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
    "fp": "payroll lead @ stockholm",
    "location": "Stockholm",
-   "posted_at": "2026-11-03T15:40:37+00:00",
+   "posted_at": "2026-12-09T12:58:36+00:00",
    "posted_history": [
     "2026-08-26T08:36:27+00:00",
-    "2026-11-03T15:40:37+00:00"
+    "2026-11-03T15:40:37+00:00",
+    "2026-12-09T12:58:36+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Payroll Lead",
    "url": "https://jobs.ashbyhq.com/lovable/8fa6170d-847d-4059-b49a-a27a941ee9bc"
   },
@@ -1412,17 +1417,18 @@
    "url": "https://jobs.ashbyhq.com/lovable/bd7b3e44-1bda-42dd-9610-b89d070d7277"
   },
   "c02c4ac0-77e4-4f7e-aad1-506c8a910170": {
-   "closed_at": "2026-12-06T12:38:10+00:00",
+   "closed_at": null,
    "department": "FDN",
    "evergreen": false,
    "first_seen": "2026-11-14T10:56:25+00:00",
    "fp": "people operations manager uk @ london",
    "location": "London",
-   "posted_at": "2026-11-13T12:59:45+00:00",
+   "posted_at": "2026-12-09T12:54:51+00:00",
    "posted_history": [
-    "2026-11-13T12:59:45+00:00"
+    "2026-11-13T12:59:45+00:00",
+    "2026-12-09T12:54:51+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "People Operations Manager, UK",
    "url": "https://jobs.ashbyhq.com/lovable/c02c4ac0-77e4-4f7e-aad1-506c8a910170"
   },
@@ -1640,19 +1646,35 @@
    "url": "https://jobs.ashbyhq.com/lovable/df79d83b-e366-4998-afdd-694d06183d75"
   },
   "e1da289c-569e-4881-9ce7-a1d832071f2e": {
-   "closed_at": "2026-12-06T12:38:10+00:00",
+   "closed_at": null,
    "department": "FDN",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
    "fp": "product partnership manager @ stockholm",
    "location": "Stockholm",
-   "posted_at": "2026-09-22T16:36:59+00:00",
+   "posted_at": "2026-12-09T12:58:11+00:00",
    "posted_history": [
-    "2026-09-22T16:36:59+00:00"
+    "2026-09-22T16:36:59+00:00",
+    "2026-12-09T12:58:11+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Product Partnership Manager",
    "url": "https://jobs.ashbyhq.com/lovable/e1da289c-569e-4881-9ce7-a1d832071f2e"
+  },
+  "e4ae710a-db50-4165-a7c8-a6a6cff020c5": {
+   "closed_at": null,
+   "department": "EPD",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "software engineer coding agents @ london",
+   "location": "London",
+   "posted_at": "2026-12-08T16:25:07+00:00",
+   "posted_history": [
+    "2026-12-08T16:25:07+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Engineer, Coding Agents",
+   "url": "https://jobs.ashbyhq.com/lovable/e4ae710a-db50-4165-a7c8-a6a6cff020c5"
   },
   "e53bdf9e-39ee-46d4-aa95-6b3ba5d3de73": {
    "closed_at": null,

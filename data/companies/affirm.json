@@ -199,6 +199,10 @@
   {
    "date": "2026-12-08",
    "open": 230
+  },
+  {
+   "date": "2026-12-09",
+   "open": 225
   }
  ],
  "jobs": {
@@ -784,7 +788,7 @@
     "2026-07-14T20:07:26+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Director, Product Management (Card)",
+   "title": "Senior Director, Product Management",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/7801336003"
   },
   "7801371003": {
@@ -1178,7 +1182,7 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/7818070003"
   },
   "7819441003": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1403,7 +1407,7 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/7821078003"
   },
   "7821440003": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4437,14 +4441,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-06T11:30:42+00:00",
-   "fp": "senior manager policy communications campaigns @ remote us",
+   "fp": "director policy communications campaigns @ remote us",
    "location": "Remote US",
    "posted_at": "2026-11-05T19:46:01+00:00",
    "posted_history": [
     "2026-11-05T19:46:01+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Manager, Policy & Communications Campaigns",
+   "title": "Director, Policy & Communications Campaigns",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8045293003"
   },
   "8045376003": {
@@ -4658,7 +4662,7 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8162558003"
   },
   "8181183003": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-13T11:35:01+00:00",
@@ -4673,7 +4677,7 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8181183003"
   },
   "8181185003": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-13T11:35:01+00:00",
@@ -4808,7 +4812,7 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8196691003"
   },
   "8196747003": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-13T11:35:01+00:00",
@@ -4823,7 +4827,7 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8196747003"
   },
   "8196749003": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-13T11:35:01+00:00",
@@ -5871,6 +5875,21 @@
    "reopened": 0,
    "title": "Software Engineer I, Backend",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8222698003"
+  },
+  "8229177003": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "senior software engineer backend @ remote uk",
+   "location": "Remote UK",
+   "posted_at": "2026-12-09T07:29:27+00:00",
+   "posted_history": [
+    "2026-12-09T07:29:27+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Software Engineer, Backend (Identity International)",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8229177003"
   }
  }
 }

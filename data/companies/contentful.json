@@ -199,6 +199,10 @@
   {
    "date": "2026-12-08",
    "open": 48
+  },
+  {
+   "date": "2026-12-09",
+   "open": 47
   }
  ],
  "jobs": {
@@ -833,7 +837,7 @@
    "url": "https://job-boards.greenhouse.io/contentful/jobs/8383695"
   },
   "8385284": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-14T10:56:25+00:00",

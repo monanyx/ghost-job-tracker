@@ -199,6 +199,10 @@
   {
    "date": "2026-12-08",
    "open": 84
+  },
+  {
+   "date": "2026-12-09",
+   "open": 81
   }
  ],
  "jobs": {
@@ -788,7 +792,7 @@
    "url": "https://job-boards.greenhouse.io/vercel/jobs/6098390004"
   },
   "6100103004": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1028,7 +1032,7 @@
    "url": "https://job-boards.greenhouse.io/vercel/jobs/6122437004"
   },
   "6122619004": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1058,7 +1062,7 @@
    "url": "https://job-boards.greenhouse.io/vercel/jobs/6123443004"
   },
   "6128387004": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1538,7 +1542,7 @@
    "url": "https://job-boards.greenhouse.io/vercel/jobs/6207796004"
   },
   "6208037004": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2046,6 +2050,21 @@
    "reopened": 0,
    "title": "Senior Finance Engineer",
    "url": "https://job-boards.greenhouse.io/vercel/jobs/6282412004"
+  },
+  "6284012004": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "equity plan manager @ hybrid - san francisco",
+   "location": "Hybrid - San Francisco",
+   "posted_at": "2026-12-08T18:30:31+00:00",
+   "posted_history": [
+    "2026-12-08T18:30:31+00:00"
+   ],
+   "reopened": 0,
+   "title": "Equity Plan Manager",
+   "url": "https://job-boards.greenhouse.io/vercel/jobs/6284012004"
   }
  }
 }

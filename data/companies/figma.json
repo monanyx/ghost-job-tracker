@@ -199,6 +199,10 @@
   {
    "date": "2026-12-08",
    "open": 136
+  },
+  {
+   "date": "2026-12-09",
+   "open": 147
   }
  ],
  "jobs": {
@@ -683,18 +687,18 @@
    "url": "https://boards.greenhouse.io/figma/jobs/5753209004?gh_jid=5753209004"
   },
   "5783377004": {
-   "closed_at": "2026-11-05T11:30:12+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "solutions consultant @ san francisco, ca • united states",
-   "location": "San Francisco, CA • United States",
+   "fp": "solutions consultant enterprise @ san francisco, ca • new york, ny • united states",
+   "location": "San Francisco, CA • New York, NY • United States",
    "posted_at": "2026-02-07T01:22:27+00:00",
    "posted_history": [
     "2026-02-07T01:22:27+00:00"
    ],
-   "reopened": 0,
-   "title": "Solutions Consultant",
+   "reopened": 1,
+   "title": "Solutions Consultant, Enterprise",
    "url": "https://boards.greenhouse.io/figma/jobs/5783377004?gh_jid=5783377004"
   },
   "5783812004": {
@@ -3472,6 +3476,51 @@
    "title": "Growth Marketing Manager - Figma Weave (New York, United States)",
    "url": "https://boards.greenhouse.io/figma/jobs/6278330004?gh_jid=6278330004"
   },
+  "6278354004": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "manager creative operations @ san francisco, ca • new york, ny • united states",
+   "location": "San Francisco, CA • New York, NY • United States",
+   "posted_at": "2026-12-08T17:07:23+00:00",
+   "posted_history": [
+    "2026-12-08T17:07:23+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manager, Creative Operations",
+   "url": "https://boards.greenhouse.io/figma/jobs/6278354004?gh_jid=6278354004"
+  },
+  "6279008004": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "director sales operations @ san francisco, ca • new york, ny • united states",
+   "location": "San Francisco, CA • New York, NY • United States",
+   "posted_at": "2026-12-08T21:08:01+00:00",
+   "posted_history": [
+    "2026-12-08T21:08:01+00:00"
+   ],
+   "reopened": 0,
+   "title": "Director, Sales Operations",
+   "url": "https://boards.greenhouse.io/figma/jobs/6279008004?gh_jid=6279008004"
+  },
+  "6280180004": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "marketing engineer gtm @ san francisco, ca • new york, ny • united states",
+   "location": "San Francisco, CA • New York, NY • United States",
+   "posted_at": "2026-12-08T21:41:45+00:00",
+   "posted_history": [
+    "2026-12-08T21:41:45+00:00"
+   ],
+   "reopened": 0,
+   "title": "Marketing Engineer, GTM",
+   "url": "https://boards.greenhouse.io/figma/jobs/6280180004?gh_jid=6280180004"
+  },
   "6280278004": {
    "closed_at": null,
    "department": "",
@@ -3486,6 +3535,21 @@
    "reopened": 0,
    "title": "Customer Activation Manager (Seoul, South Korea)",
    "url": "https://boards.greenhouse.io/figma/jobs/6280278004?gh_jid=6280278004"
+  },
+  "6280374004": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "account executive emerging enterprise @ san francisco, ca • new york, ny • united states",
+   "location": "San Francisco, CA • New York, NY • United States",
+   "posted_at": "2026-12-08T16:01:19+00:00",
+   "posted_history": [
+    "2026-12-08T16:01:19+00:00"
+   ],
+   "reopened": 0,
+   "title": "Account Executive, Emerging Enterprise",
+   "url": "https://boards.greenhouse.io/figma/jobs/6280374004?gh_jid=6280374004"
   },
   "6280479004": {
    "closed_at": null,
@@ -3516,6 +3580,96 @@
    "reopened": 0,
    "title": "Account Executive, Strategic (Seoul, South Korea)",
    "url": "https://boards.greenhouse.io/figma/jobs/6280481004?gh_jid=6280481004"
+  },
+  "6280488004": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "customer support specialist @ bengaluru, india",
+   "location": "Bengaluru, India",
+   "posted_at": "2026-12-09T05:32:56+00:00",
+   "posted_history": [
+    "2026-12-09T05:32:56+00:00"
+   ],
+   "reopened": 0,
+   "title": "Customer Support Specialist (Bengaluru, India)",
+   "url": "https://boards.greenhouse.io/figma/jobs/6280488004?gh_jid=6280488004"
+  },
+  "6281209004": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "product marketing manager expressive design @ san francisco, ca • new york, ny • united states",
+   "location": "San Francisco, CA • New York, NY • United States",
+   "posted_at": "2026-12-08T18:01:03+00:00",
+   "posted_history": [
+    "2026-12-08T18:01:03+00:00"
+   ],
+   "reopened": 0,
+   "title": "Product Marketing Manager, Expressive Design",
+   "url": "https://boards.greenhouse.io/figma/jobs/6281209004?gh_jid=6281209004"
+  },
+  "6282461004": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "content strategist @ san francisco, ca • new york, ny • united states",
+   "location": "San Francisco, CA • New York, NY • United States",
+   "posted_at": "2026-12-09T01:08:32+00:00",
+   "posted_history": [
+    "2026-12-09T01:08:32+00:00"
+   ],
+   "reopened": 0,
+   "title": "Content Strategist",
+   "url": "https://boards.greenhouse.io/figma/jobs/6282461004?gh_jid=6282461004"
+  },
+  "6282558004": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "product manager wayfinding @ san francisco, ca • new york, ny • united states",
+   "location": "San Francisco, CA • New York, NY • United States",
+   "posted_at": "2026-12-09T09:58:13+00:00",
+   "posted_history": [
+    "2026-12-09T09:58:13+00:00"
+   ],
+   "reopened": 0,
+   "title": "Product Manager, Wayfinding",
+   "url": "https://boards.greenhouse.io/figma/jobs/6282558004?gh_jid=6282558004"
+  },
+  "6283245004": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "director product management design systems @ san francisco, ca • new york, ny • united states",
+   "location": "San Francisco, CA • New York, NY • United States",
+   "posted_at": "2026-12-09T15:34:41+00:00",
+   "posted_history": [
+    "2026-12-09T15:34:41+00:00"
+   ],
+   "reopened": 0,
+   "title": "Director, Product Management - Design Systems",
+   "url": "https://boards.greenhouse.io/figma/jobs/6283245004?gh_jid=6283245004"
+  },
+  "6284146004": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "solutions consultant strategic @ san francisco, ca • new york, ny • united states",
+   "location": "San Francisco, CA • New York, NY • United States",
+   "posted_at": "2026-12-09T15:56:51+00:00",
+   "posted_history": [
+    "2026-12-09T15:56:51+00:00"
+   ],
+   "reopened": 0,
+   "title": "Solutions Consultant, Strategic",
+   "url": "https://boards.greenhouse.io/figma/jobs/6284146004?gh_jid=6284146004"
   }
  }
 }

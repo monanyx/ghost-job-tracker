@@ -199,6 +199,10 @@
   {
    "date": "2026-12-08",
    "open": 83
+  },
+  {
+   "date": "2026-12-09",
+   "open": 80
   }
  ],
  "jobs": {
@@ -923,7 +927,7 @@
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8092462"
   },
   "8095028": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1148,7 +1152,7 @@
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8144242"
   },
   "8148547": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2082,8 +2086,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "tax resolution advocate @ denver, co - hybrid",
-   "location": "Denver, CO - Hybrid",
+   "fp": "tax resolution advocate @ atlanta, ga - hybrid; denver, co - hybrid",
+   "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid",
    "posted_at": "2026-10-18T22:37:41+00:00",
    "posted_history": [
     "2026-10-18T22:37:41+00:00"
@@ -2168,7 +2172,7 @@
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8329271"
   },
   "8329666": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-19T12:10:18+00:00",
@@ -2557,6 +2561,21 @@
    "title": "Software Engineer Internship (Summer 2027)",
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8415853"
   },
+  "8417564": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "staff software engineer gustie assist @ denver, co - hybrid; new york, ny - hybrid; san francisco, ca - hybrid",
+   "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
+   "posted_at": "2026-12-08T17:47:07+00:00",
+   "posted_history": [
+    "2026-12-08T17:47:07+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Software Engineer, Gustie Assist",
+   "url": "https://job-boards.greenhouse.io/gusto/jobs/8417564"
+  },
   "8429935": {
    "closed_at": null,
    "department": "",
@@ -2603,7 +2622,7 @@
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8435379"
   },
   "8435397": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-05T12:38:14+00:00",

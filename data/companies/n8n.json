@@ -199,6 +199,10 @@
   {
    "date": "2026-12-08",
    "open": 83
+  },
+  {
+   "date": "2026-12-09",
+   "open": 81
   }
  ],
  "jobs": {
@@ -692,7 +696,7 @@
    "url": "https://jobs.ashbyhq.com/n8n/382a3804-81de-46fb-ade3-87e3da72572d"
   },
   "3a9dfa61-fc8d-485f-afb2-1afedda5bf8f": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "Other",
    "evergreen": true,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1288,9 +1292,10 @@
    "first_seen": "2026-10-19T21:35:52+00:00",
    "fp": "forward deployed engineer us east coast @ massachusetts, united states",
    "location": "Massachusetts, United States",
-   "posted_at": "2026-09-15T15:21:50+00:00",
+   "posted_at": "2026-12-09T08:16:44+00:00",
    "posted_history": [
-    "2026-09-15T15:21:50+00:00"
+    "2026-09-15T15:21:50+00:00",
+    "2026-12-09T08:16:44+00:00"
    ],
    "reopened": 0,
    "title": "Forward Deployed Engineer - US East Coast",
@@ -1491,6 +1496,21 @@
    "title": "Enterprise Account Executive US West (Remote US West)",
    "url": "https://jobs.ashbyhq.com/n8n/baafca43-7cd1-4355-b6fa-e11075d8ce54"
   },
+  "bb2f3e76-e521-47df-a953-89247f1b8a36": {
+   "closed_at": null,
+   "department": "Sales",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "sales leader large enterprise @ new york, united states",
+   "location": "New York, United States",
+   "posted_at": "2026-12-09T14:14:09+00:00",
+   "posted_history": [
+    "2026-12-09T14:14:09+00:00"
+   ],
+   "reopened": 0,
+   "title": "Sales Leader, Large Enterprise (US East/Central)",
+   "url": "https://jobs.ashbyhq.com/n8n/bb2f3e76-e521-47df-a953-89247f1b8a36"
+  },
   "bc280555-bb85-4fee-836c-3a93bf58beff": {
    "closed_at": null,
    "department": "Marketing",
@@ -1536,6 +1556,21 @@
    "reopened": 0,
    "title": "Sales Development Representative US",
    "url": "https://jobs.ashbyhq.com/n8n/bf5c14d9-3371-416b-9832-2d3c38de3796"
+  },
+  "c0d382eb-aaab-49ac-b184-b2725144050c": {
+   "closed_at": null,
+   "department": "Sales",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "head of support engineering @ germany",
+   "location": "Germany",
+   "posted_at": "2026-12-09T09:36:52+00:00",
+   "posted_history": [
+    "2026-12-09T09:36:52+00:00"
+   ],
+   "reopened": 0,
+   "title": "Head of Support Engineering (Remote Europe)",
+   "url": "https://jobs.ashbyhq.com/n8n/c0d382eb-aaab-49ac-b184-b2725144050c"
   },
   "c24e144d-f675-4ede-aeb8-ca804953a5a6": {
    "closed_at": null,
@@ -1661,7 +1696,7 @@
    "url": "https://jobs.ashbyhq.com/n8n/d25034a8-b0be-4c2d-bffe-194b7caff736"
   },
   "d350543e-b663-4d36-8dc9-72cd02957818": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "Marketing",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1753,7 +1788,7 @@
    "url": "https://jobs.ashbyhq.com/n8n/d89a03ea-b606-4237-8908-a7b2f34e414b"
   },
   "da8c6a37-670d-4ad9-b5b3-898c395feee4": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "Sales",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1963,7 +1998,7 @@
    "url": "https://jobs.ashbyhq.com/n8n/fb5e4f97-a769-4b87-95f4-bdc5e4c3b031"
   },
   "fe05c209-8069-4a88-aeba-8da23488cd30": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "Product",
    "evergreen": false,
    "first_seen": "2026-11-03T11:21:29+00:00",

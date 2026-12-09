@@ -199,6 +199,10 @@
   {
    "date": "2026-12-08",
    "open": 25
+  },
+  {
+   "date": "2026-12-09",
+   "open": 24
   }
  ],
  "jobs": {
@@ -248,7 +252,7 @@
    "url": "https://job-boards.eu.greenhouse.io/bitpanda/jobs/4647006101"
   },
   "4684226101": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-13T11:35:01+00:00",

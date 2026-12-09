@@ -199,6 +199,10 @@
   {
    "date": "2026-12-08",
    "open": 92
+  },
+  {
+   "date": "2026-12-09",
+   "open": 87
   }
  ],
  "jobs": {
@@ -714,7 +718,7 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/275f43d0-b62d-401d-830c-7c1ac0e688aa"
   },
   "277de6ad-3db5-4b96-afb5-cec3d797e788": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "Revenue",
    "evergreen": false,
    "first_seen": "2026-10-22T08:55:54+00:00",
@@ -1373,7 +1377,7 @@
    "url": "https://jobs.ashbyhq.com/elevenlabs/5da4bb46-0bac-4e35-8731-9e182ad02bee"
   },
   "5db6aeaa-1074-41cd-8f2c-10ccfac73918": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "Revenue",
    "evergreen": false,
    "first_seen": "2026-11-11T11:27:30+00:00",
@@ -1448,7 +1452,7 @@
    "url": "https://jobs.ashbyhq.com/elevenlabs/620d2558-77c0-4783-97fb-f51a79e6b392"
   },
   "65f83bd7-70da-4a31-a364-28fd0f361ea9": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "Revenue",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1560,10 +1564,11 @@
    "first_seen": "2026-10-19T21:35:52+00:00",
    "fp": "sales lead mid market east @ remote",
    "location": "Remote",
-   "posted_at": "2026-11-06T16:28:04+00:00",
+   "posted_at": "2026-12-09T14:20:10+00:00",
    "posted_history": [
     "2026-10-14T12:41:48+00:00",
-    "2026-11-06T16:28:04+00:00"
+    "2026-11-06T16:28:04+00:00",
+    "2026-12-09T14:20:10+00:00"
    ],
    "reopened": 1,
    "title": "Sales Lead - Mid-Market - East",
@@ -1692,7 +1697,7 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/71fe2339-de89-41f6-afd3-e1daa05e7fa1"
   },
   "7209ce9f-3c69-4dbb-adbb-6c6c068ebad0": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "Revenue",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2339,10 +2344,11 @@
    "first_seen": "2026-10-19T21:35:52+00:00",
    "fp": "it engineer @ remote",
    "location": "Remote",
-   "posted_at": "2026-10-21T12:25:35+00:00",
+   "posted_at": "2026-12-09T09:06:31+00:00",
    "posted_history": [
     "2026-10-06T10:47:04+00:00",
-    "2026-10-21T12:25:35+00:00"
+    "2026-10-21T12:25:35+00:00",
+    "2026-12-09T09:06:31+00:00"
    ],
    "reopened": 1,
    "title": "IT Engineer",
@@ -2915,7 +2921,7 @@
    "url": "https://jobs.ashbyhq.com/elevenlabs/bf20b446-c839-4869-bac9-cc05740e03e1"
   },
   "c340cedd-6453-4d48-a580-359c1d7d9d49": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "Growth",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2930,7 +2936,7 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/c340cedd-6453-4d48-a580-359c1d7d9d49"
   },
   "c4085864-14ca-4959-a3f8-3a4015c76eb5": {
-   "closed_at": null,
+   "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "Revenue",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3144,6 +3150,21 @@
    "reopened": 0,
    "title": "Deployment Strategist - Chile",
    "url": "https://jobs.ashbyhq.com/ElevenLabs/cee1d585-329b-4935-b7a3-5ca9104c2573"
+  },
+  "cf173c80-b9b9-4e27-85fa-a26c68693ea9": {
+   "closed_at": null,
+   "department": "Engineering & Product",
+   "evergreen": false,
+   "first_seen": "2026-12-09T17:22:39+00:00",
+   "fp": "production manager @ united states",
+   "location": "United States",
+   "posted_at": "2026-12-08T17:11:31+00:00",
+   "posted_history": [
+    "2026-12-08T17:11:31+00:00"
+   ],
+   "reopened": 0,
+   "title": "Production Manager (English Speaking)",
+   "url": "https://jobs.ashbyhq.com/ElevenLabs/cf173c80-b9b9-4e27-85fa-a26c68693ea9"
   },
   "cfcb55a7-17ce-43b5-ad4e-2111adff393a": {
    "closed_at": "2026-10-29T10:25:29+00:00",
