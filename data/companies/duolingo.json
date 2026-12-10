@@ -203,6 +203,10 @@
   {
    "date": "2026-12-09",
    "open": 62
+  },
+  {
+   "date": "2026-12-10",
+   "open": 63
   }
  ],
  "jobs": {
@@ -1317,7 +1321,7 @@
    "url": "https://careers.duolingo.com/jobs/8933285002?gh_jid=8933285002"
   },
   "8933791002": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-10T11:47:05+00:00",
@@ -1600,6 +1604,36 @@
    "reopened": 0,
    "title": "Technical Animator, Thrive Intern",
    "url": "https://careers.duolingo.com/jobs/8974266002?gh_jid=8974266002"
+  },
+  "8979122002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "director of product design @ new york, ny; pittsburgh, pa",
+   "location": "New York, NY; Pittsburgh, PA",
+   "posted_at": "2026-12-09T19:11:17+00:00",
+   "posted_history": [
+    "2026-12-09T19:11:17+00:00"
+   ],
+   "reopened": 0,
+   "title": "Director of Product Design",
+   "url": "https://careers.duolingo.com/jobs/8979122002?gh_jid=8979122002"
+  },
+  "8981476002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "senior staff product manager kids @ seattle, wa",
+   "location": "Seattle, WA",
+   "posted_at": "2026-12-10T18:55:53+00:00",
+   "posted_history": [
+    "2026-12-10T18:55:53+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Staff Product Manager, Kids",
+   "url": "https://careers.duolingo.com/jobs/8981476002?gh_jid=8981476002"
   }
  }
 }

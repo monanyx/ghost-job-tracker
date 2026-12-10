@@ -203,6 +203,10 @@
   {
    "date": "2026-12-09",
    "open": 105
+  },
+  {
+   "date": "2026-12-10",
+   "open": 106
   }
  ],
  "jobs": {
@@ -581,6 +585,21 @@
    "title": "Senior Engineering Manager (L5)",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8001804"
   },
+  "8003041": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "software engineer applied search @ remote - india",
+   "location": "Remote - India",
+   "posted_at": "2026-12-10T12:00:37+00:00",
+   "posted_history": [
+    "2026-12-10T12:00:37+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Engineer (L2), Applied Search",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8003041"
+  },
   "8007449": {
    "closed_at": null,
    "department": "",
@@ -687,7 +706,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8026211"
   },
   "8028473": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-06T11:30:42+00:00",
@@ -837,7 +856,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8065032"
   },
   "8065040": {
-   "closed_at": "2026-11-13T11:35:01+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -847,7 +866,7 @@
    "posted_history": [
     "2026-07-17T22:35:00+00:00"
    ],
-   "reopened": 1,
+   "reopened": 2,
    "title": "Senior Security Engineer, Incident Response",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8065040"
   },
@@ -1077,7 +1096,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8114393"
   },
   "8120421": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1977,7 +1996,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8246725"
   },
   "8247112": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
@@ -2756,6 +2775,21 @@
    "title": "Senior Field Marketing Manager - DACH",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8306461"
   },
+  "8306760": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "software development engineer 3 @ remote - us",
+   "location": "Remote - US",
+   "posted_at": "2026-12-09T21:03:14+00:00",
+   "posted_history": [
+    "2026-12-09T21:03:14+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Development Engineer 3",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8306760"
+  },
   "8310632": {
    "closed_at": null,
    "department": "",
@@ -3162,7 +3196,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8350289"
   },
   "8355801": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-06T11:30:42+00:00",
@@ -3626,6 +3660,36 @@
    "title": "Senior Manager, Strategic Accounts - Asia",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8399190"
   },
+  "8400397": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "senior platform engineer @ remote - us",
+   "location": "Remote - US",
+   "posted_at": "2026-12-10T17:12:46+00:00",
+   "posted_history": [
+    "2026-12-10T17:12:46+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Platform Engineer",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8400397"
+  },
+  "8400404": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "staff platform engineer @ remote - us",
+   "location": "Remote - US",
+   "posted_at": "2026-12-10T17:18:14+00:00",
+   "posted_history": [
+    "2026-12-10T17:18:14+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Platform Engineer",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8400404"
+  },
   "8405799": {
    "closed_at": null,
    "department": "",
@@ -3761,6 +3825,21 @@
    "title": "Strategic Account Executive 3 (Central EMEA)",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8405815"
   },
+  "8405820": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "senior engineering manager verification and agent platform @ remote - us",
+   "location": "Remote - US",
+   "posted_at": "2026-12-10T17:26:19+00:00",
+   "posted_history": [
+    "2026-12-10T17:26:19+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Engineering Manager, Verification and Agent Platform",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8405820"
+  },
   "8405824": {
    "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
@@ -3867,7 +3946,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8406767"
   },
   "8407078": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-24T14:17:17+00:00",
@@ -3882,7 +3961,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8407078"
   },
   "8410798": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-24T14:17:17+00:00",
@@ -3972,7 +4051,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8417808"
   },
   "8419044": {
-   "closed_at": "2026-12-05T12:38:14+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
@@ -3982,7 +4061,7 @@
    "posted_history": [
     "2026-12-01T20:15:21+00:00"
    ],
-   "reopened": 1,
+   "reopened": 2,
    "title": "Software Engineer Platform Access L3",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8419044"
   },
@@ -4156,14 +4235,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
-   "fp": "sr manager public sector @ remote - us",
+   "fp": "senior manager strategic accounts @ remote - us",
    "location": "Remote - US",
    "posted_at": "2026-12-09T16:38:14+00:00",
    "posted_history": [
     "2026-12-09T16:38:14+00:00"
    ],
    "reopened": 0,
-   "title": "Sr. Manager, Public Sector",
+   "title": "Senior Manager, Strategic Accounts",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8447879"
   },
   "8448058": {
@@ -4242,7 +4321,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8464885"
   },
   "8469295": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
@@ -4255,6 +4334,21 @@
    "reopened": 0,
    "title": "Deal Desk Analyst 2",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8469295"
+  },
+  "8469581": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "regulated verticals senior strategic account executive @ remote - us",
+   "location": "Remote - US",
+   "posted_at": "2026-12-09T18:11:14+00:00",
+   "posted_history": [
+    "2026-12-09T18:11:14+00:00"
+   ],
+   "reopened": 0,
+   "title": "Regulated Verticals Senior Strategic Account Executive",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8469581"
   }
  }
 }

@@ -203,6 +203,10 @@
   {
    "date": "2026-12-09",
    "open": 106
+  },
+  {
+   "date": "2026-12-10",
+   "open": 111
   }
  ],
  "jobs": {
@@ -567,7 +571,7 @@
    "url": "https://www.asana.com/jobs/apply/7959069?gh_jid=7959069"
   },
   "7961454": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1032,7 +1036,7 @@
    "url": "https://www.asana.com/jobs/apply/8095543?gh_jid=8095543"
   },
   "8095555": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1437,7 +1441,7 @@
    "url": "https://www.asana.com/jobs/apply/8194410?gh_jid=8194410"
   },
   "8194506": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-27T09:20:56+00:00",
@@ -1992,7 +1996,7 @@
    "url": "https://www.asana.com/jobs/apply/8275149?gh_jid=8275149"
   },
   "8275152": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2262,7 +2266,7 @@
    "url": "https://www.asana.com/jobs/apply/8305286?gh_jid=8305286"
   },
   "8311197": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-27T09:20:56+00:00",
@@ -2470,6 +2474,21 @@
    "reopened": 0,
    "title": "Head of IT Systems Engineering",
    "url": "https://www.asana.com/jobs/apply/8326299?gh_jid=8326299"
+  },
+  "8326314": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "people partner r d engineering @ san francisco",
+   "location": "San Francisco",
+   "posted_at": "2026-12-09T19:29:14+00:00",
+   "posted_history": [
+    "2026-12-09T19:29:14+00:00"
+   ],
+   "reopened": 0,
+   "title": "People Partner, R&D Engineering",
+   "url": "https://www.asana.com/jobs/apply/8326314?gh_jid=8326314"
   },
   "8326988": {
    "closed_at": null,
@@ -2710,6 +2729,21 @@
    "reopened": 0,
    "title": "SMB Account Executive",
    "url": "https://www.asana.com/jobs/apply/8357334?gh_jid=8357334"
+  },
+  "8367463": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "technical lead performance scalability @ vancouver, bc",
+   "location": "Vancouver, BC",
+   "posted_at": "2026-12-09T23:18:27+00:00",
+   "posted_history": [
+    "2026-12-09T23:18:27+00:00"
+   ],
+   "reopened": 0,
+   "title": "Technical Lead, Performance & Scalability",
+   "url": "https://www.asana.com/jobs/apply/8367463?gh_jid=8367463"
   },
   "8367544": {
    "closed_at": null,
@@ -2982,7 +3016,7 @@
    "url": "https://www.asana.com/jobs/apply/8418131?gh_jid=8418131"
   },
   "8418174": {
-   "closed_at": "2026-12-09T17:22:39+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-05T12:38:14+00:00",
@@ -2992,7 +3026,7 @@
    "posted_history": [
     "2026-12-04T19:58:52+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Enterprise Account Executive",
    "url": "https://www.asana.com/jobs/apply/8418174?gh_jid=8418174"
   },
@@ -3041,6 +3075,21 @@
    "title": "Nonprofit Account Executive",
    "url": "https://www.asana.com/jobs/apply/8442430?gh_jid=8442430"
   },
+  "8444096": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "inside sales representative @ chicago",
+   "location": "Chicago",
+   "posted_at": "2026-12-10T16:54:02+00:00",
+   "posted_history": [
+    "2026-12-10T16:54:02+00:00"
+   ],
+   "reopened": 0,
+   "title": "Inside Sales Representative",
+   "url": "https://www.asana.com/jobs/apply/8444096?gh_jid=8444096"
+  },
   "8446949": {
    "closed_at": null,
    "department": "",
@@ -3070,6 +3119,96 @@
    "reopened": 0,
    "title": "Head of Global Campaigns",
    "url": "https://www.asana.com/jobs/apply/8447897?gh_jid=8447897"
+  },
+  "8458875": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "corporate account executive @ san francisco",
+   "location": "San Francisco",
+   "posted_at": "2026-12-09T18:40:05+00:00",
+   "posted_history": [
+    "2026-12-09T18:40:05+00:00"
+   ],
+   "reopened": 0,
+   "title": "Corporate Account Executive",
+   "url": "https://www.asana.com/jobs/apply/8458875?gh_jid=8458875"
+  },
+  "8470379": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "evangelist @ us - remote",
+   "location": "US - Remote",
+   "posted_at": "2026-12-09T19:35:59+00:00",
+   "posted_history": [
+    "2026-12-09T19:35:59+00:00"
+   ],
+   "reopened": 0,
+   "title": "Evangelist",
+   "url": "https://www.asana.com/jobs/apply/8470379?gh_jid=8470379"
+  },
+  "8470433": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "content marketing lead @ san francisco",
+   "location": "San Francisco",
+   "posted_at": "2026-12-09T19:42:52+00:00",
+   "posted_history": [
+    "2026-12-09T19:42:52+00:00"
+   ],
+   "reopened": 0,
+   "title": "Content Marketing Lead",
+   "url": "https://www.asana.com/jobs/apply/8470433?gh_jid=8470433"
+  },
+  "8470512": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "corporate sales manager dach @ munich",
+   "location": "Munich",
+   "posted_at": "2026-12-10T14:57:00+00:00",
+   "posted_history": [
+    "2026-12-10T14:57:00+00:00"
+   ],
+   "reopened": 0,
+   "title": "Corporate Sales Manager - DACH",
+   "url": "https://www.asana.com/jobs/apply/8470512?gh_jid=8470512"
+  },
+  "8471258": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "senior software engineer performance scalability @ vancouver, bc",
+   "location": "Vancouver, BC",
+   "posted_at": "2026-12-09T23:20:59+00:00",
+   "posted_history": [
+    "2026-12-09T23:20:59+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Software Engineer, Performance & Scalability",
+   "url": "https://www.asana.com/jobs/apply/8471258?gh_jid=8471258"
+  },
+  "8471902": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "head of global business recruiting @ san francisco",
+   "location": "San Francisco",
+   "posted_at": "2026-12-10T02:01:36+00:00",
+   "posted_history": [
+    "2026-12-10T02:01:36+00:00"
+   ],
+   "reopened": 0,
+   "title": "Head of Global Business Recruiting",
+   "url": "https://www.asana.com/jobs/apply/8471902?gh_jid=8471902"
   }
  }
 }

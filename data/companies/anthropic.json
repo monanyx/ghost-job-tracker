@@ -203,6 +203,10 @@
   {
    "date": "2026-12-09",
    "open": 681
+  },
+  {
+   "date": "2026-12-10",
+   "open": 703
   }
  ],
  "jobs": {
@@ -3177,7 +3181,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5257650008"
   },
   "5257689008": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4707,7 +4711,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5375371008"
   },
   "5375376008": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4887,7 +4891,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5382617008"
   },
   "5382744008": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6781,8 +6785,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "manufacturing engineer @ remote-friendly, united states",
-   "location": "Remote-Friendly, United States",
+   "fp": "manufacturing engineer @ austin, tx",
+   "location": "Austin, TX",
    "posted_at": "2026-08-24T15:17:33+00:00",
    "posted_history": [
     "2026-08-24T15:17:33+00:00"
@@ -6807,7 +6811,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5399223008"
   },
   "5399225008": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -7197,7 +7201,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5410006008"
   },
   "5411267008": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -7996,14 +8000,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "senior staff software engineer search @ san francisco, ca | new york city, ny",
+   "fp": "senior software engineer search @ san francisco, ca | new york city, ny",
    "location": "San Francisco, CA | New York City, NY",
    "posted_at": "2026-09-11T23:13:18+00:00",
    "posted_history": [
     "2026-09-11T23:13:18+00:00"
    ],
    "reopened": 0,
-   "title": "Senior/Staff Software Engineer, Search",
+   "title": "Senior + Software Engineer, Search",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5422684008"
   },
   "5422950008": {
@@ -8892,7 +8896,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5432845008"
   },
   "5432995008": {
-   "closed_at": "2026-12-09T17:22:39+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -8902,7 +8906,7 @@
    "posted_history": [
     "2026-09-24T00:21:19+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Strategy & Operations, Office of the CCO",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5432995008"
   },
@@ -10366,14 +10370,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
-   "fp": "data center mechanical engineer @ remote-friendly (travel required), united states",
-   "location": "Remote-Friendly (Travel Required), United States",
+   "fp": "mechanical engineer @ austin, tx",
+   "location": "Austin, TX",
    "posted_at": "2026-12-08T18:38:13+00:00",
    "posted_history": [
     "2026-12-08T18:38:13+00:00"
    ],
    "reopened": 0,
-   "title": "Data Center Mechanical Engineer",
+   "title": "Mechanical Engineer",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5447795008"
   },
   "5447807008": {
@@ -11696,6 +11700,21 @@
    "title": "Workplace Coordinator",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5459422008"
   },
+  "5459447008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "enterprise account executive retail and consumer brands @ munich, germany",
+   "location": "Munich, Germany",
+   "posted_at": "2026-12-10T15:05:47+00:00",
+   "posted_history": [
+    "2026-12-10T15:05:47+00:00"
+   ],
+   "reopened": 0,
+   "title": "Enterprise Account Executive, Retail and Consumer Brands",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5459447008"
+  },
   "5460211008": {
    "closed_at": null,
    "department": "",
@@ -12556,14 +12575,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-31T09:57:28+00:00",
-   "fp": "data center electrical engineer @ remote-friendly, united states",
-   "location": "Remote-Friendly, United States",
+   "fp": "electrical engineer @ austin, tx",
+   "location": "Austin, TX",
    "posted_at": "2026-10-30T16:37:34+00:00",
    "posted_history": [
     "2026-10-30T16:37:34+00:00"
    ],
    "reopened": 0,
-   "title": "Data Center Electrical Engineer",
+   "title": "Electrical Engineer",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5468392008"
   },
   "5468548008": {
@@ -13555,6 +13574,21 @@
    "reopened": 0,
    "title": "External Affairs, Southeast Asia",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5479890008"
+  },
+  "5480623008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "corporate philanthropy lead public benefit @ san francisco, ca",
+   "location": "San Francisco, CA",
+   "posted_at": "2026-12-10T00:31:31+00:00",
+   "posted_history": [
+    "2026-12-10T00:31:31+00:00"
+   ],
+   "reopened": 0,
+   "title": "Corporate Philanthropy Lead, Public Benefit",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5480623008"
   },
   "5480875008": {
    "closed_at": null,
@@ -15086,6 +15120,21 @@
    "title": "Area Lead, Data Center Security - (Texas East)",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499504008"
   },
+  "5499517008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "area lead data center security @ lubbock, texas",
+   "location": "Lubbock, Texas",
+   "posted_at": "2026-12-09T18:17:40+00:00",
+   "posted_history": [
+    "2026-12-09T18:17:40+00:00"
+   ],
+   "reopened": 0,
+   "title": "Area Lead, Data Center Security (Texas West)",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499517008"
+  },
   "5499848008": {
    "closed_at": null,
    "department": "",
@@ -15521,6 +15570,21 @@
    "title": "Product Marketing Manager, Integrations and Partners for Claude Apps",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502425008"
   },
+  "5502443008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "manager account executive startups @ san francisco, ca | new york city, ny",
+   "location": "San Francisco, CA | New York City, NY",
+   "posted_at": "2026-12-10T17:27:51+00:00",
+   "posted_history": [
+    "2026-12-10T17:27:51+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manager, Account Executive - Startups",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502443008"
+  },
   "5502942008": {
    "closed_at": null,
    "department": "",
@@ -15610,6 +15674,51 @@
    "reopened": 0,
    "title": "Filmmaker, Editorial Creative",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503159008"
+  },
+  "5503175008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "copywriter web @ san francisco, ca",
+   "location": "San Francisco, CA",
+   "posted_at": "2026-12-10T05:58:07+00:00",
+   "posted_history": [
+    "2026-12-10T05:58:07+00:00"
+   ],
+   "reopened": 0,
+   "title": "Copywriter, Web",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503175008"
+  },
+  "5503180008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "copywriter policy @ san francisco, ca",
+   "location": "San Francisco, CA",
+   "posted_at": "2026-12-10T06:10:09+00:00",
+   "posted_history": [
+    "2026-12-10T06:10:09+00:00"
+   ],
+   "reopened": 0,
+   "title": "Copywriter, Policy",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503180008"
+  },
+  "5503183008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "copywriter enterprise @ san francisco, ca",
+   "location": "San Francisco, CA",
+   "posted_at": "2026-12-10T06:08:14+00:00",
+   "posted_history": [
+    "2026-12-10T06:08:14+00:00"
+   ],
+   "reopened": 0,
+   "title": "Copywriter, Enterprise",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503183008"
   },
   "5503193008": {
    "closed_at": null,
@@ -15715,6 +15824,21 @@
    "reopened": 0,
    "title": "Community Marketing Manager",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503250008"
+  },
+  "5503554008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "safeguards enforcement analyst conventional weapons @ boston, ma; new york city, ny; san francisco, ca; seattle, wa; washington, dc",
+   "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+   "posted_at": "2026-12-10T00:44:15+00:00",
+   "posted_history": [
+    "2026-12-10T00:44:15+00:00"
+   ],
+   "reopened": 0,
+   "title": "Safeguards Enforcement Analyst, Conventional Weapons",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503554008"
   },
   "5503602008": {
    "closed_at": null,
@@ -15851,6 +15975,21 @@
    "title": "Technical Solutions Specialist, Data Operations",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504612008"
   },
+  "5504706008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "head of gsoc @ new york city, ny; remote-friendly (travel required), united states; san francisco, ca; seattle, wa; washington, dc",
+   "location": "New York City, NY; Remote-Friendly (Travel Required), United States; San Francisco, CA; Seattle, WA; Washington, DC",
+   "posted_at": "2026-12-10T18:48:35+00:00",
+   "posted_history": [
+    "2026-12-10T18:48:35+00:00"
+   ],
+   "reopened": 0,
+   "title": "Head of GSOC",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504706008"
+  },
   "5504935008": {
    "closed_at": null,
    "department": "",
@@ -15880,6 +16019,21 @@
    "reopened": 0,
    "title": "Head of Training and Curriculum",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505078008"
+  },
+  "5505190008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "account executive beneficial deployments india @ bangalore, india; delhi, india",
+   "location": "Bangalore, India; Delhi, India",
+   "posted_at": "2026-12-10T15:00:41+00:00",
+   "posted_history": [
+    "2026-12-10T15:00:41+00:00"
+   ],
+   "reopened": 0,
+   "title": "Account Executive, Beneficial Deployments - India",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505190008"
   },
   "5505465008": {
    "closed_at": null,
@@ -15956,6 +16110,21 @@
    "title": "Hardware Systems Engineer, Signal Integrity",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505954008"
   },
+  "5505956008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "engineering manager multi agent systems @ san francisco, ca",
+   "location": "San Francisco, CA",
+   "posted_at": "2026-12-09T20:13:46+00:00",
+   "posted_history": [
+    "2026-12-09T20:13:46+00:00"
+   ],
+   "reopened": 0,
+   "title": "Engineering Manager, Multi-Agent Systems",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505956008"
+  },
   "5505985008": {
    "closed_at": null,
    "department": "",
@@ -15986,6 +16155,36 @@
    "title": "Research Engineer / Scientist,  Pretraining Alignment",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506000008"
   },
+  "5506255008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "enterprise account executive banking @ london, uk",
+   "location": "London, UK",
+   "posted_at": "2026-12-10T16:09:19+00:00",
+   "posted_history": [
+    "2026-12-10T16:09:19+00:00"
+   ],
+   "reopened": 0,
+   "title": "Enterprise Account Executive - Banking",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506255008"
+  },
+  "5506257008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "enterprise account executive insurance @ london, uk",
+   "location": "London, UK",
+   "posted_at": "2026-12-10T16:06:50+00:00",
+   "posted_history": [
+    "2026-12-10T16:06:50+00:00"
+   ],
+   "reopened": 0,
+   "title": "Enterprise Account Executive - Insurance",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506257008"
+  },
   "5506332008": {
    "closed_at": null,
    "department": "",
@@ -16000,6 +16199,201 @@
    "reopened": 0,
    "title": "Treasury, Commodities Risk Management",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506332008"
+  },
+  "5506389008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "uk nordics communications lead @ london, uk",
+   "location": "London, UK",
+   "posted_at": "2026-12-10T16:22:03+00:00",
+   "posted_history": [
+    "2026-12-10T16:22:03+00:00"
+   ],
+   "reopened": 0,
+   "title": "UK & Nordics Communications Lead",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506389008"
+  },
+  "5506393008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "emea communications associate @ london, uk",
+   "location": "London, UK",
+   "posted_at": "2026-12-10T16:24:09+00:00",
+   "posted_history": [
+    "2026-12-10T16:24:09+00:00"
+   ],
+   "reopened": 0,
+   "title": "EMEA Communications Associate",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506393008"
+  },
+  "5506813008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "chip physical design engineer @ san francisco, ca",
+   "location": "San Francisco, CA",
+   "posted_at": "2026-12-09T19:35:32+00:00",
+   "posted_history": [
+    "2026-12-09T19:35:32+00:00"
+   ],
+   "reopened": 0,
+   "title": "Chip Physical Design Engineer",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506813008"
+  },
+  "5506885008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "international policy lead technical government partnerships @ london, uk",
+   "location": "London, UK",
+   "posted_at": "2026-12-09T21:24:19+00:00",
+   "posted_history": [
+    "2026-12-09T21:24:19+00:00"
+   ],
+   "reopened": 0,
+   "title": "International Policy Lead, Technical Government Partnerships",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506885008"
+  },
+  "5506988008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "applied ai engineering manager beneficial deployments life sciences @ san francisco, ca | new york city, ny",
+   "location": "San Francisco, CA | New York City, NY",
+   "posted_at": "2026-12-10T05:53:17+00:00",
+   "posted_history": [
+    "2026-12-10T05:53:17+00:00"
+   ],
+   "reopened": 0,
+   "title": "Applied AI Engineering Manager, Beneficial Deployments,  Life Sciences (AI in Molecular Design)",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506988008"
+  },
+  "5506994008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "chip design verification engineer @ san francisco, ca",
+   "location": "San Francisco, CA",
+   "posted_at": "2026-12-10T00:58:32+00:00",
+   "posted_history": [
+    "2026-12-10T00:58:32+00:00"
+   ],
+   "reopened": 0,
+   "title": "Chip Design Verification Engineer",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506994008"
+  },
+  "5507172008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "security architect applied ai @ paris, france",
+   "location": "Paris, France",
+   "posted_at": "2026-12-10T13:58:35+00:00",
+   "posted_history": [
+    "2026-12-10T13:58:35+00:00"
+   ],
+   "reopened": 0,
+   "title": "Security Architect, Applied AI",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507172008"
+  },
+  "5507180008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "security architect applied ai @ munich, germany",
+   "location": "Munich, Germany",
+   "posted_at": "2026-12-10T12:06:02+00:00",
+   "posted_history": [
+    "2026-12-10T12:06:02+00:00"
+   ],
+   "reopened": 0,
+   "title": "Security Architect, Applied AI",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507180008"
+  },
+  "5507184008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "security architect applied ai @ london, uk",
+   "location": "London, UK",
+   "posted_at": "2026-12-10T11:58:26+00:00",
+   "posted_history": [
+    "2026-12-10T11:58:26+00:00"
+   ],
+   "reopened": 0,
+   "title": "Security Architect, Applied AI",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507184008"
+  },
+  "5507342008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "data center operations lead partner site operations @ sydney, australia",
+   "location": "Sydney, Australia",
+   "posted_at": "2026-12-10T16:16:11+00:00",
+   "posted_history": [
+    "2026-12-10T16:16:11+00:00"
+   ],
+   "reopened": 0,
+   "title": "Data Center Operations Lead - Partner Site Operations",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507342008"
+  },
+  "5507447008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "applied ai architect cyber @ tokyo, japan",
+   "location": "Tokyo, Japan",
+   "posted_at": "2026-12-10T05:17:36+00:00",
+   "posted_history": [
+    "2026-12-10T05:17:36+00:00"
+   ],
+   "reopened": 0,
+   "title": "[Tokyo] Applied AI Architect, Cyber",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507447008"
+  },
+  "5507449008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "applied ai architect cyber @ seoul, south korea",
+   "location": "Seoul, South Korea",
+   "posted_at": "2026-12-10T05:18:01+00:00",
+   "posted_history": [
+    "2026-12-10T05:18:01+00:00"
+   ],
+   "reopened": 0,
+   "title": "[Seoul] Applied AI Architect, Cyber",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008"
+  },
+  "5507652008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "enterprise account executive cyber @ munich, germany",
+   "location": "Munich, Germany",
+   "posted_at": "2026-12-10T16:39:34+00:00",
+   "posted_history": [
+    "2026-12-10T16:39:34+00:00"
+   ],
+   "reopened": 0,
+   "title": "Enterprise Account Executive, Cyber",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507652008"
   }
  }
 }

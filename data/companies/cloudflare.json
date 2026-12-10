@@ -203,6 +203,10 @@
   {
    "date": "2026-12-09",
    "open": 543
+  },
+  {
+   "date": "2026-12-10",
+   "open": 545
   }
  ],
  "jobs": {
@@ -762,7 +766,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/7535803?gh_jid=7535803"
   },
   "7540853": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-19T12:10:18+00:00",
@@ -4977,7 +4981,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8202060?gh_jid=8202060"
   },
   "8202081": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -7602,7 +7606,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8304143?gh_jid=8304143"
   },
   "8304438": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-23T08:50:35+00:00",
@@ -9601,14 +9605,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-17T12:29:08+00:00",
-   "fp": "public relations executive apjc @ hybrid",
+   "fp": "public relations associate apjc @ hybrid",
    "location": "Hybrid",
    "posted_at": "2026-11-17T01:55:20+00:00",
    "posted_history": [
     "2026-11-17T01:55:20+00:00"
    ],
    "reopened": 0,
-   "title": "Public Relations Executive, APJC",
+   "title": "Public Relations Associate, APJC",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8384969?gh_jid=8384969"
   },
   "8385432": {
@@ -10047,7 +10051,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8398623?gh_jid=8398623"
   },
   "8398753": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-19T12:10:18+00:00",
@@ -10062,7 +10066,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8398753?gh_jid=8398753"
   },
   "8398779": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-19T12:10:18+00:00",
@@ -10092,7 +10096,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8399112?gh_jid=8399112"
   },
   "8399197": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-21T11:47:59+00:00",
@@ -11516,6 +11520,21 @@
    "title": "Senior Software Engineer, CockroachDB",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8431866?gh_jid=8431866"
   },
+  "8432232": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "senior account executive strategic pursuits telco anz @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-10T09:31:34+00:00",
+   "posted_history": [
+    "2026-12-10T09:31:34+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Account Executive, Strategic Pursuits, Telco ANZ (Based in Sydney/Melbourne)",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8432232?gh_jid=8432232"
+  },
   "8433972": {
    "closed_at": null,
    "department": "",
@@ -11620,6 +11639,21 @@
    "reopened": 0,
    "title": "Senior Customer Engineer, Enterprise - North Central",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8439590?gh_jid=8439590"
+  },
+  "8440324": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "senior revenue operations support manager @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-10T01:01:50+00:00",
+   "posted_history": [
+    "2026-12-10T01:01:50+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Revenue Operations Support Manager (Singapore/Sydney)",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8440324?gh_jid=8440324"
   },
   "8441875": {
    "closed_at": null,
@@ -11846,6 +11880,36 @@
    "title": "Security Research Analyst, WAF Managed Rules",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8457916?gh_jid=8457916"
   },
+  "8461146": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "principal sales compensation strategy manager @ remote",
+   "location": "Remote",
+   "posted_at": "2026-12-10T16:17:43+00:00",
+   "posted_history": [
+    "2026-12-10T16:17:43+00:00"
+   ],
+   "reopened": 0,
+   "title": "Principal Sales Compensation & Strategy Manager",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8461146?gh_jid=8461146"
+  },
+  "8462204": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "business development representative hebrew speaking @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-10T08:35:08+00:00",
+   "posted_history": [
+    "2026-12-10T08:35:08+00:00"
+   ],
+   "reopened": 0,
+   "title": "Business Development Representative - Hebrew Speaking",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8462204?gh_jid=8462204"
+  },
   "8462205": {
    "closed_at": null,
    "department": "",
@@ -11875,6 +11939,66 @@
    "reopened": 0,
    "title": "Business Development Representative - Greek or Romanian Speaking",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8462429?gh_jid=8462429"
+  },
+  "8462535": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "people operations specialist @ in-office",
+   "location": "In-Office",
+   "posted_at": "2026-12-10T10:05:43+00:00",
+   "posted_history": [
+    "2026-12-10T10:05:43+00:00"
+   ],
+   "reopened": 0,
+   "title": "People Operations Specialist",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8462535?gh_jid=8462535"
+  },
+  "8465758": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "senior customer engineer majors @ distributed",
+   "location": "Distributed",
+   "posted_at": "2026-12-10T16:16:29+00:00",
+   "posted_history": [
+    "2026-12-10T16:16:29+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Customer Engineer, Majors",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8465758?gh_jid=8465758"
+  },
+  "8467602": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "business development representative swedish speaking @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-10T13:18:12+00:00",
+   "posted_history": [
+    "2026-12-10T13:18:12+00:00"
+   ],
+   "reopened": 0,
+   "title": "Business Development Representative - Swedish Speaking",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8467602?gh_jid=8467602"
+  },
+  "8470305": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "trust safety legal response specialist @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-09T22:37:44+00:00",
+   "posted_history": [
+    "2026-12-09T22:37:44+00:00"
+   ],
+   "reopened": 0,
+   "title": "Trust & Safety Legal Response Specialist",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8470305?gh_jid=8470305"
   }
  }
 }

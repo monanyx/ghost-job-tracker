@@ -203,6 +203,10 @@
   {
    "date": "2026-12-09",
    "open": 69
+  },
+  {
+   "date": "2026-12-10",
+   "open": 69
   }
  ],
  "jobs": {
@@ -402,7 +406,7 @@
    "url": "https://job-boards.greenhouse.io/monzo/jobs/6674282"
   },
   "6758088": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1692,7 +1696,7 @@
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8331241"
   },
   "8331328": {
-   "closed_at": "2026-12-09T17:22:39+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-29T10:25:29+00:00",
@@ -1702,7 +1706,7 @@
    "posted_history": [
     "2026-10-28T17:54:03+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Credit Model Validation Manager",
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8331328"
   },
@@ -2442,7 +2446,7 @@
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8441940"
   },
   "8446471": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-05T12:38:14+00:00",
@@ -2491,14 +2495,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
-   "fp": "change partner @ remote (uk)",
+   "fp": "change partner ftc @ remote (uk)",
    "location": "Remote (UK)",
    "posted_at": "2026-12-09T13:27:15+00:00",
    "posted_history": [
     "2026-12-09T13:27:15+00:00"
    ],
    "reopened": 0,
-   "title": "Change Partner",
+   "title": "Change Partner, FTC",
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8468515"
   },
   "8468562": {
@@ -2530,6 +2534,21 @@
    "reopened": 0,
    "title": "Process & Continuous Improvement Lead",
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8468621"
+  },
+  "8472795": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "senior credit analyst credit decisioning platform @ london; remote (uk)",
+   "location": "London; Remote (UK)",
+   "posted_at": "2026-12-10T11:46:01+00:00",
+   "posted_history": [
+    "2026-12-10T11:46:01+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Credit Analyst, Credit Decisioning Platform",
+   "url": "https://job-boards.greenhouse.io/monzo/jobs/8472795"
   }
  }
 }

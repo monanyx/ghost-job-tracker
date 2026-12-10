@@ -203,6 +203,10 @@
   {
    "date": "2026-12-09",
    "open": 160
+  },
+  {
+   "date": "2026-12-10",
+   "open": 161
   }
  ],
  "jobs": {
@@ -3611,6 +3615,21 @@
    "title": "HR Ops Generalist",
    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4759479005"
   },
+  "4759780005": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "product operations lead @ san francisco, ca; new york, ny",
+   "location": "San Francisco, CA; New York, NY",
+   "posted_at": "2026-12-09T23:33:55+00:00",
+   "posted_history": [
+    "2026-12-09T23:33:55+00:00"
+   ],
+   "reopened": 0,
+   "title": "Product Operations Lead",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4759780005"
+  },
   "4759798005": {
    "closed_at": null,
    "department": "",
@@ -3687,7 +3706,7 @@
    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4761519005"
   },
   "4761821005": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
@@ -3700,6 +3719,21 @@
    "reopened": 0,
    "title": "Site Reliability Engineer, Infrastructure & Security",
    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4761821005"
+  },
+  "4761957005": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "growth strategy operations manager @ san francisco, ca; new york, ny",
+   "location": "San Francisco, CA; New York, NY",
+   "posted_at": "2026-12-09T18:14:05+00:00",
+   "posted_history": [
+    "2026-12-09T18:14:05+00:00"
+   ],
+   "reopened": 0,
+   "title": "Growth Strategy & Operations Manager",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4761957005"
   }
  }
 }

@@ -203,6 +203,10 @@
   {
    "date": "2026-12-09",
    "open": 347
+  },
+  {
+   "date": "2026-12-10",
+   "open": 346
   }
  ],
  "jobs": {
@@ -706,14 +710,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "sr commercial account executive south cone @ mexico",
+   "fp": "sr commercial account executive @ mexico",
    "location": "Mexico",
    "posted_at": "2026-02-04T14:15:59+00:00",
    "posted_history": [
     "2026-02-04T14:15:59+00:00"
    ],
    "reopened": 0,
-   "title": "Sr. Commercial Account Executive, South Cone",
+   "title": "Sr. Commercial Account Executive",
    "url": "https://www.okta.com/company/careers/opportunity/7586370?gh_jid=7586370"
   },
   "7587916": {
@@ -1212,7 +1216,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/7858260?gh_jid=7858260"
   },
   "7860180": {
-   "closed_at": "2026-12-03T03:08:35+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1222,7 +1226,7 @@
    "posted_history": [
     "2026-04-28T05:52:55+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Sales Strategy & Operations Manager, ANZ",
    "url": "https://www.okta.com/company/careers/opportunity/7860180?gh_jid=7860180"
   },
@@ -1272,7 +1276,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/7893046?gh_jid=7893046"
   },
   "7897264": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-11T11:27:30+00:00",
@@ -2547,17 +2551,17 @@
    "url": "https://www.okta.com/company/careers/opportunity/8093704?gh_jid=8093704"
   },
   "8094082": {
-   "closed_at": "2026-11-04T11:35:04+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "senior manager solutions engineering okta @ dublin, ireland",
-   "location": "Dublin, Ireland",
+   "fp": "senior manager solutions engineering okta @ dublin",
+   "location": "Dublin",
    "posted_at": "2026-07-29T13:22:13+00:00",
    "posted_history": [
     "2026-07-29T13:22:13+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Senior Manager, Solutions Engineering, Okta",
    "url": "https://www.okta.com/company/careers/opportunity/8094082?gh_jid=8094082"
   },
@@ -2997,18 +3001,18 @@
    "url": "https://www.okta.com/company/careers/opportunity/8129579?gh_jid=8129579"
   },
   "8130056": {
-   "closed_at": "2026-12-09T17:22:39+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-05T12:38:14+00:00",
-   "fp": "senior devsecops engineer enterprise technology @ bengaluru",
+   "fp": "staff devsecops engineer enterprise technology @ bengaluru",
    "location": "Bengaluru",
    "posted_at": "2026-08-21T16:38:32+00:00",
    "posted_history": [
     "2026-08-21T16:38:32+00:00"
    ],
-   "reopened": 0,
-   "title": "Senior DevSecOps Engineer, Enterprise Technology",
+   "reopened": 1,
+   "title": "Staff DevSecOps Engineer, Enterprise Technology",
    "url": "https://www.okta.com/company/careers/opportunity/8130056?gh_jid=8130056"
   },
   "8130437": {
@@ -3072,7 +3076,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/8132596?gh_jid=8132596"
   },
   "8137889": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5172,7 +5176,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/8239380?gh_jid=8239380"
   },
   "8239382": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5217,7 +5221,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/8239845?gh_jid=8239845"
   },
   "8240389": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6522,7 +6526,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/8281947?gh_jid=8281947"
   },
   "8282012": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6811,8 +6815,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-10T11:47:05+00:00",
-   "fp": "key account director japan @ tokyo, japan",
-   "location": "Tokyo, Japan",
+   "fp": "key account director japan @ tokyo",
+   "location": "Tokyo",
    "posted_at": "2026-11-10T02:11:16+00:00",
    "posted_history": [
     "2026-11-10T02:11:16+00:00"
@@ -6901,8 +6905,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "strategic account executive @ minnesota",
-   "location": "Minnesota",
+   "fp": "strategic account executive @ california remote",
+   "location": "California Remote",
    "posted_at": "2026-10-16T18:41:19+00:00",
    "posted_history": [
     "2026-10-16T18:41:19+00:00"
@@ -6912,17 +6916,17 @@
    "url": "https://www.okta.com/company/careers/opportunity/8289576?gh_jid=8289576"
   },
   "8289582": {
-   "closed_at": "2026-12-05T12:38:14+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "strategic account executive @ los angeles, california",
-   "location": "Los Angeles, California",
+   "fp": "strategic account executive @ chicago, illinois, united states",
+   "location": "Chicago, Illinois, United States",
    "posted_at": "2026-10-16T18:45:13+00:00",
    "posted_history": [
     "2026-10-16T18:45:13+00:00"
    ],
-   "reopened": 1,
+   "reopened": 2,
    "title": "Strategic Account Executive",
    "url": "https://www.okta.com/company/careers/opportunity/8289582?gh_jid=8289582"
   },
@@ -6942,32 +6946,32 @@
    "url": "https://www.okta.com/company/careers/opportunity/8289589?gh_jid=8289589"
   },
   "8289602": {
-   "closed_at": "2026-12-03T03:08:35+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "strategic account executive @ kansas city, missouri",
-   "location": "Kansas City, Missouri",
+   "fp": "strategic account executive @ new york, new york, united states",
+   "location": "New York, New York, United States",
    "posted_at": "2026-10-16T18:41:02+00:00",
    "posted_history": [
     "2026-10-16T18:41:02+00:00"
    ],
-   "reopened": 1,
+   "reopened": 2,
    "title": "Strategic Account Executive",
    "url": "https://www.okta.com/company/careers/opportunity/8289602?gh_jid=8289602"
   },
   "8289604": {
-   "closed_at": "2026-12-06T12:38:10+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "strategic account executive @ texas",
-   "location": "Texas",
+   "fp": "strategic account executive @ minnesota remote",
+   "location": "Minnesota Remote",
    "posted_at": "2026-10-16T18:45:37+00:00",
    "posted_history": [
     "2026-10-16T18:45:37+00:00"
    ],
-   "reopened": 1,
+   "reopened": 2,
    "title": "Strategic Account Executive",
    "url": "https://www.okta.com/company/careers/opportunity/8289604?gh_jid=8289604"
   },
@@ -7062,7 +7066,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/8289887?gh_jid=8289887"
   },
   "8289910": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -7647,7 +7651,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/8312752?gh_jid=8312752"
   },
   "8314196": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
@@ -7962,7 +7966,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/8332521?gh_jid=8332521"
   },
   "8332523": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-31T09:57:28+00:00",
@@ -8157,7 +8161,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/8336713?gh_jid=8336713"
   },
   "8336721": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-04T11:35:04+00:00",
@@ -8487,7 +8491,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/8354829?gh_jid=8354829"
   },
   "8355883": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-06T11:30:42+00:00",
@@ -8502,7 +8506,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/8355883?gh_jid=8355883"
   },
   "8355916": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-06T11:30:42+00:00",
@@ -10196,6 +10200,21 @@
    "title": "Software Engineer II, Streaming Foundations",
    "url": "https://www.okta.com/company/careers/opportunity/8447941?gh_jid=8447941"
   },
+  "8448771": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "senior data engineering manager @ san francisco, ca, united states",
+   "location": "San Francisco, CA, United States",
+   "posted_at": "2026-12-07T23:10:46+00:00",
+   "posted_history": [
+    "2026-12-07T23:10:46+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Data Engineering Manager",
+   "url": "https://www.okta.com/company/careers/opportunity/8448771?gh_jid=8448771"
+  },
   "8450541": {
    "closed_at": null,
    "department": "",
@@ -10285,6 +10304,21 @@
    "reopened": 0,
    "title": "Area Vice President, Key Accounts",
    "url": "https://www.okta.com/company/careers/opportunity/8458019?gh_jid=8458019"
+  },
+  "8458119": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "software engineer ii authn b2c login social connections @ toronto, on, canada",
+   "location": "Toronto, ON, Canada",
+   "posted_at": "2026-12-09T22:14:23+00:00",
+   "posted_history": [
+    "2026-12-09T22:14:23+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Engineer II, Authn B2C Login - Social Connections (Auth0)",
+   "url": "https://www.okta.com/company/careers/opportunity/8458119?gh_jid=8458119"
   },
   "8458121": {
    "closed_at": null,
@@ -10390,6 +10424,36 @@
    "reopened": 0,
    "title": "Principal People Business Partner",
    "url": "https://www.okta.com/company/careers/opportunity/8465834?gh_jid=8465834"
+  },
+  "8469682": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "principal data platform engineer @ bengaluru",
+   "location": "Bengaluru",
+   "posted_at": "2026-12-09T19:20:36+00:00",
+   "posted_history": [
+    "2026-12-09T19:20:36+00:00"
+   ],
+   "reopened": 0,
+   "title": "Principal Data Platform Engineer",
+   "url": "https://www.okta.com/company/careers/opportunity/8469682?gh_jid=8469682"
+  },
+  "8470500": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "principal people business partner @ chicago, illinois, united states",
+   "location": "Chicago, Illinois, United States",
+   "posted_at": "2026-12-09T19:57:01+00:00",
+   "posted_history": [
+    "2026-12-09T19:57:01+00:00"
+   ],
+   "reopened": 0,
+   "title": "Principal People Business Partner",
+   "url": "https://www.okta.com/company/careers/opportunity/8470500?gh_jid=8470500"
   }
  }
 }

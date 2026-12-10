@@ -203,6 +203,10 @@
   {
    "date": "2026-12-09",
    "open": 80
+  },
+  {
+   "date": "2026-12-10",
+   "open": 79
   }
  ],
  "jobs": {
@@ -585,7 +589,7 @@
    "url": "https://jobs.ashbyhq.com/lovable/4a2535cc-9b62-42d4-9401-941c465ee56b"
   },
   "4e100b5b-35be-462d-a3c1-bd0ca7fad267": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "FDN",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",

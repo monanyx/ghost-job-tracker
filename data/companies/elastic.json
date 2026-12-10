@@ -203,6 +203,10 @@
   {
    "date": "2026-12-09",
    "open": 353
+  },
+  {
+   "date": "2026-12-10",
+   "open": 339
   }
  ],
  "jobs": {
@@ -507,7 +511,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=7784606&gh_jid=7784606"
   },
   "7802531": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1976,6 +1980,21 @@
    "title": "Senior Product Manager, Control Plane - Platform",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8093933&gh_jid=8093933"
   },
+  "8099226": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "senior software engineer edr workflows security @ united states",
+   "location": "United States",
+   "posted_at": "2026-09-02T12:29:35+00:00",
+   "posted_history": [
+    "2026-09-02T12:29:35+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Software Engineer - EDR Workflows - Security",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8099226&gh_jid=8099226"
+  },
   "8102960": {
    "closed_at": "2026-10-29T10:25:29+00:00",
    "department": "",
@@ -2322,7 +2341,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8121463&gh_jid=8121463"
   },
   "8121962": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3972,7 +3991,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8173302&gh_jid=8173302"
   },
   "8173332": {
-   "closed_at": "2026-12-08T14:54:53+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3982,7 +4001,7 @@
    "posted_history": [
     "2026-09-02T12:28:16+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Senior Software Engineer - EDR Workflows - Security",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8173332&gh_jid=8173332"
   },
@@ -4996,14 +5015,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-04T11:35:04+00:00",
-   "fp": "senior platform productivity engineer core infra elasticsearch @ united states",
+   "fp": "senior software engineer elasticsearch @ united states",
    "location": "United States",
    "posted_at": "2026-11-04T09:17:55+00:00",
    "posted_history": [
     "2026-11-04T09:17:55+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Platform Productivity Engineer - Core/Infra - Elasticsearch",
+   "title": "Senior Software Engineer (Java, Gradle, CI/CD) - Elasticsearch",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8227060&gh_jid=8227060"
   },
   "8227107": {
@@ -5757,7 +5776,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8248494&gh_jid=8248494"
   },
   "8249252": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-22T08:55:54+00:00",
@@ -7047,7 +7066,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8303384&gh_jid=8303384"
   },
   "8303741": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-29T10:25:29+00:00",
@@ -7122,7 +7141,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8306224&gh_jid=8306224"
   },
   "8306227": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-22T08:55:54+00:00",
@@ -7137,7 +7156,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8306227&gh_jid=8306227"
   },
   "8306238": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-22T08:55:54+00:00",
@@ -7152,7 +7171,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8306238&gh_jid=8306238"
   },
   "8306243": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-22T08:55:54+00:00",
@@ -8296,14 +8315,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-04T11:35:04+00:00",
-   "fp": "senior platform productivity engineer core infra elasticsearch @ canada",
+   "fp": "senior software engineer elasticsearch @ canada",
    "location": "Canada",
    "posted_at": "2026-11-04T09:17:57+00:00",
    "posted_history": [
     "2026-11-04T09:17:57+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Platform Productivity Engineer - Core/Infra - Elasticsearch",
+   "title": "Senior Software Engineer (Java, Gradle, CI/CD) - Elasticsearch",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8352185&gh_jid=8352185"
   },
   "8352187": {
@@ -9301,14 +9320,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-20T12:11:54+00:00",
-   "fp": "lead it systems engineer @ canada",
+   "fp": "lead it systems technician @ canada",
    "location": "Canada",
    "posted_at": "2026-11-19T15:39:52+00:00",
    "posted_history": [
     "2026-11-19T15:39:52+00:00"
    ],
    "reopened": 0,
-   "title": "Lead IT Systems Engineer",
+   "title": "Lead IT Systems Technician",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8402308&gh_jid=8402308"
   },
   "8405523": {
@@ -10017,7 +10036,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8412102&gh_jid=8412102"
   },
   "8412108": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
@@ -10062,7 +10081,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8412112&gh_jid=8412112"
   },
   "8412114": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-03T03:08:35+00:00",
@@ -11021,8 +11040,23 @@
    "title": "Senior Full Stack Engineer - Observability",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8446448&gh_jid=8446448"
   },
-  "8457046": {
+  "8448281": {
    "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "director demand generation @ united states",
+   "location": "United States",
+   "posted_at": "2026-12-09T22:01:57+00:00",
+   "posted_history": [
+    "2026-12-09T22:01:57+00:00"
+   ],
+   "reopened": 0,
+   "title": "Director, Demand Generation",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8448281&gh_jid=8448281"
+  },
+  "8457046": {
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-08T14:54:53+00:00",
@@ -11035,6 +11069,21 @@
    "reopened": 0,
    "title": "Site Reliability Engineer, Platform Infrastructure",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8457046&gh_jid=8457046"
+  },
+  "8457569": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "federal account executive department of justice @ washington, dc, united states",
+   "location": "Washington, DC, United States",
+   "posted_at": "2026-12-09T19:01:36+00:00",
+   "posted_history": [
+    "2026-12-09T19:01:36+00:00"
+   ],
+   "reopened": 0,
+   "title": "Federal Account Executive - Department of Justice",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8457569&gh_jid=8457569"
   },
   "8458549": {
    "closed_at": null,
@@ -11051,8 +11100,23 @@
    "title": "Sales Development Representative - LATAM",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8458549&gh_jid=8458549"
   },
-  "8462274": {
+  "8459146": {
    "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "global partner services lead @ united states",
+   "location": "United States",
+   "posted_at": "2026-12-09T17:41:46+00:00",
+   "posted_history": [
+    "2026-12-09T17:41:46+00:00"
+   ],
+   "reopened": 0,
+   "title": "Global Partner Services - Lead",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8459146&gh_jid=8459146"
+  },
+  "8462274": {
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-08T14:54:53+00:00",
@@ -11096,8 +11160,23 @@
    "title": "Senior Product Manager - Self service cloud",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8464080&gh_jid=8464080"
   },
-  "8468694": {
+  "8464361": {
    "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "regional vice president nyc @ new york city, ny",
+   "location": "New York City, NY",
+   "posted_at": "2026-12-09T17:36:27+00:00",
+   "posted_history": [
+    "2026-12-09T17:36:27+00:00"
+   ],
+   "reopened": 0,
+   "title": "Regional Vice President - NYC",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8464361&gh_jid=8464361"
+  },
+  "8468694": {
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
@@ -11112,7 +11191,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8468694&gh_jid=8468694"
   },
   "8468709": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
@@ -11127,7 +11206,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8468709&gh_jid=8468709"
   },
   "8468719": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
@@ -11142,7 +11221,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8468719&gh_jid=8468719"
   },
   "8468720": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
@@ -11157,7 +11236,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8468720&gh_jid=8468720"
   },
   "8468721": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
@@ -11172,7 +11251,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8468721&gh_jid=8468721"
   },
   "8468722": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
@@ -11187,7 +11266,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8468722&gh_jid=8468722"
   },
   "8468723": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
@@ -11202,7 +11281,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8468723&gh_jid=8468723"
   },
   "8468725": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
@@ -11217,7 +11296,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8468725&gh_jid=8468725"
   },
   "8468730": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",

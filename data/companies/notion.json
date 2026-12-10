@@ -203,6 +203,10 @@
   {
    "date": "2026-12-09",
    "open": 172
+  },
+  {
+   "date": "2026-12-10",
+   "open": 170
   }
  ],
  "jobs": {
@@ -433,7 +437,7 @@
    "url": "https://jobs.ashbyhq.com/notion/10760f33-dd07-4343-ad30-3f26db7f8eee"
   },
   "11e56782-ee28-4025-ba0e-76222b0bfcea": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "Marketing",
    "evergreen": false,
    "first_seen": "2026-10-22T08:55:54+00:00",
@@ -2464,7 +2468,7 @@
    "url": "https://jobs.ashbyhq.com/notion/b2b51423-b2d8-4d87-bc5c-d9cf7ff56432"
   },
   "b393c25a-2ce7-458d-800a-bf9e75ed070b": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "Revenue Operations & Strategy ",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2900,7 +2904,7 @@
    "url": "https://jobs.ashbyhq.com/notion/d3eab521-8adb-4576-b740-905b3894a031"
   },
   "d4d5f474-38a9-499a-9370-6389b99a5156": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "Outcomes Architect",
    "evergreen": false,
    "first_seen": "2026-10-29T10:25:29+00:00",
@@ -3424,6 +3428,21 @@
    "reopened": 0,
    "title": "Business Development Manager, Product & Platform",
    "url": "https://jobs.ashbyhq.com/notion/f603aedb-1454-4a75-b2f0-a3afb2a8f973"
+  },
+  "f6181a34-210c-4b75-b7db-97042b76a8da": {
+   "closed_at": null,
+   "department": "Engineering",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "research engineer notion labs @ san francisco, california",
+   "location": "San Francisco, California",
+   "posted_at": "2026-12-09T21:42:33+00:00",
+   "posted_history": [
+    "2026-12-09T21:42:33+00:00"
+   ],
+   "reopened": 0,
+   "title": "Research Engineer, Notion Labs",
+   "url": "https://jobs.ashbyhq.com/notion/f6181a34-210c-4b75-b7db-97042b76a8da"
   },
   "f663839e-46ac-44ad-9720-da2b6aa28093": {
    "closed_at": null,

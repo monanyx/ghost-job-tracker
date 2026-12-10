@@ -203,6 +203,10 @@
   {
    "date": "2026-12-09",
    "open": 29
+  },
+  {
+   "date": "2026-12-10",
+   "open": 29
   }
  ],
  "jobs": {
@@ -567,7 +571,7 @@
    "url": "https://job-boards.greenhouse.io/discord/jobs/8722538002"
   },
   "8731320002": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-13T11:35:01+00:00",
@@ -657,7 +661,7 @@
    "url": "https://job-boards.greenhouse.io/discord/jobs/8771034002"
   },
   "8771059002": {
-   "closed_at": "2026-11-26T13:10:16+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -667,7 +671,7 @@
    "posted_history": [
     "2026-09-03T23:37:43+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Program Manager, Fraud and Payments Risk",
    "url": "https://job-boards.greenhouse.io/discord/jobs/8771059002"
   },

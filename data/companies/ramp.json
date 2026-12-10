@@ -203,6 +203,10 @@
   {
    "date": "2026-12-09",
    "open": 187
+  },
+  {
+   "date": "2026-12-10",
+   "open": 189
   }
  ],
  "jobs": {
@@ -921,9 +925,10 @@
    "first_seen": "2026-10-31T09:57:28+00:00",
    "fp": "manager technical consulting enterprise @ new york, ny (hq)",
    "location": "New York, NY (HQ)",
-   "posted_at": "2026-10-30T22:22:42+00:00",
+   "posted_at": "2026-12-10T03:46:21+00:00",
    "posted_history": [
-    "2026-10-30T22:22:42+00:00"
+    "2026-10-30T22:22:42+00:00",
+    "2026-12-10T03:46:21+00:00"
    ],
    "reopened": 0,
    "title": "Manager, Technical Consulting | Enterprise",
@@ -1152,7 +1157,7 @@
     "2026-11-13T00:09:36+00:00"
    ],
    "reopened": 0,
-   "title": "Customer Success Manager, Enterprise",
+   "title": "Customer Success Manager | Enterprise",
    "url": "https://jobs.ashbyhq.com/ramp/4727e0b5-eafa-41ab-89ce-f6a1d19d3f0e"
   },
   "4745807e-82f4-4b1a-857c-dc8dadc73076": {
@@ -1227,7 +1232,7 @@
     "2026-11-13T00:09:32+00:00"
    ],
    "reopened": 0,
-   "title": "Customer Success Manager, Mid-Market",
+   "title": "Customer Success Manager | Mid-Market",
    "url": "https://jobs.ashbyhq.com/ramp/498d0fa0-d6e2-4755-9004-736dcae47d81"
   },
   "4b3063cb-bb07-40d5-93d3-b7ce556f96e8": {
@@ -1437,7 +1442,7 @@
     "2026-11-12T19:10:17+00:00"
    ],
    "reopened": 0,
-   "title": "Customer Activation Manager, Public Sector",
+   "title": "Customer Activation Manager | Public Sector",
    "url": "https://jobs.ashbyhq.com/ramp/574f46a4-42b2-46be-ba5c-de07c5e173c5"
   },
   "5cc4e600-1b28-4083-8a70-90f790112f89": {
@@ -1817,17 +1822,18 @@
    "url": "https://jobs.ashbyhq.com/ramp/707d5f91-bcf7-42b2-a0e6-8130bf13e56b"
   },
   "70958953-f10f-4dba-a606-80a10f80a8f6": {
-   "closed_at": "2026-12-08T14:54:53+00:00",
+   "closed_at": null,
    "department": "Sales",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
    "fp": "senior scaled customer activation manager canada @ toronto, on",
    "location": "Toronto, ON",
-   "posted_at": "2026-07-30T17:37:17+00:00",
+   "posted_at": "2026-12-10T16:07:35+00:00",
    "posted_history": [
-    "2026-07-30T17:37:17+00:00"
+    "2026-07-30T17:37:17+00:00",
+    "2026-12-10T16:07:35+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Senior Scaled Customer Activation Manager | Canada",
    "url": "https://jobs.ashbyhq.com/ramp/70958953-f10f-4dba-a606-80a10f80a8f6"
   },
@@ -2444,7 +2450,7 @@
     "2026-08-10T16:22:34+00:00"
    ],
    "reopened": 0,
-   "title": "Customer Activation Manager, Scaled",
+   "title": "Customer Activation Manager | Scaled",
    "url": "https://jobs.ashbyhq.com/ramp/94d79eed-34db-42c8-b47c-5edef335b7f2"
   },
   "95f450a1-0d38-4d58-9aac-9d7e655adc36": {
@@ -2639,7 +2645,7 @@
     "2026-08-04T17:33:05+00:00"
    ],
    "reopened": 0,
-   "title": "Customer Activation Manager, Commercial",
+   "title": "Customer Activation Manager | Commercial",
    "url": "https://jobs.ashbyhq.com/ramp/a4ecdd59-e379-4841-9bd3-c3f1f86da008"
   },
   "a5c7c68a-33f9-4f78-929e-29b58f26d22a": {
@@ -3245,6 +3251,21 @@
    "title": "Software Engineer, Production Engineering",
    "url": "https://jobs.ashbyhq.com/ramp/be496b52-cfbf-494e-b862-61fb4a188b24"
   },
+  "be75224c-854c-4a55-9da5-62ca2dcc09df": {
+   "closed_at": null,
+   "department": "Engineering",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "software engineer international @ new york, ny (hq)",
+   "location": "New York, NY (HQ)",
+   "posted_at": "2026-12-10T00:28:12+00:00",
+   "posted_history": [
+    "2026-12-10T00:28:12+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Engineer, International",
+   "url": "https://jobs.ashbyhq.com/ramp/be75224c-854c-4a55-9da5-62ca2dcc09df"
+  },
   "be7b0a9e-44b0-4c0f-b947-563c83f5ca10": {
    "closed_at": null,
    "department": "Sales",
@@ -3772,7 +3793,7 @@
     "2026-07-01T14:12:47+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Customer Activation Manager, Procurement",
+   "title": "Senior Customer Activation Manager | Procurement",
    "url": "https://jobs.ashbyhq.com/ramp/f0e3a8bb-5f86-4ce1-b345-80d8912f9ddc"
   },
   "f0f95d20-fb64-4c06-86ff-6142e937fe0b": {
@@ -3862,7 +3883,7 @@
     "2026-11-16T22:38:33+00:00"
    ],
    "reopened": 0,
-   "title": "Customer Success Manager, Strategic",
+   "title": "Customer Success Manager | Strategic",
    "url": "https://jobs.ashbyhq.com/ramp/f34619af-0475-4987-83b9-eb926b4bb07a"
   },
   "f424733c-6dc9-4194-82a5-c658812a946e": {

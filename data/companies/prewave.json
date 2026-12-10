@@ -203,6 +203,10 @@
   {
    "date": "2026-12-09",
    "open": 7
+  },
+  {
+   "date": "2026-12-10",
+   "open": 8
   }
  ],
  "jobs": {
@@ -400,6 +404,21 @@
    "reopened": 0,
    "title": "Initiative Application (f/m/d)",
    "url": "https://prewave.jobs.personio.de/job/2894236"
+  },
+  "2929511": {
+   "closed_at": null,
+   "department": "Product Management",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "product manager resilience @ vienna",
+   "location": "Vienna",
+   "posted_at": "2026-12-10T11:05:00+00:00",
+   "posted_history": [
+    "2026-12-10T11:05:00+00:00"
+   ],
+   "reopened": 0,
+   "title": "Product Manager, Resilience (f/m/d)",
+   "url": "https://prewave.jobs.personio.de/job/2929511"
   }
  }
 }

@@ -203,6 +203,10 @@
   {
    "date": "2026-12-09",
    "open": 79
+  },
+  {
+   "date": "2026-12-10",
+   "open": 80
   }
  ],
  "jobs": {
@@ -641,6 +645,21 @@
    "title": "Engineering Manager - Pipelines",
    "url": "https://jobs.ashbyhq.com/supabase/51da9786-43c9-446e-bb84-653b17b5d6ac"
   },
+  "56454582-c177-4e7b-97b7-afa10b1d113a": {
+   "closed_at": null,
+   "department": "Operations",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "talent operations coordinator @ remote, emea",
+   "location": "Remote, EMEA",
+   "posted_at": "2026-12-09T19:56:01+00:00",
+   "posted_history": [
+    "2026-12-09T19:56:01+00:00"
+   ],
+   "reopened": 0,
+   "title": "Talent Operations Coordinator",
+   "url": "https://jobs.ashbyhq.com/supabase/56454582-c177-4e7b-97b7-afa10b1d113a"
+  },
   "58bdebab-b544-41df-8c25-de6c7ba60723": {
    "closed_at": null,
    "department": "Engineering",
@@ -852,7 +871,7 @@
    "url": "https://jobs.ashbyhq.com/supabase/6c9de03c-e289-4612-9045-492985d0274b"
   },
   "6f7656fc-9983-48be-bbd3-8b40e0e3027a": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "Engineering",
    "evergreen": false,
    "first_seen": "2026-10-27T09:20:56+00:00",
@@ -1288,18 +1307,19 @@
    "url": "https://jobs.ashbyhq.com/supabase/b6a9e6ac-ec33-4cc6-9942-14626b80e0a2"
   },
   "b75ba81e-54cc-4393-a575-bc41776b0113": {
-   "closed_at": "2026-11-24T14:17:17+00:00",
+   "closed_at": null,
    "department": "Engineering",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "software engineer spark @ remote, global",
-   "location": "Remote, Global",
-   "posted_at": "2026-07-17T10:25:35+00:00",
+   "fp": "software engineer spark @ remote, apac",
+   "location": "Remote, APAC",
+   "posted_at": "2026-12-10T10:41:47+00:00",
    "posted_history": [
-    "2026-07-17T10:25:35+00:00"
+    "2026-07-17T10:25:35+00:00",
+    "2026-12-10T10:41:47+00:00"
    ],
-   "reopened": 0,
-   "title": "Software Engineer - Spark",
+   "reopened": 1,
+   "title": "Software Engineer - Spark (APAC)",
    "url": "https://jobs.ashbyhq.com/supabase/b75ba81e-54cc-4393-a575-bc41776b0113"
   },
   "bd5ce178-84c9-469e-89f4-493c21b50622": {

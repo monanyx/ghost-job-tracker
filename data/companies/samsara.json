@@ -203,6 +203,10 @@
   {
    "date": "2026-12-09",
    "open": 310
+  },
+  {
+   "date": "2026-12-10",
+   "open": 312
   }
  ],
  "jobs": {
@@ -687,17 +691,17 @@
    "url": "https://www.samsara.com/company/careers/roles/7612608?gh_jid=7612608"
   },
   "7612676": {
-   "closed_at": "2026-10-30T10:28:19+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "core enterprise account executive mst pst remote @ remote - ca; remote - ga; remote - us",
-   "location": "Remote - CA; Remote - GA; Remote - US",
+   "fp": "core enterprise account executive mst pst remote @ remote - ca; remote - us",
+   "location": "Remote - CA; Remote - US",
    "posted_at": "2026-10-15T13:28:43+00:00",
    "posted_history": [
     "2026-10-15T13:28:43+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Core Enterprise Account Executive MST/PST - Remote",
    "url": "https://www.samsara.com/company/careers/roles/7612676?gh_jid=7612676"
   },
@@ -1276,14 +1280,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "senior software engineer data platform @ remote - us",
+   "fp": "senior data engineer @ remote - us",
    "location": "Remote - US",
    "posted_at": "2026-06-09T15:21:07+00:00",
    "posted_history": [
     "2026-06-09T15:21:07+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Software Engineer - Data Platform",
+   "title": "Senior Data Engineer",
    "url": "https://www.samsara.com/company/careers/roles/7922530?gh_jid=7922530"
   },
   "7922805": {
@@ -1636,14 +1640,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "senior software engineer data platform @ remote - canada",
+   "fp": "senior data engineer @ remote - canada",
    "location": "Remote - Canada",
    "posted_at": "2026-06-09T15:21:07+00:00",
    "posted_history": [
     "2026-06-09T15:21:07+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Software Engineer - Data Platform",
+   "title": "Senior Data Engineer",
    "url": "https://www.samsara.com/company/careers/roles/7992889?gh_jid=7992889"
   },
   "7993670": {
@@ -2806,14 +2810,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "senior data engineer @ remote - us",
+   "fp": "senior software engineer data platform @ remote - us",
    "location": "Remote - US",
    "posted_at": "2026-10-05T16:47:26+00:00",
    "posted_history": [
     "2026-10-05T16:47:26+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Data Engineer",
+   "title": "Senior Software Engineer - Data Platform",
    "url": "https://www.samsara.com/company/careers/roles/8141959?gh_jid=8141959"
   },
   "8143242": {
@@ -3732,7 +3736,7 @@
    "url": "https://www.samsara.com/company/careers/roles/8221852?gh_jid=8221852"
   },
   "8223369": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3822,7 +3826,7 @@
    "url": "https://www.samsara.com/company/careers/roles/8223744?gh_jid=8223744"
   },
   "8223751": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3897,7 +3901,7 @@
    "url": "https://www.samsara.com/company/careers/roles/8227725?gh_jid=8227725"
   },
   "8231364": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4231,14 +4235,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "senior data engineer @ remote - canada",
+   "fp": "senior software engineer data platform @ remote - canada",
    "location": "Remote - Canada",
    "posted_at": "2026-10-05T16:47:28+00:00",
    "posted_history": [
     "2026-10-05T16:47:28+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Data Engineer",
+   "title": "Senior Software Engineer - Data Platform",
    "url": "https://www.samsara.com/company/careers/roles/8250423?gh_jid=8250423"
   },
   "8256425": {
@@ -4827,7 +4831,7 @@
    "url": "https://www.samsara.com/company/careers/roles/8289005?gh_jid=8289005"
   },
   "8300535": {
-   "closed_at": "2026-12-09T17:22:39+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-04T11:35:04+00:00",
@@ -4837,7 +4841,7 @@
    "posted_history": [
     "2026-10-19T12:59:34+00:00"
    ],
-   "reopened": 1,
+   "reopened": 2,
    "title": "Senior Corporate Recruiter (G&A), EMEA",
    "url": "https://www.samsara.com/company/careers/roles/8300535?gh_jid=8300535"
   },
@@ -5866,18 +5870,18 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-27T09:20:56+00:00",
-   "fp": "core enterprise account executive cst remote @ remote - il; remote - tx; remote - us",
-   "location": "Remote - IL; Remote - TX; Remote - US",
+   "fp": "core enterprise account executive north east remote @ remote - nyc; remote - us",
+   "location": "Remote - NYC; Remote - US",
    "posted_at": "2026-10-26T19:10:35+00:00",
    "posted_history": [
     "2026-10-26T19:10:35+00:00"
    ],
    "reopened": 0,
-   "title": "Core Enterprise Account Executive CST - Remote",
+   "title": "Core Enterprise Account Executive - North East - Remote",
    "url": "https://www.samsara.com/company/careers/roles/8325426?gh_jid=8325426"
   },
   "8325427": {
-   "closed_at": "2026-10-30T10:28:19+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-27T09:20:56+00:00",
@@ -5887,12 +5891,12 @@
    "posted_history": [
     "2026-10-26T19:11:07+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Core Enterprise Account Executive PST - Remote",
    "url": "https://www.samsara.com/company/careers/roles/8325427?gh_jid=8325427"
   },
   "8325428": {
-   "closed_at": "2026-10-30T10:28:19+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-27T09:20:56+00:00",
@@ -5902,7 +5906,7 @@
    "posted_history": [
     "2026-10-26T19:11:24+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Core Enterprise Account Executive MST- Remote",
    "url": "https://www.samsara.com/company/careers/roles/8325428?gh_jid=8325428"
   },
@@ -6867,7 +6871,7 @@
    "url": "https://www.samsara.com/company/careers/roles/8358709?gh_jid=8358709"
   },
   "8358712": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-07T10:41:11+00:00",
@@ -7662,7 +7666,7 @@
    "url": "https://www.samsara.com/company/careers/roles/8384192?gh_jid=8384192"
   },
   "8386022": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-27T13:07:58+00:00",
@@ -8116,8 +8120,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-26T13:10:16+00:00",
-   "fp": "senior sales strategy manager new product @ remote - az; remote - fl; remote - ga; remote - nc; remote - nv; remote - pa; remote - tx",
-   "location": "Remote - AZ; Remote - FL; Remote - GA; Remote - NC; Remote - NV; Remote - PA; Remote - TX",
+   "fp": "senior sales strategy manager new product @ remote - dc; remote - nj metro; remote - nyc; remote - sf bay area; remote - va",
+   "location": "Remote - DC; Remote - NJ Metro; Remote - NYC; Remote - SF Bay Area; Remote - VA",
    "posted_at": "2026-11-25T20:58:42+00:00",
    "posted_history": [
     "2026-11-25T20:58:42+00:00"
@@ -8277,7 +8281,7 @@
    "url": "https://www.samsara.com/company/careers/roles/8415782?gh_jid=8415782"
   },
   "8417005": {
-   "closed_at": "2026-12-09T17:22:39+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-26T13:10:16+00:00",
@@ -8287,12 +8291,12 @@
    "posted_history": [
     "2026-11-25T14:32:44+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Customer Success Account Manager, Mid-Market - German",
    "url": "https://www.samsara.com/company/careers/roles/8417005?gh_jid=8417005"
   },
   "8417008": {
-   "closed_at": "2026-12-09T17:22:39+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-26T13:10:16+00:00",
@@ -8302,7 +8306,7 @@
    "posted_history": [
     "2026-11-25T14:34:10+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Customer Success Account Manager, Digital - German",
    "url": "https://www.samsara.com/company/careers/roles/8417008?gh_jid=8417008"
   },
@@ -8352,7 +8356,7 @@
    "url": "https://www.samsara.com/company/careers/roles/8417306?gh_jid=8417306"
   },
   "8417333": {
-   "closed_at": "2026-12-09T17:22:39+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-26T13:10:16+00:00",
@@ -8362,7 +8366,7 @@
    "posted_history": [
     "2026-11-25T16:22:05+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Senior Sales Engineer - Enterprise UK&I",
    "url": "https://www.samsara.com/company/careers/roles/8417333?gh_jid=8417333"
   },

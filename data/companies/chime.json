@@ -203,6 +203,10 @@
   {
    "date": "2026-12-09",
    "open": 77
+  },
+  {
+   "date": "2026-12-10",
+   "open": 75
   }
  ],
  "jobs": {
@@ -912,7 +916,7 @@
    "url": "https://boards.greenhouse.io/chime/jobs/8788316002?gh_jid=8788316002"
   },
   "8788322002": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1557,7 +1561,7 @@
    "url": "https://boards.greenhouse.io/chime/jobs/8907828002?gh_jid=8907828002"
   },
   "8917560002": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-27T09:20:56+00:00",
@@ -1692,7 +1696,7 @@
    "url": "https://boards.greenhouse.io/chime/jobs/8929305002?gh_jid=8929305002"
   },
   "8929507002": {
-   "closed_at": null,
+   "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-04T11:35:04+00:00",
@@ -1915,6 +1919,21 @@
    "reopened": 0,
    "title": "Lead Technical Recruiter",
    "url": "https://boards.greenhouse.io/chime/jobs/8952336002?gh_jid=8952336002"
+  },
+  "8954542002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-10T18:56:55+00:00",
+   "fp": "senior software engineer developer foundations @ chicago, il, usa; new york, ny, usa; san francisco, ca, usa",
+   "location": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
+   "posted_at": "2026-12-09T19:32:11+00:00",
+   "posted_history": [
+    "2026-12-09T19:32:11+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Software Engineer, Developer Foundations",
+   "url": "https://boards.greenhouse.io/chime/jobs/8954542002?gh_jid=8954542002"
   },
   "8958817002": {
    "closed_at": null,
