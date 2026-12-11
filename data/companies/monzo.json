@@ -207,6 +207,10 @@
   {
    "date": "2026-12-10",
    "open": 69
+  },
+  {
+   "date": "2026-12-11",
+   "open": 66
   }
  ],
  "jobs": {
@@ -1066,7 +1070,7 @@
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8185694"
   },
   "8188282": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-16T12:03:27+00:00",
@@ -2371,7 +2375,7 @@
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8419431"
   },
   "8433229": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
@@ -2476,7 +2480,7 @@
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8463866"
   },
   "8468465": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
@@ -2510,8 +2514,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
-   "fp": "change partner @ london",
-   "location": "London",
+   "fp": "change partner @ cardiff, london or remote (uk)",
+   "location": "Cardiff, London or Remote (UK)",
    "posted_at": "2026-12-09T14:20:03+00:00",
    "posted_history": [
     "2026-12-09T14:20:03+00:00"
@@ -2521,7 +2525,7 @@
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8468562"
   },
   "8468621": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
@@ -2549,6 +2553,21 @@
    "reopened": 0,
    "title": "Senior Credit Analyst, Credit Decisioning Platform",
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8472795"
+  },
+  "8472994": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "compliance oversight manager @ cardiff, london or remote (uk)",
+   "location": "Cardiff, London or Remote (UK)",
+   "posted_at": "2026-12-11T09:36:17+00:00",
+   "posted_history": [
+    "2026-12-11T09:36:17+00:00"
+   ],
+   "reopened": 0,
+   "title": "Compliance Oversight Manager",
+   "url": "https://job-boards.greenhouse.io/monzo/jobs/8472994"
   }
  }
 }

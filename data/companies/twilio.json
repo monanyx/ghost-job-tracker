@@ -207,6 +207,10 @@
   {
    "date": "2026-12-10",
    "open": 106
+  },
+  {
+   "date": "2026-12-11",
+   "open": 109
   }
  ],
  "jobs": {
@@ -586,7 +590,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8001804"
   },
   "8003041": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-10T18:56:55+00:00",
@@ -706,7 +710,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8026211"
   },
   "8028473": {
-   "closed_at": "2026-12-10T18:56:55+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-06T11:30:42+00:00",
@@ -716,7 +720,7 @@
    "posted_history": [
     "2026-11-05T14:57:26+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Technical Support Engineer 2",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8028473"
   },
@@ -2731,7 +2735,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8303973"
   },
   "8304419": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-23T08:50:35+00:00",
@@ -3480,6 +3484,21 @@
    "title": "Software Engineer - Platform Engineering",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8385593"
   },
+  "8385595": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "senior manager software engineering ola @ remote - us",
+   "location": "Remote - US",
+   "posted_at": "2026-12-10T21:41:06+00:00",
+   "posted_history": [
+    "2026-12-10T21:41:06+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Manager, Software Engineering, Ola",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8385595"
+  },
   "8385881": {
    "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
@@ -3661,7 +3680,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8399190"
   },
   "8400397": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-10T18:56:55+00:00",
@@ -3826,7 +3845,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8405815"
   },
   "8405820": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-10T18:56:55+00:00",
@@ -4035,8 +4054,23 @@
    "title": "Technical Support Engineer 2",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8414242"
   },
-  "8417808": {
+  "8417806": {
    "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "manager software engineering @ remote - us",
+   "location": "Remote - US",
+   "posted_at": "2026-12-11T19:16:53+00:00",
+   "posted_history": [
+    "2026-12-11T19:16:53+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manager, Software Engineering",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8417806"
+  },
+  "8417808": {
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
@@ -4094,6 +4128,21 @@
    "reopened": 0,
    "title": "Senior Web UX Designer",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8433710"
+  },
+  "8437959": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "presales engineer @ remote - united kingdom",
+   "location": "Remote - United Kingdom",
+   "posted_at": "2026-12-11T11:01:14+00:00",
+   "posted_history": [
+    "2026-12-11T11:01:14+00:00"
+   ],
+   "reopened": 0,
+   "title": "Presales Engineer (French speaker)",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8437959"
   },
   "8437972": {
    "closed_at": "2026-12-09T17:22:39+00:00",
@@ -4320,6 +4369,51 @@
    "title": "Strategic Account Executive",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8464885"
   },
+  "8469226": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "senior strategic account executive @ remote - japan",
+   "location": "Remote - Japan",
+   "posted_at": "2026-12-11T08:10:20+00:00",
+   "posted_history": [
+    "2026-12-11T08:10:20+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Strategic Account Executive",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8469226"
+  },
+  "8469228": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "technical support engineer 2 @ remote - japan",
+   "location": "Remote - Japan",
+   "posted_at": "2026-12-11T07:34:51+00:00",
+   "posted_history": [
+    "2026-12-11T07:34:51+00:00"
+   ],
+   "reopened": 0,
+   "title": "Technical Support engineer 2",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8469228"
+  },
+  "8469230": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "senior partner development manager @ remote - japan",
+   "location": "Remote - Japan",
+   "posted_at": "2026-12-11T07:46:03+00:00",
+   "posted_history": [
+    "2026-12-11T07:46:03+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Partner Development Manager",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8469230"
+  },
   "8469295": {
    "closed_at": "2026-12-10T18:56:55+00:00",
    "department": "",
@@ -4349,6 +4443,21 @@
    "reopened": 0,
    "title": "Regulated Verticals Senior Strategic Account Executive",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8469581"
+  },
+  "8470840": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "technical account manager 3 @ remote - colombia",
+   "location": "Remote - Colombia",
+   "posted_at": "2026-12-11T15:24:59+00:00",
+   "posted_history": [
+    "2026-12-11T15:24:59+00:00"
+   ],
+   "reopened": 0,
+   "title": "Technical Account Manager 3",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8470840"
   }
  }
 }

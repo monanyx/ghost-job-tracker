@@ -207,6 +207,10 @@
   {
    "date": "2026-12-10",
    "open": 109
+  },
+  {
+   "date": "2026-12-11",
+   "open": 109
   }
  ],
  "jobs": {
@@ -1066,7 +1070,7 @@
    "url": "https://instacart.careers/job/?gh_jid=8157738"
   },
   "8157774": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1891,7 +1895,7 @@
    "url": "https://instacart.careers/job/?gh_jid=8249753"
   },
   "8250324": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2866,7 +2870,7 @@
    "url": "https://instacart.careers/job/?gh_jid=8403432"
   },
   "8407307": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-21T11:47:59+00:00",
@@ -3494,6 +3498,51 @@
    "reopened": 0,
    "title": "IP Counsel",
    "url": "https://instacart.careers/job/?gh_jid=8470855"
+  },
+  "8474576": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "senior ai applications engineer finance @ united states - remote",
+   "location": "United States - Remote",
+   "posted_at": "2026-12-10T22:27:11+00:00",
+   "posted_history": [
+    "2026-12-10T22:27:11+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior AI Applications Engineer, Finance",
+   "url": "https://instacart.careers/job/?gh_jid=8474576"
+  },
+  "8474578": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "senior ai applications engineer finance @ canada - remote (on, ab, bc, or ns only)",
+   "location": "Canada - Remote (ON, AB, BC, or NS Only)",
+   "posted_at": "2026-12-10T22:27:13+00:00",
+   "posted_history": [
+    "2026-12-10T22:27:13+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior AI Applications Engineer, Finance",
+   "url": "https://instacart.careers/job/?gh_jid=8474578"
+  },
+  "8474614": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "senior sales executive off platform @ united states - remote",
+   "location": "United States - Remote",
+   "posted_at": "2026-12-10T22:26:42+00:00",
+   "posted_history": [
+    "2026-12-10T22:26:42+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Sales Executive, Off-Platform",
+   "url": "https://instacart.careers/job/?gh_jid=8474614"
   }
  }
 }

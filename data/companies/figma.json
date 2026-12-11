@@ -207,6 +207,10 @@
   {
    "date": "2026-12-10",
    "open": 148
+  },
+  {
+   "date": "2026-12-11",
+   "open": 149
   }
  ],
  "jobs": {
@@ -2311,7 +2315,7 @@
    "url": "https://boards.greenhouse.io/figma/jobs/6217137004?gh_jid=6217137004"
   },
   "6219995004": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2416,7 +2420,7 @@
    "url": "https://boards.greenhouse.io/figma/jobs/6223693004?gh_jid=6223693004"
   },
   "6223879004": {
-   "closed_at": "2026-12-07T14:13:44+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2426,7 +2430,7 @@
    "posted_history": [
     "2026-10-19T10:00:36+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Product Support Specialist (Bengaluru, India)",
    "url": "https://boards.greenhouse.io/figma/jobs/6223879004?gh_jid=6223879004"
   },
@@ -3451,7 +3455,7 @@
    "url": "https://boards.greenhouse.io/figma/jobs/6276865004?gh_jid=6276865004"
   },
   "6277088004": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-08T14:54:53+00:00",
@@ -3629,6 +3633,36 @@
    "reopened": 0,
    "title": "Product Marketing Manager, Expressive Design",
    "url": "https://boards.greenhouse.io/figma/jobs/6281209004?gh_jid=6281209004"
+  },
+  "6281313004": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "l d onboarding partner @ san francisco, ca",
+   "location": "San Francisco, CA",
+   "posted_at": "2026-12-10T20:46:25+00:00",
+   "posted_history": [
+    "2026-12-10T20:46:25+00:00"
+   ],
+   "reopened": 0,
+   "title": "L&D & Onboarding Partner",
+   "url": "https://boards.greenhouse.io/figma/jobs/6281313004?gh_jid=6281313004"
+  },
+  "6282422004": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "product designer figjam @ san francisco, ca • new york, ny • united states",
+   "location": "San Francisco, CA • New York, NY • United States",
+   "posted_at": "2026-12-10T20:38:59+00:00",
+   "posted_history": [
+    "2026-12-10T20:38:59+00:00"
+   ],
+   "reopened": 0,
+   "title": "Product Designer, FigJam",
+   "url": "https://boards.greenhouse.io/figma/jobs/6282422004?gh_jid=6282422004"
   },
   "6282461004": {
    "closed_at": null,

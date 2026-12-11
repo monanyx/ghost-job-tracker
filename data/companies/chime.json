@@ -207,6 +207,10 @@
   {
    "date": "2026-12-10",
    "open": 75
+  },
+  {
+   "date": "2026-12-11",
+   "open": 74
   }
  ],
  "jobs": {
@@ -1051,7 +1055,7 @@
    "url": "https://boards.greenhouse.io/chime/jobs/8838389002?gh_jid=8838389002"
   },
   "8840193002": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1831,7 +1835,7 @@
    "url": "https://boards.greenhouse.io/chime/jobs/8944925002?gh_jid=8944925002"
   },
   "8945757002": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-17T12:29:08+00:00",
@@ -2069,6 +2073,21 @@
    "reopened": 0,
    "title": "Senior Manager, People Technology",
    "url": "https://boards.greenhouse.io/chime/jobs/8967439002?gh_jid=8967439002"
+  },
+  "8972273002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "sales development representative @ new york, ny, usa",
+   "location": "New York, NY, USA",
+   "posted_at": "2026-12-11T18:47:10+00:00",
+   "posted_history": [
+    "2026-12-11T18:47:10+00:00"
+   ],
+   "reopened": 0,
+   "title": "Sales Development Representative",
+   "url": "https://boards.greenhouse.io/chime/jobs/8972273002?gh_jid=8972273002"
   },
   "8975337002": {
    "closed_at": null,

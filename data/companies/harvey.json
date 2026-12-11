@@ -207,6 +207,10 @@
   {
    "date": "2026-12-10",
    "open": 346
+  },
+  {
+   "date": "2026-12-11",
+   "open": 340
   }
  ],
  "jobs": {
@@ -513,7 +517,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/099c04d5-4e8e-4bd2-9e39-2a8c4aaffce0"
   },
   "09fe3d93-8c13-49a2-b8f8-d53f0edb91f2": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "Business Operations",
    "evergreen": false,
    "first_seen": "2026-11-14T10:56:25+00:00",
@@ -1534,14 +1538,14 @@
    "department": "Marketing",
    "evergreen": false,
    "first_seen": "2026-11-06T11:30:42+00:00",
-   "fp": "creative director social video @ san francisco",
+   "fp": "head of video @ san francisco",
    "location": "San Francisco",
    "posted_at": "2026-11-05T15:01:18+00:00",
    "posted_history": [
     "2026-11-05T15:01:18+00:00"
    ],
    "reopened": 0,
-   "title": "Creative Director, Social Video",
+   "title": "Head of Video",
    "url": "https://jobs.ashbyhq.com/harvey/27c345f8-e664-40be-a50c-e494cd158fbd"
   },
   "27e13512-0e66-4e1a-8048-c3786926c830": {
@@ -1802,7 +1806,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/2d57d615-084c-4762-a158-1c7edf51fd38"
   },
   "2dfacb2e-8ac9-4f27-86df-73770a774d65": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "Go to Market",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2976,9 +2980,10 @@
    "first_seen": "2026-12-10T18:56:55+00:00",
    "fp": "legal engineer @ dubai",
    "location": "Dubai",
-   "posted_at": "2026-12-09T22:50:26+00:00",
+   "posted_at": "2026-12-11T14:23:42+00:00",
    "posted_history": [
-    "2026-12-09T22:50:26+00:00"
+    "2026-12-09T22:50:26+00:00",
+    "2026-12-11T14:23:42+00:00"
    ],
    "reopened": 0,
    "title": "Legal Engineer",
@@ -3287,7 +3292,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/5b1cbabb-61c5-45c0-94f9-daa677e36c73"
   },
   "5c10c348-0ad1-4dbe-a58a-dc32ba882d97": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "Business Operations",
    "evergreen": false,
    "first_seen": "2026-11-14T10:56:25+00:00",
@@ -3348,7 +3353,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/5ce5fe86-8e2f-4003-b88a-77fbbdeaecad"
   },
   "5d2e22a2-f9db-4baa-8398-38f3e52067fc": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "Finance",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3483,7 +3488,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/60701fe8-5640-40fc-b2ce-161eb6a8542b"
   },
   "60819548-3220-4144-875f-6677693a45c7": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "Go to Market",
    "evergreen": false,
    "first_seen": "2026-11-19T12:10:18+00:00",
@@ -3499,7 +3504,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/60819548-3220-4144-875f-6677693a45c7"
   },
   "6093563c-0c23-4a81-aa6a-b052b734099f": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "Marketing",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4588,17 +4593,18 @@
    "url": "https://jobs.ashbyhq.com/harvey/7f8fd013-5d67-4029-88ac-23818c8b0675"
   },
   "7fb5282c-dab3-4b5e-9171-9ebc7e35fdbe": {
-   "closed_at": "2026-11-11T11:27:30+00:00",
+   "closed_at": null,
    "department": "Customer Success",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
    "fp": "mid market customer success manager @ dallas",
    "location": "Dallas",
-   "posted_at": "2026-08-26T15:14:26+00:00",
+   "posted_at": "2026-12-11T17:47:29+00:00",
    "posted_history": [
-    "2026-08-26T15:14:26+00:00"
+    "2026-08-26T15:14:26+00:00",
+    "2026-12-11T17:47:29+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Mid-Market Customer Success Manager (Dallas)",
    "url": "https://jobs.ashbyhq.com/harvey/7fb5282c-dab3-4b5e-9171-9ebc7e35fdbe"
   },
@@ -4933,7 +4939,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/8933bce6-f85b-4a74-9530-d5c8916af055"
   },
   "89d41987-0df3-4817-bb55-c83e321a8b2f": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "Go to Market",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5311,7 +5317,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/94bcfafb-4059-42f6-ae9c-3c9cd4f0d629"
   },
   "9515e54b-bae5-414e-a166-9a6231a610a4": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "Marketing",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5749,6 +5755,21 @@
    "reopened": 0,
    "title": "Sales Development Representative",
    "url": "https://jobs.ashbyhq.com/harvey/a009e4a8-518e-4d92-a0f4-92f2e2dcee7a"
+  },
+  "a01c42fc-fdbf-46c7-a736-618240b3d25c": {
+   "closed_at": null,
+   "department": "Customer Success",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "customer success manager latam @ mexico",
+   "location": "Mexico",
+   "posted_at": "2026-12-10T19:12:40+00:00",
+   "posted_history": [
+    "2026-12-10T19:12:40+00:00"
+   ],
+   "reopened": 0,
+   "title": "Customer Success Manager, LATAM",
+   "url": "https://jobs.ashbyhq.com/harvey/a01c42fc-fdbf-46c7-a736-618240b3d25c"
   },
   "a149e6ed-68b4-450c-801b-56c77f71793f": {
    "closed_at": null,

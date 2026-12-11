@@ -207,6 +207,10 @@
   {
    "date": "2026-12-10",
    "open": 80
+  },
+  {
+   "date": "2026-12-11",
+   "open": 85
   }
  ],
  "jobs": {
@@ -331,7 +335,7 @@
    "url": "https://job-boards.greenhouse.io/gusto/jobs/7441084"
   },
   "7584417": {
-   "closed_at": "2026-12-08T14:54:53+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-19T12:10:18+00:00",
@@ -341,7 +345,7 @@
    "posted_history": [
     "2026-10-16T16:23:41+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Staff Brand Designer",
    "url": "https://job-boards.greenhouse.io/gusto/jobs/7584417"
   },
@@ -2600,8 +2604,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-04T04:49:01+00:00",
-   "fp": "cx business recruiter @ atlanta, ga - remote; scottsdale, az - hybrid",
-   "location": "Atlanta, GA - Remote; Scottsdale, AZ - Hybrid",
+   "fp": "cx business recruiter @ atlanta, ga - hybrid; scottsdale, az - hybrid",
+   "location": "Atlanta, GA - Hybrid; Scottsdale, AZ - Hybrid",
    "posted_at": "2026-12-04T03:46:23+00:00",
    "posted_history": [
     "2026-12-04T03:46:23+00:00"
@@ -2654,6 +2658,66 @@
    "reopened": 0,
    "title": "Senior Payroll Specialist",
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8457594"
+  },
+  "8473715": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "product marketing lead employee benefits @ denver, co - hybrid; new york, ny - hybrid",
+   "location": "Denver, CO - Hybrid; New York, NY - Hybrid",
+   "posted_at": "2026-12-10T19:31:30+00:00",
+   "posted_history": [
+    "2026-12-10T19:31:30+00:00"
+   ],
+   "reopened": 0,
+   "title": "Product Marketing Lead, Employee Benefits",
+   "url": "https://job-boards.greenhouse.io/gusto/jobs/8473715"
+  },
+  "8474251": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "benefits account executive ii broker sales @ denver, co - hybrid",
+   "location": "Denver, CO - Hybrid",
+   "posted_at": "2026-12-10T22:27:11+00:00",
+   "posted_history": [
+    "2026-12-10T22:27:11+00:00"
+   ],
+   "reopened": 0,
+   "title": "Benefits Account Executive II, Broker Sales",
+   "url": "https://job-boards.greenhouse.io/gusto/jobs/8474251"
+  },
+  "8474273": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "benefits account executive i broker sales @ denver, co - hybrid",
+   "location": "Denver, CO - Hybrid",
+   "posted_at": "2026-12-10T22:31:53+00:00",
+   "posted_history": [
+    "2026-12-10T22:31:53+00:00"
+   ],
+   "reopened": 0,
+   "title": "Benefits Account Executive I, Broker Sales",
+   "url": "https://job-boards.greenhouse.io/gusto/jobs/8474273"
+  },
+  "8474301": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "benefits account executive i new plans @ atlanta, ga - hybrid; denver, co - hybrid",
+   "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid",
+   "posted_at": "2026-12-10T22:35:30+00:00",
+   "posted_history": [
+    "2026-12-10T22:35:30+00:00"
+   ],
+   "reopened": 0,
+   "title": "Benefits Account Executive I, New Plans",
+   "url": "https://job-boards.greenhouse.io/gusto/jobs/8474301"
   }
  }
 }

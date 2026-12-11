@@ -207,6 +207,10 @@
   {
    "date": "2026-12-10",
    "open": 403
+  },
+  {
+   "date": "2026-12-11",
+   "open": 400
   }
  ],
  "jobs": {
@@ -376,7 +380,7 @@
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/4602525"
   },
   "4820117": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -916,7 +920,7 @@
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/6631675"
   },
   "6661519": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1470,6 +1474,21 @@
    "title": "UAS Flight Test Operator (I&II) - DoorDash Air",
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7280136"
   },
+  "7283360": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "shift lead dashmart albany park @ chicago, il",
+   "location": "Chicago, IL",
+   "posted_at": "2025-09-29T16:09:05+00:00",
+   "posted_history": [
+    "2025-09-29T16:09:05+00:00"
+   ],
+   "reopened": 0,
+   "title": "Shift Lead, DashMart - Albany Park",
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7283360"
+  },
   "7306668": {
    "closed_at": null,
    "department": "",
@@ -1784,6 +1803,21 @@
    "reopened": 0,
    "title": "Shift Lead, Dashmart",
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7517631"
+  },
+  "7520707": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "shift lead dashmart lenexa @ lenexa, ks",
+   "location": "Lenexa, KS",
+   "posted_at": "2026-01-07T19:15:49+00:00",
+   "posted_history": [
+    "2026-01-07T19:15:49+00:00"
+   ],
+   "reopened": 0,
+   "title": "Shift Lead, DashMart - Lenexa",
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7520707"
   },
   "7545753": {
    "closed_at": "2026-11-03T11:21:29+00:00",
@@ -3706,7 +3740,7 @@
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8080871"
   },
   "8082005": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4081,7 +4115,7 @@
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8110375"
   },
   "8119303": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4456,7 +4490,7 @@
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8143072"
   },
   "8143191": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5911,7 +5945,7 @@
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8209176"
   },
   "8209236": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-29T10:25:29+00:00",
@@ -6091,7 +6125,7 @@
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8221544"
   },
   "8221803": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6451,7 +6485,7 @@
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8237701"
   },
   "8237721": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6631,7 +6665,7 @@
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8242303"
   },
   "8243349": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6811,7 +6845,7 @@
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8255974"
   },
   "8256078": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -8060,14 +8094,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-03T03:08:35+00:00",
-   "fp": "manager ecosystem partnerships initiatives @ san francisco, ca; los angeles, ca; new york, ny",
+   "fp": "manager product partnerships business development @ san francisco, ca; los angeles, ca; new york, ny",
    "location": "San Francisco, CA; Los Angeles, CA; New York, NY",
    "posted_at": "2026-10-22T12:51:45+00:00",
    "posted_history": [
     "2026-10-22T12:51:45+00:00"
    ],
    "reopened": 0,
-   "title": "Manager, Ecosystem Partnerships & Initiatives",
+   "title": "Manager, Product Partnerships & Business Development",
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8310740"
   },
   "8310956": {
@@ -8120,14 +8154,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-23T08:50:35+00:00",
-   "fp": "engineering manager personalization @ san francisco, ca; sunnyvale, ca",
+   "fp": "engineering manager discovery intelligence @ san francisco, ca; sunnyvale, ca",
    "location": "San Francisco, CA; Sunnyvale, CA",
    "posted_at": "2026-10-22T13:38:01+00:00",
    "posted_history": [
     "2026-10-22T13:38:01+00:00"
    ],
    "reopened": 0,
-   "title": "Engineering Manager, Personalization",
+   "title": "Engineering Manager, Discovery Intelligence",
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8312492"
   },
   "8312639": {
@@ -8566,7 +8600,7 @@
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8337887"
   },
   "8338024": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-01T10:48:55+00:00",
@@ -8746,7 +8780,7 @@
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8350225"
   },
   "8350324": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-04T11:35:04+00:00",
@@ -9046,7 +9080,7 @@
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8359271"
   },
   "8359503": {
-   "closed_at": "2026-11-22T11:59:27+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-07T10:41:11+00:00",
@@ -9056,7 +9090,7 @@
    "posted_history": [
     "2026-11-06T17:07:35+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Shift Lead, DashMart - Wick Field",
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8359503"
   },
@@ -10335,6 +10369,21 @@
    "title": "Manager, S&O  Payment Fraud",
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8463800"
   },
+  "8464216": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "senior manager account management @ austin, tx; dallas, tx; chicago, il; atlanta, ga; miami, fl; charlotte, nc; boston, ma; new york, ny; philadelphia, pa",
+   "location": "Austin, TX; Dallas, TX; Chicago, IL; Atlanta, GA; Miami, FL; Charlotte, NC; Boston, MA; New York, NY; Philadelphia, PA",
+   "posted_at": "2026-12-08T20:50:25+00:00",
+   "posted_history": [
+    "2026-12-08T20:50:25+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Manager, Account Management",
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8464216"
+  },
   "8465245": {
    "closed_at": null,
    "department": "",
@@ -10366,7 +10415,7 @@
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8465402"
   },
   "8467172": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
@@ -10380,8 +10429,23 @@
    "title": "Associate Manager, Forecasting",
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8467172"
   },
-  "8471550": {
+  "8469143": {
    "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "manager outside account development @ chicago, il; austin, tx; denver, co; tempe, az; san diego, ca; atlanta, ga; miami, fl",
+   "location": "Chicago, IL; Austin, TX; Denver, CO; Tempe, AZ; San Diego, CA; Atlanta, GA; Miami, FL",
+   "posted_at": "2026-12-09T20:09:25+00:00",
+   "posted_history": [
+    "2026-12-09T20:09:25+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manager, Outside Account Development",
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8469143"
+  },
+  "8471550": {
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-10T18:56:55+00:00",
@@ -10439,6 +10503,96 @@
    "reopened": 0,
    "title": "Area Manager, DashMart - Southwest",
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8473322"
+  },
+  "8473961": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "technical specialist mxo new verticals cpg ads @ tempe, az",
+   "location": "Tempe, AZ",
+   "posted_at": "2026-12-11T06:20:08+00:00",
+   "posted_history": [
+    "2026-12-11T06:20:08+00:00"
+   ],
+   "reopened": 0,
+   "title": "Technical Specialist, MXO New Verticals CPG Ads",
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8473961"
+  },
+  "8473973": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "principal engineer data platform @ san francisco, ca; sunnyvale, ca; seattle, wa",
+   "location": "San Francisco, CA;  Sunnyvale, CA;  Seattle, WA",
+   "posted_at": "2026-12-11T07:30:35+00:00",
+   "posted_history": [
+    "2026-12-11T07:30:35+00:00"
+   ],
+   "reopened": 0,
+   "title": "Principal Engineer, Data Platform",
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8473973"
+  },
+  "8474647": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "area manager dashmart atlanta @ atlanta, ga",
+   "location": "Atlanta, GA",
+   "posted_at": "2026-12-10T23:15:45+00:00",
+   "posted_history": [
+    "2026-12-10T23:15:45+00:00"
+   ],
+   "reopened": 0,
+   "title": "Area Manager, DashMart - Atlanta",
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8474647"
+  },
+  "8475888": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "strategic account development executive smb ads sales @ boston, ma; new york, ny; atlanta, ga; miami, fl; tampa, fl; chicago, il; austin, tx; dallas, tx; san francisco, ca; los angeles, ca; denver, co; portland, or; san jose, ca; seattle, wa",
+   "location": "Boston, MA; New York, NY; Atlanta, GA; Miami, FL; Tampa, FL; Chicago, IL; Austin, TX; Dallas, TX; San Francisco, CA;  Los Angeles, CA; Denver, CO; Portland, OR; San Jose, CA; Seattle, WA",
+   "posted_at": "2026-12-11T06:31:32+00:00",
+   "posted_history": [
+    "2026-12-11T06:31:32+00:00"
+   ],
+   "reopened": 0,
+   "title": "Strategic Account Development Executive, SMB Ads Sales",
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8475888"
+  },
+  "8476061": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "senior manager ent business development @ new york, ny; san francisco, ca",
+   "location": "New York, NY; San Francisco, CA",
+   "posted_at": "2026-12-11T10:58:24+00:00",
+   "posted_history": [
+    "2026-12-11T10:58:24+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Manager, ENT Business Development",
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8476061"
+  },
+  "8476585": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "supervisor mxo drive support @ tempe, az",
+   "location": "Tempe, AZ",
+   "posted_at": "2026-12-11T19:42:51+00:00",
+   "posted_history": [
+    "2026-12-11T19:42:51+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, MXO  Drive Support (Mid Shift)",
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8476585"
   }
  }
 }

@@ -207,6 +207,10 @@
   {
    "date": "2026-12-10",
    "open": 545
+  },
+  {
+   "date": "2026-12-11",
+   "open": 550
   }
  ],
  "jobs": {
@@ -1441,7 +1445,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/7868936?gh_jid=7868936"
   },
   "7883803": {
-   "closed_at": "2026-12-09T17:22:39+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1451,7 +1455,7 @@
    "posted_history": [
     "2026-05-06T13:00:11+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Business Development Representative - Dutch Speaking",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/7883803?gh_jid=7883803"
   },
@@ -1951,7 +1955,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8043305?gh_jid=8043305"
   },
   "8043339": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3811,7 +3815,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8161251?gh_jid=8161251"
   },
   "8161890": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5911,7 +5915,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8233692?gh_jid=8233692"
   },
   "8234073": {
-   "closed_at": "2026-11-19T12:10:18+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5921,7 +5925,7 @@
    "posted_history": [
     "2026-09-25T21:10:11+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Senior Talent Acquisition Business Partner - APAC",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8234073?gh_jid=8234073"
   },
@@ -6136,7 +6140,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8241822?gh_jid=8241822"
   },
   "8241905": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6331,7 +6335,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8245561?gh_jid=8245561"
   },
   "8245695": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-10T11:47:05+00:00",
@@ -7411,7 +7415,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8287256?gh_jid=8287256"
   },
   "8288769": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-21T08:53:29+00:00",
@@ -10591,7 +10595,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8406133?gh_jid=8406133"
   },
   "8406156": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-21T11:47:59+00:00",
@@ -10606,7 +10610,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8406156?gh_jid=8406156"
   },
   "8406159": {
-   "closed_at": "2026-12-01T21:57:44+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-21T11:47:59+00:00",
@@ -10616,7 +10620,7 @@
    "posted_history": [
     "2026-11-20T15:14:58+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Senior Commercial Account Executive (Los Angeles)",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8406159?gh_jid=8406159"
   },
@@ -11595,6 +11599,21 @@
    "title": "Procurement Sourcing Specialist",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8436642?gh_jid=8436642"
   },
+  "8436667": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "senior named account executive melbourne @ distributed",
+   "location": "Distributed",
+   "posted_at": "2026-12-11T08:26:15+00:00",
+   "posted_history": [
+    "2026-12-11T08:26:15+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Named Account Executive, Melbourne",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8436667?gh_jid=8436667"
+  },
   "8437033": {
    "closed_at": null,
    "department": "",
@@ -11639,6 +11658,21 @@
    "reopened": 0,
    "title": "Senior Customer Engineer, Enterprise - North Central",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8439590?gh_jid=8439590"
+  },
+  "8440308": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "senior customer engineer singapore @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-11T04:32:22+00:00",
+   "posted_history": [
+    "2026-12-11T04:32:22+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Customer Engineer, Singapore",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8440308?gh_jid=8440308"
   },
   "8440324": {
    "closed_at": null,
@@ -11930,14 +11964,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
-   "fp": "business development representative greek or romanian speaking @ hybrid",
+   "fp": "business development representative romanian speaking @ hybrid",
    "location": "Hybrid",
    "posted_at": "2026-12-09T09:11:26+00:00",
    "posted_history": [
     "2026-12-09T09:11:26+00:00"
    ],
    "reopened": 0,
-   "title": "Business Development Representative - Greek or Romanian Speaking",
+   "title": "Business Development Representative - Romanian Speaking",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8462429?gh_jid=8462429"
   },
   "8462535": {
@@ -11970,6 +12004,81 @@
    "title": "Senior Customer Engineer, Majors",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8465758?gh_jid=8465758"
   },
+  "8466331": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "senior account executive strategic pursuits banking fsi apjc @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-11T07:14:23+00:00",
+   "posted_history": [
+    "2026-12-11T07:14:23+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Account Executive, Strategic Pursuits, Banking/FSI APJC (Based in Singapore)",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8466331?gh_jid=8466331"
+  },
+  "8466366": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "senior account executive strategic pursuits banking fsi @ distributed",
+   "location": "Distributed",
+   "posted_at": "2026-12-11T07:20:18+00:00",
+   "posted_history": [
+    "2026-12-11T07:20:18+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Account Executive, Strategic Pursuits, Banking/FSI (Based in Mumbai)",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8466366?gh_jid=8466366"
+  },
+  "8466374": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "senior account executive strategic pursuits digital platform apjc @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-11T07:26:08+00:00",
+   "posted_history": [
+    "2026-12-11T07:26:08+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Account Executive, Strategic Pursuits, Digital Platform APJC",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8466374?gh_jid=8466374"
+  },
+  "8466464": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "senior customer engineer @ distributed",
+   "location": "Distributed",
+   "posted_at": "2026-12-11T06:14:15+00:00",
+   "posted_history": [
+    "2026-12-11T06:14:15+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Customer Engineer (based in New Zealand)",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8466464?gh_jid=8466464"
+  },
+  "8466471": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "customer engineer @ distributed",
+   "location": "Distributed",
+   "posted_at": "2026-12-11T05:49:46+00:00",
+   "posted_history": [
+    "2026-12-11T05:49:46+00:00"
+   ],
+   "reopened": 0,
+   "title": "Customer Engineer (based in Brisbane)",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8466471?gh_jid=8466471"
+  },
   "8467602": {
    "closed_at": null,
    "department": "",
@@ -11999,6 +12108,21 @@
    "reopened": 0,
    "title": "Trust & Safety Legal Response Specialist",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8470305?gh_jid=8470305"
+  },
+  "8472724": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "senior manager uk public policy @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-10T22:45:10+00:00",
+   "posted_history": [
+    "2026-12-10T22:45:10+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Manager UK Public Policy",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8472724?gh_jid=8472724"
   }
  }
 }

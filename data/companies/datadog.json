@@ -207,6 +207,10 @@
   {
    "date": "2026-12-10",
    "open": 385
+  },
+  {
+   "date": "2026-12-11",
+   "open": 403
   }
  ],
  "jobs": {
@@ -215,14 +219,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "commercial account executive boston @ boston, massachusetts, usa",
+   "fp": "commercial account executive @ boston, massachusetts, usa",
    "location": "Boston, Massachusetts, USA",
    "posted_at": "2019-04-17T18:46:26+00:00",
    "posted_history": [
     "2019-04-17T18:46:26+00:00"
    ],
    "reopened": 0,
-   "title": "Commercial Account Executive - Boston",
+   "title": "Commercial Account Executive",
    "url": "https://careers.datadoghq.com/detail/1497543/?gh_jid=1497543"
   },
   "1694375": {
@@ -717,7 +721,7 @@
     "2025-03-03T18:31:19+00:00"
    ],
    "reopened": 1,
-   "title": "Mid Market Account Executive",
+   "title": "Mid-Market Account Executive",
    "url": "https://careers.datadoghq.com/detail/6665385/?gh_jid=6665385"
   },
   "6677658": {
@@ -734,6 +738,21 @@
    "reopened": 0,
    "title": "Enterprise Sales Executive - Denmark",
    "url": "https://careers.datadoghq.com/detail/6677658/?gh_jid=6677658"
+  },
+  "6685931": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "sales development representative @ denver, colorado, usa",
+   "location": "Denver, Colorado, USA",
+   "posted_at": "2025-03-28T23:09:44+00:00",
+   "posted_history": [
+    "2025-03-28T23:09:44+00:00"
+   ],
+   "reopened": 0,
+   "title": "Sales Development Representative (LATAM - Portuguese Speaking)",
+   "url": "https://careers.datadoghq.com/detail/6685931/?gh_jid=6685931"
   },
   "6703351": {
    "closed_at": null,
@@ -815,14 +834,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "mid market account executive boston @ boston, massachusetts, usa",
+   "fp": "mid market account executive @ boston, massachusetts, usa",
    "location": "Boston, Massachusetts, USA",
    "posted_at": "2025-04-15T17:07:43+00:00",
    "posted_history": [
     "2025-04-15T17:07:43+00:00"
    ],
    "reopened": 0,
-   "title": "Mid-Market Account Executive - Boston",
+   "title": "Mid-Market Account Executive",
    "url": "https://careers.datadoghq.com/detail/6798820/?gh_jid=6798820"
   },
   "6836442": {
@@ -1861,7 +1880,7 @@
    "url": "https://careers.datadoghq.com/detail/7496237/?gh_jid=7496237"
   },
   "7515110": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1966,7 +1985,7 @@
    "url": "https://careers.datadoghq.com/detail/7536154/?gh_jid=7536154"
   },
   "7536402": {
-   "closed_at": "2026-12-10T18:56:55+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1976,7 +1995,7 @@
    "posted_history": [
     "2026-01-14T15:11:26+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Solution Architect, Datadog for Startups",
    "url": "https://careers.datadoghq.com/detail/7536402/?gh_jid=7536402"
   },
@@ -2356,7 +2375,7 @@
    "url": "https://careers.datadoghq.com/detail/7743369/?gh_jid=7743369"
   },
   "7759965": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
@@ -2405,14 +2424,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "manager mid market brazil @ sao paulo, brazil",
+   "fp": "manager mid market sales @ sao paulo, brazil",
    "location": "Sao Paulo, Brazil",
    "posted_at": "2026-04-09T18:44:13+00:00",
    "posted_history": [
     "2026-04-09T18:44:13+00:00"
    ],
    "reopened": 0,
-   "title": "Manager, Mid Market - Brazil",
+   "title": "Manager, Mid-Market Sales",
    "url": "https://careers.datadoghq.com/detail/7800409/?gh_jid=7800409"
   },
   "7806043": {
@@ -2510,14 +2529,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "commercial account executive latam denver @ denver, colorado, usa",
+   "fp": "commercial account executive latam @ denver, colorado, usa",
    "location": "Denver, Colorado, USA",
    "posted_at": "2026-04-27T18:17:54+00:00",
    "posted_history": [
     "2026-04-27T18:17:54+00:00"
    ],
    "reopened": 0,
-   "title": "Commercial Account Executive - LATAM (Portuguese Speaking) - Denver",
+   "title": "Commercial Account Executive - LATAM (Portuguese-Speaking)",
    "url": "https://careers.datadoghq.com/detail/7858788/?gh_jid=7858788"
   },
   "7868711": {
@@ -3271,7 +3290,7 @@
    "url": "https://careers.datadoghq.com/detail/8041622/?gh_jid=8041622"
   },
   "8042600": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3721,7 +3740,7 @@
    "url": "https://careers.datadoghq.com/detail/8094219/?gh_jid=8094219"
   },
   "8094924": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4685,14 +4704,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "commercial account executive latam boston @ boston, massachusetts, usa",
+   "fp": "commercial account executive latam @ boston, massachusetts, usa",
    "location": "Boston, Massachusetts, USA",
    "posted_at": "2026-09-17T18:31:36+00:00",
    "posted_history": [
     "2026-09-17T18:31:36+00:00"
    ],
    "reopened": 0,
-   "title": "Commercial Account Executive - LATAM (Portuguese Speaking) - Boston",
+   "title": "Commercial Account Executive - LATAM (Portuguese-Speaking)",
    "url": "https://careers.datadoghq.com/detail/8147489/?gh_jid=8147489"
   },
   "8147614": {
@@ -5352,7 +5371,7 @@
     "2026-09-17T14:43:02+00:00"
    ],
    "reopened": 0,
-   "title": "Manager, Mid Market Sales",
+   "title": "Manager, Mid-Market Sales",
    "url": "https://careers.datadoghq.com/detail/8191288/?gh_jid=8191288"
   },
   "8195878": {
@@ -6060,6 +6079,21 @@
    "title": "People Business Partner",
    "url": "https://careers.datadoghq.com/detail/8234190/?gh_jid=8234190"
   },
+  "8234299": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "director enterprise security sales @ chicago, illinois, usa",
+   "location": "Chicago, Illinois, USA",
+   "posted_at": "2026-12-10T21:13:11+00:00",
+   "posted_history": [
+    "2026-12-10T21:13:11+00:00"
+   ],
+   "reopened": 0,
+   "title": "Director, Enterprise Security Sales",
+   "url": "https://careers.datadoghq.com/detail/8234299/?gh_jid=8234299"
+  },
   "8236080": {
    "closed_at": "2026-11-23T13:40:09+00:00",
    "department": "",
@@ -6357,7 +6391,7 @@
     "2026-10-05T14:25:39+00:00"
    ],
    "reopened": 0,
-   "title": "Mid Market Account Executive (Mexico)",
+   "title": "Mid-Market Account Executive",
    "url": "https://careers.datadoghq.com/detail/8243549/?gh_jid=8243549"
   },
   "8243668": {
@@ -7381,7 +7415,7 @@
    "url": "https://careers.datadoghq.com/detail/8301113/?gh_jid=8301113"
   },
   "8303221": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-21T08:53:29+00:00",
@@ -7422,7 +7456,7 @@
     "2026-10-22T02:06:50+00:00"
    ],
    "reopened": 1,
-   "title": "Mid Market Account Executive (Brazil)",
+   "title": "Mid-Market Account Executive",
    "url": "https://careers.datadoghq.com/detail/8303404/?gh_jid=8303404"
   },
   "8303622": {
@@ -7756,7 +7790,7 @@
    "url": "https://careers.datadoghq.com/detail/8329282/?gh_jid=8329282"
   },
   "8330344": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-02T11:41:30+00:00",
@@ -8056,7 +8090,7 @@
    "url": "https://careers.datadoghq.com/detail/8346056/?gh_jid=8346056"
   },
   "8346224": {
-   "closed_at": "2026-11-21T11:47:59+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-17T12:29:08+00:00",
@@ -8066,7 +8100,7 @@
    "posted_history": [
     "2026-11-16T22:01:15+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Senior Forward Deployed Engineer",
    "url": "https://careers.datadoghq.com/detail/8346224/?gh_jid=8346224"
   },
@@ -8355,6 +8389,21 @@
    "title": "Commercial Counsel, Enterprise",
    "url": "https://careers.datadoghq.com/detail/8366583/?gh_jid=8366583"
   },
+  "8368876": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "director enterprise sales @ texas, usa, remote",
+   "location": "Texas, USA, Remote",
+   "posted_at": "2026-12-10T21:12:54+00:00",
+   "posted_history": [
+    "2026-12-10T21:12:54+00:00"
+   ],
+   "reopened": 0,
+   "title": "Director, Enterprise Sales",
+   "url": "https://careers.datadoghq.com/detail/8368876/?gh_jid=8368876"
+  },
   "8368886": {
    "closed_at": null,
    "department": "",
@@ -8371,7 +8420,7 @@
    "url": "https://careers.datadoghq.com/detail/8368886/?gh_jid=8368886"
   },
   "8372066": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
@@ -8775,6 +8824,21 @@
    "title": "Principal Partner Manager - Channels (GSI)",
    "url": "https://careers.datadoghq.com/detail/8404440/?gh_jid=8404440"
   },
+  "8405546": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "director enterprise sales @ germany, remote",
+   "location": "Germany, Remote",
+   "posted_at": "2026-12-11T09:46:53+00:00",
+   "posted_history": [
+    "2026-12-11T09:46:53+00:00"
+   ],
+   "reopened": 0,
+   "title": "Director, Enterprise Sales (Germany)",
+   "url": "https://careers.datadoghq.com/detail/8405546/?gh_jid=8405546"
+  },
   "8405975": {
    "closed_at": null,
    "department": "",
@@ -8849,6 +8913,21 @@
    "reopened": 0,
    "title": "Mid Market Account Executive - Thai Market",
    "url": "https://careers.datadoghq.com/detail/8414181/?gh_jid=8414181"
+  },
+  "8414214": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "senior sourcer @ boston, massachusetts, usa; denver, colorado, usa; new york, new york, usa",
+   "location": "Boston, Massachusetts, USA; Denver, Colorado, USA; New York, New York, USA",
+   "posted_at": "2026-12-11T15:47:14+00:00",
+   "posted_history": [
+    "2026-12-11T15:47:14+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Sourcer",
+   "url": "https://careers.datadoghq.com/detail/8414214/?gh_jid=8414214"
   },
   "8414272": {
    "closed_at": "2026-12-08T14:54:53+00:00",
@@ -9015,6 +9094,21 @@
    "title": "Senior Developer Advocate, OpenTelemetry",
    "url": "https://careers.datadoghq.com/detail/8418089/?gh_jid=8418089"
   },
+  "8418986": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "director enterprise sales @ united kingdom, remote",
+   "location": "United Kingdom, Remote",
+   "posted_at": "2026-12-11T09:45:49+00:00",
+   "posted_history": [
+    "2026-12-11T09:45:49+00:00"
+   ],
+   "reopened": 0,
+   "title": "Director, Enterprise Sales (Public Sector)",
+   "url": "https://careers.datadoghq.com/detail/8418986/?gh_jid=8418986"
+  },
   "8418996": {
    "closed_at": null,
    "department": "",
@@ -9060,6 +9154,96 @@
    "title": "Strategic Account Executive",
    "url": "https://careers.datadoghq.com/detail/8421876/?gh_jid=8421876"
   },
+  "8429065": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "director enterprise sales @ paris, france",
+   "location": "Paris, France",
+   "posted_at": "2026-12-11T09:42:29+00:00",
+   "posted_history": [
+    "2026-12-11T09:42:29+00:00"
+   ],
+   "reopened": 0,
+   "title": "Director, Enterprise Sales (France)",
+   "url": "https://careers.datadoghq.com/detail/8429065/?gh_jid=8429065"
+  },
+  "8429081": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "regional vice president enterprise sales @ london, united kingdom",
+   "location": "London, United Kingdom",
+   "posted_at": "2026-12-11T09:41:21+00:00",
+   "posted_history": [
+    "2026-12-11T09:41:21+00:00"
+   ],
+   "reopened": 0,
+   "title": "Regional Vice President, Enterprise Sales (UKI)",
+   "url": "https://careers.datadoghq.com/detail/8429081/?gh_jid=8429081"
+  },
+  "8429083": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "director enterprise sales @ dubai, united arab emirates",
+   "location": "Dubai, United Arab Emirates",
+   "posted_at": "2026-12-11T09:43:30+00:00",
+   "posted_history": [
+    "2026-12-11T09:43:30+00:00"
+   ],
+   "reopened": 0,
+   "title": "Director, Enterprise Sales (GCC)",
+   "url": "https://careers.datadoghq.com/detail/8429083/?gh_jid=8429083"
+  },
+  "8429085": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "director enterprise sales @ london, united kingdom",
+   "location": "London, United Kingdom",
+   "posted_at": "2026-12-11T09:43:45+00:00",
+   "posted_history": [
+    "2026-12-11T09:43:45+00:00"
+   ],
+   "reopened": 0,
+   "title": "Director, Enterprise Sales (UKI)",
+   "url": "https://careers.datadoghq.com/detail/8429085/?gh_jid=8429085"
+  },
+  "8429091": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "regional vice president enterprise sales @ paris, france",
+   "location": "Paris, France",
+   "posted_at": "2026-12-11T09:42:11+00:00",
+   "posted_history": [
+    "2026-12-11T09:42:11+00:00"
+   ],
+   "reopened": 0,
+   "title": "Regional Vice President, Enterprise Sales (France)",
+   "url": "https://careers.datadoghq.com/detail/8429091/?gh_jid=8429091"
+  },
+  "8429093": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "director enterprise sales @ stockholm, sweden",
+   "location": "Stockholm, Sweden",
+   "posted_at": "2026-12-11T09:47:15+00:00",
+   "posted_history": [
+    "2026-12-11T09:47:15+00:00"
+   ],
+   "reopened": 0,
+   "title": "Director, Enterprise Sales (Nordics)",
+   "url": "https://careers.datadoghq.com/detail/8429093/?gh_jid=8429093"
+  },
   "8429524": {
    "closed_at": null,
    "department": "",
@@ -9075,6 +9259,21 @@
    "title": "Senior Product Solutions Architect, APM",
    "url": "https://careers.datadoghq.com/detail/8429524/?gh_jid=8429524"
   },
+  "8429584": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "manager mid market sales france @ paris, france",
+   "location": "Paris, France",
+   "posted_at": "2026-12-10T21:30:20+00:00",
+   "posted_history": [
+    "2026-12-10T21:30:20+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manager, Mid-Market Sales, France",
+   "url": "https://careers.datadoghq.com/detail/8429584/?gh_jid=8429584"
+  },
   "8429590": {
    "closed_at": null,
    "department": "",
@@ -9089,6 +9288,21 @@
    "reopened": 0,
    "title": "Director, Mid-Market Sales",
    "url": "https://careers.datadoghq.com/detail/8429590/?gh_jid=8429590"
+  },
+  "8429681": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "director enterprise sales @ italy, remote",
+   "location": "Italy, Remote",
+   "posted_at": "2026-12-11T09:43:12+00:00",
+   "posted_history": [
+    "2026-12-11T09:43:12+00:00"
+   ],
+   "reopened": 0,
+   "title": "Director, Enterprise Sales (Italy)",
+   "url": "https://careers.datadoghq.com/detail/8429681/?gh_jid=8429681"
   },
   "8430192": {
    "closed_at": null,
@@ -9300,6 +9514,21 @@
    "title": "Product Manager II, Open Telemetry",
    "url": "https://careers.datadoghq.com/detail/8438412/?gh_jid=8438412"
   },
+  "8438577": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "principal partner manager channels @ california, usa, remote; nevada, usa, remote; oregon, usa, remote; washington, usa, remote",
+   "location": "California, USA, Remote; Nevada, USA, Remote; Oregon, USA, Remote; Washington, USA, Remote",
+   "posted_at": "2026-12-11T13:47:00+00:00",
+   "posted_history": [
+    "2026-12-11T13:47:00+00:00"
+   ],
+   "reopened": 0,
+   "title": "Principal Partner Manager - Channels (AMER GSI)",
+   "url": "https://careers.datadoghq.com/detail/8438577/?gh_jid=8438577"
+  },
   "8440033": {
    "closed_at": null,
    "department": "",
@@ -9374,6 +9603,21 @@
    "reopened": 0,
    "title": "Staff Software Engineer - Transactional Storage",
    "url": "https://careers.datadoghq.com/detail/8441588/?gh_jid=8441588"
+  },
+  "8442250": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "partner solutions architect @ singapore, singapore",
+   "location": "Singapore, Singapore",
+   "posted_at": "2026-12-11T09:15:34+00:00",
+   "posted_history": [
+    "2026-12-11T09:15:34+00:00"
+   ],
+   "reopened": 0,
+   "title": "Partner Solutions Architect (ASEAN - Mandarin-speaking)",
+   "url": "https://careers.datadoghq.com/detail/8442250/?gh_jid=8442250"
   },
   "8442831": {
    "closed_at": null,
@@ -9480,6 +9724,21 @@
    "title": "Managing Counsel",
    "url": "https://careers.datadoghq.com/detail/8445859/?gh_jid=8445859"
   },
+  "8448180": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "senior sales engineer key accounts @ ontario, canada, remote",
+   "location": "Ontario, Canada, Remote",
+   "posted_at": "2026-12-11T19:14:18+00:00",
+   "posted_history": [
+    "2026-12-11T19:14:18+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Sales Engineer - Key Accounts (Canada)",
+   "url": "https://careers.datadoghq.com/detail/8448180/?gh_jid=8448180"
+  },
   "8448593": {
    "closed_at": null,
    "department": "",
@@ -9496,7 +9755,7 @@
    "url": "https://careers.datadoghq.com/detail/8448593/?gh_jid=8448593"
   },
   "8455016": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
@@ -9540,6 +9799,36 @@
    "title": "Customer Success Associate - France",
    "url": "https://careers.datadoghq.com/detail/8457140/?gh_jid=8457140"
   },
+  "8458692": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "enterprise sales engineer @ thailand, remote",
+   "location": "Thailand, Remote",
+   "posted_at": "2026-12-11T07:34:18+00:00",
+   "posted_history": [
+    "2026-12-11T07:34:18+00:00"
+   ],
+   "reopened": 0,
+   "title": "Enterprise Sales Engineer",
+   "url": "https://careers.datadoghq.com/detail/8458692/?gh_jid=8458692"
+  },
+  "8458694": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "enterprise sales engineer @ singapore, singapore",
+   "location": "Singapore, Singapore",
+   "posted_at": "2026-12-11T07:33:44+00:00",
+   "posted_history": [
+    "2026-12-11T07:33:44+00:00"
+   ],
+   "reopened": 0,
+   "title": "Enterprise Sales Engineer",
+   "url": "https://careers.datadoghq.com/detail/8458694/?gh_jid=8458694"
+  },
   "8460719": {
    "closed_at": null,
    "department": "",
@@ -9570,6 +9859,51 @@
    "title": "Staff Software Engineer - SRE",
    "url": "https://careers.datadoghq.com/detail/8462830/?gh_jid=8462830"
   },
+  "8471144": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "front desk associate @ denver, colorado, usa",
+   "location": "Denver, Colorado, USA",
+   "posted_at": "2026-12-10T20:09:02+00:00",
+   "posted_history": [
+    "2026-12-10T20:09:02+00:00"
+   ],
+   "reopened": 0,
+   "title": "Front Desk Associate",
+   "url": "https://careers.datadoghq.com/detail/8471144/?gh_jid=8471144"
+  },
+  "8472017": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "director technical account management @ singapore, singapore",
+   "location": "Singapore, Singapore",
+   "posted_at": "2026-12-10T23:54:29+00:00",
+   "posted_history": [
+    "2026-12-10T23:54:29+00:00"
+   ],
+   "reopened": 0,
+   "title": "Director, Technical Account Management",
+   "url": "https://careers.datadoghq.com/detail/8472017/?gh_jid=8472017"
+  },
+  "8472801": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "senior partner manager alliances @ germany, remote",
+   "location": "Germany, Remote",
+   "posted_at": "2026-12-11T09:43:37+00:00",
+   "posted_history": [
+    "2026-12-11T09:43:37+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Partner Manager - Alliances (DACH)",
+   "url": "https://careers.datadoghq.com/detail/8472801/?gh_jid=8472801"
+  },
   "8473350": {
    "closed_at": null,
    "department": "",
@@ -9584,6 +9918,36 @@
    "reopened": 0,
    "title": "Manager I, Engineering - Portal",
    "url": "https://careers.datadoghq.com/detail/8473350/?gh_jid=8473350"
+  },
+  "8473449": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "senior manager systems technology global safety security @ paris, france",
+   "location": "Paris, France",
+   "posted_at": "2026-12-11T16:04:46+00:00",
+   "posted_history": [
+    "2026-12-11T16:04:46+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Manager, Systems & Technology - Global Safety & Security",
+   "url": "https://careers.datadoghq.com/detail/8473449/?gh_jid=8473449"
+  },
+  "8474694": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "senior partner manager channels @ bangalore, india",
+   "location": "Bangalore, India",
+   "posted_at": "2026-12-11T16:32:34+00:00",
+   "posted_history": [
+    "2026-12-11T16:32:34+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Partner Manager - Channels",
+   "url": "https://careers.datadoghq.com/detail/8474694/?gh_jid=8474694"
   }
  }
 }

@@ -207,6 +207,10 @@
   {
    "date": "2026-12-10",
    "open": 819
+  },
+  {
+   "date": "2026-12-11",
+   "open": 808
   }
  ],
  "jobs": {
@@ -1231,7 +1235,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7586263002"
   },
   "7601565002": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1246,7 +1250,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7601565002"
   },
   "7601572002": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1291,7 +1295,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7619810002"
   },
   "7630152002": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1396,7 +1400,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7643201002"
   },
   "7647294002": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-07T10:41:11+00:00",
@@ -1501,7 +1505,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7649411002"
   },
   "7651326002": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1531,7 +1535,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7651345002"
   },
   "7651346002": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1546,7 +1550,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7651346002"
   },
   "7652016002": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1610,14 +1614,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-03T03:08:35+00:00",
-   "fp": "enterprise account executive cpg vertical @ remote - colorado",
+   "fp": "enterprise account executive @ remote - colorado",
    "location": "Remote - Colorado",
    "posted_at": "2024-10-24T16:53:14+00:00",
    "posted_history": [
     "2024-10-24T16:53:14+00:00"
    ],
    "reopened": 0,
-   "title": "Enterprise Account Executive - CPG Vertical",
+   "title": "Enterprise Account Executive",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7698278002"
   },
   "7716357002": {
@@ -1756,7 +1760,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7827370002"
   },
   "7839474002": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1786,7 +1790,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7841080002"
   },
   "7841778002": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1996,7 +2000,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7914730002"
   },
   "7925560002": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3046,7 +3050,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8200692002"
   },
   "8201686002": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3346,7 +3350,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8285949002"
   },
   "8290810002": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3674,6 +3678,21 @@
    "reopened": 1,
    "title": "Engineering Manager (Ingestion)",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8357216002"
+  },
+  "8365592002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "strategic core account executive financial services @ sao paulo, brazil",
+   "location": "Sao Paulo, Brazil",
+   "posted_at": "2026-12-10T23:05:09+00:00",
+   "posted_history": [
+    "2026-12-10T23:05:09+00:00"
+   ],
+   "reopened": 0,
+   "title": "Strategic Core Account Executive, Financial Services",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8365592002"
   },
   "8367019002": {
    "closed_at": "2026-11-07T10:41:11+00:00",
@@ -5206,7 +5225,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8486165002"
   },
   "8487145002": {
-   "closed_at": "2026-12-05T12:38:14+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5216,7 +5235,7 @@
    "posted_history": [
     "2026-04-03T20:40:22+00:00"
    ],
-   "reopened": 1,
+   "reopened": 2,
    "title": "Principal Product Marketing Manager, Application Development",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8487145002"
   },
@@ -6525,6 +6544,21 @@
    "title": "Solutions Architect (Lakebase)",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8567985002"
   },
+  "8567989002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "lakebase solutions architect @ stockholm, sweden",
+   "location": "Stockholm, Sweden",
+   "posted_at": "2026-12-11T17:10:03+00:00",
+   "posted_history": [
+    "2026-12-11T17:10:03+00:00"
+   ],
+   "reopened": 0,
+   "title": "Lakebase Solutions Architect",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8567989002"
+  },
   "8567991002": {
    "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
@@ -6644,6 +6678,21 @@
    "reopened": 0,
    "title": "Lakebase Sales Specialist",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569410002"
+  },
+  "8569416002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "lakebase sales specialist digital natives @ california; san francisco, california",
+   "location": "California; San Francisco, California",
+   "posted_at": "2026-12-11T12:45:22+00:00",
+   "posted_history": [
+    "2026-12-11T12:45:22+00:00"
+   ],
+   "reopened": 0,
+   "title": "Lakebase Sales Specialist - Digital Natives",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569416002"
   },
   "8569436002": {
    "closed_at": "2026-11-20T12:11:54+00:00",
@@ -8311,7 +8360,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8615045002"
   },
   "8615245002": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -8326,7 +8375,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8615245002"
   },
   "8617901002": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -8686,7 +8735,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8635188002"
   },
   "8635216002": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -9421,7 +9470,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8656900002"
   },
   "8657065002": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -10261,7 +10310,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8701065002"
   },
   "8701067002": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -10966,7 +11015,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8737171002"
   },
   "8739458002": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -10981,7 +11030,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8739458002"
   },
   "8739462002": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -10996,7 +11045,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8739462002"
   },
   "8739465002": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -11011,7 +11060,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8739465002"
   },
   "8739474002": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -12376,7 +12425,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8792626002"
   },
   "8792853002": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -12511,18 +12560,18 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8802705002"
   },
   "8802708002": {
-   "closed_at": "2026-12-10T18:56:55+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "sr counsel channel partners @ bellevue, washington; mountain view, california; new york city, new york; san francisco, california; seattle, washington",
+   "fp": "lead counsel channel partners @ bellevue, washington; mountain view, california; new york city, new york; san francisco, california; seattle, washington",
    "location": "Bellevue, Washington; Mountain View, California; New York City, New York; San Francisco, California; Seattle, Washington",
    "posted_at": "2026-09-14T18:51:41+00:00",
    "posted_history": [
     "2026-09-14T18:51:41+00:00"
    ],
-   "reopened": 0,
-   "title": "Sr. Counsel, Channel & Partners",
+   "reopened": 1,
+   "title": "Lead Counsel, Channel & Partners",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8802708002"
   },
   "8805589002": {
@@ -14236,7 +14285,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8870716002"
   },
   "8870718002": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -14521,18 +14570,18 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8876599002"
   },
   "8876613002": {
-   "closed_at": "2026-10-26T09:22:13+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "forward deployed engineer fde @ remote - india",
+   "fp": "forward deployed engineer @ remote - india",
    "location": "Remote - India",
    "posted_at": "2026-10-19T04:41:09+00:00",
    "posted_history": [
     "2026-10-19T04:41:09+00:00"
    ],
-   "reopened": 0,
-   "title": "Forward Deployed Engineer, FDE (L4)",
+   "reopened": 1,
+   "title": "Forward Deployed Engineer (FDE)",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8876613002"
   },
   "8876675002": {
@@ -14551,22 +14600,22 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8876675002"
   },
   "8876680002": {
-   "closed_at": "2026-11-23T13:40:09+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "senior forward deployed engineer sr fde @ remote - india",
+   "fp": "senior forward deployed engineer @ remote - india",
    "location": "Remote - India",
    "posted_at": "2026-10-19T04:40:24+00:00",
    "posted_history": [
     "2026-10-19T04:40:24+00:00"
    ],
-   "reopened": 0,
-   "title": "Senior Forward Deployed Engineer, Sr FDE (L5)",
+   "reopened": 1,
+   "title": "Senior Forward Deployed Engineer (Sr FDE)",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8876680002"
   },
   "8877962002": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -14654,6 +14703,36 @@
    "reopened": 0,
    "title": "Evergreen - AI Engineer, AI FDE",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878946002"
+  },
+  "8878948002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": true,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "evergreen ai engineer ai fde @ bengaluru, india",
+   "location": "Bengaluru, India",
+   "posted_at": "2026-12-11T05:16:32+00:00",
+   "posted_history": [
+    "2026-12-11T05:16:32+00:00"
+   ],
+   "reopened": 0,
+   "title": "Evergreen - AI Engineer, AI FDE",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002"
+  },
+  "8878949002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": true,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "evergreen ai engineer ai fde @ mumbai, india",
+   "location": "Mumbai, India",
+   "posted_at": "2026-12-11T05:16:28+00:00",
+   "posted_history": [
+    "2026-12-11T05:16:28+00:00"
+   ],
+   "reopened": 0,
+   "title": "Evergreen - AI Engineer, AI FDE",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002"
   },
   "8879335002": {
    "closed_at": "2026-11-13T11:35:01+00:00",
@@ -15661,7 +15740,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8899915002"
   },
   "8899917002": {
-   "closed_at": "2026-11-13T11:35:01+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-03T11:21:29+00:00",
@@ -15671,7 +15750,7 @@
    "posted_history": [
     "2026-11-02T16:16:29+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Emerging Enterprise & Digital Native Account Executive, Iberia",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8899917002"
   },
@@ -16861,7 +16940,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8924844002"
   },
   "8924868002": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-02T11:41:30+00:00",
@@ -17506,7 +17585,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8932854002"
   },
   "8932964002": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-06T11:30:42+00:00",
@@ -17525,14 +17604,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
-   "fp": "senior solutions engineer nordics geo @ stockholm, sweden",
+   "fp": "senior solutions engineer enterprise nordics @ stockholm, sweden",
    "location": "Stockholm, Sweden",
    "posted_at": "2026-12-09T14:49:37+00:00",
    "posted_history": [
     "2026-12-09T14:49:37+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Solutions Engineer - Nordics Geo",
+   "title": "Senior Solutions Engineer - Enterprise Nordics",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8933011002"
   },
   "8933236002": {
@@ -17840,8 +17919,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-25T13:30:19+00:00",
-   "fp": "solutions architect @ denmark",
-   "location": "Denmark",
+   "fp": "solutions architect @ remote - denmark",
+   "location": "Remote - Denmark",
    "posted_at": "2026-11-25T11:05:45+00:00",
    "posted_history": [
     "2026-11-25T11:05:45+00:00"
@@ -18710,8 +18789,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
-   "fp": "solutions architect public sector @ austin, texas; philadelphia, pennsylvania",
-   "location": "Austin, Texas; Philadelphia, Pennsylvania",
+   "fp": "solutions architect public sector @ austin, texas; maryland; philadelphia, pennsylvania; virginia; washington, d.c.",
+   "location": "Austin, Texas; Maryland; Philadelphia, Pennsylvania; Virginia; Washington, D.C.",
    "posted_at": "2026-12-08T19:43:27+00:00",
    "posted_history": [
     "2026-12-08T19:43:27+00:00"
@@ -18830,14 +18909,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-10T18:56:55+00:00",
-   "fp": "sr executive event manager cxo programs @ united states",
+   "fp": "sr executive events manager cxo programs @ united states",
    "location": "United States",
    "posted_at": "2026-12-10T01:24:02+00:00",
    "posted_history": [
     "2026-12-10T01:24:02+00:00"
    ],
    "reopened": 0,
-   "title": "Sr. Executive Event manager, CxO Programs",
+   "title": "Sr. Executive Events Manager, CxO Programs",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8972937002"
   },
   "8972939002": {
@@ -18905,15 +18984,30 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-10T18:56:55+00:00",
-   "fp": "sr executive events manager pabs @ united states",
+   "fp": "sr executive events manager product advisory boards @ united states",
    "location": "United States",
    "posted_at": "2026-12-10T00:50:44+00:00",
    "posted_history": [
     "2026-12-10T00:50:44+00:00"
    ],
    "reopened": 0,
-   "title": "Sr. Executive Events Manager, PABs",
+   "title": "Sr. Executive Events Manager, Product Advisory Boards",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8973052002"
+  },
+  "8973446002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "sr executive assistant @ san francisco, california",
+   "location": "San Francisco, California",
+   "posted_at": "2026-12-11T15:47:55+00:00",
+   "posted_history": [
+    "2026-12-11T15:47:55+00:00"
+   ],
+   "reopened": 0,
+   "title": "Sr. Executive Assistant",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8973446002"
   },
   "8974807002": {
    "closed_at": null,
@@ -18975,6 +19069,21 @@
    "title": "Strategic Account Executive, Financial Services",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8975994002"
   },
+  "8977871002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "sr specialist solutions engineer ai ml @ stockholm, sweden",
+   "location": "Stockholm, Sweden",
+   "posted_at": "2026-12-11T15:54:07+00:00",
+   "posted_history": [
+    "2026-12-11T15:54:07+00:00"
+   ],
+   "reopened": 0,
+   "title": "Sr Specialist Solutions Engineer - AI & ML",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8977871002"
+  },
   "8978977002": {
    "closed_at": null,
    "department": "",
@@ -18990,6 +19099,21 @@
    "title": "Senior Engineering Manager - Managed Tables",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8978977002"
   },
+  "8979905002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "lakebase associate director public sector @ remote - washington d.c.",
+   "location": "Remote - Washington D.C.",
+   "posted_at": "2026-12-11T14:27:16+00:00",
+   "posted_history": [
+    "2026-12-11T14:27:16+00:00"
+   ],
+   "reopened": 0,
+   "title": "Lakebase Associate Director, Public Sector",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8979905002"
+  },
   "8979992002": {
    "closed_at": null,
    "department": "",
@@ -19004,6 +19128,36 @@
    "reopened": 0,
    "title": "Sr. Director of Accenture Business Group - Americas",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8979992002"
+  },
+  "8980913002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "delivery solutions architect @ berlin, germany; munich, germany",
+   "location": "Berlin, Germany; Munich, Germany",
+   "posted_at": "2026-12-11T09:48:25+00:00",
+   "posted_history": [
+    "2026-12-11T09:48:25+00:00"
+   ],
+   "reopened": 0,
+   "title": "Delivery Solutions Architect",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980913002"
+  },
+  "8982504002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "sr specialist solutions engineer ai ml @ amsterdam, netherlands",
+   "location": "Amsterdam, Netherlands",
+   "posted_at": "2026-12-11T15:59:13+00:00",
+   "posted_history": [
+    "2026-12-11T15:59:13+00:00"
+   ],
+   "reopened": 0,
+   "title": "Sr. Specialist Solutions Engineer - AI & ML",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8982504002"
   }
  }
 }

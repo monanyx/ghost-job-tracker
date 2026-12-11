@@ -207,6 +207,10 @@
   {
    "date": "2026-12-10",
    "open": 312
+  },
+  {
+   "date": "2026-12-11",
+   "open": 314
   }
  ],
  "jobs": {
@@ -1220,14 +1224,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "senior software engineer i ii infrastructure @ remote - us",
+   "fp": "senior software engineer ii infrastructure @ remote - us",
    "location": "Remote - US",
    "posted_at": "2026-06-10T20:47:24+00:00",
    "posted_history": [
     "2026-06-10T20:47:24+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Software Engineer I/II - Infrastructure",
+   "title": "Senior Software Engineer II - Infrastructure",
    "url": "https://www.samsara.com/company/careers/roles/7892022?gh_jid=7892022"
   },
   "7892026": {
@@ -1670,14 +1674,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "senior software engineer i ii infrastructure @ remote - canada",
+   "fp": "senior software engineer ii infrastructure @ remote - canada",
    "location": "Remote - Canada",
    "posted_at": "2026-06-10T21:04:20+00:00",
    "posted_history": [
     "2026-06-10T21:04:20+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Software Engineer I/II - Infrastructure",
+   "title": "Senior Software Engineer II - Infrastructure",
    "url": "https://www.samsara.com/company/careers/roles/7997916?gh_jid=7997916"
   },
   "8002357": {
@@ -3736,7 +3740,7 @@
    "url": "https://www.samsara.com/company/careers/roles/8221852?gh_jid=8221852"
   },
   "8223369": {
-   "closed_at": "2026-12-10T18:56:55+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3746,7 +3750,7 @@
    "posted_history": [
     "2026-09-28T16:27:36+00:00"
    ],
-   "reopened": 2,
+   "reopened": 3,
    "title": "Senior Security Engineer - Enterprise Security",
    "url": "https://www.samsara.com/company/careers/roles/8223369?gh_jid=8223369"
   },
@@ -3961,7 +3965,7 @@
    "url": "https://www.samsara.com/company/careers/roles/8232932?gh_jid=8232932"
   },
   "8233947": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4366,7 +4370,7 @@
    "url": "https://www.samsara.com/company/careers/roles/8263224?gh_jid=8263224"
   },
   "8263226": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4741,7 +4745,7 @@
    "url": "https://www.samsara.com/company/careers/roles/8282629?gh_jid=8282629"
   },
   "8282635": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-28T10:01:46+00:00",
@@ -6316,7 +6320,7 @@
    "url": "https://www.samsara.com/company/careers/roles/8336439?gh_jid=8336439"
   },
   "8337515": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-02T11:41:30+00:00",
@@ -7096,7 +7100,7 @@
    "url": "https://www.samsara.com/company/careers/roles/8359136?gh_jid=8359136"
   },
   "8359152": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-16T12:03:27+00:00",
@@ -7621,7 +7625,7 @@
    "url": "https://www.samsara.com/company/careers/roles/8381399?gh_jid=8381399"
   },
   "8382746": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-16T12:03:27+00:00",
@@ -7666,7 +7670,7 @@
    "url": "https://www.samsara.com/company/careers/roles/8384192?gh_jid=8384192"
   },
   "8386022": {
-   "closed_at": "2026-12-10T18:56:55+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-27T13:07:58+00:00",
@@ -7676,7 +7680,7 @@
    "posted_history": [
     "2026-11-26T16:26:53+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Manager, Mid-Market Sales Engineering-Mexico",
    "url": "https://www.samsara.com/company/careers/roles/8386022?gh_jid=8386022"
   },
@@ -8386,7 +8390,7 @@
    "url": "https://www.samsara.com/company/careers/roles/8417647?gh_jid=8417647"
   },
   "8429141": {
-   "closed_at": "2026-12-03T03:08:35+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-30T14:28:40+00:00",
@@ -8396,7 +8400,7 @@
    "posted_history": [
     "2026-11-30T10:38:05+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Customer Success Account Manager, Mid-Market",
    "url": "https://www.samsara.com/company/careers/roles/8429141?gh_jid=8429141"
   },
@@ -8490,6 +8494,21 @@
    "title": "Implementation Consultant",
    "url": "https://www.samsara.com/company/careers/roles/8435457?gh_jid=8435457"
   },
+  "8438511": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "finance billing support specialist @ remote - mexico",
+   "location": "Remote - Mexico",
+   "posted_at": "2026-12-11T18:06:08+00:00",
+   "posted_history": [
+    "2026-12-11T18:06:08+00:00"
+   ],
+   "reopened": 0,
+   "title": "Finance & Billing Support Specialist",
+   "url": "https://www.samsara.com/company/careers/roles/8438511?gh_jid=8438511"
+  },
   "8439397": {
    "closed_at": null,
    "department": "",
@@ -8519,6 +8538,21 @@
    "reopened": 0,
    "title": "Engagement Services Manager",
    "url": "https://www.samsara.com/company/careers/roles/8439709?gh_jid=8439709"
+  },
+  "8443384": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "it specialist @ london - uk2",
+   "location": "London - UK2",
+   "posted_at": "2026-12-11T15:16:28+00:00",
+   "posted_history": [
+    "2026-12-11T15:16:28+00:00"
+   ],
+   "reopened": 0,
+   "title": "IT Specialist",
+   "url": "https://www.samsara.com/company/careers/roles/8443384?gh_jid=8443384"
   },
   "8456052": {
    "closed_at": null,
@@ -8564,6 +8598,51 @@
    "reopened": 0,
    "title": "Sales Recruiter",
    "url": "https://www.samsara.com/company/careers/roles/8458559?gh_jid=8458559"
+  },
+  "8464987": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "manager enterprise core sales engineering midwest @ remote - ca; remote - chicago; remote - seattle; remote - tx",
+   "location": "Remote - CA; Remote - Chicago; Remote - Seattle; Remote - TX",
+   "posted_at": "2026-12-11T12:26:07+00:00",
+   "posted_history": [
+    "2026-12-11T12:26:07+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manager, Enterprise Core Sales Engineering - Midwest",
+   "url": "https://www.samsara.com/company/careers/roles/8464987?gh_jid=8464987"
+  },
+  "8474444": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "specialist seller enterprise select @ remote - ca; remote - fl; remote - tx; remote - us",
+   "location": "Remote - CA; Remote - FL; Remote - TX; Remote - US",
+   "posted_at": "2026-12-11T14:57:50+00:00",
+   "posted_history": [
+    "2026-12-11T14:57:50+00:00"
+   ],
+   "reopened": 0,
+   "title": "Specialist Seller, Enterprise Select (Route Planning)",
+   "url": "https://www.samsara.com/company/careers/roles/8474444?gh_jid=8474444"
+  },
+  "8476334": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "enterprise sales engineer @ remote - dc; remote - nj metro; remote - nyc; remote - sf bay area; remote - va metro",
+   "location": "Remote - DC; Remote - NJ Metro; Remote - NYC; Remote - SF Bay Area; Remote - VA Metro",
+   "posted_at": "2026-12-11T15:03:02+00:00",
+   "posted_history": [
+    "2026-12-11T15:03:02+00:00"
+   ],
+   "reopened": 0,
+   "title": "Enterprise Sales Engineer",
+   "url": "https://www.samsara.com/company/careers/roles/8476334?gh_jid=8476334"
   }
  }
 }

@@ -207,6 +207,10 @@
   {
    "date": "2026-12-10",
    "open": 29
+  },
+  {
+   "date": "2026-12-11",
+   "open": 28
   }
  ],
  "jobs": {
@@ -226,7 +230,7 @@
    "url": "https://job-boards.greenhouse.io/discord/jobs/8214127002"
   },
   "8299493002": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -436,7 +440,7 @@
    "url": "https://job-boards.greenhouse.io/discord/jobs/8649856002"
   },
   "8652853002": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -631,7 +635,7 @@
    "url": "https://job-boards.greenhouse.io/discord/jobs/8761356002"
   },
   "8769799002": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1289,6 +1293,36 @@
    "reopened": 0,
    "title": "Senior Litigation Counsel",
    "url": "https://job-boards.greenhouse.io/discord/jobs/8970856002"
+  },
+  "8974495002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "senior manager critical harms programs @ san francisco bay area",
+   "location": "San Francisco Bay Area",
+   "posted_at": "2026-12-11T02:23:26+00:00",
+   "posted_history": [
+    "2026-12-11T02:23:26+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Manager, Critical Harms Programs",
+   "url": "https://job-boards.greenhouse.io/discord/jobs/8974495002"
+  },
+  "8979792002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "apac law enforcement outreach manager @ australia",
+   "location": "Australia",
+   "posted_at": "2026-12-11T02:28:00+00:00",
+   "posted_history": [
+    "2026-12-11T02:28:00+00:00"
+   ],
+   "reopened": 0,
+   "title": "APAC Law Enforcement Outreach Manager",
+   "url": "https://job-boards.greenhouse.io/discord/jobs/8979792002"
   }
  }
 }

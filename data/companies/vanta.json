@@ -207,6 +207,10 @@
   {
    "date": "2026-12-10",
    "open": 50
+  },
+  {
+   "date": "2026-12-11",
+   "open": 49
   }
  ],
  "jobs": {
@@ -1279,7 +1283,7 @@
    "url": "https://jobs.ashbyhq.com/vanta/a2371f65-5777-47b7-9f4e-bcb260ce70a4"
   },
   "a44edb8b-d519-497d-81b9-451fad4753af": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "Revenue",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",

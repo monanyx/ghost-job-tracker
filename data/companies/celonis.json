@@ -207,6 +207,10 @@
   {
    "date": "2026-12-10",
    "open": 244
+  },
+  {
+   "date": "2026-12-11",
+   "open": 249
   }
  ],
  "jobs": {
@@ -466,18 +470,18 @@
    "url": "https://job-boards.greenhouse.io/celonis/jobs/7618692003?gh_jid=7618692003"
   },
   "7618718003": {
-   "closed_at": "2026-12-08T14:54:53+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "lead value engineer cpg @ london, united kingdom",
+   "fp": "senior value engineer cpg @ london, united kingdom",
    "location": "London, United Kingdom",
    "posted_at": "2026-02-05T14:20:19+00:00",
    "posted_history": [
     "2026-02-05T14:20:19+00:00"
    ],
-   "reopened": 0,
-   "title": "Lead Value Engineer - CPG",
+   "reopened": 1,
+   "title": "Senior Value Engineer - CPG",
    "url": "https://job-boards.greenhouse.io/celonis/jobs/7618718003?gh_jid=7618718003"
   },
   "7618724003": {
@@ -511,7 +515,7 @@
    "url": "https://job-boards.greenhouse.io/celonis/jobs/7627681003?gh_jid=7627681003"
   },
   "7627708003": {
-   "closed_at": "2026-11-25T13:30:19+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -521,7 +525,7 @@
    "posted_history": [
     "2026-02-12T15:32:04+00:00"
    ],
-   "reopened": 1,
+   "reopened": 2,
    "title": "Associate Deployment Engineer - Galaxy Graduate Program",
    "url": "https://job-boards.greenhouse.io/celonis/jobs/7627708003?gh_jid=7627708003"
   },
@@ -800,14 +804,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "senior lead data ai consultant @ madrid, spain",
+   "fp": "lead data ai consultant @ madrid, spain",
    "location": "Madrid, Spain",
    "posted_at": "2026-07-16T16:04:37+00:00",
    "posted_history": [
     "2026-07-16T16:04:37+00:00"
    ],
    "reopened": 0,
-   "title": "Senior/ Lead Data & AI Consultant",
+   "title": "Lead Data & AI Consultant",
    "url": "https://job-boards.greenhouse.io/celonis/jobs/7683444003?gh_jid=7683444003"
   },
   "7686200003": {
@@ -2460,6 +2464,21 @@
    "title": "Associate (AI) Solution Consultant (Benelux) - Orbit Program",
    "url": "https://job-boards.greenhouse.io/celonis/jobs/7885977003?gh_jid=7885977003"
   },
+  "7885985003": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "associate solution consultant orbit program @ madrid, spain",
+   "location": "Madrid, Spain",
+   "posted_at": "2026-08-31T10:37:31+00:00",
+   "posted_history": [
+    "2026-08-31T10:37:31+00:00"
+   ],
+   "reopened": 0,
+   "title": "Associate (AI) Solution Consultant (France) - Orbit Program",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/7885985003?gh_jid=7885985003"
+  },
   "7885993003": {
    "closed_at": "2026-11-27T13:07:58+00:00",
    "department": "",
@@ -2774,6 +2793,21 @@
    "reopened": 0,
    "title": "Associate (AI) Solution Consultant (Nordics) - Orbit Program",
    "url": "https://job-boards.greenhouse.io/celonis/jobs/7981557003?gh_jid=7981557003"
+  },
+  "7981565003": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "associate applied value engineer orbit program @ madrid, spain",
+   "location": "Madrid, Spain",
+   "posted_at": "2026-08-31T10:37:29+00:00",
+   "posted_history": [
+    "2026-08-31T10:37:29+00:00"
+   ],
+   "reopened": 0,
+   "title": "Associate Applied (AI) Value Engineer (France) - Orbit Program",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/7981565003?gh_jid=7981565003"
   },
   "7984249003": {
    "closed_at": "2026-11-26T13:10:16+00:00",
@@ -3556,7 +3590,7 @@
    "url": "https://job-boards.greenhouse.io/celonis/jobs/8015242003?gh_jid=8015242003"
   },
   "8015447003": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3886,7 +3920,7 @@
    "url": "https://job-boards.greenhouse.io/celonis/jobs/8016659003?gh_jid=8016659003"
   },
   "8016849003": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4439,6 +4473,21 @@
    "reopened": 0,
    "title": "Lead Applied Value Engineer - AI & Process Intelligence Consultant",
    "url": "https://job-boards.greenhouse.io/celonis/jobs/8068099003?gh_jid=8068099003"
+  },
+  "8068519003": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "working student master s thesis in process intelligence @ aachen, germany",
+   "location": "Aachen, Germany",
+   "posted_at": "2026-12-11T12:46:53+00:00",
+   "posted_history": [
+    "2026-12-11T12:46:53+00:00"
+   ],
+   "reopened": 0,
+   "title": "Working Student - Master's Thesis in Process Intelligence",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8068519003?gh_jid=8068519003"
   },
   "8078124003": {
    "closed_at": "2026-12-04T04:49:01+00:00",
@@ -5825,14 +5874,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-18T12:16:07+00:00",
-   "fp": "senior deployment engineer @ madrid, spain",
+   "fp": "lead deployment engineer @ madrid, spain",
    "location": "Madrid, Spain",
    "posted_at": "2026-11-17T21:43:02+00:00",
    "posted_history": [
     "2026-11-17T21:43:02+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Deployment Engineer",
+   "title": "Lead Deployment Engineer",
    "url": "https://job-boards.greenhouse.io/celonis/jobs/8207711003?gh_jid=8207711003"
   },
   "8208041003": {
@@ -5909,6 +5958,21 @@
    "reopened": 0,
    "title": "Associate Technology Consultant - Galaxy Graduate Program (German/French Speaking)",
    "url": "https://job-boards.greenhouse.io/celonis/jobs/8209085003?gh_jid=8209085003"
+  },
+  "8209111003": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "intern online training translation @ madrid, spain",
+   "location": "Madrid, Spain",
+   "posted_at": "2026-12-11T14:23:57+00:00",
+   "posted_history": [
+    "2026-12-11T14:23:57+00:00"
+   ],
+   "reopened": 0,
+   "title": "Intern Online Training Translation (Spanish & French speaking)",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8209111003?gh_jid=8209111003"
   },
   "8209122003": {
    "closed_at": null,
@@ -6239,6 +6303,21 @@
    "reopened": 0,
    "title": "Communications Director, North America",
    "url": "https://job-boards.greenhouse.io/celonis/jobs/8225264003?gh_jid=8225264003"
+  },
+  "8225282003": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "summernaut program ai management consulting summer intern @ new york, us, new york",
+   "location": "New York, US, New York",
+   "posted_at": "2026-12-10T21:37:52+00:00",
+   "posted_history": [
+    "2026-12-10T21:37:52+00:00"
+   ],
+   "reopened": 0,
+   "title": "Summernaut Program - AI & Management Consulting (Value Engineering) Summer Intern",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8225282003?gh_jid=8225282003"
   },
   "8227050003": {
    "closed_at": null,

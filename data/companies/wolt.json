@@ -207,6 +207,10 @@
   {
    "date": "2026-12-10",
    "open": 207
+  },
+  {
+   "date": "2026-12-11",
+   "open": 199
   }
  ],
  "jobs": {
@@ -777,7 +781,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/6694988"
   },
   "6695044": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-18T12:16:07+00:00",
@@ -927,7 +931,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/6822282"
   },
   "6823669": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-31T09:57:28+00:00",
@@ -983,7 +987,7 @@
     "2025-06-24T15:25:52+00:00"
    ],
    "reopened": 1,
-   "title": "Support Associate (Full-Time and Part-Time)",
+   "title": "Support Associate (Part-Time)",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/6999015"
   },
   "7218515": {
@@ -1167,7 +1171,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/7547321"
   },
   "7559951": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-21T08:53:29+00:00",
@@ -1227,7 +1231,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/7618157"
   },
   "7636215": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-21T11:47:59+00:00",
@@ -2637,7 +2641,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8174309"
   },
   "8176407": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3372,7 +3376,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8239639"
   },
   "8240236": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5727,7 +5731,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8420322"
   },
   "8420339": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
@@ -5742,7 +5746,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8420339"
   },
   "8420375": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
@@ -5922,7 +5926,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8430141"
   },
   "8430184": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
@@ -5997,7 +6001,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8431104"
   },
   "8432824": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
@@ -6445,6 +6449,36 @@
    "reopened": 0,
    "title": "Account Specialist",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8473245"
+  },
+  "8473855": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "enterprise key account manager @ berlin, germany",
+   "location": "Berlin, Germany",
+   "posted_at": "2026-12-10T20:27:05+00:00",
+   "posted_history": [
+    "2026-12-10T20:27:05+00:00"
+   ],
+   "reopened": 0,
+   "title": "Enterprise Key Account Manager",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/8473855"
+  },
+  "8475921": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "strategy operations manager emea merchant @ berlin, germany",
+   "location": "Berlin, Germany",
+   "posted_at": "2026-12-11T11:11:44+00:00",
+   "posted_history": [
+    "2026-12-11T11:11:44+00:00"
+   ],
+   "reopened": 0,
+   "title": "Strategy & Operations Manager, EMEA Merchant",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/8475921"
   }
  }
 }

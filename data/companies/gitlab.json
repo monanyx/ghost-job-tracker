@@ -207,6 +207,10 @@
   {
    "date": "2026-12-10",
    "open": 234
+  },
+  {
+   "date": "2026-12-11",
+   "open": 228
   }
  ],
  "jobs": {
@@ -226,7 +230,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8396674002"
   },
   "8478405002": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -481,7 +485,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8612937002"
   },
   "8615268002": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2791,7 +2795,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8858197002"
   },
   "8859063002": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3781,7 +3785,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8883078002"
   },
   "8883597002": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-22T08:55:54+00:00",
@@ -3800,8 +3804,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-20T08:53:12+00:00",
-   "fp": "field cto @ remote, australia; remote, singapore",
-   "location": "Remote, Australia; Remote, Singapore",
+   "fp": "field cto @ remote, singapore",
+   "location": "Remote, Singapore",
    "posted_at": "2026-10-19T21:55:25+00:00",
    "posted_history": [
     "2026-10-19T21:55:25+00:00"
@@ -4126,7 +4130,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8892561002"
   },
   "8893054002": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-06T11:30:42+00:00",
@@ -4291,7 +4295,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8896290002"
   },
   "8897527002": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-24T08:24:32+00:00",
@@ -4471,7 +4475,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8907680002"
   },
   "8907694002": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-24T08:24:32+00:00",
@@ -6180,6 +6184,21 @@
    "title": "Intermediate Backend Engineer",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8952867002"
   },
+  "8952874002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "senior backend engineer @ remote, united states",
+   "location": "Remote, United States",
+   "posted_at": "2026-12-10T23:44:39+00:00",
+   "posted_history": [
+    "2026-12-10T23:44:39+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Backend Engineer",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8952874002"
+  },
   "8954207002": {
    "closed_at": null,
    "department": "",
@@ -6241,7 +6260,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955472002"
   },
   "8955474002": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
@@ -6556,7 +6575,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8963786002"
   },
   "8965167002": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-05T12:38:14+00:00",
@@ -6870,6 +6889,21 @@
    "title": "Senior Program Manager, Enterprise Technology & AI",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974092002"
   },
+  "8974592002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "senior backend engineer gitlab orbit @ remote, united kingdom",
+   "location": "Remote, United Kingdom",
+   "posted_at": "2026-12-11T02:07:52+00:00",
+   "posted_history": [
+    "2026-12-11T02:07:52+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Backend Engineer, GitLab Orbit",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974592002"
+  },
   "8974924002": {
    "closed_at": null,
    "department": "",
@@ -6974,6 +7008,21 @@
    "reopened": 0,
    "title": "Senior Enablement Pricing Strategist",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8979205002"
+  },
+  "8980159002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "senior solutions architect @ remote",
+   "location": "Remote",
+   "posted_at": "2026-12-11T01:39:06+00:00",
+   "posted_history": [
+    "2026-12-11T01:39:06+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Solutions Architect (South Korea)",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8980159002"
   }
  }
 }

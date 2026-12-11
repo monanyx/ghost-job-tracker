@@ -207,6 +207,10 @@
   {
    "date": "2026-12-10",
    "open": 441
+  },
+  {
+   "date": "2026-12-11",
+   "open": 452
   }
  ],
  "jobs": {
@@ -4816,7 +4820,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8188829"
   },
   "8189170": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5386,7 +5390,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8214009"
   },
   "8221182": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5401,7 +5405,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8221182"
   },
   "8221184": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5701,7 +5705,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8230143"
   },
   "8230396": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6151,7 +6155,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8257245"
   },
   "8258279": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -8206,7 +8210,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8359903"
   },
   "8359939": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-07T10:41:11+00:00",
@@ -8881,7 +8885,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8384766"
   },
   "8385636": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-16T12:03:27+00:00",
@@ -9225,6 +9229,36 @@
    "title": "Technical Recruiter, Contract",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8398670"
   },
+  "8398697": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "senior product manager @ new york city; united states",
+   "location": "New York City; United States",
+   "posted_at": "2026-12-11T04:49:16+00:00",
+   "posted_history": [
+    "2026-12-11T04:49:16+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Manager",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8398697"
+  },
+  "8398699": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "senior product manager @ montreal; quebec; toronto",
+   "location": "Montreal; Quebec; Toronto",
+   "posted_at": "2026-12-11T04:49:20+00:00",
+   "posted_history": [
+    "2026-12-11T04:49:20+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Manager",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8398699"
+  },
   "8399041": {
    "closed_at": null,
    "department": "",
@@ -9275,14 +9309,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
-   "fp": "commercial growth account executive @ boston",
+   "fp": "mid market account executive @ boston",
    "location": "Boston",
    "posted_at": "2026-12-09T15:34:48+00:00",
    "posted_history": [
     "2026-12-09T15:34:48+00:00"
    ],
    "reopened": 0,
-   "title": "Commercial Growth Account Executive",
+   "title": "Mid-Market Account Executive",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8400504"
   },
   "8400945": {
@@ -9290,8 +9324,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-26T13:10:16+00:00",
-   "fp": "compensation analyst @ austin",
-   "location": "Austin",
+   "fp": "compensation analyst @ atlanta; austin; chicago; new york city; philadelphia; raleigh",
+   "location": "Atlanta; Austin; Chicago; New York City; Philadelphia; Raleigh",
    "posted_at": "2026-11-25T14:59:33+00:00",
    "posted_history": [
     "2026-11-25T14:59:33+00:00"
@@ -9702,7 +9736,7 @@
     "2026-12-09T19:58:18+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Solutions Architect",
+   "title": "Senior Solutions Architect (Real Time Analytics)",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8413989"
   },
   "8414057": {
@@ -9794,6 +9828,21 @@
    "reopened": 0,
    "title": "Software Engineer 3",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8415284"
+  },
+  "8416855": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "software engineer cluster scalability @ british columbia; ontario; united states",
+   "location": "British Columbia; Ontario; United States",
+   "posted_at": "2026-12-11T19:19:30+00:00",
+   "posted_history": [
+    "2026-12-11T19:19:30+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Engineer, Cluster Scalability",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8416855"
   },
   "8417337": {
    "closed_at": "2026-12-08T14:54:53+00:00",
@@ -10115,8 +10164,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-05T12:38:14+00:00",
-   "fp": "senior solutions architect @ barcelona",
-   "location": "Barcelona",
+   "fp": "senior solutions architect @ madrid",
+   "location": "Madrid",
    "posted_at": "2026-12-04T16:10:36+00:00",
    "posted_history": [
     "2026-12-04T16:10:36+00:00"
@@ -10220,8 +10269,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-04T04:49:01+00:00",
-   "fp": "senior solutions architect @ london",
-   "location": "London",
+   "fp": "senior solutions architect @ great britain; london",
+   "location": "Great Britain; London",
    "posted_at": "2026-12-03T13:31:07+00:00",
    "posted_history": [
     "2026-12-03T13:31:07+00:00"
@@ -10440,6 +10489,21 @@
    "title": "Associate Solutions Architect",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8447084"
   },
+  "8447090": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "senior solutions architect @ chicago",
+   "location": "Chicago",
+   "posted_at": "2026-12-11T19:41:28+00:00",
+   "posted_history": [
+    "2026-12-11T19:41:28+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Solutions Architect",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8447090"
+  },
   "8447129": {
    "closed_at": null,
    "department": "",
@@ -10460,8 +10524,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
-   "fp": "manager treasury @ raleigh",
-   "location": "Raleigh",
+   "fp": "manager treasury @ atlanta; austin; charlotte; chicago; denver; philadelphia; united states",
+   "location": "Atlanta; Austin; Charlotte; Chicago; Denver; Philadelphia; United States",
    "posted_at": "2026-12-08T19:20:10+00:00",
    "posted_history": [
     "2026-12-08T19:20:10+00:00"
@@ -10500,6 +10564,21 @@
    "title": "Inside Sales Account Executive",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8456634"
   },
+  "8456746": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "manager billing @ gurugram",
+   "location": "Gurugram",
+   "posted_at": "2026-12-11T16:13:30+00:00",
+   "posted_history": [
+    "2026-12-11T16:13:30+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manager, Billing",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8456746"
+  },
   "8456753": {
    "closed_at": null,
    "department": "",
@@ -10530,6 +10609,51 @@
    "title": "Director, Analytics",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8456862"
   },
+  "8457355": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "senior solutions architect @ seattle",
+   "location": "Seattle",
+   "posted_at": "2026-12-10T20:20:46+00:00",
+   "posted_history": [
+    "2026-12-10T20:20:46+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Solutions Architect",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8457355"
+  },
+  "8457358": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "senior solutions architect @ denver",
+   "location": "Denver",
+   "posted_at": "2026-12-10T20:21:09+00:00",
+   "posted_history": [
+    "2026-12-10T20:21:09+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Solutions Architect",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8457358"
+  },
+  "8457368": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "senior solutions architect @ seattle",
+   "location": "Seattle",
+   "posted_at": "2026-12-10T20:21:29+00:00",
+   "posted_history": [
+    "2026-12-10T20:21:29+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Solutions Architect",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8457368"
+  },
   "8458372": {
    "closed_at": null,
    "department": "",
@@ -10545,6 +10669,21 @@
    "title": "Regional Director, Commercial Account Management",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8458372"
   },
+  "8461060": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "regional director enterprise growth @ seoul",
+   "location": "Seoul",
+   "posted_at": "2026-12-11T07:08:28+00:00",
+   "posted_history": [
+    "2026-12-11T07:08:28+00:00"
+   ],
+   "reopened": 0,
+   "title": "Regional Director, Enterprise, Growth",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8461060"
+  },
   "8461650": {
    "closed_at": null,
    "department": "",
@@ -10559,6 +10698,21 @@
    "reopened": 0,
    "title": "Technical Services Engineer",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8461650"
+  },
+  "8461651": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "legal counsel @ japan",
+   "location": "Japan",
+   "posted_at": "2026-12-11T06:32:00+00:00",
+   "posted_history": [
+    "2026-12-11T06:32:00+00:00"
+   ],
+   "reopened": 0,
+   "title": "(Senior) Legal Counsel",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8461651"
   },
   "8462604": {
    "closed_at": null,
@@ -10815,6 +10969,51 @@
    "title": "Senior Vice President, Global Partner Ecosystem",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8463016"
   },
+  "8463916": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "technical services engineer @ sydney",
+   "location": "Sydney",
+   "posted_at": "2026-12-11T08:02:10+00:00",
+   "posted_history": [
+    "2026-12-11T08:02:10+00:00"
+   ],
+   "reopened": 0,
+   "title": "Technical Services Engineer",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8463916"
+  },
+  "8464409": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "solutions architect @ toronto",
+   "location": "Toronto",
+   "posted_at": "2026-12-11T15:47:33+00:00",
+   "posted_history": [
+    "2026-12-11T15:47:33+00:00"
+   ],
+   "reopened": 0,
+   "title": "Solutions Architect",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8464409"
+  },
+  "8464412": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "solutions architect @ austin",
+   "location": "Austin",
+   "posted_at": "2026-12-11T15:47:16+00:00",
+   "posted_history": [
+    "2026-12-11T15:47:16+00:00"
+   ],
+   "reopened": 0,
+   "title": "Solutions Architect",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8464412"
+  },
   "8464509": {
    "closed_at": null,
    "department": "",
@@ -10845,6 +11044,21 @@
    "title": "Director, Analytics",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8466524"
   },
+  "8467596": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "manager solutions architecture @ mumbai",
+   "location": "Mumbai",
+   "posted_at": "2026-12-11T10:35:34+00:00",
+   "posted_history": [
+    "2026-12-11T10:35:34+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manager, Solutions Architecture",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8467596"
+  },
   "8468225": {
    "closed_at": null,
    "department": "",
@@ -10860,6 +11074,21 @@
    "title": "Manager, Sales Development - GCP",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8468225"
   },
+  "8468728": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "senior recruiter @ cork, ireland; dublin, ireland",
+   "location": "Cork, Ireland; Dublin, Ireland",
+   "posted_at": "2026-12-11T11:21:11+00:00",
+   "posted_history": [
+    "2026-12-11T11:21:11+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Recruiter",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8468728"
+  },
   "8469122": {
    "closed_at": null,
    "department": "",
@@ -10874,6 +11103,21 @@
    "reopened": 0,
    "title": "Senior IT Support Specialist",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8469122"
+  },
+  "8469970": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "senior solutions architect @ boston",
+   "location": "Boston",
+   "posted_at": "2026-12-11T15:47:56+00:00",
+   "posted_history": [
+    "2026-12-11T15:47:56+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Solutions Architect",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8469970"
   },
   "8472198": {
    "closed_at": null,
@@ -10904,6 +11148,36 @@
    "reopened": 0,
    "title": "Senior Enterprise Account Executive, Acquisition (PubSec)",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8472199"
+  },
+  "8473189": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "recruiter contract @ bengaluru; gurugram",
+   "location": "Bengaluru; Gurugram",
+   "posted_at": "2026-12-11T11:15:11+00:00",
+   "posted_history": [
+    "2026-12-11T11:15:11+00:00"
+   ],
+   "reopened": 0,
+   "title": "Recruiter, Contract",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8473189"
+  },
+  "8473572": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "receptionist @ palo alto",
+   "location": "Palo Alto",
+   "posted_at": "2026-12-11T18:44:31+00:00",
+   "posted_history": [
+    "2026-12-11T18:44:31+00:00"
+   ],
+   "reopened": 0,
+   "title": "Receptionist",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8473572"
   }
  }
 }

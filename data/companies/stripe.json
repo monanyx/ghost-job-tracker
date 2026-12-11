@@ -207,6 +207,10 @@
   {
    "date": "2026-12-10",
    "open": 729
+  },
+  {
+   "date": "2026-12-11",
+   "open": 730
   }
  ],
  "jobs": {
@@ -556,7 +560,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=7230670"
   },
   "7230921": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -721,7 +725,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=7369543"
   },
   "7370967": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1081,7 +1085,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=7553098"
   },
   "7554002": {
-   "closed_at": "2026-12-05T12:38:14+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1091,7 +1095,7 @@
    "posted_history": [
     "2026-01-26T06:25:51+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Payments Fraud Investigator",
    "url": "https://stripe.com/jobs/search?gh_jid=7554002"
   },
@@ -1306,18 +1310,18 @@
    "url": "https://stripe.com/jobs/search?gh_jid=7650177"
   },
   "7651078": {
-   "closed_at": "2026-10-28T10:01:46+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "fraud operations analyst @ mexico city",
+   "fp": "fraud operations associate @ mexico city",
    "location": "Mexico City",
    "posted_at": "2026-02-27T21:49:42+00:00",
    "posted_history": [
     "2026-02-27T21:49:42+00:00"
    ],
-   "reopened": 0,
-   "title": "Fraud Operations Analyst",
+   "reopened": 1,
+   "title": "Fraud Operations Associate",
    "url": "https://stripe.com/jobs/search?gh_jid=7651078"
   },
   "7655023": {
@@ -2746,7 +2750,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=7991528"
   },
   "7993151": {
-   "closed_at": "2026-11-20T12:11:54+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2756,7 +2760,7 @@
    "posted_history": [
     "2026-06-09T17:38:22+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Account Executive, Enterprise (Grower)",
    "url": "https://stripe.com/jobs/search?gh_jid=7993151"
   },
@@ -4696,7 +4700,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8114397"
   },
   "8114458": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-31T09:57:28+00:00",
@@ -4760,8 +4764,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "account executive existing business @ poland or romania",
-   "location": "Poland OR Romania",
+   "fp": "account executive existing business @ poland or romania or dublin",
+   "location": "Poland OR Romania OR Dublin",
    "posted_at": "2026-08-14T15:26:20+00:00",
    "posted_history": [
     "2026-08-14T15:26:20+00:00"
@@ -5836,7 +5840,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8146053"
   },
   "8146271": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-30T10:28:19+00:00",
@@ -6301,7 +6305,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8160776"
   },
   "8161567": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -7081,7 +7085,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8174963"
   },
   "8174965": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -7355,14 +7359,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "risk operations analyst restricted business operations @ chicago, atlanta, us-remote, toro",
+   "fp": "risk operations analyst @ chicago, atlanta, us-remote, toro",
    "location": "Chicago, Atlanta, US-Remote, Toro",
    "posted_at": "2026-09-22T20:19:21+00:00",
    "posted_history": [
     "2026-09-22T20:19:21+00:00"
    ],
    "reopened": 0,
-   "title": "Risk Operations Analyst - Restricted Business Operations",
+   "title": "Risk Operations Analyst",
    "url": "https://stripe.com/jobs/search?gh_jid=8175824"
   },
   "8175826": {
@@ -8986,7 +8990,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8202831"
   },
   "8202836": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -9061,18 +9065,18 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8203649"
   },
   "8203653": {
-   "closed_at": "2026-11-24T14:17:17+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-26T09:22:13+00:00",
-   "fp": "operations program manager @ bengaluru",
+   "fp": "technical operations program manager @ bengaluru",
    "location": "Bengaluru",
    "posted_at": "2026-09-18T06:08:55+00:00",
    "posted_history": [
     "2026-09-18T06:08:55+00:00"
    ],
-   "reopened": 1,
-   "title": "Operations Program Manager",
+   "reopened": 2,
+   "title": "Technical Operations Program Manager",
    "url": "https://stripe.com/jobs/search?gh_jid=8203653"
   },
   "8203966": {
@@ -11236,7 +11240,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8245584"
   },
   "8245638": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -12496,7 +12500,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8275556"
   },
   "8275558": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-29T10:25:29+00:00",
@@ -12556,7 +12560,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8279867"
   },
   "8280264": {
-   "closed_at": "2026-11-24T14:17:17+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-07T10:41:11+00:00",
@@ -12566,7 +12570,7 @@
    "posted_history": [
     "2026-11-06T21:26:55+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Account Executive, SMB (Hunter)",
    "url": "https://stripe.com/jobs/search?gh_jid=8280264"
   },
@@ -12824,6 +12828,21 @@
    "reopened": 0,
    "title": "Account Executive - Travel, Ticketing & Hospitality (Hunter)",
    "url": "https://stripe.com/jobs/search?gh_jid=8284978"
+  },
+  "8284983": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "enterprise account executive hunter french speaking @ paris",
+   "location": "Paris",
+   "posted_at": "2026-12-11T13:46:52+00:00",
+   "posted_history": [
+    "2026-12-11T13:46:52+00:00"
+   ],
+   "reopened": 0,
+   "title": "Enterprise Account Executive: Hunter - French Speaking",
+   "url": "https://stripe.com/jobs/search?gh_jid=8284983"
   },
   "8286649": {
    "closed_at": "2026-11-24T14:17:17+00:00",
@@ -13917,7 +13936,7 @@
     "2026-11-05T16:31:50+00:00"
    ],
    "reopened": 1,
-   "title": "Account Executive, Startups - Existing Business",
+   "title": "Account Executive, Startups - Existing Business (English speaking)",
    "url": "https://stripe.com/jobs/search?gh_jid=8319491"
   },
   "8319823": {
@@ -14266,7 +14285,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8328114"
   },
   "8328116": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-18T12:16:07+00:00",
@@ -17000,14 +17019,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-08T14:54:53+00:00",
-   "fp": "recruiting business operations analyst @ us-remote, chicago, atlanta",
+   "fp": "recruiting biz ops business analyst @ us-remote, chicago, atlanta",
    "location": "US-Remote, Chicago, Atlanta",
    "posted_at": "2026-12-07T21:21:25+00:00",
    "posted_history": [
     "2026-12-07T21:21:25+00:00"
    ],
    "reopened": 0,
-   "title": "Recruiting Business Operations Analyst",
+   "title": "Recruiting Biz Ops - Business Analyst",
    "url": "https://stripe.com/jobs/search?gh_jid=8404120"
   },
   "8404125": {
@@ -17206,7 +17225,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8407180"
   },
   "8407184": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-04T04:49:01+00:00",
@@ -17371,7 +17390,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8413289"
   },
   "8413509": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-10T18:56:55+00:00",
@@ -17431,7 +17450,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8414490"
   },
   "8414532": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-25T13:30:19+00:00",
@@ -17835,6 +17854,21 @@
    "title": "Technical Program Manager, Security",
    "url": "https://stripe.com/jobs/search?gh_jid=8431441"
   },
+  "8431965": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "account executive enterprise marketplaces @ remote",
+   "location": "Remote",
+   "posted_at": "2026-12-10T19:55:38+00:00",
+   "posted_history": [
+    "2026-12-10T19:55:38+00:00"
+   ],
+   "reopened": 0,
+   "title": "Account Executive, Enterprise Marketplaces (Grower)",
+   "url": "https://stripe.com/jobs/search?gh_jid=8431965"
+  },
   "8431967": {
    "closed_at": null,
    "department": "",
@@ -17900,8 +17934,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
-   "fp": "manager recruiting and interviewing operations @ us-rem",
-   "location": "US-REM",
+   "fp": "manager recruiting and interviewing operations @ us-rem, chi, atl",
+   "location": "US-REM, CHI, ATL",
    "posted_at": "2026-12-08T21:03:19+00:00",
    "posted_history": [
     "2026-12-08T21:03:19+00:00"
@@ -17940,6 +17974,21 @@
    "title": "People Consultant",
    "url": "https://stripe.com/jobs/search?gh_jid=8439340"
   },
+  "8440115": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "paid media lead openrouter @ us - remote",
+   "location": "US - Remote",
+   "posted_at": "2026-12-10T20:59:24+00:00",
+   "posted_history": [
+    "2026-12-10T20:59:24+00:00"
+   ],
+   "reopened": 0,
+   "title": "Paid Media Lead, OpenRouter",
+   "url": "https://stripe.com/jobs/search?gh_jid=8440115"
+  },
   "8440260": {
    "closed_at": null,
    "department": "",
@@ -17970,6 +18019,21 @@
    "title": "Account Executive, China (Grower)",
    "url": "https://stripe.com/jobs/search?gh_jid=8441541"
   },
+  "8441873": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "enterprise services manager @ berlin, munich",
+   "location": "Berlin, Munich",
+   "posted_at": "2026-12-11T09:19:05+00:00",
+   "posted_history": [
+    "2026-12-11T09:19:05+00:00"
+   ],
+   "reopened": 0,
+   "title": "Enterprise Services Manager",
+   "url": "https://stripe.com/jobs/search?gh_jid=8441873"
+  },
   "8442867": {
    "closed_at": null,
    "department": "",
@@ -17986,7 +18050,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8442867"
   },
   "8443028": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-08T14:54:53+00:00",
@@ -18225,6 +18289,21 @@
    "title": "Design Engineer, Design AI",
    "url": "https://stripe.com/jobs/search?gh_jid=8464634"
   },
+  "8465131": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "partner solutions architect @ dublin",
+   "location": "Dublin",
+   "posted_at": "2026-12-11T14:57:21+00:00",
+   "posted_history": [
+    "2026-12-11T14:57:21+00:00"
+   ],
+   "reopened": 0,
+   "title": "Partner Solutions Architect",
+   "url": "https://stripe.com/jobs/search?gh_jid=8465131"
+  },
   "8465140": {
    "closed_at": null,
    "department": "",
@@ -18285,6 +18364,21 @@
    "title": "SOX IT Controls Lead",
    "url": "https://stripe.com/jobs/search?gh_jid=8467493"
   },
+  "8467498": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "account executive product @ new york, south san francisco",
+   "location": "New York, South San Francisco",
+   "posted_at": "2026-12-10T20:55:58+00:00",
+   "posted_history": [
+    "2026-12-10T20:55:58+00:00"
+   ],
+   "reopened": 0,
+   "title": "Account Executive, Product (Payouts Velocity Lifecycle)",
+   "url": "https://stripe.com/jobs/search?gh_jid=8467498"
+  },
   "8469387": {
    "closed_at": null,
    "department": "",
@@ -18314,6 +18408,66 @@
    "reopened": 0,
    "title": "Customer Success Manager (French-speaking)",
    "url": "https://stripe.com/jobs/search?gh_jid=8469389"
+  },
+  "8469541": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "people systems recruiting administrator @ us - remote",
+   "location": "US - Remote",
+   "posted_at": "2026-12-11T14:28:03+00:00",
+   "posted_history": [
+    "2026-12-11T14:28:03+00:00"
+   ],
+   "reopened": 0,
+   "title": "People Systems Recruiting Administrator",
+   "url": "https://stripe.com/jobs/search?gh_jid=8469541"
+  },
+  "8474306": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "staff software engineer terminal developer productivity @ san francisco, seattle",
+   "location": "San Francisco, Seattle",
+   "posted_at": "2026-12-11T19:32:15+00:00",
+   "posted_history": [
+    "2026-12-11T19:32:15+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Software Engineer, Terminal Developer Productivity",
+   "url": "https://stripe.com/jobs/search?gh_jid=8474306"
+  },
+  "8475690": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "gtm territory operations senior lead @ chicago, remote",
+   "location": "Chicago, Remote",
+   "posted_at": "2026-12-11T19:44:37+00:00",
+   "posted_history": [
+    "2026-12-11T19:44:37+00:00"
+   ],
+   "reopened": 0,
+   "title": "GTM Territory Operations, Senior Lead",
+   "url": "https://stripe.com/jobs/search?gh_jid=8475690"
+  },
+  "8477185": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "staff software engineer core infrastructure @ seattle, san francisco, new york",
+   "location": "Seattle, San Francisco, New York",
+   "posted_at": "2026-12-11T18:02:22+00:00",
+   "posted_history": [
+    "2026-12-11T18:02:22+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Software Engineer, Core Infrastructure",
+   "url": "https://stripe.com/jobs/search?gh_jid=8477185"
   }
  }
 }

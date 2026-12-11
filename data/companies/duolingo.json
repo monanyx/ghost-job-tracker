@@ -207,6 +207,10 @@
   {
    "date": "2026-12-10",
    "open": 63
+  },
+  {
+   "date": "2026-12-11",
+   "open": 62
   }
  ],
  "jobs": {
@@ -226,7 +230,7 @@
    "url": "https://careers.duolingo.com/jobs/8393272002?gh_jid=8393272002"
   },
   "8442932002": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -241,7 +245,7 @@
    "url": "https://careers.duolingo.com/jobs/8442932002?gh_jid=8442932002"
   },
   "8442934002": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1634,6 +1638,21 @@
    "reopened": 0,
    "title": "Senior Staff Product Manager, Kids",
    "url": "https://careers.duolingo.com/jobs/8981476002?gh_jid=8981476002"
+  },
+  "8982141002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "senior engineering manager growth @ pittsburgh, pa",
+   "location": "Pittsburgh, PA",
+   "posted_at": "2026-12-10T23:26:40+00:00",
+   "posted_history": [
+    "2026-12-10T23:26:40+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Engineering Manager, Growth",
+   "url": "https://careers.duolingo.com/jobs/8982141002?gh_jid=8982141002"
   }
  }
 }

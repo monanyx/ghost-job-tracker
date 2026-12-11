@@ -207,6 +207,10 @@
   {
    "date": "2026-12-10",
    "open": 79
+  },
+  {
+   "date": "2026-12-11",
+   "open": 79
   }
  ],
  "jobs": {
@@ -331,7 +335,7 @@
    "url": "https://jobs.ashbyhq.com/lovable/129316bb-b02c-4177-8d8a-5184e3de6070"
   },
   "1340bc94-1c11-459b-9e0f-481d5f3a588d": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "EPD",
    "evergreen": false,
    "first_seen": "2026-11-12T11:51:19+00:00",
@@ -1846,6 +1850,21 @@
    "reopened": 0,
    "title": "Staff Software Engineer, Enterprise",
    "url": "https://jobs.ashbyhq.com/lovable/fdd4c0a3-8b9f-45c4-82b9-865b444d5d8c"
+  },
+  "ffe8e432-6166-4ccd-851d-185bd720eefb": {
+   "closed_at": null,
+   "department": "GTM",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "gsi lead @ new york city",
+   "location": "New York City",
+   "posted_at": "2026-12-10T23:31:21+00:00",
+   "posted_history": [
+    "2026-12-10T23:31:21+00:00"
+   ],
+   "reopened": 0,
+   "title": "GSI Lead",
+   "url": "https://jobs.ashbyhq.com/lovable/ffe8e432-6166-4ccd-851d-185bd720eefb"
   }
  }
 }

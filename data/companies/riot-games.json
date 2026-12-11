@@ -207,6 +207,10 @@
   {
    "date": "2026-12-10",
    "open": 193
+  },
+  {
+   "date": "2026-12-11",
+   "open": 193
   }
  ],
  "jobs": {
@@ -575,14 +579,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "game designer unpublished r d product @ guangzhou, china",
+   "fp": "sr manager game designer unpublished r d product @ guangzhou, china",
    "location": "Guangzhou, China",
    "posted_at": "2026-03-05T10:25:07+00:00",
    "posted_history": [
     "2026-03-05T10:25:07+00:00"
    ],
    "reopened": 0,
-   "title": "Game Designer - Unpublished R&D Product",
+   "title": "Sr Manager, Game Designer 主策 - Unpublished R&D Product",
    "url": "https://www.riotgames.com/en/work-with-us/job/7674322?gh_jid=7674322"
   },
   "7704828": {
@@ -616,7 +620,7 @@
    "url": "https://www.riotgames.com/en/work-with-us/job/7721066?gh_jid=7721066"
   },
   "7723704": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1095,6 +1099,21 @@
    "title": "QA Engineer II – VALORANT Foundations, Engine",
    "url": "https://www.riotgames.com/en/work-with-us/job/8029746?gh_jid=8029746"
   },
+  "8047592": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "visual design artist unpublished r d product @ guangzhou, china",
+   "location": "Guangzhou, China",
+   "posted_at": "2026-07-07T03:22:57+00:00",
+   "posted_history": [
+    "2026-07-07T03:22:57+00:00"
+   ],
+   "reopened": 0,
+   "title": "Visual Design Artist - Unpublished R&D Product (Contract)",
+   "url": "https://www.riotgames.com/en/work-with-us/job/8047592?gh_jid=8047592"
+  },
   "8049807": {
    "closed_at": "2026-11-14T10:56:25+00:00",
    "department": "",
@@ -1561,7 +1580,7 @@
    "url": "https://www.riotgames.com/en/work-with-us/job/8115072?gh_jid=8115072"
   },
   "8118847": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2525,14 +2544,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "staff ai data engineer hr systems @ los angeles, usa",
+   "fp": "staff software engineer hr systems @ los angeles, usa",
    "location": "Los Angeles, USA",
    "posted_at": "2026-10-05T21:37:38+00:00",
    "posted_history": [
     "2026-10-05T21:37:38+00:00"
    ],
    "reopened": 0,
-   "title": "Staff AI & Data Engineer, HR Systems",
+   "title": "Staff Software Engineer (AI), HR Systems",
    "url": "https://www.riotgames.com/en/work-with-us/job/8248055?gh_jid=8248055"
   },
   "8249604": {
@@ -2731,7 +2750,7 @@
    "url": "https://www.riotgames.com/en/work-with-us/job/8275279?gh_jid=8275279"
   },
   "8275281": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2866,7 +2885,7 @@
    "url": "https://www.riotgames.com/en/work-with-us/job/8279807?gh_jid=8279807"
   },
   "8279959": {
-   "closed_at": null,
+   "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4246,7 +4265,7 @@
    "url": "https://www.riotgames.com/en/work-with-us/job/8394988?gh_jid=8394988"
   },
   "8397811": {
-   "closed_at": "2026-11-30T14:28:40+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-23T13:40:09+00:00",
@@ -4256,7 +4275,7 @@
    "posted_history": [
     "2026-11-23T12:54:51+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Software Engineer - Riot Operations Center (SRE)",
    "url": "https://www.riotgames.com/en/work-with-us/job/8397811?gh_jid=8397811"
   },
@@ -4320,6 +4339,21 @@
    "title": "Organized Play Market Specialist, APAC (Contract)",
    "url": "https://www.riotgames.com/en/work-with-us/job/8403074?gh_jid=8403074"
   },
+  "8403098": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "motion graphics artist unpublished r d product @ guangzhou, china",
+   "location": "Guangzhou, China",
+   "posted_at": "2026-12-11T06:56:08+00:00",
+   "posted_history": [
+    "2026-12-11T06:56:08+00:00"
+   ],
+   "reopened": 0,
+   "title": "Motion Graphics Artist (Contract)  - Unpublished R&D Product",
+   "url": "https://www.riotgames.com/en/work-with-us/job/8403098?gh_jid=8403098"
+  },
   "8406822": {
    "closed_at": null,
    "department": "",
@@ -4349,6 +4383,21 @@
    "reopened": 0,
    "title": "Software Engineering Manager - Commerce Dublin",
    "url": "https://www.riotgames.com/en/work-with-us/job/8406825?gh_jid=8406825"
+  },
+  "8410913": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-11T20:08:02+00:00",
+   "fp": "senior technical artist rigging unpublished r d product @ shanghai, china",
+   "location": "Shanghai, China",
+   "posted_at": "2026-12-11T06:59:08+00:00",
+   "posted_history": [
+    "2026-12-11T06:59:08+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Technical Artist, Rigging - Unpublished R&D Product",
+   "url": "https://www.riotgames.com/en/work-with-us/job/8410913?gh_jid=8410913"
   },
   "8412221": {
    "closed_at": null,
