@@ -211,6 +211,10 @@
   {
    "date": "2026-12-11",
    "open": 550
+  },
+  {
+   "date": "2026-12-12",
+   "open": 551
   }
  ],
  "jobs": {
@@ -7715,7 +7719,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8306651?gh_jid=8306651"
   },
   "8311164": {
-   "closed_at": null,
+   "closed_at": "2026-12-12T18:56:33+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-23T08:50:35+00:00",
@@ -9710,7 +9714,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8386814?gh_jid=8386814"
   },
   "8387744": {
-   "closed_at": null,
+   "closed_at": "2026-12-12T18:56:33+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-07T14:13:44+00:00",
@@ -12109,6 +12113,21 @@
    "title": "Trust & Safety Legal Response Specialist",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8470305?gh_jid=8470305"
   },
+  "8472062": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-12T18:56:33+00:00",
+   "fp": "systems engineer @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-12T01:55:56+00:00",
+   "posted_history": [
+    "2026-12-12T01:55:56+00:00"
+   ],
+   "reopened": 0,
+   "title": "Systems Engineer",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8472062?gh_jid=8472062"
+  },
   "8472724": {
    "closed_at": null,
    "department": "",
@@ -12123,6 +12142,36 @@
    "reopened": 0,
    "title": "Senior Manager UK Public Policy",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8472724?gh_jid=8472724"
+  },
+  "8476086": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-12T18:56:33+00:00",
+   "fp": "senior systems engineer ai search @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-12T00:03:02+00:00",
+   "posted_history": [
+    "2026-12-12T00:03:02+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Systems Engineer, AI Search",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8476086?gh_jid=8476086"
+  },
+  "8477140": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-12T18:56:33+00:00",
+   "fp": "revenue operations support manager @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-11T20:30:59+00:00",
+   "posted_history": [
+    "2026-12-11T20:30:59+00:00"
+   ],
+   "reopened": 0,
+   "title": "Revenue Operations Support Manager",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8477140?gh_jid=8477140"
   }
  }
 }

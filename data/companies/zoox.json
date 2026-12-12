@@ -211,6 +211,10 @@
   {
    "date": "2026-12-11",
    "open": 256
+  },
+  {
+   "date": "2026-12-12",
+   "open": 259
   }
  ],
  "jobs": {
@@ -888,6 +892,21 @@
    "reopened": 0,
    "title": "Manufacturing Quality Supervisor",
    "url": "https://jobs.lever.co/zoox/1cdcccf4-3a29-4a24-8cdc-f476da8f4821"
+  },
+  "1d0b1e72-53a7-40a6-bd13-804fb5bcfdeb": {
+   "closed_at": null,
+   "department": "Robotaxi Operations",
+   "evergreen": false,
+   "first_seen": "2026-12-12T18:56:33+00:00",
+   "fp": "senior team lead readiness response @ houston, tx",
+   "location": "Houston, TX",
+   "posted_at": "2026-12-11T20:22:32+00:00",
+   "posted_history": [
+    "2026-12-11T20:22:32+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Team Lead, Readiness & Response (1st Shift)",
+   "url": "https://jobs.lever.co/zoox/1d0b1e72-53a7-40a6-bd13-804fb5bcfdeb"
   },
   "1d0b857f-cd93-4ba3-a9d2-a23721c4c97c": {
    "closed_at": "2026-12-10T18:56:55+00:00",
@@ -1594,6 +1613,21 @@
    "title": "Senior Staff Software Engineer - Perception & Sensing",
    "url": "https://jobs.lever.co/zoox/36377a76-8c8d-495c-abe4-82ebae3d6581"
   },
+  "363b7594-9506-40e9-9606-2b5fa1ca9970": {
+   "closed_at": null,
+   "department": "Robotaxi Operations",
+   "evergreen": false,
+   "first_seen": "2026-12-12T18:56:33+00:00",
+   "fp": "team lead vehicle operations @ houston, tx",
+   "location": "Houston, TX",
+   "posted_at": "2026-12-11T20:08:01+00:00",
+   "posted_history": [
+    "2026-12-11T20:08:01+00:00"
+   ],
+   "reopened": 0,
+   "title": "Team Lead, Vehicle Operations (2nd Shift)",
+   "url": "https://jobs.lever.co/zoox/363b7594-9506-40e9-9606-2b5fa1ca9970"
+  },
   "36be565f-6ee7-4fcc-bc81-3c61e0dc2469": {
    "closed_at": null,
    "department": "Software Platforms and Product",
@@ -1818,6 +1852,21 @@
    "reopened": 0,
    "title": "Embedded Software Engineer - Body Systems",
    "url": "https://jobs.lever.co/zoox/46c23963-2be1-4037-8f1a-ce87bdccde6d"
+  },
+  "480a59de-7db7-47df-834b-240ea8833cca": {
+   "closed_at": null,
+   "department": "Robotaxi Operations",
+   "evergreen": false,
+   "first_seen": "2026-12-12T18:56:33+00:00",
+   "fp": "team lead vehicle operations @ houston, tx",
+   "location": "Houston, TX",
+   "posted_at": "2026-12-11T20:18:00+00:00",
+   "posted_history": [
+    "2026-12-11T20:18:00+00:00"
+   ],
+   "reopened": 0,
+   "title": "Team Lead, Vehicle Operations (3rd Shift)",
+   "url": "https://jobs.lever.co/zoox/480a59de-7db7-47df-834b-240ea8833cca"
   },
   "48639085-6179-4a14-94c5-5b5ba027879c": {
    "closed_at": null,
@@ -2329,6 +2378,21 @@
    "title": "Senior Data Scientist",
    "url": "https://jobs.lever.co/zoox/62ba74a7-862e-4561-904b-075f3b4c8a7b"
   },
+  "631d12c7-b8fb-403d-9f5b-c2690a1c6a01": {
+   "closed_at": null,
+   "department": "Base Operations",
+   "evergreen": false,
+   "first_seen": "2026-12-12T18:56:33+00:00",
+   "fp": "senior team lead vehicle technicians @ houston, tx",
+   "location": "Houston, TX",
+   "posted_at": "2026-12-11T20:26:54+00:00",
+   "posted_history": [
+    "2026-12-11T20:26:54+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Team Lead, Vehicle Technicians (1st Shift)",
+   "url": "https://jobs.lever.co/zoox/631d12c7-b8fb-403d-9f5b-c2690a1c6a01"
+  },
   "6320b978-abf4-483b-a09f-bfba0c44c485": {
    "closed_at": null,
    "department": "Manufacturing Test & Diagnostics",
@@ -2379,14 +2443,14 @@
    "department": "Robotaxi Operations",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "manager city operations @ houston, tx",
+   "fp": "manager market operations @ houston, tx",
    "location": "Houston, TX",
    "posted_at": "2026-05-06T19:09:36+00:00",
    "posted_history": [
     "2026-05-06T19:09:36+00:00"
    ],
    "reopened": 0,
-   "title": "Manager, City Operations",
+   "title": "Manager, Market Operations",
    "url": "https://jobs.lever.co/zoox/6727ef94-9a4b-4275-95c1-863ba7723364"
   },
   "67982bee-811b-453b-8596-b53c13f7a78d": {
@@ -4070,7 +4134,7 @@
    "url": "https://jobs.lever.co/zoox/a8a99e08-ac9d-4cfd-98cb-50eae1e96675"
   },
   "a90cfd71-9434-4013-adf1-85111e5ce65f": {
-   "closed_at": null,
+   "closed_at": "2026-12-12T18:56:33+00:00",
    "department": "Vehicle Integration, Testing & Validation",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",

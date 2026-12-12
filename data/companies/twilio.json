@@ -211,6 +211,10 @@
   {
    "date": "2026-12-11",
    "open": 109
+  },
+  {
+   "date": "2026-12-12",
+   "open": 111
   }
  ],
  "jobs": {
@@ -1865,7 +1869,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8240288"
   },
   "8240487": {
-   "closed_at": null,
+   "closed_at": "2026-12-12T18:56:33+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-29T10:25:29+00:00",
@@ -3740,7 +3744,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8405801"
   },
   "8405803": {
-   "closed_at": null,
+   "closed_at": "2026-12-12T18:56:33+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
@@ -4458,6 +4462,66 @@
    "reopened": 0,
    "title": "Technical Account Manager 3",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8470840"
+  },
+  "8470849": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-12T18:56:33+00:00",
+   "fp": "software engineer @ remote - us",
+   "location": "Remote - US",
+   "posted_at": "2026-12-10T21:45:26+00:00",
+   "posted_history": [
+    "2026-12-10T21:45:26+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Engineer (L3)",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8470849"
+  },
+  "8476922": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-12T18:56:33+00:00",
+   "fp": "machine learning engineer l2 @ remote - us",
+   "location": "Remote - US",
+   "posted_at": "2026-12-12T15:27:33+00:00",
+   "posted_history": [
+    "2026-12-12T15:27:33+00:00"
+   ],
+   "reopened": 0,
+   "title": "Machine Learning Engineer L2",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8476922"
+  },
+  "8476924": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-12T18:56:33+00:00",
+   "fp": "software engineer @ remote - us",
+   "location": "Remote - US",
+   "posted_at": "2026-12-12T15:43:56+00:00",
+   "posted_history": [
+    "2026-12-12T15:43:56+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Engineer (L2)",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8476924"
+  },
+  "8476926": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-12T18:56:33+00:00",
+   "fp": "machine learning engineer l3 @ remote - us",
+   "location": "Remote - US",
+   "posted_at": "2026-12-12T15:38:35+00:00",
+   "posted_history": [
+    "2026-12-12T15:38:35+00:00"
+   ],
+   "reopened": 0,
+   "title": "Machine Learning Engineer L3",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8476926"
   }
  }
 }

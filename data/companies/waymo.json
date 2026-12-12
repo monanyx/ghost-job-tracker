@@ -211,6 +211,10 @@
   {
    "date": "2026-12-11",
    "open": 332
+  },
+  {
+   "date": "2026-12-12",
+   "open": 332
   }
  ],
  "jobs": {
@@ -785,7 +789,7 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=7456042"
   },
   "7456163": {
-   "closed_at": null,
+   "closed_at": "2026-12-12T18:56:33+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1625,18 +1629,18 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=7851742"
   },
   "7851972": {
-   "closed_at": "2026-12-03T03:08:35+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "autonomous vehicles ride hail market operations manager san francisco @ san francisco, ca usa",
+   "fp": "market operations lead autonomous vehicles ride hail @ san francisco, ca usa",
    "location": "San Francisco, CA USA",
    "posted_at": "2026-05-06T21:40:40+00:00",
    "posted_history": [
     "2026-05-06T21:40:40+00:00"
    ],
-   "reopened": 0,
-   "title": "Autonomous Vehicles (AVs), Ride-Hail Market Operations Manager - San Francisco",
+   "reopened": 1,
+   "title": "Market Operations Lead (General Manager) Autonomous Vehicles (AVs), Ride-Hail",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=7851972"
   },
   "7852964": {
@@ -2165,7 +2169,7 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=7991303"
   },
   "7991417": {
-   "closed_at": null,
+   "closed_at": "2026-12-12T18:56:33+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -7833,6 +7837,21 @@
    "reopened": 0,
    "title": "2027 Summer Intern, PhD, Driver Understanding and Evaluation, Large Model Evaluation",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8415223"
+  },
+  "8415403": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-12T18:56:33+00:00",
+   "fp": "penetration tester @ mountain view, ca, usa",
+   "location": "Mountain View, CA, USA",
+   "posted_at": "2026-12-11T21:51:03+00:00",
+   "posted_history": [
+    "2026-12-11T21:51:03+00:00"
+   ],
+   "reopened": 0,
+   "title": "Penetration Tester",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8415403"
   },
   "8418200": {
    "closed_at": null,

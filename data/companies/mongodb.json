@@ -211,6 +211,10 @@
   {
    "date": "2026-12-11",
    "open": 452
+  },
+  {
+   "date": "2026-12-12",
+   "open": 450
   }
  ],
  "jobs": {
@@ -7760,7 +7764,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8337727"
   },
   "8340799": {
-   "closed_at": null,
+   "closed_at": "2026-12-12T18:56:33+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-06T11:30:42+00:00",
@@ -9110,7 +9114,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8395701"
   },
   "8395822": {
-   "closed_at": null,
+   "closed_at": "2026-12-12T18:56:33+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-20T12:11:54+00:00",
@@ -9234,14 +9238,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-11T20:08:02+00:00",
-   "fp": "senior product manager @ new york city; united states",
+   "fp": "senior product manager analytics engine @ new york city; united states",
    "location": "New York City; United States",
    "posted_at": "2026-12-11T04:49:16+00:00",
    "posted_history": [
     "2026-12-11T04:49:16+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Product Manager",
+   "title": "Senior Product Manager, Analytics Engine",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8398697"
   },
   "8398699": {
@@ -9249,14 +9253,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-11T20:08:02+00:00",
-   "fp": "senior product manager @ montreal; quebec; toronto",
+   "fp": "senior product manager analytics engine @ montreal; quebec; toronto",
    "location": "Montreal; Quebec; Toronto",
    "posted_at": "2026-12-11T04:49:20+00:00",
    "posted_history": [
     "2026-12-11T04:49:20+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Product Manager",
+   "title": "Senior Product Manager, Analytics Engine",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8398699"
   },
   "8399041": {
@@ -10640,7 +10644,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8457358"
   },
   "8457368": {
-   "closed_at": null,
+   "closed_at": "2026-12-12T18:56:33+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-11T20:08:02+00:00",
@@ -11178,6 +11182,21 @@
    "reopened": 0,
    "title": "Receptionist",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8473572"
+  },
+  "8477445": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-12T18:56:33+00:00",
+   "fp": "associate recruiter @ united states",
+   "location": "United States",
+   "posted_at": "2026-12-11T20:37:56+00:00",
+   "posted_history": [
+    "2026-12-11T20:37:56+00:00"
+   ],
+   "reopened": 0,
+   "title": "Associate Recruiter",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8477445"
   }
  }
 }

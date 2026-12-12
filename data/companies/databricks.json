@@ -211,6 +211,10 @@
   {
    "date": "2026-12-11",
    "open": 808
+  },
+  {
+   "date": "2026-12-12",
+   "open": 802
   }
  ],
  "jobs": {
@@ -1760,7 +1764,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7827370002"
   },
   "7839474002": {
-   "closed_at": "2026-12-11T20:08:02+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1770,7 +1774,7 @@
    "posted_history": [
     "2025-01-30T17:51:59+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Sr Designated Support Engineer",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7839474002"
   },
@@ -3729,8 +3733,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "sr forward deployed engineer healthcare life sciences @ new york city, new york",
-   "location": "New York City, New York",
+   "fp": "sr forward deployed engineer healthcare life sciences @ united states",
+   "location": "United States",
    "posted_at": "2026-03-06T15:13:30+00:00",
    "posted_history": [
     "2026-03-06T15:13:30+00:00"
@@ -5015,7 +5019,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8469396002"
   },
   "8470847002": {
-   "closed_at": null,
+   "closed_at": "2026-12-12T18:56:33+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5420,7 +5424,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8493857002"
   },
   "8494142002": {
-   "closed_at": null,
+   "closed_at": "2026-12-12T18:56:33+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5435,7 +5439,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8494142002"
   },
   "8494143002": {
-   "closed_at": null,
+   "closed_at": "2026-12-12T18:56:33+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5450,7 +5454,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8494143002"
   },
   "8494144002": {
-   "closed_at": null,
+   "closed_at": "2026-12-12T18:56:33+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5465,7 +5469,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8494144002"
   },
   "8494145002": {
-   "closed_at": null,
+   "closed_at": "2026-12-12T18:56:33+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5480,7 +5484,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8494145002"
   },
   "8494146002": {
-   "closed_at": null,
+   "closed_at": "2026-12-12T18:56:33+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5495,7 +5499,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8494146002"
   },
   "8494148002": {
-   "closed_at": null,
+   "closed_at": "2026-12-12T18:56:33+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -11075,7 +11079,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8739474002"
   },
   "8739484002": {
-   "closed_at": null,
+   "closed_at": "2026-12-12T18:56:33+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -19068,6 +19072,21 @@
    "reopened": 0,
    "title": "Strategic Account Executive, Financial Services",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8975994002"
+  },
+  "8977380002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-12T18:56:33+00:00",
+   "fp": "geo core account executive gaming @ united states",
+   "location": "United States",
+   "posted_at": "2026-12-11T20:08:22+00:00",
+   "posted_history": [
+    "2026-12-11T20:08:22+00:00"
+   ],
+   "reopened": 0,
+   "title": "Geo Core Account Executive- Gaming",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8977380002"
   },
   "8977871002": {
    "closed_at": null,

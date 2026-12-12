@@ -211,6 +211,10 @@
   {
    "date": "2026-12-11",
    "open": 144
+  },
+  {
+   "date": "2026-12-12",
+   "open": 147
   }
  ],
  "jobs": {
@@ -4494,8 +4498,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
-   "fp": "counsel corporate m a @ dallas, tx; houston, tx",
-   "location": "Dallas, TX; Houston, TX",
+   "fp": "counsel corporate m a @ houston, tx",
+   "location": "Houston, TX",
    "posted_at": "2026-12-01T01:38:43+00:00",
    "posted_history": [
     "2026-12-01T01:38:43+00:00"
@@ -4524,8 +4528,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
-   "fp": "associate counsel corporate @ dallas, tx; houston, tx",
-   "location": "Dallas, TX; Houston, TX",
+   "fp": "associate counsel corporate @ dallas, tx",
+   "location": "Dallas, TX",
    "posted_at": "2026-12-01T01:34:28+00:00",
    "posted_history": [
     "2026-12-01T01:34:28+00:00"
@@ -4864,6 +4868,21 @@
    "title": "Data Engineer, Safety & Customer Care",
    "url": "https://app.careerpuck.com/job-board/lyft/job/8979257002?gh_jid=8979257002"
   },
+  "8982327002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-12T18:56:33+00:00",
+   "fp": "data scientist causal inference offerings @ toronto, canada",
+   "location": "Toronto, Canada",
+   "posted_at": "2026-12-11T21:08:08+00:00",
+   "posted_history": [
+    "2026-12-11T21:08:08+00:00"
+   ],
+   "reopened": 0,
+   "title": "Data Scientist, Causal Inference - Offerings",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8982327002?gh_jid=8982327002"
+  },
   "8982329002": {
    "closed_at": null,
    "department": "",
@@ -4893,6 +4912,36 @@
    "reopened": 0,
    "title": "Senior Software Engineer, iOS",
    "url": "https://app.careerpuck.com/job-board/lyft/job/8982342002?gh_jid=8982342002"
+  },
+  "8984324002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-12T18:56:33+00:00",
+   "fp": "counsel corporate m a @ dallas, tx",
+   "location": "Dallas, TX",
+   "posted_at": "2026-12-12T01:50:46+00:00",
+   "posted_history": [
+    "2026-12-12T01:50:46+00:00"
+   ],
+   "reopened": 0,
+   "title": "Counsel, Corporate M&A",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8984324002?gh_jid=8984324002"
+  },
+  "8984326002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-12T18:56:33+00:00",
+   "fp": "associate counsel corporate @ houston, tx",
+   "location": "Houston, TX",
+   "posted_at": "2026-12-12T01:55:39+00:00",
+   "posted_history": [
+    "2026-12-12T01:55:39+00:00"
+   ],
+   "reopened": 0,
+   "title": "Associate Counsel, Corporate",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8984326002?gh_jid=8984326002"
   }
  }
 }

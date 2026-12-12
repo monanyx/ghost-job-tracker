@@ -211,6 +211,10 @@
   {
    "date": "2026-12-11",
    "open": 83
+  },
+  {
+   "date": "2026-12-12",
+   "open": 84
   }
  ],
  "jobs": {
@@ -324,19 +328,20 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/084978b8-b63d-4c61-8a15-362da4348ef4"
   },
   "09936411-899b-466d-aae7-54f6873caea0": {
-   "closed_at": "2026-12-11T20:08:02+00:00",
+   "closed_at": null,
    "department": "Revenue",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
    "fp": "partner manager public sector partnerships @ remote",
    "location": "Remote",
-   "posted_at": "2026-12-01T15:25:23+00:00",
+   "posted_at": "2026-12-11T20:17:09+00:00",
    "posted_history": [
     "2026-10-12T07:46:40+00:00",
     "2026-11-18T16:01:33+00:00",
-    "2026-12-01T15:25:23+00:00"
+    "2026-12-01T15:25:23+00:00",
+    "2026-12-11T20:17:09+00:00"
    ],
-   "reopened": 2,
+   "reopened": 3,
    "title": "Partner Manager - Public Sector Partnerships",
    "url": "https://jobs.ashbyhq.com/ElevenLabs/09936411-899b-466d-aae7-54f6873caea0"
   },
@@ -757,19 +762,20 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/277de6ad-3db5-4b96-afb5-cec3d797e788"
   },
   "27e92957-374f-409a-b787-166b10e0f042": {
-   "closed_at": "2026-12-11T20:08:02+00:00",
+   "closed_at": null,
    "department": "Revenue",
    "evergreen": false,
    "first_seen": "2026-10-27T09:20:56+00:00",
    "fp": "hyperscaler systems integrator partner manager @ remote",
    "location": "Remote",
-   "posted_at": "2026-12-01T15:24:56+00:00",
+   "posted_at": "2026-12-11T20:17:27+00:00",
    "posted_history": [
     "2026-10-26T16:41:08+00:00",
     "2026-11-17T23:03:35+00:00",
-    "2026-12-01T15:24:56+00:00"
+    "2026-12-01T15:24:56+00:00",
+    "2026-12-11T20:17:27+00:00"
    ],
-   "reopened": 2,
+   "reopened": 3,
    "title": "Hyperscaler & Systems Integrator Partner Manager (North America)",
    "url": "https://jobs.ashbyhq.com/ElevenLabs/27e92957-374f-409a-b787-166b10e0f042"
   },
@@ -3265,7 +3271,7 @@
    "url": "https://jobs.ashbyhq.com/elevenlabs/d1caf988-ab4a-4b72-9ed9-d18e986fb7f1"
   },
   "d2443707-b19e-49c2-b2ec-de0c4c889089": {
-   "closed_at": null,
+   "closed_at": "2026-12-12T18:56:33+00:00",
    "department": "Operations",
    "evergreen": false,
    "first_seen": "2026-11-03T11:21:29+00:00",

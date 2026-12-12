@@ -211,6 +211,10 @@
   {
    "date": "2026-12-11",
    "open": 188
+  },
+  {
+   "date": "2026-12-12",
+   "open": 188
   }
  ],
  "jobs": {
@@ -3875,7 +3879,7 @@
    "url": "https://boards.greenhouse.io/robinhood/jobs/8374634?t=gh_src=&gh_jid=8374634"
   },
   "8375545": {
-   "closed_at": null,
+   "closed_at": "2026-12-12T18:56:33+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-26T13:10:16+00:00",
@@ -4175,7 +4179,7 @@
    "url": "https://boards.greenhouse.io/robinhood/jobs/8404511?t=gh_src=&gh_jid=8404511"
   },
   "8406591": {
-   "closed_at": null,
+   "closed_at": "2026-12-12T18:56:33+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-03T03:08:35+00:00",
@@ -4609,6 +4613,21 @@
    "title": "Investor Relations, Senior Manager",
    "url": "https://boards.greenhouse.io/robinhood/jobs/8447883?t=gh_src=&gh_jid=8447883"
   },
+  "8448776": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-12T18:56:33+00:00",
+   "fp": "finance strategy manager @ chicago, il; menlo park, ca; new york, ny; washington, dc",
+   "location": "Chicago, IL; Menlo Park, CA; New York, NY; Washington, DC",
+   "posted_at": "2026-12-11T21:13:14+00:00",
+   "posted_history": [
+    "2026-12-11T21:13:14+00:00"
+   ],
+   "reopened": 0,
+   "title": "Finance & Strategy Manager",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8448776?t=gh_src=&gh_jid=8448776"
+  },
   "8457531": {
    "closed_at": null,
    "department": "",
@@ -4728,6 +4747,21 @@
    "reopened": 0,
    "title": "Director of Engineering, Infrastructure",
    "url": "https://boards.greenhouse.io/robinhood/jobs/8474035?t=gh_src=&gh_jid=8474035"
+  },
+  "8475675": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-12T18:56:33+00:00",
+   "fp": "financial reporting intern @ menlo park, ca",
+   "location": "Menlo Park, CA",
+   "posted_at": "2026-12-11T23:52:12+00:00",
+   "posted_history": [
+    "2026-12-11T23:52:12+00:00"
+   ],
+   "reopened": 0,
+   "title": "Financial Reporting Intern (Summer 2027)",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8475675?t=gh_src=&gh_jid=8475675"
   }
  }
 }

@@ -211,9 +211,28 @@
   {
    "date": "2026-12-11",
    "open": 400
+  },
+  {
+   "date": "2026-12-12",
+   "open": 401
   }
  ],
  "jobs": {
+  "3547547": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-12T18:56:33+00:00",
+   "fp": "shift lead harbor gateway south @ torrance, ca",
+   "location": "Torrance, CA",
+   "posted_at": "2021-10-06T19:44:01+00:00",
+   "posted_history": [
+    "2021-10-06T19:44:01+00:00"
+   ],
+   "reopened": 0,
+   "title": "Shift Lead - Harbor Gateway South",
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/3547547"
+  },
   "3623888": {
    "closed_at": null,
    "department": "",
@@ -1340,7 +1359,7 @@
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7166448"
   },
   "7176076": {
-   "closed_at": null,
+   "closed_at": "2026-12-12T18:56:33+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
@@ -5570,7 +5589,7 @@
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8197734"
   },
   "8197854": {
-   "closed_at": null,
+   "closed_at": "2026-12-12T18:56:33+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6545,7 +6564,7 @@
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8238172"
   },
   "8238312": {
-   "closed_at": "2026-12-09T17:22:39+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-23T08:50:35+00:00",
@@ -6555,7 +6574,7 @@
    "posted_history": [
     "2026-09-28T21:31:16+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Insurance Claims Supervisor",
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8238312"
   },
@@ -10404,14 +10423,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
-   "fp": "sales engineer @ portland, or; salt lake city, ut; phoenix, az; dallas, tx; minneapolis, mn; atlanta, ga; raleigh, nc; charlotte, nc; tampa, fl; detroit, mi",
+   "fp": "sales engineer smb ads sales @ portland, or; salt lake city, ut; phoenix, az; dallas, tx; minneapolis, mn; atlanta, ga; raleigh, nc; charlotte, nc; tampa, fl; detroit, mi",
    "location": "Portland, OR; Salt Lake City, UT; Phoenix, AZ; Dallas, TX; Minneapolis, MN; Atlanta, GA; Raleigh, NC; Charlotte, NC; Tampa, FL; Detroit, MI",
    "posted_at": "2026-12-09T06:54:57+00:00",
    "posted_history": [
     "2026-12-09T06:54:57+00:00"
    ],
    "reopened": 0,
-   "title": "Sales Engineer",
+   "title": "Sales Engineer, SMB Ads Sales",
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8465402"
   },
   "8467172": {
@@ -10479,8 +10498,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-10T18:56:55+00:00",
-   "fp": "senior product counsel dasher logistics @ san francisco, ca; los angeles, ca; seattle, wa; new york, ny; chicago, il;",
-   "location": "San Francisco, CA; Los Angeles, CA; Seattle, WA; New York, NY; Chicago, IL; ",
+   "fp": "senior product counsel dasher logistics @ san francisco, ca; los angeles, ca; seattle, wa; new york, ny; chicago, il; united states - remote",
+   "location": "San Francisco, CA; Los Angeles, CA; Seattle, WA; New York, NY; Chicago, IL; United States - Remote",
    "posted_at": "2026-12-10T13:44:56+00:00",
    "posted_history": [
     "2026-12-10T13:44:56+00:00"
@@ -10593,6 +10612,21 @@
    "reopened": 0,
    "title": "Supervisor, MXO  Drive Support (Mid Shift)",
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8476585"
+  },
+  "8476738": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-12T18:56:33+00:00",
+   "fp": "manager local markets growth @ boston, ma; new york, ny; philadelphia, pa; washington, dc",
+   "location": "Boston, MA; New York, NY; Philadelphia, PA; Washington, DC",
+   "posted_at": "2026-12-11T20:18:48+00:00",
+   "posted_history": [
+    "2026-12-11T20:18:48+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manager, Local Markets Growth",
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8476738"
   }
  }
 }

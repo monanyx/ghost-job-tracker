@@ -211,6 +211,10 @@
   {
    "date": "2026-12-11",
    "open": 228
+  },
+  {
+   "date": "2026-12-12",
+   "open": 229
   }
  ],
  "jobs": {
@@ -1158,6 +1162,21 @@
    "reopened": 0,
    "title": "Staff Professional Services Operations Manager",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8691770002"
+  },
+  "8691859002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-12T18:56:33+00:00",
+   "fp": "manager customer success @ remote, united states",
+   "location": "Remote, United States",
+   "posted_at": "2026-08-14T19:47:52+00:00",
+   "posted_history": [
+    "2026-08-14T19:47:52+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manager, Customer Success",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8691859002"
   },
   "8692874002": {
    "closed_at": null,
@@ -5300,7 +5319,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8930224002"
   },
   "8931179002": {
-   "closed_at": null,
+   "closed_at": "2026-12-12T18:56:33+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-07T10:41:11+00:00",
@@ -6783,6 +6802,21 @@
    "reopened": 0,
    "title": "Quality Assurance Engineer",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8970804002"
+  },
+  "8971670002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-12T18:56:33+00:00",
+   "fp": "solutions architect latam @ remote, brazil",
+   "location": "Remote, Brazil",
+   "posted_at": "2026-12-11T22:07:03+00:00",
+   "posted_history": [
+    "2026-12-11T22:07:03+00:00"
+   ],
+   "reopened": 0,
+   "title": "Solutions Architect, LATAM",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8971670002"
   },
   "8972492002": {
    "closed_at": null,

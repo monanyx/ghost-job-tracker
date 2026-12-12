@@ -211,6 +211,10 @@
   {
    "date": "2026-12-11",
    "open": 177
+  },
+  {
+   "date": "2026-12-12",
+   "open": 179
   }
  ],
  "jobs": {
@@ -2060,7 +2064,7 @@
    "url": "https://careers.airbnb.com/positions/8207095?gh_jid=8207095"
   },
   "8207342": {
-   "closed_at": "2026-11-20T12:11:54+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-21T08:53:29+00:00",
@@ -2070,7 +2074,7 @@
    "posted_history": [
     "2026-09-16T11:21:45+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Senior Business Operations and Growth Lead",
    "url": "https://careers.airbnb.com/positions/8207342?gh_jid=8207342"
   },
@@ -6153,6 +6157,21 @@
    "reopened": 0,
    "title": "Staff Client Platform Engineer, Tech Foundations",
    "url": "https://careers.airbnb.com/positions/8469738?gh_jid=8469738"
+  },
+  "8474317": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-12T18:56:33+00:00",
+   "fp": "manager engineering tech foundations @ san francisco, ca",
+   "location": "San Francisco, CA",
+   "posted_at": "2026-12-11T22:05:03+00:00",
+   "posted_history": [
+    "2026-12-11T22:05:03+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manager, Engineering - Tech Foundations",
+   "url": "https://careers.airbnb.com/positions/8474317?gh_jid=8474317"
   },
   "8476108": {
    "closed_at": null,

@@ -211,6 +211,10 @@
   {
    "date": "2026-12-11",
    "open": 193
+  },
+  {
+   "date": "2026-12-12",
+   "open": 196
   }
  ],
  "jobs": {
@@ -2330,7 +2334,7 @@
    "url": "https://www.riotgames.com/en/work-with-us/job/8222066?gh_jid=8222066"
   },
   "8224653": {
-   "closed_at": null,
+   "closed_at": "2026-12-12T18:56:33+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3110,7 +3114,7 @@
    "url": "https://www.riotgames.com/en/work-with-us/job/8302215?gh_jid=8302215"
   },
   "8302239": {
-   "closed_at": "2026-12-09T17:22:39+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-22T08:55:54+00:00",
@@ -3120,7 +3124,7 @@
    "posted_history": [
     "2026-10-21T22:55:48+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Manager, Software Engineering - VALORANT, Player Dynamics",
    "url": "https://www.riotgames.com/en/work-with-us/job/8302239?gh_jid=8302239"
   },
@@ -4519,6 +4523,36 @@
    "title": "Principal Business Strategist - Central Technology, Anti-Cheat",
    "url": "https://www.riotgames.com/en/work-with-us/job/8440473?gh_jid=8440473"
   },
+  "8440571": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-12T18:56:33+00:00",
+   "fp": "staff software engineer backend unpublished r d product @ los angeles, usa; mercer island, usa",
+   "location": "Los Angeles, USA; Mercer Island, USA",
+   "posted_at": "2026-12-12T02:42:15+00:00",
+   "posted_history": [
+    "2026-12-12T02:42:15+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Software Engineer, Backend - Unpublished R&D Product",
+   "url": "https://www.riotgames.com/en/work-with-us/job/8440571?gh_jid=8440571"
+  },
+  "8440605": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-12T18:56:33+00:00",
+   "fp": "staff software engineer full stack unpublished r d product @ los angeles, usa; mercer island, usa",
+   "location": "Los Angeles, USA; Mercer Island, USA",
+   "posted_at": "2026-12-12T02:41:54+00:00",
+   "posted_history": [
+    "2026-12-12T02:41:54+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Software Engineer, Full Stack - Unpublished R&D Product",
+   "url": "https://www.riotgames.com/en/work-with-us/job/8440605?gh_jid=8440605"
+  },
   "8461106": {
    "closed_at": null,
    "department": "",
@@ -4548,6 +4582,21 @@
    "reopened": 0,
    "title": "Senior Game Designer, Level - Unpublished R&D Product",
    "url": "https://www.riotgames.com/en/work-with-us/job/8469680?gh_jid=8469680"
+  },
+  "8471352": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-12T18:56:33+00:00",
+   "fp": "senior game producer league of legends champion content @ los angeles, usa",
+   "location": "Los Angeles, USA",
+   "posted_at": "2026-12-11T20:28:54+00:00",
+   "posted_history": [
+    "2026-12-11T20:28:54+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Game Producer – League of Legends, Champion Content",
+   "url": "https://www.riotgames.com/en/work-with-us/job/8471352?gh_jid=8471352"
   }
  }
 }

@@ -211,6 +211,10 @@
   {
    "date": "2026-12-11",
    "open": 85
+  },
+  {
+   "date": "2026-12-12",
+   "open": 85
   }
  ],
  "jobs": {
@@ -260,18 +264,18 @@
    "url": "https://job-boards.greenhouse.io/gusto/jobs/7254336"
   },
   "7283301": {
-   "closed_at": "2026-11-24T14:17:17+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "senior manager head of sales data science analytics @ denver, co - hybrid; new york, ny - hybrid; san francisco, ca - hybrid",
+   "fp": "head of sales data science analytics @ denver, co - hybrid; new york, ny - hybrid; san francisco, ca - hybrid",
    "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
    "posted_at": "2025-09-30T19:03:09+00:00",
    "posted_history": [
     "2025-09-30T19:03:09+00:00"
    ],
-   "reopened": 0,
-   "title": "Senior Manager, Head of Sales Data Science & Analytics",
+   "reopened": 1,
+   "title": "Head of Sales Data Science & Analytics",
    "url": "https://job-boards.greenhouse.io/gusto/jobs/7283301"
   },
   "7357545": {
@@ -813,6 +817,21 @@
    "reopened": 0,
    "title": "Staff Software Engineer, HR Experience",
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8039525"
+  },
+  "8039553": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-12T18:56:33+00:00",
+   "fp": "revenue data scientist @ denver, co - hybrid; new york, ny - hybrid; san francisco, ca - hybrid",
+   "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
+   "posted_at": "2026-12-11T21:24:35+00:00",
+   "posted_history": [
+    "2026-12-11T21:24:35+00:00"
+   ],
+   "reopened": 0,
+   "title": "Revenue Data Scientist",
+   "url": "https://job-boards.greenhouse.io/gusto/jobs/8039553"
   },
   "8040766": {
    "closed_at": "2026-10-28T10:01:46+00:00",
@@ -1389,8 +1408,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-22T08:55:54+00:00",
-   "fp": "premier account partner @ atlanta, ga - remote; denver, co - hybrid",
-   "location": "Atlanta, GA - Remote; Denver, CO - Hybrid",
+   "fp": "premier account partner @ atlanta, ga - hybrid; denver, co - hybrid",
+   "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid",
    "posted_at": "2026-09-15T21:58:37+00:00",
    "posted_history": [
     "2026-09-15T21:58:37+00:00"
@@ -2090,7 +2109,7 @@
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8282421"
   },
   "8293217": {
-   "closed_at": null,
+   "closed_at": "2026-12-12T18:56:33+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2300,7 +2319,7 @@
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8351963"
   },
   "8353774": {
-   "closed_at": null,
+   "closed_at": "2026-12-12T18:56:33+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-05T11:30:12+00:00",

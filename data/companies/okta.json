@@ -211,6 +211,10 @@
   {
    "date": "2026-12-11",
    "open": 343
+  },
+  {
+   "date": "2026-12-12",
+   "open": 343
   }
  ],
  "jobs": {
@@ -2480,19 +2484,19 @@
    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8087739"
   },
   "8088417": {
-   "closed_at": "2026-11-04T11:35:04+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "corporate counsel u s federal defense and national security compliance @ washington, dc",
-   "location": "Washington, DC",
+   "fp": "corporate counsel u s federal defense and national security compliance @ washington d.c.",
+   "location": "Washington D.C.",
    "posted_at": "2026-07-28T17:14:55+00:00",
    "posted_history": [
     "2026-07-28T17:14:55+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Corporate Counsel, U.S. Federal,  Defense and National Security Compliance",
-   "url": "https://www.okta.com/company/careers/opportunity/8088417?gh_jid=8088417"
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8088417"
   },
   "8088491": {
    "closed_at": "2026-11-12T11:51:19+00:00",
@@ -6920,7 +6924,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/8289127?gh_jid=8289127"
   },
   "8289576": {
-   "closed_at": null,
+   "closed_at": "2026-12-12T18:56:33+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -7085,7 +7089,7 @@
    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8289887"
   },
   "8289910": {
-   "closed_at": "2026-12-10T18:56:55+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -7095,9 +7099,9 @@
    "posted_history": [
     "2026-10-16T19:18:11+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Strategic Account Executive, Auth0",
-   "url": "https://www.okta.com/company/careers/opportunity/8289910?gh_jid=8289910"
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8289910"
   },
   "8289915": {
    "closed_at": "2026-11-18T12:16:07+00:00",
@@ -7460,7 +7464,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/8304001?gh_jid=8304001"
   },
   "8304288": {
-   "closed_at": null,
+   "closed_at": "2026-12-12T18:56:33+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-22T08:55:54+00:00",
@@ -7670,7 +7674,7 @@
    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8312752"
   },
   "8314196": {
-   "closed_at": null,
+   "closed_at": "2026-12-12T18:56:33+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
@@ -8315,7 +8319,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/8349784?gh_jid=8349784"
   },
   "8350336": {
-   "closed_at": null,
+   "closed_at": "2026-12-12T18:56:33+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-04T11:35:04+00:00",
@@ -10443,6 +10447,36 @@
    "reopened": 0,
    "title": "Staff Site Reliability Engineer",
    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8464418"
+  },
+  "8464946": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-12T18:56:33+00:00",
+   "fp": "regional alliance manager mexico @ mexico remote",
+   "location": "Mexico Remote",
+   "posted_at": "2026-12-11T22:48:19+00:00",
+   "posted_history": [
+    "2026-12-11T22:48:19+00:00"
+   ],
+   "reopened": 0,
+   "title": "Regional Alliance Manager, Mexico",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8464946"
+  },
+  "8465389": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-12T18:56:33+00:00",
+   "fp": "regional alliance manager brazil @ s.amer",
+   "location": "S.AMER",
+   "posted_at": "2026-12-11T22:49:28+00:00",
+   "posted_history": [
+    "2026-12-11T22:49:28+00:00"
+   ],
+   "reopened": 0,
+   "title": "Regional Alliance Manager, Brazil",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8465389"
   },
   "8465834": {
    "closed_at": null,
