@@ -215,6 +215,10 @@
   {
    "date": "2026-12-12",
    "open": 84
+  },
+  {
+   "date": "2026-12-13",
+   "open": 83
   }
  ],
  "jobs": {
@@ -1451,7 +1455,7 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/5db6aeaa-1074-41cd-8f2c-10ccfac73918"
   },
   "5e003193-3e64-400f-ad97-ec43e5152d2e": {
-   "closed_at": null,
+   "closed_at": "2026-12-13T18:28:34+00:00",
    "department": "Growth",
    "evergreen": false,
    "first_seen": "2026-11-14T10:56:25+00:00",

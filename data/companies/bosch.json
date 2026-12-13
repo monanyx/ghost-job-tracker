@@ -215,6 +215,10 @@
   {
    "date": "2026-12-12",
    "open": 3000
+  },
+  {
+   "date": "2026-12-13",
+   "open": 3000
   }
  ],
  "jobs": {
@@ -27039,7 +27043,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000153041729"
   },
   "744000153058963": {
-   "closed_at": null,
+   "closed_at": "2026-12-13T18:28:34+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -27054,7 +27058,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000153058963"
   },
   "744000153086539": {
-   "closed_at": null,
+   "closed_at": "2026-12-13T18:28:34+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -75024,7 +75028,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161043692"
   },
   "744000161044359": {
-   "closed_at": null,
+   "closed_at": "2026-12-13T18:28:34+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-11T11:27:30+00:00",
@@ -95199,7 +95203,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163835629"
   },
   "744000163836973": {
-   "closed_at": null,
+   "closed_at": "2026-12-13T18:28:34+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-26T13:10:16+00:00",
@@ -105414,7 +105418,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165328699"
   },
   "744000165342679": {
-   "closed_at": null,
+   "closed_at": "2026-12-13T18:28:34+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-05T12:38:14+00:00",
@@ -112869,7 +112873,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166504779"
   },
   "744000166512389": {
-   "closed_at": null,
+   "closed_at": "2026-12-13T18:28:34+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-10T18:56:55+00:00",
@@ -114622,6 +114626,96 @@
    "reopened": 0,
    "title": "Engineering Specialist I-II (depending on exp) C shift, Sunday- Tuesday, every other Saturday 6pm-6am",
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166757109"
+  },
+  "744000166814409": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-13T18:28:34+00:00",
+   "fp": "coordinador de log stica @ juarez, chihuahua, mexico",
+   "location": "Juarez, CHIHUAHUA, Mexico",
+   "posted_at": "2026-12-13T04:00:17+00:00",
+   "posted_history": [
+    "2026-12-13T04:00:17+00:00"
+   ],
+   "reopened": 0,
+   "title": "Coordinador de Logística (Materia Prima)",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166814409"
+  },
+  "744000166828218": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-13T18:28:34+00:00",
+   "fp": "system test engineer electrification @ coimbatore, , india",
+   "location": "coimbatore, , India",
+   "posted_at": "2026-12-13T18:12:11+00:00",
+   "posted_history": [
+    "2026-12-13T18:12:11+00:00"
+   ],
+   "reopened": 0,
+   "title": "System test Engineer Electrification",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166828218"
+  },
+  "744000166828258": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-13T18:28:34+00:00",
+   "fp": "sw tools architect alm engineering tool chain @ bangalore, , india",
+   "location": "bangalore, , India",
+   "posted_at": "2026-12-13T18:14:22+00:00",
+   "posted_history": [
+    "2026-12-13T18:14:22+00:00"
+   ],
+   "reopened": 0,
+   "title": "SW Tools Architect - ALM & Engineering tool chain",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166828258"
+  },
+  "744000166828308": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-13T18:28:34+00:00",
+   "fp": "architect microcontroller soc hardware application development @ bengaluru, , india",
+   "location": "bengaluru, , India",
+   "posted_at": "2026-12-13T18:17:42+00:00",
+   "posted_history": [
+    "2026-12-13T18:17:42+00:00"
+   ],
+   "reopened": 0,
+   "title": "Architect Microcontroller/SoC hardware application development",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166828308"
+  },
+  "744000166828398": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-13T18:28:34+00:00",
+   "fp": "backend developer @ bengaluru, , india",
+   "location": "bengaluru, , India",
+   "posted_at": "2026-12-13T18:20:50+00:00",
+   "posted_history": [
+    "2026-12-13T18:20:50+00:00"
+   ],
+   "reopened": 0,
+   "title": "Backend Developer (FastAPI, Python, AWS, MongoDB)",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166828398"
+  },
+  "744000166828438": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-13T18:28:34+00:00",
+   "fp": "machine learning engineer @ bengaluru, , india",
+   "location": "bengaluru, , India",
+   "posted_at": "2026-12-13T18:22:11+00:00",
+   "posted_history": [
+    "2026-12-13T18:22:11+00:00"
+   ],
+   "reopened": 0,
+   "title": "Machine Learning Engineer",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166828438"
   }
  }
 }

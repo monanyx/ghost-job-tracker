@@ -215,6 +215,10 @@
   {
    "date": "2026-12-12",
    "open": 66
+  },
+  {
+   "date": "2026-12-13",
+   "open": 65
   }
  ],
  "jobs": {
@@ -1179,7 +1183,7 @@
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8212919"
   },
   "8213285": {
-   "closed_at": null,
+   "closed_at": "2026-12-13T18:28:34+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-30T14:28:40+00:00",

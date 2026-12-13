@@ -215,6 +215,10 @@
   {
    "date": "2026-12-12",
    "open": 188
+  },
+  {
+   "date": "2026-12-13",
+   "open": 187
   }
  ],
  "jobs": {
@@ -1719,7 +1723,7 @@
    "url": "https://boards.greenhouse.io/robinhood/jobs/8180757?t=gh_src=&gh_jid=8180757"
   },
   "8186166": {
-   "closed_at": null,
+   "closed_at": "2026-12-13T18:28:34+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",

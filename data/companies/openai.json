@@ -215,6 +215,10 @@
   {
    "date": "2026-12-12",
    "open": 905
+  },
+  {
+   "date": "2026-12-13",
+   "open": 904
   }
  ],
  "jobs": {
@@ -670,7 +674,7 @@
    "url": "https://jobs.ashbyhq.com/openai/079ba35a-b4fa-42a3-92bb-dc31de99d9e3"
   },
   "07a194d1-c682-4159-90a7-d203caf0b9f1": {
-   "closed_at": null,
+   "closed_at": "2026-12-13T18:28:34+00:00",
    "department": "XYZ - Exec",
    "evergreen": false,
    "first_seen": "2026-12-12T18:56:33+00:00",
