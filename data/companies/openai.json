@@ -219,6 +219,10 @@
   {
    "date": "2026-12-13",
    "open": 904
+  },
+  {
+   "date": "2026-12-14",
+   "open": 902
   }
  ],
  "jobs": {
@@ -527,14 +531,14 @@
    "department": "Research",
    "evergreen": false,
    "first_seen": "2026-11-21T11:47:59+00:00",
-   "fp": "researcher cyber safety training @ san francisco",
+   "fp": "researcher safety training frontier risks and robustness @ san francisco",
    "location": "San Francisco",
    "posted_at": "2026-11-21T00:40:42+00:00",
    "posted_history": [
     "2026-11-21T00:40:42+00:00"
    ],
    "reopened": 0,
-   "title": "Researcher, Cyber Safety Training",
+   "title": "Researcher, Safety Training - Frontier Risks and Robustness",
    "url": "https://jobs.ashbyhq.com/openai/0503a31f-5550-44e8-bec3-99b493532000"
   },
   "05223b5a-5ff1-4fe7-9f97-4ef7fc68b8ef": {
@@ -1005,7 +1009,7 @@
    "url": "https://jobs.ashbyhq.com/openai/0b212a4a-6709-4da8-b59d-283a9bbf812e"
   },
   "0b32c370-a2bb-4784-a326-67dfbb130ef5": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "Go To Market",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1169,6 +1173,21 @@
    "reopened": 0,
    "title": "Software Engineer, Full Stack — ChatGPT Voice",
    "url": "https://jobs.ashbyhq.com/openai/0d06daee-298b-4594-a67b-8955d07adb22"
+  },
+  "0da7a34f-b2c8-40ec-8dbf-2063842d458b": {
+   "closed_at": null,
+   "department": "User Operations",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "support systems architect @ san francisco",
+   "location": "San Francisco",
+   "posted_at": "2026-12-14T16:01:40+00:00",
+   "posted_history": [
+    "2026-12-14T16:01:40+00:00"
+   ],
+   "reopened": 0,
+   "title": "Support Systems Architect",
+   "url": "https://jobs.ashbyhq.com/openai/0da7a34f-b2c8-40ec-8dbf-2063842d458b"
   },
   "0db002fa-9475-4222-9741-b4186914e370": {
    "closed_at": null,
@@ -1820,7 +1839,7 @@
    "url": "https://jobs.ashbyhq.com/openai/144b12f3-5821-4727-a266-b5ed9ff46fd2"
   },
   "145f2801-4c59-4e90-a847-32085d20511c": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "XYZ - Exec",
    "evergreen": false,
    "first_seen": "2026-11-20T12:11:54+00:00",
@@ -3429,6 +3448,21 @@
    "title": "Senior Counsel, Employment (APAC)",
    "url": "https://jobs.ashbyhq.com/openai/28b365a3-e350-4d19-a273-3a692ea01f2f"
   },
+  "28b4adae-e920-4de6-accf-78cb978558fa": {
+   "closed_at": null,
+   "department": "Go To Market",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "applied ai architect cyber healthcare @ san francisco",
+   "location": "San Francisco",
+   "posted_at": "2026-12-14T14:06:42+00:00",
+   "posted_history": [
+    "2026-12-14T14:06:42+00:00"
+   ],
+   "reopened": 0,
+   "title": "Applied AI Architect, Cyber Healthcare",
+   "url": "https://jobs.ashbyhq.com/openai/28b4adae-e920-4de6-accf-78cb978558fa"
+  },
   "28c96920-a412-47c0-88f8-342790d779ff": {
    "closed_at": null,
    "department": "Go To Market",
@@ -3503,6 +3537,21 @@
    "reopened": 0,
    "title": "Lead HRBP, GTM",
    "url": "https://jobs.ashbyhq.com/openai/2928f960-8f97-4bb6-aafd-3ffbe70d5ea8"
+  },
+  "29410903-8d6f-45d1-8434-5067ed3213d8": {
+   "closed_at": null,
+   "department": "Forward Deployed Engineering",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "deployment lead physical engineering @ san francisco",
+   "location": "San Francisco",
+   "posted_at": "2026-12-14T19:23:41+00:00",
+   "posted_history": [
+    "2026-12-14T19:23:41+00:00"
+   ],
+   "reopened": 0,
+   "title": "Deployment Lead, Physical Engineering",
+   "url": "https://jobs.ashbyhq.com/openai/29410903-8d6f-45d1-8434-5067ed3213d8"
   },
   "295464f1-7d48-468f-afe2-87f9075b7a20": {
    "closed_at": null,
@@ -4782,6 +4831,21 @@
    "title": "Manager, Senior Support Engineering",
    "url": "https://jobs.ashbyhq.com/openai/36c8356d-b7eb-4aef-b0f5-3a3f3f8dfc5a"
   },
+  "36fdedc4-7ffc-44b4-bac7-71cc194e4c35": {
+   "closed_at": null,
+   "department": "Go To Market",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "applied ai architect large enterprise @ amsterdam, netherlands",
+   "location": "Amsterdam, Netherlands",
+   "posted_at": "2026-12-14T13:02:59+00:00",
+   "posted_history": [
+    "2026-12-14T13:02:59+00:00"
+   ],
+   "reopened": 0,
+   "title": "Applied AI Architect, Large Enterprise",
+   "url": "https://jobs.ashbyhq.com/openai/36fdedc4-7ffc-44b4-bac7-71cc194e4c35"
+  },
   "371afd71-386b-40a0-be0a-e90f010b7bd0": {
    "closed_at": "2026-11-10T11:47:05+00:00",
    "department": "Go To Market",
@@ -5357,7 +5421,7 @@
    "url": "https://jobs.ashbyhq.com/openai/3fefc615-6950-4a29-9214-eefdc4e659e3"
   },
   "400f0a9a-4c37-4603-bffa-4f168aed73b5": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "Marketing",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -8906,7 +8970,7 @@
    "url": "https://jobs.ashbyhq.com/openai/6bddd87a-0aed-415e-86f0-eccb7dbd32f7"
   },
   "6c01266f-6ddb-42d1-a529-84736ae8587a": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "OpenAI for Gov",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -9246,6 +9310,21 @@
    "title": "Content Marketing Manager, Events",
    "url": "https://jobs.ashbyhq.com/openai/6fd09d8c-f1d9-4c60-bb47-f63d8a96c10b"
   },
+  "6fd4c9f4-2599-4017-aed6-de901c9b1a62": {
+   "closed_at": null,
+   "department": "People",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "data engineer people innovation labs @ san francisco",
+   "location": "San Francisco",
+   "posted_at": "2026-12-14T16:37:11+00:00",
+   "posted_history": [
+    "2026-12-14T16:37:11+00:00"
+   ],
+   "reopened": 0,
+   "title": "Data Engineer, People Innovation Labs",
+   "url": "https://jobs.ashbyhq.com/openai/6fd4c9f4-2599-4017-aed6-de901c9b1a62"
+  },
   "6fd50ace-941b-4559-992f-e53f9b76c9a0": {
    "closed_at": null,
    "department": "Security",
@@ -9367,7 +9446,7 @@
    "url": "https://jobs.ashbyhq.com/openai/70cfa7de-bf97-41e3-9784-8e123439a1d8"
   },
   "70eba6e4-73e0-4cf9-a0d5-e49caeca9d7b": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "People",
    "evergreen": false,
    "first_seen": "2026-11-13T11:35:01+00:00",
@@ -10451,7 +10530,7 @@
    "url": "https://jobs.ashbyhq.com/openai/7ce64627-b273-48e1-b3bc-ef4be0444706"
   },
   "7d10d614-dc7c-427f-abc1-9a4d4ef7a82f": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "Marketing",
    "evergreen": false,
    "first_seen": "2026-11-04T11:35:04+00:00",
@@ -12952,7 +13031,7 @@
    "url": "https://jobs.ashbyhq.com/openai/9b11373c-1643-4ea6-bbcd-033d5b8a0d3e"
   },
   "9b1b62f5-1400-4672-910a-fda6f975f642": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "Applied AI",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -13221,6 +13300,21 @@
    "title": "Member of Executive Operations",
    "url": "https://jobs.ashbyhq.com/openai/9dfe4c27-84c0-4150-9ebe-8d4f12a95404"
   },
+  "9e1a3c73-62bc-41b6-a485-7779dc8cc176": {
+   "closed_at": null,
+   "department": "Applied AI",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "founding engineer verticals @ san francisco",
+   "location": "San Francisco",
+   "posted_at": "2026-12-14T19:22:59+00:00",
+   "posted_history": [
+    "2026-12-14T19:22:59+00:00"
+   ],
+   "reopened": 0,
+   "title": "Founding Engineer, Verticals",
+   "url": "https://jobs.ashbyhq.com/openai/9e1a3c73-62bc-41b6-a485-7779dc8cc176"
+  },
   "9e39d2ba-2076-4f44-9e07-c8520e9d5cdb": {
    "closed_at": null,
    "department": "Marketing",
@@ -13447,7 +13541,7 @@
    "url": "https://jobs.ashbyhq.com/openai/a0ccedf1-2bb7-4f10-8be8-db50f9ae02c3"
   },
   "a10e9a97-90e5-4dc0-8c0e-17e1cfbeb6f9": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "Scaling",
    "evergreen": false,
    "first_seen": "2026-12-08T14:54:53+00:00",
@@ -14604,6 +14698,21 @@
    "reopened": 0,
    "title": "Communications Manager, Monetization",
    "url": "https://jobs.ashbyhq.com/openai/b29816ed-6ffc-4ab4-a98c-7f0e051762e5"
+  },
+  "b31c12f3-ec29-4fbe-a22e-6c683303764c": {
+   "closed_at": null,
+   "department": "Go To Market",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "applied ai architect large enterprise @ stockholm, sweden",
+   "location": "Stockholm, Sweden",
+   "posted_at": "2026-12-14T13:02:18+00:00",
+   "posted_history": [
+    "2026-12-14T13:02:18+00:00"
+   ],
+   "reopened": 0,
+   "title": "Applied AI Architect, Large Enterprise",
+   "url": "https://jobs.ashbyhq.com/openai/b31c12f3-ec29-4fbe-a22e-6c683303764c"
   },
   "b398e1c6-0c32-4464-bb34-6ccda901b688": {
    "closed_at": null,
@@ -16595,6 +16704,21 @@
    "title": "Creative Director, Art",
    "url": "https://jobs.ashbyhq.com/openai/c9a9e992-003a-4d02-a723-884e3eed6a9b"
   },
+  "c9aff6b7-bded-405f-bd43-b12d24a35b7b": {
+   "closed_at": null,
+   "department": "Forward Deployed Engineering",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "deployment lead cyber @ san francisco",
+   "location": "San Francisco",
+   "posted_at": "2026-12-14T19:22:01+00:00",
+   "posted_history": [
+    "2026-12-14T19:22:01+00:00"
+   ],
+   "reopened": 0,
+   "title": "Deployment Lead, Cyber",
+   "url": "https://jobs.ashbyhq.com/openai/c9aff6b7-bded-405f-bd43-b12d24a35b7b"
+  },
   "c9dffd0f-c4b2-461c-9aa2-d08bf1ca5e68": {
    "closed_at": "2026-11-04T11:35:04+00:00",
    "department": "Go To Market",
@@ -16866,7 +16990,7 @@
    "url": "https://jobs.ashbyhq.com/openai/cc6475e6-f71d-4f51-8d9d-4eb5a7822395"
   },
   "ccd3c68b-5860-40b5-9aff-e99da9aa669c": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "Strategic Finance",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -17151,7 +17275,7 @@
    "url": "https://jobs.ashbyhq.com/openai/d085d2ec-0256-4ecf-b493-81ea34942e51"
   },
   "d089cc3e-e81e-42b7-be77-23bbc9d02431": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "IT",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -17315,6 +17439,21 @@
    "title": "Software Engineer, Backend — ChatGPT Voice",
    "url": "https://jobs.ashbyhq.com/openai/d22b6934-3bdc-459f-b801-87195d79be8a"
   },
+  "d2389bb3-5c37-46cb-b171-855193b7f149": {
+   "closed_at": null,
+   "department": "Forward Deployed Engineering",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "forward deployed engineer physical engineering nyc @ new york city",
+   "location": "New York City",
+   "posted_at": "2026-12-14T16:41:49+00:00",
+   "posted_history": [
+    "2026-12-14T16:41:49+00:00"
+   ],
+   "reopened": 0,
+   "title": "Forward Deployed Engineer (FDE), Physical Engineering - NYC",
+   "url": "https://jobs.ashbyhq.com/openai/d2389bb3-5c37-46cb-b171-855193b7f149"
+  },
   "d29b455a-9fee-4610-8e08-ce6a9ea8a37e": {
    "closed_at": "2026-10-29T10:25:29+00:00",
    "department": "Go To Market",
@@ -17422,7 +17561,7 @@
    "url": "https://jobs.ashbyhq.com/openai/d3d17f29-fbaf-4697-a6ed-aaa0055ecc5c"
   },
   "d4084bb6-f9fa-46df-87ef-da6caed88455": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "User Operations",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -18551,6 +18690,21 @@
    "title": "Account Director, Startups | New Business - France",
    "url": "https://jobs.ashbyhq.com/openai/df688f65-0159-4f0b-9944-0d9492c0b001"
   },
+  "e0064896-6918-4b6c-8e85-13f13fecbde8": {
+   "closed_at": null,
+   "department": "Forward Deployed Engineering",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "forward deployed engineer physical engineering sf @ new york city",
+   "location": "New York City",
+   "posted_at": "2026-12-14T16:42:04+00:00",
+   "posted_history": [
+    "2026-12-14T16:42:04+00:00"
+   ],
+   "reopened": 0,
+   "title": "Forward Deployed Engineer (FDE), Physical Engineering - SF",
+   "url": "https://jobs.ashbyhq.com/openai/e0064896-6918-4b6c-8e85-13f13fecbde8"
+  },
   "e0536ab8-fec4-47e2-a9e6-89f43e6b377b": {
    "closed_at": "2026-11-30T14:28:40+00:00",
    "department": "Go To Market",
@@ -18852,7 +19006,7 @@
    "url": "https://jobs.ashbyhq.com/openai/e49133e6-4030-4295-b393-1725aa410344"
   },
   "e4b8cbbd-0ae9-468c-9bb2-7c3cb7edd0ee": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "Marketing",
    "evergreen": false,
    "first_seen": "2026-12-07T14:13:44+00:00",
@@ -19423,6 +19577,21 @@
    "reopened": 0,
    "title": "RTL Design Engineer, Networking / NoC",
    "url": "https://jobs.ashbyhq.com/openai/ead83ff6-7a58-43dd-b7da-b85e7ddd679c"
+  },
+  "eb0fb75f-82f0-4906-a815-c32f3d22ad95": {
+   "closed_at": null,
+   "department": "Go To Market",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "manager cyber applied ai architect @ singapore",
+   "location": "Singapore",
+   "posted_at": "2026-12-14T02:51:49+00:00",
+   "posted_history": [
+    "2026-12-14T02:51:49+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manager, Cyber - Applied AI Architect",
+   "url": "https://jobs.ashbyhq.com/openai/eb0fb75f-82f0-4906-a815-c32f3d22ad95"
   },
   "eb112d35-cd7e-45a4-8633-5d7ade298a39": {
    "closed_at": null,
@@ -20029,7 +20198,7 @@
    "url": "https://jobs.ashbyhq.com/openai/f2d8ed04-3c2f-4298-832b-dda7e1644c1b"
   },
   "f363932f-2820-4056-9786-14cb697f4a93": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "Applied AI",
    "evergreen": false,
    "first_seen": "2026-11-04T11:35:04+00:00",
@@ -20583,6 +20752,21 @@
    "title": "Applied AI Architect, Large Enterprise",
    "url": "https://jobs.ashbyhq.com/openai/f9818cd7-66b3-4d68-a354-868ea1ce976e"
   },
+  "f9c0b8a4-d62f-417d-9650-9cb36dd18ed2": {
+   "closed_at": null,
+   "department": "Go To Market",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "applied ai architect cyber korea @ seoul, south korea",
+   "location": "Seoul, South Korea",
+   "posted_at": "2026-12-14T03:22:56+00:00",
+   "posted_history": [
+    "2026-12-14T03:22:56+00:00"
+   ],
+   "reopened": 0,
+   "title": "Applied AI Architect, Cyber | Korea",
+   "url": "https://jobs.ashbyhq.com/openai/f9c0b8a4-d62f-417d-9650-9cb36dd18ed2"
+  },
   "f9c64ecf-d52a-44f0-9d9f-99575ae80d7f": {
    "closed_at": "2026-11-03T11:21:29+00:00",
    "department": "OpenAI for Gov",
@@ -20855,7 +21039,7 @@
    "url": "https://jobs.ashbyhq.com/openai/fd0a10a9-80e5-48c4-b313-c2403f009761"
   },
   "fd14915c-7d0f-4ede-a88a-31093211a656": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "Go To Market",
    "evergreen": false,
    "first_seen": "2026-11-13T11:35:01+00:00",

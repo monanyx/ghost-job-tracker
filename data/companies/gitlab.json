@@ -219,6 +219,10 @@
   {
    "date": "2026-12-13",
    "open": 229
+  },
+  {
+   "date": "2026-12-14",
+   "open": 227
   }
  ],
  "jobs": {
@@ -1228,7 +1232,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8693068002"
   },
   "8693563002": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3163,7 +3167,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8861745002"
   },
   "8861748002": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4723,7 +4727,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8919962002"
   },
   "8920177002": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-03T11:21:29+00:00",
@@ -5638,7 +5642,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8937425002"
   },
   "8937764002": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-17T12:29:08+00:00",
@@ -6283,7 +6287,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955472002"
   },
   "8955474002": {
-   "closed_at": "2026-12-11T20:08:02+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
@@ -6293,7 +6297,7 @@
    "posted_history": [
     "2026-12-09T00:03:42+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Associate Backend Engineer",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955474002"
   },
@@ -6493,7 +6497,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8959549002"
   },
   "8961167002": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-27T13:07:58+00:00",
@@ -6662,14 +6666,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-10T18:56:55+00:00",
-   "fp": "professional services technical architect @ remote, ksa",
+   "fp": "professional services technical architect ksa @ remote, ksa",
    "location": "Remote, KSA",
    "posted_at": "2026-12-10T11:15:56+00:00",
    "posted_history": [
     "2026-12-10T11:15:56+00:00"
    ],
    "reopened": 0,
-   "title": "Professional Services Technical Architect",
+   "title": "Professional Services Technical Architect - KSA",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8967026002"
   },
   "8968064002": {
@@ -6812,14 +6816,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-12T18:56:33+00:00",
-   "fp": "solutions architect latam @ remote, brazil",
+   "fp": "senior solutions architect latam @ remote, brazil",
    "location": "Remote, Brazil",
    "posted_at": "2026-12-11T22:07:03+00:00",
    "posted_history": [
     "2026-12-11T22:07:03+00:00"
    ],
    "reopened": 0,
-   "title": "Solutions Architect, LATAM",
+   "title": "Senior Solutions Architect, LATAM",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8971670002"
   },
   "8972492002": {
@@ -7037,14 +7041,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-10T18:56:55+00:00",
-   "fp": "senior enablement pricing strategist @ remote, united states",
+   "fp": "senior pricing gtm strategist @ remote, united states",
    "location": "Remote, United States",
    "posted_at": "2026-12-10T17:54:19+00:00",
    "posted_history": [
     "2026-12-10T17:54:19+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Enablement Pricing Strategist",
+   "title": "Senior Pricing GTM Strategist",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8979205002"
   },
   "8980159002": {
@@ -7061,6 +7065,36 @@
    "reopened": 0,
    "title": "Senior Solutions Architect (South Korea)",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8980159002"
+  },
+  "8980289002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "senior solutions architect @ remote, australia",
+   "location": "Remote, Australia",
+   "posted_at": "2026-12-14T00:37:22+00:00",
+   "posted_history": [
+    "2026-12-14T00:37:22+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Solutions Architect (Australia)",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8980289002"
+  },
+  "8983737002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "strategic account executive financial services atlanta @ remote, united states",
+   "location": "Remote, United States",
+   "posted_at": "2026-12-14T17:27:13+00:00",
+   "posted_history": [
+    "2026-12-14T17:27:13+00:00"
+   ],
+   "reopened": 0,
+   "title": "Strategic Account Executive, Financial Services - Atlanta",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8983737002"
   }
  }
 }

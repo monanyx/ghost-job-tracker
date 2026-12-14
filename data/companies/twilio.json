@@ -219,6 +219,10 @@
   {
    "date": "2026-12-13",
    "open": 111
+  },
+  {
+   "date": "2026-12-14",
+   "open": 105
   }
  ],
  "jobs": {
@@ -748,7 +752,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8028956"
   },
   "8028958": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-21T08:53:29+00:00",
@@ -763,7 +767,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8028958"
   },
   "8044650": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-21T08:53:29+00:00",
@@ -1213,7 +1217,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8138870"
   },
   "8143768": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2803,7 +2807,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8306760"
   },
   "8310632": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-13T11:35:01+00:00",
@@ -3703,7 +3707,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8400397"
   },
   "8400404": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-10T18:56:55+00:00",
@@ -3716,6 +3720,21 @@
    "reopened": 0,
    "title": "Staff Platform Engineer",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8400404"
+  },
+  "8405793": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "staff applied data scientist @ remote - us",
+   "location": "Remote - US",
+   "posted_at": "2026-12-14T16:44:39+00:00",
+   "posted_history": [
+    "2026-12-14T16:44:39+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff, Applied Data Scientist",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8405793"
   },
   "8405799": {
    "closed_at": null,
@@ -3793,7 +3812,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8405807"
   },
   "8405809": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-21T11:47:59+00:00",
@@ -4018,7 +4037,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8410800"
   },
   "8411651": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-25T13:30:19+00:00",
@@ -4363,7 +4382,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8460569"
   },
   "8464885": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
@@ -4481,6 +4500,21 @@
    "reopened": 0,
    "title": "Software Engineer (L3)",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8470849"
+  },
+  "8473209": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "technical support engineer 2 @ remote - india",
+   "location": "Remote - India",
+   "posted_at": "2026-12-14T14:39:19+00:00",
+   "posted_history": [
+    "2026-12-14T14:39:19+00:00"
+   ],
+   "reopened": 0,
+   "title": "Technical Support Engineer 2",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8473209"
   },
   "8476922": {
    "closed_at": null,

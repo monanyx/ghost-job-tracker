@@ -219,6 +219,10 @@
   {
    "date": "2026-12-13",
    "open": 85
+  },
+  {
+   "date": "2026-12-14",
+   "open": 85
   }
  ],
  "jobs": {
@@ -358,7 +362,7 @@
    "url": "https://job-boards.greenhouse.io/gusto/jobs/7584417"
   },
   "7654934": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -523,7 +527,7 @@
    "url": "https://job-boards.greenhouse.io/gusto/jobs/7905578"
   },
   "7918214": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1832,14 +1836,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "staff software engineer cloud infrastructure @ denver, co - hybrid; new york, ny - hybrid; san francisco, ca - hybrid",
+   "fp": "infrastructure engineer @ denver, co - hybrid; new york, ny - hybrid; san francisco, ca - hybrid",
    "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
    "posted_at": "2026-10-06T23:49:51+00:00",
    "posted_history": [
     "2026-10-06T23:49:51+00:00"
    ],
    "reopened": 0,
-   "title": "Staff Software Engineer, Cloud Infrastructure",
+   "title": "Infrastructure Engineer",
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8250243"
   },
   "8257115": {
@@ -2132,8 +2136,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-04T04:49:01+00:00",
-   "fp": "senior recruiter design @ san francisco, ca - hybrid",
-   "location": "San Francisco, CA - Hybrid",
+   "fp": "senior recruiter design @ atlanta, ga - hybrid; denver, co - hybrid; new york, ny - hybrid; san francisco, ca - hybrid; scottsdale, az - hybrid",
+   "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Scottsdale, AZ - Hybrid",
    "posted_at": "2026-12-03T18:50:48+00:00",
    "posted_history": [
     "2026-12-03T18:50:48+00:00"
@@ -2577,6 +2581,21 @@
    "title": "Head of Gusto PEO",
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8407126"
   },
+  "8407340": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "senior privacy attorney @ san francisco, ca - hybrid",
+   "location": "San Francisco, CA - Hybrid",
+   "posted_at": "2026-12-14T19:52:42+00:00",
+   "posted_history": [
+    "2026-12-14T19:52:42+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Privacy Attorney",
+   "url": "https://job-boards.greenhouse.io/gusto/jobs/8407340"
+  },
   "8415853": {
    "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
@@ -2696,6 +2715,21 @@
    "reopened": 0,
    "title": "Product Marketing Lead, Employee Benefits",
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8473715"
+  },
+  "8473732": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "head of indirect gtm operations @ denver, co - hybrid; new york, ny - hybrid",
+   "location": "Denver, CO - Hybrid; New York, NY - Hybrid",
+   "posted_at": "2026-12-14T17:17:16+00:00",
+   "posted_history": [
+    "2026-12-14T17:17:16+00:00"
+   ],
+   "reopened": 0,
+   "title": "Head of Indirect GTM Operations",
+   "url": "https://job-boards.greenhouse.io/gusto/jobs/8473732"
   },
   "8474251": {
    "closed_at": null,

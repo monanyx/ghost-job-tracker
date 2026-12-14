@@ -219,6 +219,10 @@
   {
    "date": "2026-12-13",
    "open": 553
+  },
+  {
+   "date": "2026-12-14",
+   "open": 555
   }
  ],
  "jobs": {
@@ -1843,7 +1847,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8030327?gh_jid=8030327"
   },
   "8030678": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3973,7 +3977,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8166601?gh_jid=8166601"
   },
   "8168623": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4048,7 +4052,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8169785?gh_jid=8169785"
   },
   "8170534": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4063,7 +4067,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8170534?gh_jid=8170534"
   },
   "8170564": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4423,7 +4427,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8179387?gh_jid=8179387"
   },
   "8179389": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4723,7 +4727,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8187921?gh_jid=8187921"
   },
   "8188127": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -8278,7 +8282,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8329370?gh_jid=8329370"
   },
   "8329671": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-29T10:25:29+00:00",
@@ -8533,7 +8537,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8332959?gh_jid=8332959"
   },
   "8332960": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-02T11:41:30+00:00",
@@ -10892,14 +10896,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-08T14:54:53+00:00",
-   "fp": "manager customer engineer japan @ hybrid",
+   "fp": "senior manager customer engineer japan @ hybrid",
    "location": "Hybrid",
    "posted_at": "2026-12-08T08:46:56+00:00",
    "posted_history": [
     "2026-12-08T08:46:56+00:00"
    ],
    "reopened": 0,
-   "title": "Manager, Customer Engineer, Japan",
+   "title": "Senior Manager, Customer Engineer, Japan",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8413081?gh_jid=8413081"
   },
   "8413294": {
@@ -12042,6 +12046,21 @@
    "title": "Senior Account Executive, Strategic Digital Natives",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8463701?gh_jid=8463701"
   },
+  "8465630": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "manager customer engineering central @ distributed",
+   "location": "Distributed",
+   "posted_at": "2026-12-14T16:13:54+00:00",
+   "posted_history": [
+    "2026-12-14T16:13:54+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manager, Customer Engineering - Central",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8465630?gh_jid=8465630"
+  },
   "8465758": {
    "closed_at": null,
    "department": "",
@@ -12107,14 +12126,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-11T20:08:02+00:00",
-   "fp": "senior customer engineer @ distributed",
+   "fp": "presales customer engineer @ distributed",
    "location": "Distributed",
    "posted_at": "2026-12-11T06:14:15+00:00",
    "posted_history": [
     "2026-12-11T06:14:15+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Customer Engineer (based in New Zealand)",
+   "title": "Presales Customer Engineer (based in New Zealand)",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8466464?gh_jid=8466464"
   },
   "8466471": {
@@ -12122,14 +12141,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-11T20:08:02+00:00",
-   "fp": "customer engineer @ distributed",
+   "fp": "presales customer engineer @ distributed",
    "location": "Distributed",
    "posted_at": "2026-12-11T05:49:46+00:00",
    "posted_history": [
     "2026-12-11T05:49:46+00:00"
    ],
    "reopened": 0,
-   "title": "Customer Engineer (based in Brisbane)",
+   "title": "Presales Customer Engineer (based in Brisbane)",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8466471?gh_jid=8466471"
   },
   "8467602": {
@@ -12146,6 +12165,21 @@
    "reopened": 0,
    "title": "Business Development Representative - Swedish Speaking",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8467602?gh_jid=8467602"
+  },
+  "8469134": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "senior account executive startups @ distributed",
+   "location": "Distributed",
+   "posted_at": "2026-12-14T17:09:28+00:00",
+   "posted_history": [
+    "2026-12-14T17:09:28+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Account Executive, Startups (Seattle)",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8469134?gh_jid=8469134"
   },
   "8470305": {
    "closed_at": null,
@@ -12192,6 +12226,66 @@
    "title": "Senior Manager UK Public Policy",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8472724?gh_jid=8472724"
   },
+  "8472824": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "forward deployed engineer professional services app services dev @ distributed",
+   "location": "Distributed",
+   "posted_at": "2026-12-14T18:50:10+00:00",
+   "posted_history": [
+    "2026-12-14T18:50:10+00:00"
+   ],
+   "reopened": 0,
+   "title": "Forward Deployed Engineer, Professional Services - App Services & Dev",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8472824?gh_jid=8472824"
+  },
+  "8473213": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "forward deployed engineer professional services zero trust cf1 @ distributed",
+   "location": "Distributed",
+   "posted_at": "2026-12-14T18:50:44+00:00",
+   "posted_history": [
+    "2026-12-14T18:50:44+00:00"
+   ],
+   "reopened": 0,
+   "title": "Forward Deployed Engineer, Professional Services - Zero Trust/CF1",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8473213?gh_jid=8473213"
+  },
+  "8473256": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "forward deployed engineer professional services app services dev hebrew speaking @ distributed",
+   "location": "Distributed",
+   "posted_at": "2026-12-14T18:50:26+00:00",
+   "posted_history": [
+    "2026-12-14T18:50:26+00:00"
+   ],
+   "reopened": 0,
+   "title": "Forward Deployed Engineer, Professional Services - App Services & Dev - Hebrew speaking",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8473256?gh_jid=8473256"
+  },
+  "8474105": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "senior partner marketing manager @ distributed",
+   "location": "Distributed",
+   "posted_at": "2026-12-14T17:00:17+00:00",
+   "posted_history": [
+    "2026-12-14T17:00:17+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Partner Marketing Manager",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8474105?gh_jid=8474105"
+  },
   "8476086": {
    "closed_at": null,
    "department": "",
@@ -12221,6 +12315,66 @@
    "reopened": 0,
    "title": "Revenue Operations Support Manager",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8477140?gh_jid=8477140"
+  },
+  "8484221": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "enterprise account executive indonesia @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-14T03:45:10+00:00",
+   "posted_history": [
+    "2026-12-14T03:45:10+00:00"
+   ],
+   "reopened": 0,
+   "title": "Enterprise Account Executive, Indonesia (Telco)",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8484221?gh_jid=8484221"
+  },
+  "8484222": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "named account executive indonesia @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-14T03:45:12+00:00",
+   "posted_history": [
+    "2026-12-14T03:45:12+00:00"
+   ],
+   "reopened": 0,
+   "title": "Named Account Executive, Indonesia (Telco)",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8484222?gh_jid=8484222"
+  },
+  "8484655": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "senior account executive strategic accounts @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-14T10:59:14+00:00",
+   "posted_history": [
+    "2026-12-14T10:59:14+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Account Executive, Strategic Accounts",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8484655?gh_jid=8484655"
+  },
+  "8485412": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "senior solutions architect cloudflare developer platform @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-14T17:13:31+00:00",
+   "posted_history": [
+    "2026-12-14T17:13:31+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Solutions Architect, Cloudflare Developer Platform",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8485412?gh_jid=8485412"
   }
  }
 }

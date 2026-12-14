@@ -219,6 +219,10 @@
   {
    "date": "2026-12-13",
    "open": 731
+  },
+  {
+   "date": "2026-12-14",
+   "open": 731
   }
  ],
  "jobs": {
@@ -236,6 +240,21 @@
    "reopened": 0,
    "title": "Data Analyst",
    "url": "https://stripe.com/jobs/search?gh_jid=5416444"
+  },
+  "5423044": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "risk operations associate @ bengaluru",
+   "location": "Bengaluru",
+   "posted_at": "2023-10-20T13:51:04+00:00",
+   "posted_history": [
+    "2023-10-20T13:51:04+00:00"
+   ],
+   "reopened": 0,
+   "title": "Risk Operations Associate",
+   "url": "https://stripe.com/jobs/search?gh_jid=5423044"
   },
   "5601879": {
    "closed_at": "2026-12-03T03:08:35+00:00",
@@ -4007,14 +4026,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "growth marketing manager greater china @ singapore",
+   "fp": "growth marketing manager china market @ singapore",
    "location": "Singapore",
    "posted_at": "2026-07-29T01:53:01+00:00",
    "posted_history": [
     "2026-07-29T01:53:01+00:00"
    ],
    "reopened": 0,
-   "title": "Growth Marketing Manager, Greater China",
+   "title": "Growth Marketing Manager, China Market",
    "url": "https://stripe.com/jobs/search?gh_jid=8078168"
   },
   "8078337": {
@@ -6058,7 +6077,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8154531"
   },
   "8155002": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-04T11:35:04+00:00",
@@ -6733,7 +6752,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8168550"
   },
   "8168813": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -8683,7 +8702,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8195478"
   },
   "8195480": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -9178,7 +9197,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8203977"
   },
   "8204227": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -10243,18 +10262,18 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8227570"
   },
   "8227572": {
-   "closed_at": "2026-12-08T14:54:53+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "people systems administrator @ mexico city",
+   "fp": "people operations systems administrator @ mexico city",
    "location": "Mexico City",
    "posted_at": "2026-09-24T19:48:47+00:00",
    "posted_history": [
     "2026-09-24T19:48:47+00:00"
    ],
-   "reopened": 0,
-   "title": "People Systems Administrator",
+   "reopened": 1,
+   "title": "People Operations Systems Administrator",
    "url": "https://stripe.com/jobs/search?gh_jid=8227572"
   },
   "8229361": {
@@ -11173,7 +11192,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8243615"
   },
   "8243617": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -11533,7 +11552,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8249901"
   },
   "8250475": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-08T10:46:34+00:00",
@@ -12028,7 +12047,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8265144"
   },
   "8265151": {
-   "closed_at": "2026-12-01T21:57:44+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -12038,7 +12057,7 @@
    "posted_history": [
     "2026-10-14T17:41:08+00:00"
    ],
-   "reopened": 1,
+   "reopened": 2,
    "title": "IT Support Engineer",
    "url": "https://stripe.com/jobs/search?gh_jid=8265151"
   },
@@ -12808,7 +12827,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8284962"
   },
   "8284965": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-24T08:24:32+00:00",
@@ -14469,7 +14488,7 @@
     "2026-11-30T17:13:20+00:00"
    ],
    "reopened": 0,
-   "title": "Payments Fraud Investigator",
+   "title": "Payments Fraud Investigator (Case Management)",
    "url": "https://stripe.com/jobs/search?gh_jid=8329721"
   },
   "8329743": {
@@ -15658,7 +15677,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8352238"
   },
   "8352485": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-05T11:30:12+00:00",
@@ -15731,6 +15750,21 @@
    "reopened": 0,
    "title": "Backend Engineer, Internationalisation",
    "url": "https://stripe.com/jobs/search?gh_jid=8353516"
+  },
+  "8353947": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "product support manager @ dublin",
+   "location": "Dublin",
+   "posted_at": "2026-12-14T09:36:22+00:00",
+   "posted_history": [
+    "2026-12-14T09:36:22+00:00"
+   ],
+   "reopened": 0,
+   "title": "Product Support Manager",
+   "url": "https://stripe.com/jobs/search?gh_jid=8353947"
   },
   "8353949": {
    "closed_at": null,
@@ -17007,6 +17041,21 @@
    "title": "Staff Offensive Security Engineer, Proactive threat",
    "url": "https://stripe.com/jobs/search?gh_jid=8399913"
   },
+  "8400818": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "program manager security business enablement @ us - remote",
+   "location": "US - remote",
+   "posted_at": "2026-12-14T19:14:14+00:00",
+   "posted_history": [
+    "2026-12-14T19:14:14+00:00"
+   ],
+   "reopened": 0,
+   "title": "Program Manager, Security Business Enablement",
+   "url": "https://stripe.com/jobs/search?gh_jid=8400818"
+  },
   "8401662": {
    "closed_at": null,
    "department": "",
@@ -17113,7 +17162,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8404131"
   },
   "8404140": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
@@ -17567,18 +17616,18 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-10T18:56:55+00:00",
-   "fp": "account executive product china @ singapore",
+   "fp": "account executive product china market @ singapore",
    "location": "Singapore",
    "posted_at": "2026-12-10T03:37:38+00:00",
    "posted_history": [
     "2026-12-10T03:37:38+00:00"
    ],
    "reopened": 0,
-   "title": "Account Executive Product (Billing) - China",
+   "title": "Account Executive Product (Billing) - China Market",
    "url": "https://stripe.com/jobs/search?gh_jid=8416478"
   },
   "8417067": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-27T13:07:58+00:00",
@@ -17713,18 +17762,18 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8421091"
   },
   "8421102": {
-   "closed_at": "2026-12-09T17:22:39+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-30T14:28:40+00:00",
-   "fp": "account executive new business italy @ milan, italy",
+   "fp": "account executive italy enterprise grower @ milan, italy",
    "location": "Milan, Italy ",
    "posted_at": "2026-11-30T12:15:45+00:00",
    "posted_history": [
     "2026-11-30T12:15:45+00:00"
    ],
-   "reopened": 0,
-   "title": "Account Executive , New Business - Italy",
+   "reopened": 1,
+   "title": "Account Executive, Italy Enterprise Grower",
    "url": "https://stripe.com/jobs/search?gh_jid=8421102"
   },
   "8421107": {
@@ -17982,6 +18031,21 @@
    "title": "Product Operations Manager",
    "url": "https://stripe.com/jobs/search?gh_jid=8435342"
   },
+  "8437830": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "head of startup investor partnership emea @ london",
+   "location": "London",
+   "posted_at": "2026-12-14T17:06:02+00:00",
+   "posted_history": [
+    "2026-12-14T17:06:02+00:00"
+   ],
+   "reopened": 0,
+   "title": "Head of Startup & Investor Partnership, EMEA",
+   "url": "https://stripe.com/jobs/search?gh_jid=8437830"
+  },
   "8438345": {
    "closed_at": null,
    "department": "",
@@ -18162,6 +18226,36 @@
    "title": "Integrated Campaigns Manager, OpenRouter",
    "url": "https://stripe.com/jobs/search?gh_jid=8445140"
   },
+  "8445145": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "openrouter developer product marketing manager @ sf, nyc, seattle, remote",
+   "location": "SF, NYC, Seattle, Remote",
+   "posted_at": "2026-12-14T14:30:37+00:00",
+   "posted_history": [
+    "2026-12-14T14:30:37+00:00"
+   ],
+   "reopened": 0,
+   "title": "OpenRouter Developer Product Marketing Manager",
+   "url": "https://stripe.com/jobs/search?gh_jid=8445145"
+  },
+  "8445166": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "openrouter enterprise product marketing manager @ sf, ny, seattle, remote",
+   "location": "SF, NY, Seattle, Remote",
+   "posted_at": "2026-12-14T14:35:26+00:00",
+   "posted_history": [
+    "2026-12-14T14:35:26+00:00"
+   ],
+   "reopened": 0,
+   "title": "OpenRouter Enterprise Product Marketing Manager",
+   "url": "https://stripe.com/jobs/search?gh_jid=8445166"
+  },
   "8446427": {
    "closed_at": null,
    "department": "",
@@ -18341,6 +18435,21 @@
    "reopened": 0,
    "title": "Design Engineer, Design AI",
    "url": "https://stripe.com/jobs/search?gh_jid=8464634"
+  },
+  "8465121": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "deal pricing manager @ dublin",
+   "location": "Dublin",
+   "posted_at": "2026-12-14T13:58:11+00:00",
+   "posted_history": [
+    "2026-12-14T13:58:11+00:00"
+   ],
+   "reopened": 0,
+   "title": "Deal Pricing Manager",
+   "url": "https://stripe.com/jobs/search?gh_jid=8465121"
   },
   "8465131": {
    "closed_at": null,

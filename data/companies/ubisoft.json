@@ -219,6 +219,10 @@
   {
    "date": "2026-12-13",
    "open": 242
+  },
+  {
+   "date": "2026-12-14",
+   "open": 242
   }
  ],
  "jobs": {
@@ -1813,7 +1817,7 @@
    "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000149520149"
   },
   "744000149585699": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "Ubisoft",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3058,7 +3062,7 @@
    "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000153764050"
   },
   "744000154109855": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "Ubisoft",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5053,7 +5057,7 @@
    "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000156260479"
   },
   "744000156277044": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "Ubisoft",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -12493,7 +12497,7 @@
    "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000166296729"
   },
   "744000166392699": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "Ubisoft",
    "evergreen": false,
    "first_seen": "2026-12-10T18:56:55+00:00",
@@ -12688,7 +12692,7 @@
    "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000166659269"
   },
   "744000166662075": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "Ubisoft",
    "evergreen": false,
    "first_seen": "2026-12-11T20:08:02+00:00",
@@ -12791,6 +12795,81 @@
    "reopened": 0,
    "title": "Spécialiste sécurité",
    "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000166724359"
+  },
+  "744000166915615": {
+   "closed_at": null,
+   "department": "Ubisoft",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "team lead comptable fournisseur @ paris, idf, france",
+   "location": "Paris, IDF, France",
+   "posted_at": "2026-12-14T10:41:31+00:00",
+   "posted_history": [
+    "2026-12-14T10:41:31+00:00"
+   ],
+   "reopened": 0,
+   "title": "Team Lead Comptable Fournisseur (F/H/NB)",
+   "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000166915615"
+  },
+  "744000166929994": {
+   "closed_at": null,
+   "department": "Ubisoft",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "senior online programmer @ paris, idf, france",
+   "location": "Paris, IDF, France",
+   "posted_at": "2026-12-14T11:50:46+00:00",
+   "posted_history": [
+    "2026-12-14T11:50:46+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Online Programmer (F/H/NB)",
+   "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000166929994"
+  },
+  "744000166952608": {
+   "closed_at": null,
+   "department": "Ubisoft",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "d veloppeur euse logiciel full stack s curit applicative @ montreal, qc, canada",
+   "location": "Montreal, QC, Canada",
+   "posted_at": "2026-12-14T13:52:45+00:00",
+   "posted_history": [
+    "2026-12-14T13:52:45+00:00"
+   ],
+   "reopened": 0,
+   "title": "Développeur·euse logiciel full-stack - Sécurité applicative (AppSec)",
+   "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000166952608"
+  },
+  "744000166953439": {
+   "closed_at": null,
+   "department": "Ubisoft",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "d veloppeur euse logiciel full stack s curit applicative @ paris, idf, france",
+   "location": "Paris, IDF, France",
+   "posted_at": "2026-12-14T13:55:06+00:00",
+   "posted_history": [
+    "2026-12-14T13:55:06+00:00"
+   ],
+   "reopened": 0,
+   "title": "Développeur·euse logiciel full-stack - Sécurité applicative (AppSec)",
+   "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000166953439"
+  },
+  "744000166965229": {
+   "closed_at": null,
+   "department": "Ubisoft",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "junior data analyst @ bucharest, bucharest, romania",
+   "location": "Bucharest, Bucharest, Romania",
+   "posted_at": "2026-12-14T14:45:43+00:00",
+   "posted_history": [
+    "2026-12-14T14:45:43+00:00"
+   ],
+   "reopened": 0,
+   "title": "Junior Data Analyst",
+   "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000166965229"
   }
  }
 }

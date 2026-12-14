@@ -219,6 +219,10 @@
   {
    "date": "2026-12-13",
    "open": 22
+  },
+  {
+   "date": "2026-12-14",
+   "open": 21
   }
  ],
  "jobs": {
@@ -1018,7 +1022,7 @@
    "url": "https://www.gostudent.org/en-gb/job-position/?gh_jid=5041033101"
   },
   "5041489101": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-19T12:10:18+00:00",

@@ -219,6 +219,10 @@
   {
    "date": "2026-12-13",
    "open": 27
+  },
+  {
+   "date": "2026-12-14",
+   "open": 24
   }
  ],
  "jobs": {
@@ -1348,7 +1352,7 @@
    "url": "https://n26.com/en-eu/careers/positions/8416464?gh_jid=8416464"
   },
   "8417496": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-04T04:49:01+00:00",
@@ -1438,7 +1442,7 @@
    "url": "https://n26.com/en-eu/careers/positions/8441739?gh_jid=8441739"
   },
   "8442200": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-04T04:49:01+00:00",
@@ -1468,7 +1472,7 @@
    "url": "https://n26.com/en-eu/careers/positions/8455968?gh_jid=8455968"
   },
   "8456046": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-10T18:56:55+00:00",
@@ -1483,7 +1487,7 @@
    "url": "https://n26.com/en-eu/careers/positions/8456046?gh_jid=8456046"
   },
   "8456048": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-10T18:56:55+00:00",
@@ -1541,6 +1545,21 @@
    "reopened": 0,
    "title": "Lead, Technology Strategy & Execution",
    "url": "https://n26.com/en-eu/careers/positions/8463000?gh_jid=8463000"
+  },
+  "8473123": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "afc analyst @ madrid",
+   "location": "Madrid",
+   "posted_at": "2026-12-14T16:07:00+00:00",
+   "posted_history": [
+    "2026-12-14T16:07:00+00:00"
+   ],
+   "reopened": 0,
+   "title": "AFC Analyst",
+   "url": "https://n26.com/en-eu/careers/positions/8473123?gh_jid=8473123"
   }
  }
 }

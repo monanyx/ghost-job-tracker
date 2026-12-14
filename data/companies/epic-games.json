@@ -219,6 +219,10 @@
   {
    "date": "2026-12-13",
    "open": 106
+  },
+  {
+   "date": "2026-12-14",
+   "open": 107
   }
  ],
  "jobs": {
@@ -598,7 +602,7 @@
    "url": "https://epicgames.com/careers/jobs/6001704004?gh_jid=6001704004"
   },
   "6001973004": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -613,7 +617,7 @@
    "url": "https://epicgames.com/careers/jobs/6001973004?gh_jid=6001973004"
   },
   "6003199004": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -673,7 +677,7 @@
    "url": "https://epicgames.com/careers/jobs/6006489004?gh_jid=6006489004"
   },
   "6008098004": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -688,7 +692,7 @@
    "url": "https://epicgames.com/careers/jobs/6008098004?gh_jid=6008098004"
   },
   "6008376004": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3296,6 +3300,81 @@
    "reopened": 0,
    "title": "Lead Character Artist",
    "url": "https://epicgames.com/careers/jobs/6286042004?gh_jid=6286042004"
+  },
+  "6291555004": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "senior backend engineer dedicated server platform @ london,england,united kingdom",
+   "location": "London,England,United Kingdom",
+   "posted_at": "2026-12-14T17:45:42+00:00",
+   "posted_history": [
+    "2026-12-14T17:45:42+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Backend Engineer, Dedicated Server Platform",
+   "url": "https://epicgames.com/careers/jobs/6291555004?gh_jid=6291555004"
+  },
+  "6291589004": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "senior backend engineer dedicated server platform @ blank,blank,multiple locations",
+   "location": "BLANK,BLANK,Multiple Locations",
+   "posted_at": "2026-12-14T17:45:44+00:00",
+   "posted_history": [
+    "2026-12-14T17:45:44+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Backend Engineer, Dedicated Server Platform",
+   "url": "https://epicgames.com/careers/jobs/6291589004?gh_jid=6291589004"
+  },
+  "6291761004": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "senior backend programmer dedicated server platform @ vancouver,british columbia,canada",
+   "location": "Vancouver,British Columbia,Canada",
+   "posted_at": "2026-12-14T17:45:47+00:00",
+   "posted_history": [
+    "2026-12-14T17:45:47+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Backend Programmer, Dedicated Server Platform",
+   "url": "https://epicgames.com/careers/jobs/6291761004?gh_jid=6291761004"
+  },
+  "6291825004": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "senior backend programmer dedicated server platform @ montreal,quebec,canada",
+   "location": "Montreal,Quebec,Canada",
+   "posted_at": "2026-12-14T17:45:49+00:00",
+   "posted_history": [
+    "2026-12-14T17:45:49+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Backend Programmer, Dedicated Server Platform",
+   "url": "https://epicgames.com/careers/jobs/6291825004?gh_jid=6291825004"
+  },
+  "6291841004": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "d veloppeur back end s nior plateforme de serveurs d di s @ montreal,quebec,canada",
+   "location": "Montreal,Quebec,Canada",
+   "posted_at": "2026-12-14T17:45:41+00:00",
+   "posted_history": [
+    "2026-12-14T17:45:41+00:00"
+   ],
+   "reopened": 0,
+   "title": "Développeur back-end sénior, plateforme de serveurs dédiés",
+   "url": "https://epicgames.com/careers/jobs/6291841004?gh_jid=6291841004"
   }
  }
 }

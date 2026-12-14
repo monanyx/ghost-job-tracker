@@ -219,6 +219,10 @@
   {
    "date": "2026-12-13",
    "open": 450
+  },
+  {
+   "date": "2026-12-14",
+   "open": 450
   }
  ],
  "jobs": {
@@ -1018,7 +1022,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=7368165"
   },
   "7392902": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1198,7 +1202,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=7590644"
   },
   "7590735": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1798,7 +1802,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=7831454"
   },
   "7861722": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1843,7 +1847,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=7870848"
   },
   "7870876": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2653,7 +2657,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8055356"
   },
   "8055422": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-22T08:55:54+00:00",
@@ -3718,7 +3722,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8139166"
   },
   "8140617": {
-   "closed_at": "2026-11-07T10:41:11+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3728,7 +3732,7 @@
    "posted_history": [
     "2026-08-21T14:53:50+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Senior Software Engineer, Identity & Access Management (FedRAMP)",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8140617"
   },
@@ -3973,7 +3977,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8152623"
   },
   "8152813": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4382,14 +4386,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "marketing lead @ gurugram",
+   "fp": "marketing manager @ gurugram",
    "location": "Gurugram",
    "posted_at": "2026-09-22T15:48:32+00:00",
    "posted_history": [
     "2026-09-22T15:48:32+00:00"
    ],
    "reopened": 0,
-   "title": "Marketing Lead",
+   "title": "Marketing Manager",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8170634"
   },
   "8172166": {
@@ -5053,7 +5057,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8201554"
   },
   "8201557": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -9013,7 +9017,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8393203"
   },
   "8393584": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-20T12:11:54+00:00",
@@ -9433,7 +9437,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8403216"
   },
   "8403226": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-25T13:30:19+00:00",
@@ -10573,7 +10577,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8456634"
   },
   "8456746": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-11T20:08:02+00:00",
@@ -10602,6 +10606,21 @@
    "title": "Inside Sales Account Executive",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8456753"
   },
+  "8456801": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "senior solutions architect @ barcelona",
+   "location": "Barcelona",
+   "posted_at": "2026-12-14T12:52:17+00:00",
+   "posted_history": [
+    "2026-12-14T12:52:17+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Solutions Architect (Search & AI)",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8456801"
+  },
   "8456862": {
    "closed_at": null,
    "department": "",
@@ -10616,6 +10635,21 @@
    "reopened": 0,
    "title": "Director, Analytics",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8456862"
+  },
+  "8457293": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "senior solutions architect @ columbus",
+   "location": "Columbus",
+   "posted_at": "2026-12-14T17:45:42+00:00",
+   "posted_history": [
+    "2026-12-14T17:45:42+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Solutions Architect",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8457293"
   },
   "8457355": {
    "closed_at": null,
@@ -10963,7 +10997,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8463012"
   },
   "8463016": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-08T14:54:53+00:00",
@@ -11067,6 +11101,51 @@
    "title": "Manager, Solutions Architecture",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8467596"
   },
+  "8467935": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "solutions architect @ bengaluru",
+   "location": "Bengaluru",
+   "posted_at": "2026-12-14T05:34:05+00:00",
+   "posted_history": [
+    "2026-12-14T05:34:05+00:00"
+   ],
+   "reopened": 0,
+   "title": "Solutions Architect",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8467935"
+  },
+  "8468096": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "senior solutions architect dutch speaking @ barcelona",
+   "location": "Barcelona",
+   "posted_at": "2026-12-14T10:59:56+00:00",
+   "posted_history": [
+    "2026-12-14T10:59:56+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Solutions Architect - Dutch Speaking",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8468096"
+  },
+  "8468178": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "manager solutions architecture @ new york city",
+   "location": "New York City",
+   "posted_at": "2026-12-14T14:21:20+00:00",
+   "posted_history": [
+    "2026-12-14T14:21:20+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manager, Solutions Architecture",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8468178"
+  },
   "8468225": {
    "closed_at": null,
    "department": "",
@@ -11081,6 +11160,21 @@
    "reopened": 0,
    "title": "Manager, Sales Development - GCP",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8468225"
+  },
+  "8468330": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "commercial account manager @ gurugram",
+   "location": "Gurugram",
+   "posted_at": "2026-12-11T15:29:13+00:00",
+   "posted_history": [
+    "2026-12-11T15:29:13+00:00"
+   ],
+   "reopened": 0,
+   "title": "Commercial Account Manager",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8468330"
   },
   "8468728": {
    "closed_at": null,
@@ -11187,6 +11281,36 @@
    "title": "Receptionist",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8473572"
   },
+  "8476006": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "senior solutions architect @ mumbai",
+   "location": "Mumbai",
+   "posted_at": "2026-12-14T10:05:49+00:00",
+   "posted_history": [
+    "2026-12-14T10:05:49+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Solutions Architect",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8476006"
+  },
+  "8476133": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "senior enterprise account executive acquisition @ melbourne",
+   "location": "Melbourne",
+   "posted_at": "2026-12-14T08:08:49+00:00",
+   "posted_history": [
+    "2026-12-14T08:08:49+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Enterprise Account Executive, Acquisition",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8476133"
+  },
   "8477445": {
    "closed_at": null,
    "department": "",
@@ -11201,6 +11325,36 @@
    "reopened": 0,
    "title": "Associate Recruiter",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8477445"
+  },
+  "8484337": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "solutions architect @ hyderabad",
+   "location": "Hyderabad",
+   "posted_at": "2026-12-14T05:34:08+00:00",
+   "posted_history": [
+    "2026-12-14T05:34:08+00:00"
+   ],
+   "reopened": 0,
+   "title": "Solutions Architect",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8484337"
+  },
+  "8484559": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "senior solutions architect @ bengaluru",
+   "location": "Bengaluru",
+   "posted_at": "2026-12-14T10:05:51+00:00",
+   "posted_history": [
+    "2026-12-14T10:05:51+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Solutions Architect",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8484559"
   }
  }
 }

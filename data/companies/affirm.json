@@ -219,6 +219,10 @@
   {
    "date": "2026-12-13",
    "open": 222
+  },
+  {
+   "date": "2026-12-14",
+   "open": 222
   }
  ],
  "jobs": {
@@ -1663,7 +1667,7 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/7833952003"
   },
   "7849657003": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1678,7 +1682,7 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/7849657003"
   },
   "7849659003": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6041,6 +6045,36 @@
    "reopened": 0,
    "title": "Staff Machine Learning Engineer (Credit International ML)",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8231491003"
+  },
+  "8233107003": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "resolutions associate ii @ remote us",
+   "location": "Remote US",
+   "posted_at": "2026-12-14T18:55:22+00:00",
+   "posted_history": [
+    "2026-12-14T18:55:22+00:00"
+   ],
+   "reopened": 0,
+   "title": "Resolutions Associate II",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8233107003"
+  },
+  "8234567003": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "senior recruiter i @ remote uk",
+   "location": "Remote UK",
+   "posted_at": "2026-12-14T18:58:22+00:00",
+   "posted_history": [
+    "2026-12-14T18:58:22+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Recruiter I",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8234567003"
   }
  }
 }

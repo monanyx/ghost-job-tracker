@@ -219,6 +219,10 @@
   {
    "date": "2026-12-13",
    "open": 83
+  },
+  {
+   "date": "2026-12-14",
+   "open": 83
   }
  ],
  "jobs": {
@@ -2554,7 +2558,7 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/a1dba952-6682-431c-ac7f-a40b5d4f9ccb"
   },
   "a2910e63-1dcc-4da2-a8ee-bc2a044e4613": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "Finance",
    "evergreen": false,
    "first_seen": "2026-11-06T11:30:42+00:00",
@@ -3275,19 +3279,20 @@
    "url": "https://jobs.ashbyhq.com/elevenlabs/d1caf988-ab4a-4b72-9ed9-d18e986fb7f1"
   },
   "d2443707-b19e-49c2-b2ec-de0c4c889089": {
-   "closed_at": "2026-12-12T18:56:33+00:00",
+   "closed_at": null,
    "department": "Operations",
    "evergreen": false,
    "first_seen": "2026-11-03T11:21:29+00:00",
    "fp": "workplace experience new york @ new york",
    "location": "New York",
-   "posted_at": "2026-11-27T11:01:06+00:00",
+   "posted_at": "2026-12-14T09:26:35+00:00",
    "posted_history": [
     "2026-11-02T16:03:00+00:00",
     "2026-11-12T13:06:13+00:00",
-    "2026-11-27T11:01:06+00:00"
+    "2026-11-27T11:01:06+00:00",
+    "2026-12-14T09:26:35+00:00"
    ],
-   "reopened": 1,
+   "reopened": 2,
    "title": "Workplace Experience - New York",
    "url": "https://jobs.ashbyhq.com/ElevenLabs/d2443707-b19e-49c2-b2ec-de0c4c889089"
   },
@@ -3538,7 +3543,7 @@
    "url": "https://jobs.ashbyhq.com/elevenlabs/e66bf8b7-45a0-4cbf-bc37-43d20a388ff8"
   },
   "e6924f60-c8cc-42b3-9d05-2442ec30e12d": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "Engineering & Product",
    "evergreen": false,
    "first_seen": "2026-10-23T08:50:35+00:00",
@@ -3570,18 +3575,19 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/e7b83599-1b70-4830-85da-7132b99a3b57"
   },
   "e815e2a8-e3bd-4e41-bbc3-ebe57277927b": {
-   "closed_at": "2026-11-23T13:40:09+00:00",
+   "closed_at": null,
    "department": "Growth",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
    "fp": "global events lead @ remote",
    "location": "Remote",
-   "posted_at": "2026-11-06T10:16:06+00:00",
+   "posted_at": "2026-12-14T14:33:54+00:00",
    "posted_history": [
     "2026-10-12T19:15:24+00:00",
-    "2026-11-06T10:16:06+00:00"
+    "2026-11-06T10:16:06+00:00",
+    "2026-12-14T14:33:54+00:00"
    ],
-   "reopened": 1,
+   "reopened": 2,
    "title": "Global Events Lead",
    "url": "https://jobs.ashbyhq.com/ElevenLabs/e815e2a8-e3bd-4e41-bbc3-ebe57277927b"
   },

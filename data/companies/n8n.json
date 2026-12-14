@@ -219,6 +219,10 @@
   {
    "date": "2026-12-13",
    "open": 80
+  },
+  {
+   "date": "2026-12-14",
+   "open": 80
   }
  ],
  "jobs": {
@@ -942,14 +946,14 @@
    "department": "Marketing",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "field marketing manager us @ massachusetts, united states",
-   "location": "Massachusetts, United States",
+   "fp": "field marketing manager us west @ california, united states",
+   "location": "California, United States",
    "posted_at": "2026-09-28T09:19:30+00:00",
    "posted_history": [
     "2026-09-28T09:19:30+00:00"
    ],
    "reopened": 0,
-   "title": "Field Marketing Manager, US",
+   "title": "Field Marketing Manager, US West",
    "url": "https://jobs.ashbyhq.com/n8n/569612ef-9772-4351-9ea7-56c359225301"
   },
   "5705243b-2eb0-43c5-b7df-c9c18d8d3248": {
@@ -1060,6 +1064,21 @@
    "reopened": 0,
    "title": "Enterprise Sales Leader, DACH",
    "url": "https://jobs.ashbyhq.com/n8n/5daace5d-cc5c-49f0-92cf-bd3bbe5dc4e6"
+  },
+  "663737d5-cd95-4608-b2ac-d83bbb8936f1": {
+   "closed_at": null,
+   "department": "Sales",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "fde trainer emea @ germany",
+   "location": "Germany",
+   "posted_at": "2026-12-14T14:02:19+00:00",
+   "posted_history": [
+    "2026-12-14T14:02:19+00:00"
+   ],
+   "reopened": 0,
+   "title": "FDE Trainer - EMEA",
+   "url": "https://jobs.ashbyhq.com/n8n/663737d5-cd95-4608-b2ac-d83bbb8936f1"
   },
   "69d7e8c9-84ce-40e3-b3c5-0ba04ab1bdd3": {
    "closed_at": null,
@@ -1227,7 +1246,7 @@
    "url": "https://jobs.ashbyhq.com/n8n/8825850a-031b-4312-903c-3d3a25c45142"
   },
   "896c58a8-0388-4037-b265-82b15633a568": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "Engineering",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1382,8 +1401,8 @@
    "department": "Sales",
    "evergreen": false,
    "first_seen": "2026-12-10T18:56:55+00:00",
-   "fp": "partner manager oem @ berlin, germany",
-   "location": "Berlin, Germany",
+   "fp": "partner manager oem @ germany",
+   "location": "Germany",
    "posted_at": "2026-12-10T15:41:35+00:00",
    "posted_history": [
     "2026-12-10T15:41:35+00:00"

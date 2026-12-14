@@ -219,6 +219,10 @@
   {
    "date": "2026-12-13",
    "open": 718
+  },
+  {
+   "date": "2026-12-14",
+   "open": 716
   }
  ],
  "jobs": {
@@ -1288,7 +1292,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5074997008"
   },
   "5076109008": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6193,7 +6197,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391488008"
   },
   "5391499008": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -8053,7 +8057,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5422950008"
   },
   "5422952008": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-18T12:16:07+00:00",
@@ -9643,7 +9647,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5440812008"
   },
   "5440821008": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -11833,7 +11837,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460524008"
   },
   "5460837008": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-24T08:24:32+00:00",
@@ -13048,7 +13052,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5473079008"
   },
   "5473110008": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-06T11:30:42+00:00",
@@ -14833,7 +14837,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497865008"
   },
   "5498169008": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-07T14:13:44+00:00",
@@ -16377,6 +16381,21 @@
    "title": "EMEA Communications Associate",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506393008"
   },
+  "5506708008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "gtm strategy ops frontier market intelligence @ san francisco, ca | new york city, ny",
+   "location": "San Francisco, CA | New York City, NY",
+   "posted_at": "2026-12-14T18:15:05+00:00",
+   "posted_history": [
+    "2026-12-14T18:15:05+00:00"
+   ],
+   "reopened": 0,
+   "title": "GTM Strategy & Ops, Frontier - Market Intelligence",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506708008"
+  },
   "5506813008": {
    "closed_at": null,
    "department": "",
@@ -16468,7 +16487,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506994008"
   },
   "5507172008": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-10T18:56:55+00:00",
@@ -16483,7 +16502,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507172008"
   },
   "5507180008": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-10T18:56:55+00:00",
@@ -16498,7 +16517,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507180008"
   },
   "5507184008": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-10T18:56:55+00:00",
@@ -16737,6 +16756,21 @@
    "title": "Data Center Mechanical Engineer",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508496008"
   },
+  "5508534008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "international infrastructure accounting @ sydney, australia",
+   "location": "Sydney, Australia",
+   "posted_at": "2026-12-14T02:53:05+00:00",
+   "posted_history": [
+    "2026-12-14T02:53:05+00:00"
+   ],
+   "reopened": 0,
+   "title": "International Infrastructure Accounting",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508534008"
+  },
   "5508560008": {
    "closed_at": null,
    "department": "",
@@ -16781,6 +16815,96 @@
    "reopened": 0,
    "title": "EHS Lead: LifeScience R&D Labs",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508906008"
+  },
+  "5509432008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "cybersecurity sales specialist @ tokyo, japan",
+   "location": "Tokyo, Japan",
+   "posted_at": "2026-12-14T04:58:04+00:00",
+   "posted_history": [
+    "2026-12-14T04:58:04+00:00"
+   ],
+   "reopened": 0,
+   "title": "Cybersecurity Sales Specialist",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509432008"
+  },
+  "5509434008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "cybersecurity sales specialist @ seoul, south korea",
+   "location": "Seoul, South Korea",
+   "posted_at": "2026-12-14T04:32:37+00:00",
+   "posted_history": [
+    "2026-12-14T04:32:37+00:00"
+   ],
+   "reopened": 0,
+   "title": "Cybersecurity Sales Specialist",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509434008"
+  },
+  "5509591008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "head of partnerships northern europe @ london, uk",
+   "location": "London, UK",
+   "posted_at": "2026-12-14T11:49:38+00:00",
+   "posted_history": [
+    "2026-12-14T11:49:38+00:00"
+   ],
+   "reopened": 0,
+   "title": "Head of Partnerships - Northern Europe",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509591008"
+  },
+  "5509593008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "head of partnerships southern europe middle east africa @ paris, france",
+   "location": "Paris, France",
+   "posted_at": "2026-12-14T11:56:38+00:00",
+   "posted_history": [
+    "2026-12-14T11:56:38+00:00"
+   ],
+   "reopened": 0,
+   "title": "Head of Partnerships - Southern Europe, Middle East & Africa",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509593008"
+  },
+  "5509643008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "applied ai architect @ tokyo, japan",
+   "location": "Tokyo, Japan",
+   "posted_at": "2026-12-14T10:40:26+00:00",
+   "posted_history": [
+    "2026-12-14T10:40:26+00:00"
+   ],
+   "reopened": 0,
+   "title": "Applied AI Architect (Tokyo)",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509643008"
+  },
+  "5509744008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "staff research engineer rl data @ san francisco, ca",
+   "location": "San Francisco, CA",
+   "posted_at": "2026-12-14T14:59:08+00:00",
+   "posted_history": [
+    "2026-12-14T14:59:08+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff+ Research Engineer, RL Data",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509744008"
   }
  }
 }

@@ -219,6 +219,10 @@
   {
    "date": "2026-12-13",
    "open": 198
+  },
+  {
+   "date": "2026-12-14",
+   "open": 198
   }
  ],
  "jobs": {
@@ -626,7 +630,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/6694018"
   },
   "6694203": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -714,7 +718,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/6694612"
   },
   "6694824": {
-   "closed_at": "2026-11-10T11:47:05+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -724,7 +728,7 @@
    "posted_history": [
     "2025-05-13T11:10:10+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Grocery Store Assistant",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/6694824"
   },
@@ -2799,7 +2803,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8188376"
   },
   "8188448": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3459,7 +3463,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8245858"
   },
   "8249071": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-22T08:55:54+00:00",
@@ -5079,7 +5083,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8396934"
   },
   "8398636": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-10T18:56:55+00:00",
@@ -6099,7 +6103,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8441740"
   },
   "8441755": {
-   "closed_at": null,
+   "closed_at": "2026-12-14T20:01:51+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-04T04:49:01+00:00",
@@ -6129,7 +6133,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8443137"
   },
   "8443149": {
-   "closed_at": "2026-12-09T17:22:39+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-04T04:49:01+00:00",
@@ -6139,7 +6143,7 @@
    "posted_history": [
     "2026-12-03T19:21:59+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Operations Associate, Trust and Safety",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8443149"
   },
@@ -6292,6 +6296,21 @@
    "reopened": 0,
    "title": "Sales Specialist",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8457862"
+  },
+  "8462120": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "associate dashos @ budapest, hungary",
+   "location": "Budapest, Hungary",
+   "posted_at": "2026-12-08T09:15:23+00:00",
+   "posted_history": [
+    "2026-12-08T09:15:23+00:00"
+   ],
+   "reopened": 0,
+   "title": "Associate, DashOS",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/8462120"
   },
   "8462716": {
    "closed_at": null,
@@ -6487,6 +6506,36 @@
    "reopened": 0,
    "title": "Strategy & Operations Manager, EMEA Merchant",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8475921"
+  },
+  "8484911": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "junior account manager @ berlin, germany",
+   "location": "Berlin, Germany",
+   "posted_at": "2026-12-14T15:31:33+00:00",
+   "posted_history": [
+    "2026-12-14T15:31:33+00:00"
+   ],
+   "reopened": 0,
+   "title": "Junior Account Manager",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/8484911"
+  },
+  "8484980": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-14T20:01:51+00:00",
+   "fp": "engineering manager growth pod @ berlin, germany; helsinki, finland; stockholm, sweden",
+   "location": "Berlin, Germany; Helsinki, Finland; Stockholm, Sweden",
+   "posted_at": "2026-12-14T14:34:00+00:00",
+   "posted_history": [
+    "2026-12-14T14:34:00+00:00"
+   ],
+   "reopened": 0,
+   "title": "Engineering Manager, Growth Pod (New Verticals Retail)",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/8484980"
   }
  }
 }
