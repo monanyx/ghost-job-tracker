@@ -223,6 +223,10 @@
   {
    "date": "2026-12-14",
    "open": 111
+  },
+  {
+   "date": "2026-12-15",
+   "open": 107
   }
  ],
  "jobs": {
@@ -347,7 +351,7 @@
    "url": "https://instacart.careers/job/?gh_jid=7572155"
   },
   "7712406": {
-   "closed_at": "2026-12-01T21:57:44+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -357,7 +361,7 @@
    "posted_history": [
     "2026-03-12T17:27:23+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Retention Sales Development Representative II",
    "url": "https://instacart.careers/job/?gh_jid=7712406"
   },
@@ -407,7 +411,7 @@
    "url": "https://instacart.careers/job/?gh_jid=7793391"
   },
   "7871823": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -422,7 +426,7 @@
    "url": "https://instacart.careers/job/?gh_jid=7871823"
   },
   "7871825": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -527,7 +531,7 @@
    "url": "https://instacart.careers/job/?gh_jid=7963840"
   },
   "7991564": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -542,7 +546,7 @@
    "url": "https://instacart.careers/job/?gh_jid=7991564"
   },
   "7991566": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -662,7 +666,7 @@
    "url": "https://instacart.careers/job/?gh_jid=8077679"
   },
   "8080512": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-03T11:21:29+00:00",
@@ -677,7 +681,7 @@
    "url": "https://instacart.careers/job/?gh_jid=8080512"
   },
   "8080532": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-03T11:21:29+00:00",
@@ -1262,7 +1266,7 @@
    "url": "https://instacart.careers/job/?gh_jid=8198161"
   },
   "8198282": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1277,7 +1281,7 @@
    "url": "https://instacart.careers/job/?gh_jid=8198282"
   },
   "8198284": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2477,7 +2481,7 @@
    "url": "https://instacart.careers/job/?gh_jid=8355992"
   },
   "8356128": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-06T11:30:42+00:00",
@@ -2492,7 +2496,7 @@
    "url": "https://instacart.careers/job/?gh_jid=8356128"
   },
   "8356130": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-06T11:30:42+00:00",
@@ -2942,7 +2946,7 @@
    "url": "https://instacart.careers/job/?gh_jid=8412255"
   },
   "8412533": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-24T14:17:17+00:00",
@@ -2957,7 +2961,7 @@
    "url": "https://instacart.careers/job/?gh_jid=8412533"
   },
   "8412535": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-24T14:17:17+00:00",
@@ -3645,6 +3649,111 @@
    "reopened": 0,
    "title": "Senior Forward Deploy Engineer",
    "url": "https://instacart.careers/job/?gh_jid=8485166"
+  },
+  "8487516": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "senior product manager persistent agents platform @ united states - remote",
+   "location": "United States - Remote",
+   "posted_at": "2026-12-15T20:58:54+00:00",
+   "posted_history": [
+    "2026-12-15T20:58:54+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Manager - Persistent Agents, Platform",
+   "url": "https://instacart.careers/job/?gh_jid=8487516"
+  },
+  "8487549": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "senior product manager persistent agents platform @ canada - remote (on, ab, bc, or ns only)",
+   "location": "Canada - Remote (ON, AB, BC, or NS Only)",
+   "posted_at": "2026-12-15T20:58:56+00:00",
+   "posted_history": [
+    "2026-12-15T20:58:56+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Manager - Persistent Agents, Platform",
+   "url": "https://instacart.careers/job/?gh_jid=8487549"
+  },
+  "8487902": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "machine learning engineer phd intern @ united states - remote",
+   "location": "United States - Remote",
+   "posted_at": "2026-12-15T21:28:46+00:00",
+   "posted_history": [
+    "2026-12-15T21:28:46+00:00"
+   ],
+   "reopened": 0,
+   "title": "Machine Learning Engineer, PhD Intern",
+   "url": "https://instacart.careers/job/?gh_jid=8487902"
+  },
+  "8487972": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "machine learning phd intern economics @ united states - remote",
+   "location": "United States - Remote",
+   "posted_at": "2026-12-15T21:28:15+00:00",
+   "posted_history": [
+    "2026-12-15T21:28:15+00:00"
+   ],
+   "reopened": 0,
+   "title": "Machine Learning PhD Intern, Economics",
+   "url": "https://instacart.careers/job/?gh_jid=8487972"
+  },
+  "8488077": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "senior engineering manager ml infrastructure generative ai platform @ united states - remote",
+   "location": "United States - Remote",
+   "posted_at": "2026-12-15T21:49:19+00:00",
+   "posted_history": [
+    "2026-12-15T21:49:19+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Engineering Manager, ML Infrastructure & Generative AI Platform",
+   "url": "https://instacart.careers/job/?gh_jid=8488077"
+  },
+  "8488078": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "senior engineering manager ml infrastructure generative ai platform @ canada - remote (on, ab, bc, or ns only)",
+   "location": "Canada - Remote (ON, AB, BC, or NS Only)",
+   "posted_at": "2026-12-15T21:49:21+00:00",
+   "posted_history": [
+    "2026-12-15T21:49:21+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Engineering Manager, ML Infrastructure & Generative AI Platform",
+   "url": "https://instacart.careers/job/?gh_jid=8488078"
+  },
+  "8488266": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "senior engineering manager cv platform @ israel - remote",
+   "location": "Israel - Remote",
+   "posted_at": "2026-12-15T21:00:01+00:00",
+   "posted_history": [
+    "2026-12-15T21:00:01+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Engineering Manager, CV Platform",
+   "url": "https://instacart.careers/job/?gh_jid=8488266"
   }
  }
 }

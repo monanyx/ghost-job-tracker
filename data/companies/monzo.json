@@ -223,6 +223,10 @@
   {
    "date": "2026-12-14",
    "open": 61
+  },
+  {
+   "date": "2026-12-15",
+   "open": 60
   }
  ],
  "jobs": {
@@ -1682,7 +1686,7 @@
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8324266"
   },
   "8330467": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-29T10:25:29+00:00",
@@ -2477,7 +2481,7 @@
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8446471"
   },
   "8463866": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
@@ -2595,6 +2599,21 @@
    "reopened": 0,
    "title": "FP&A Analyst",
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8485168"
+  },
+  "8488070": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "supplier ops performance manager vulnerable customers @ cardiff, london or remote (uk)",
+   "location": "Cardiff, London or Remote (UK)",
+   "posted_at": "2026-12-15T18:21:19+00:00",
+   "posted_history": [
+    "2026-12-15T18:21:19+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supplier Ops Performance Manager, Vulnerable Customers",
+   "url": "https://job-boards.greenhouse.io/monzo/jobs/8488070"
   }
  }
 }

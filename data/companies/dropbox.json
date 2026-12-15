@@ -223,6 +223,10 @@
   {
    "date": "2026-12-14",
    "open": 88
+  },
+  {
+   "date": "2026-12-15",
+   "open": 81
   }
  ],
  "jobs": {
@@ -1251,14 +1255,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-17T12:29:08+00:00",
-   "fp": "senior account executive anz @ remote - australia: select locations",
+   "fp": "senior account executive @ remote - australia: select locations",
    "location": "Remote - Australia: Select locations",
    "posted_at": "2026-11-16T13:19:41+00:00",
    "posted_history": [
     "2026-11-16T13:19:41+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Account Executive - ANZ",
+   "title": "Senior Account Executive",
    "url": "https://jobs.dropbox.com/listing/8353167?gh_jid=8353167"
   },
   "8356282": {
@@ -1472,7 +1476,7 @@
    "url": "https://jobs.dropbox.com/listing/8374439?gh_jid=8374439"
   },
   "8380185": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-24T14:17:17+00:00",
@@ -1652,7 +1656,7 @@
    "url": "https://jobs.dropbox.com/listing/8394046?gh_jid=8394046"
   },
   "8404838": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
@@ -1667,7 +1671,7 @@
    "url": "https://jobs.dropbox.com/listing/8404838?gh_jid=8404838"
   },
   "8404841": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
@@ -1716,14 +1720,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-04T04:49:01+00:00",
-   "fp": "senior solutions engineer @ remote - us: all locations",
+   "fp": "senior solutions engineer dbx agent cloud @ remote - us: all locations",
    "location": "Remote - US: All locations",
    "posted_at": "2026-12-03T04:47:29+00:00",
    "posted_history": [
     "2026-12-03T04:47:29+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Solutions Engineer",
+   "title": "Senior Solutions Engineer, DBX Agent Cloud",
    "url": "https://jobs.dropbox.com/listing/8411560?gh_jid=8411560"
   },
   "8411603": {
@@ -1761,14 +1765,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-04T04:49:01+00:00",
-   "fp": "technical account manager @ remote - us: all locations",
+   "fp": "technical account manager tigris agent cloud @ remote - us: all locations",
    "location": "Remote - US: All locations",
    "posted_at": "2026-12-03T23:46:15+00:00",
    "posted_history": [
     "2026-12-03T23:46:15+00:00"
    ],
    "reopened": 0,
-   "title": "Technical Account Manager",
+   "title": "Technical Account Manager, Tigris Agent Cloud",
    "url": "https://jobs.dropbox.com/listing/8411607?gh_jid=8411607"
   },
   "8411611": {
@@ -1776,14 +1780,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-04T04:49:01+00:00",
-   "fp": "technical account manager @ remote - canada: select locations",
+   "fp": "technical account manager tigris agent cloud @ remote - canada: select locations",
    "location": "Remote - Canada: Select locations",
    "posted_at": "2026-12-03T23:48:13+00:00",
    "posted_history": [
     "2026-12-03T23:48:13+00:00"
    ],
    "reopened": 0,
-   "title": "Technical Account Manager",
+   "title": "Technical Account Manager, Tigris Agent Cloud",
    "url": "https://jobs.dropbox.com/listing/8411611?gh_jid=8411611"
   },
   "8411745": {
@@ -1821,14 +1825,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-03T03:08:35+00:00",
-   "fp": "product marketing manager dropbox platform @ remote - us: select locations",
+   "fp": "product marketing manager tigris agent cloud @ remote - us: select locations",
    "location": "Remote - US: Select locations",
    "posted_at": "2026-12-01T23:39:36+00:00",
    "posted_history": [
     "2026-12-01T23:39:36+00:00"
    ],
    "reopened": 0,
-   "title": "Product Marketing Manager, Dropbox Platform",
+   "title": "Product Marketing Manager, Tigris Agent Cloud",
    "url": "https://jobs.dropbox.com/listing/8412492?gh_jid=8412492"
   },
   "8412493": {
@@ -1836,18 +1840,33 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-03T03:08:35+00:00",
-   "fp": "product marketing manager dbx platforms @ remote - canada: select locations",
+   "fp": "product marketing manager tigris agent cloud @ remote - canada: select locations",
    "location": "Remote - Canada: Select locations",
    "posted_at": "2026-12-01T23:39:33+00:00",
    "posted_history": [
     "2026-12-01T23:39:33+00:00"
    ],
    "reopened": 0,
-   "title": "Product Marketing Manager, DBX Platforms",
+   "title": "Product Marketing Manager, Tigris Agent Cloud",
    "url": "https://jobs.dropbox.com/listing/8412493?gh_jid=8412493"
   },
-  "8417417": {
+  "8415561": {
    "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "backend product software engineer product trust @ remote - us: select locations",
+   "location": "Remote - US: Select locations",
+   "posted_at": "2026-12-15T14:52:16+00:00",
+   "posted_history": [
+    "2026-12-15T14:52:16+00:00"
+   ],
+   "reopened": 0,
+   "title": "Backend Product Software Engineer, Product Trust",
+   "url": "https://jobs.dropbox.com/listing/8415561?gh_jid=8415561"
+  },
+  "8417417": {
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-08T14:54:53+00:00",
@@ -1862,7 +1881,7 @@
    "url": "https://jobs.dropbox.com/listing/8417417?gh_jid=8417417"
   },
   "8417420": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-08T14:54:53+00:00",
@@ -1877,7 +1896,7 @@
    "url": "https://jobs.dropbox.com/listing/8417420?gh_jid=8417420"
   },
   "8417456": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-03T03:08:35+00:00",
@@ -1892,7 +1911,7 @@
    "url": "https://jobs.dropbox.com/listing/8417456?gh_jid=8417456"
   },
   "8417457": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-03T03:08:35+00:00",
@@ -1907,7 +1926,7 @@
    "url": "https://jobs.dropbox.com/listing/8417457?gh_jid=8417457"
   },
   "8417461": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-08T14:54:53+00:00",
@@ -1922,7 +1941,7 @@
    "url": "https://jobs.dropbox.com/listing/8417461?gh_jid=8417461"
   },
   "8417464": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-08T14:54:53+00:00",
@@ -2027,7 +2046,7 @@
    "url": "https://jobs.dropbox.com/listing/8430026?gh_jid=8430026"
   },
   "8430037": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-11T20:08:02+00:00",
@@ -2046,14 +2065,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-14T20:01:51+00:00",
-   "fp": "product support representative @ remote - ireland",
+   "fp": "product support representative dbx agent cloud @ remote - ireland",
    "location": "Remote - Ireland",
    "posted_at": "2026-12-14T18:41:26+00:00",
    "posted_history": [
     "2026-12-14T18:41:26+00:00"
    ],
    "reopened": 0,
-   "title": "Product Support Representative",
+   "title": "Product Support Representative - DBX Agent Cloud",
    "url": "https://jobs.dropbox.com/listing/8430038?gh_jid=8430038"
   },
   "8430062": {
@@ -2091,14 +2110,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-05T12:38:14+00:00",
-   "fp": "strategic account executive dbx platform @ remote - us: all locations",
+   "fp": "strategic account executive dbx agent cloud @ remote - us: all locations",
    "location": "Remote - US: All locations",
    "posted_at": "2026-12-04T14:09:31+00:00",
    "posted_history": [
     "2026-12-04T14:09:31+00:00"
    ],
    "reopened": 0,
-   "title": "Strategic Account Executive, DBX Platform",
+   "title": "Strategic Account Executive, DBX Agent Cloud",
    "url": "https://jobs.dropbox.com/listing/8430106?gh_jid=8430106"
   },
   "8430521": {
@@ -2205,6 +2224,36 @@
    "reopened": 0,
    "title": "Staff Backend Product Software Engineer, Tigris Agent Cloud",
    "url": "https://jobs.dropbox.com/listing/8443111?gh_jid=8443111"
+  },
+  "8457829": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "business development representative dbx agent cloud @ remote - us: select locations",
+   "location": "Remote - US: Select locations",
+   "posted_at": "2026-12-15T19:01:26+00:00",
+   "posted_history": [
+    "2026-12-15T19:01:26+00:00"
+   ],
+   "reopened": 0,
+   "title": "Business Development Representative, DBX Agent Cloud",
+   "url": "https://jobs.dropbox.com/listing/8457829?gh_jid=8457829"
+  },
+  "8457830": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "business development representative dbx agent cloud @ remote - canada: select locations",
+   "location": "Remote - Canada: Select locations",
+   "posted_at": "2026-12-15T19:01:28+00:00",
+   "posted_history": [
+    "2026-12-15T19:01:28+00:00"
+   ],
+   "reopened": 0,
+   "title": "Business Development Representative, DBX Agent Cloud",
+   "url": "https://jobs.dropbox.com/listing/8457830?gh_jid=8457830"
   },
   "8469714": {
    "closed_at": null,

@@ -223,6 +223,10 @@
   {
    "date": "2026-12-14",
    "open": 114
+  },
+  {
+   "date": "2026-12-15",
+   "open": 126
   }
  ],
  "jobs": {
@@ -242,7 +246,7 @@
    "url": "https://jobs.ashbyhq.com/cohere/0067eb76-92af-497e-a5f8-7521716552f9"
   },
   "01a34bc3-6421-4af2-bf5b-f42e98155dda": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "Product Management & Program Management",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -377,17 +381,18 @@
    "url": "https://jobs.ashbyhq.com/cohere/0cf19dbd-bfa9-425f-a357-e2bd874bb489"
   },
   "0ef0a9f8-33ac-4360-a833-f8ce8e108a31": {
-   "closed_at": "2026-11-19T12:10:18+00:00",
+   "closed_at": null,
    "department": "Data Quality (Contract)",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
    "fp": "data annotation specialist engineering @ canada",
    "location": "Canada",
-   "posted_at": "2026-04-28T20:14:37+00:00",
+   "posted_at": "2026-12-15T19:56:03+00:00",
    "posted_history": [
-    "2026-04-28T20:14:37+00:00"
+    "2026-04-28T20:14:37+00:00",
+    "2026-12-15T19:56:03+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Data Annotation Specialist, Engineering (civil, mechanical, electrical, chemical)",
    "url": "https://jobs.ashbyhq.com/cohere/0ef0a9f8-33ac-4360-a833-f8ce8e108a31"
   },
@@ -481,6 +486,21 @@
    "title": "PR Director, EMEA",
    "url": "https://jobs.ashbyhq.com/cohere/16fb6df4-a1ca-43e4-aabe-5e409fe9ede8"
   },
+  "17de61f5-8fcf-446f-b6ef-1cc09739b8d3": {
+   "closed_at": null,
+   "department": "Revenue",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "senior account executive public sector nordics @ stockholm",
+   "location": "Stockholm",
+   "posted_at": "2026-12-15T17:15:54+00:00",
+   "posted_history": [
+    "2026-12-15T17:15:54+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Account Executive - Public Sector, Nordics",
+   "url": "https://jobs.ashbyhq.com/cohere/17de61f5-8fcf-446f-b6ef-1cc09739b8d3"
+  },
   "192ca4e9-bab0-4dc3-bee0-672797ba78d4": {
    "closed_at": null,
    "department": "Business Operations",
@@ -518,9 +538,10 @@
    "first_seen": "2026-11-03T11:21:29+00:00",
    "fp": "senior security operations engineer @ united states",
    "location": "United States",
-   "posted_at": "2026-11-02T21:18:19+00:00",
+   "posted_at": "2026-12-14T22:19:50+00:00",
    "posted_history": [
-    "2026-11-02T21:18:19+00:00"
+    "2026-11-02T21:18:19+00:00",
+    "2026-12-14T22:19:50+00:00"
    ],
    "reopened": 0,
    "title": "Senior Security Operations Engineer",
@@ -638,13 +659,29 @@
    "first_seen": "2026-12-11T20:08:02+00:00",
    "fp": "forward deployed engineer agentic platform @ san francisco",
    "location": "San Francisco",
-   "posted_at": "2026-12-11T17:01:52+00:00",
+   "posted_at": "2026-12-15T21:48:45+00:00",
    "posted_history": [
-    "2026-12-11T17:01:52+00:00"
+    "2026-12-11T17:01:52+00:00",
+    "2026-12-15T21:48:45+00:00"
    ],
    "reopened": 0,
    "title": "Forward Deployed Engineer, Agentic Platform",
    "url": "https://jobs.ashbyhq.com/cohere/1fa01a03-9253-4f62-8f10-0fe368b38cb9"
+  },
+  "1fbaaa8d-8479-4829-95d0-1b94de89a903": {
+   "closed_at": null,
+   "department": "Revenue",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "solutions architect spain @ spain",
+   "location": "Spain",
+   "posted_at": "2026-12-15T08:31:59+00:00",
+   "posted_history": [
+    "2026-12-15T08:31:59+00:00"
+   ],
+   "reopened": 0,
+   "title": "Solutions Architect, Spain",
+   "url": "https://jobs.ashbyhq.com/cohere/1fbaaa8d-8479-4829-95d0-1b94de89a903"
   },
   "247a481a-21cc-4829-94c7-8447b692c89e": {
    "closed_at": "2026-12-14T20:01:51+00:00",
@@ -857,6 +894,21 @@
    "reopened": 0,
    "title": "Global Benefits Manager",
    "url": "https://jobs.ashbyhq.com/cohere/33dfe3cc-1fd2-4ba3-8c7c-e7e19cd477d7"
+  },
+  "35d85b09-5ba2-4855-87b0-eb195e2b6f91": {
+   "closed_at": null,
+   "department": "Engineering & Infra",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "forward deployed engineer product infra performance @ canada",
+   "location": "Canada",
+   "posted_at": "2026-12-15T23:44:17+00:00",
+   "posted_history": [
+    "2026-12-15T23:44:17+00:00"
+   ],
+   "reopened": 0,
+   "title": "Forward Deployed Engineer - Product Infra - Performance",
+   "url": "https://jobs.ashbyhq.com/cohere/35d85b09-5ba2-4855-87b0-eb195e2b6f91"
   },
   "36135ef8-0064-4445-88aa-6ab31ac03a33": {
    "closed_at": "2026-12-01T21:57:44+00:00",
@@ -1147,6 +1199,21 @@
    "title": "Member of Technical Staff, Post-Training",
    "url": "https://jobs.ashbyhq.com/cohere/554a9380-ab50-4338-88a9-c6b8ab19d92e"
   },
+  "55505e1f-eda4-4680-a382-ac4151380ee4": {
+   "closed_at": null,
+   "department": "Revenue",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "partner solutions architect uae @ dubai",
+   "location": "Dubai",
+   "posted_at": "2026-12-15T08:32:09+00:00",
+   "posted_history": [
+    "2026-12-15T08:32:09+00:00"
+   ],
+   "reopened": 0,
+   "title": "Partner Solutions Architect, UAE",
+   "url": "https://jobs.ashbyhq.com/cohere/55505e1f-eda4-4680-a382-ac4151380ee4"
+  },
   "556467eb-3dc8-46e2-b015-277872210997": {
    "closed_at": null,
    "department": "Engineering & Infra",
@@ -1342,6 +1409,21 @@
    "reopened": 0,
    "title": "Customer Success Manager, Public Sector & Defence (Top Secret Clearance)",
    "url": "https://jobs.ashbyhq.com/cohere/5e344658-f721-4f4a-b4df-b4052b6a0393"
+  },
+  "603cdc81-013f-48fb-98f1-ec3e69e0bfbf": {
+   "closed_at": null,
+   "department": "Business Operations",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "revops deal desk analyst @ new york",
+   "location": "New York",
+   "posted_at": "2026-12-15T21:22:36+00:00",
+   "posted_history": [
+    "2026-12-15T21:22:36+00:00"
+   ],
+   "reopened": 0,
+   "title": "RevOps Deal Desk Analyst",
+   "url": "https://jobs.ashbyhq.com/cohere/603cdc81-013f-48fb-98f1-ec3e69e0bfbf"
   },
   "60de50e9-aba7-4a3a-8cdb-955a456749aa": {
    "closed_at": "2026-11-23T13:40:09+00:00",
@@ -1627,6 +1709,21 @@
    "reopened": 0,
    "title": "Talent Coordinator",
    "url": "https://jobs.ashbyhq.com/cohere/74373c60-3ce9-48fd-ae8d-5235fa24c682"
+  },
+  "7494b3e3-eaee-444c-9775-11fa402b0e48": {
+   "closed_at": null,
+   "department": "Revenue",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "business development representative japan @ japan",
+   "location": "Japan",
+   "posted_at": "2026-12-15T13:58:37+00:00",
+   "posted_history": [
+    "2026-12-15T13:58:37+00:00"
+   ],
+   "reopened": 0,
+   "title": "Business Development Representative Japan",
+   "url": "https://jobs.ashbyhq.com/cohere/7494b3e3-eaee-444c-9775-11fa402b0e48"
   },
   "75765a04-82cb-4d17-ac53-09b156656a7d": {
    "closed_at": "2026-12-01T21:57:44+00:00",
@@ -2019,7 +2116,7 @@
    "url": "https://jobs.ashbyhq.com/cohere/96c74af4-b3d7-4960-a666-212ce4debac8"
   },
   "9845c80d-95ba-4769-94a7-62408d73d603": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "Data Quality (Contract)",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2229,6 +2326,21 @@
    "reopened": 0,
    "title": "Member of Technical Staff, Multilingual",
    "url": "https://jobs.ashbyhq.com/cohere/a87be947-00f0-4a4c-a690-a4922f88f553"
+  },
+  "a9420178-61fd-465c-adc2-3d66371af177": {
+   "closed_at": null,
+   "department": "Revenue",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "solutions architect uk @ united kingdom",
+   "location": "United Kingdom",
+   "posted_at": "2026-12-15T08:33:42+00:00",
+   "posted_history": [
+    "2026-12-15T08:33:42+00:00"
+   ],
+   "reopened": 0,
+   "title": "Solutions Architect, UK",
+   "url": "https://jobs.ashbyhq.com/cohere/a9420178-61fd-465c-adc2-3d66371af177"
   },
   "ab45a550-14a2-4a74-abfb-83688d4508c1": {
    "closed_at": null,
@@ -2455,6 +2567,36 @@
    "reopened": 0,
    "title": "Talent Partner, G&A (Contract)",
    "url": "https://jobs.ashbyhq.com/cohere/bfa95525-f25f-4445-947e-c36308c1fc83"
+  },
+  "c0451e94-7b7b-453b-846a-53dbc29bb133": {
+   "closed_at": null,
+   "department": "Revenue",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "senior account executive financial services uk i @ united kingdom",
+   "location": "United Kingdom",
+   "posted_at": "2026-12-15T14:36:28+00:00",
+   "posted_history": [
+    "2026-12-15T14:36:28+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Account Executive - Financial Services, UK&I",
+   "url": "https://jobs.ashbyhq.com/cohere/c0451e94-7b7b-453b-846a-53dbc29bb133"
+  },
+  "c0643e5b-41e0-468d-bec9-62f93eae841c": {
+   "closed_at": null,
+   "department": "Engineering & Infra",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "forward deployed engineer product infra reliability @ toronto",
+   "location": "Toronto",
+   "posted_at": "2026-12-15T22:26:06+00:00",
+   "posted_history": [
+    "2026-12-15T22:26:06+00:00"
+   ],
+   "reopened": 0,
+   "title": "Forward Deployed Engineer - Product Infra - Reliability",
+   "url": "https://jobs.ashbyhq.com/cohere/c0643e5b-41e0-468d-bec9-62f93eae841c"
   },
   "c0cab8c2-7215-449b-92c8-44b48c313514": {
    "closed_at": null,
@@ -2773,19 +2915,35 @@
    "title": "Engineering Manager, Cohere APIs and DevEx",
    "url": "https://jobs.ashbyhq.com/cohere/dca93d1a-9ab8-442b-aa76-950595e8b9c3"
   },
+  "dfbbab9a-cf3e-4907-b566-f8c200fac816": {
+   "closed_at": null,
+   "department": "Revenue",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "solutions architect benelux @ netherlands",
+   "location": "Netherlands",
+   "posted_at": "2026-12-15T08:31:36+00:00",
+   "posted_history": [
+    "2026-12-15T08:31:36+00:00"
+   ],
+   "reopened": 0,
+   "title": "Solutions Architect, Benelux",
+   "url": "https://jobs.ashbyhq.com/cohere/dfbbab9a-cf3e-4907-b566-f8c200fac816"
+  },
   "e0c52579-05a3-4a54-b960-258cf67eb81e": {
-   "closed_at": "2026-12-08T14:54:53+00:00",
+   "closed_at": null,
    "department": "Business Operations",
    "evergreen": false,
    "first_seen": "2026-11-26T13:10:16+00:00",
    "fp": "payroll analyst @ united states",
    "location": "United States",
-   "posted_at": "2026-12-01T15:20:42+00:00",
+   "posted_at": "2026-12-15T15:54:21+00:00",
    "posted_history": [
     "2026-11-25T22:27:34+00:00",
-    "2026-12-01T15:20:42+00:00"
+    "2026-12-01T15:20:42+00:00",
+    "2026-12-15T15:54:21+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Payroll Analyst",
    "url": "https://jobs.ashbyhq.com/cohere/e0c52579-05a3-4a54-b960-258cf67eb81e"
   },
@@ -3045,6 +3203,36 @@
    "reopened": 0,
    "title": "Partner Development Manager - Berlin",
    "url": "https://jobs.ashbyhq.com/cohere/f74933db-e97f-41c9-97ab-daa57880a12b"
+  },
+  "f9316921-8507-45c8-bdb4-c46bf8833154": {
+   "closed_at": null,
+   "department": "Revenue",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "senior account executive benelux @ netherlands",
+   "location": "Netherlands",
+   "posted_at": "2026-12-15T16:41:43+00:00",
+   "posted_history": [
+    "2026-12-15T16:41:43+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Account Executive - Benelux",
+   "url": "https://jobs.ashbyhq.com/cohere/f9316921-8507-45c8-bdb4-c46bf8833154"
+  },
+  "fbf800f5-d74f-4685-8b74-84627162f95a": {
+   "closed_at": null,
+   "department": "Marketing",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "events marketing specialist @ toronto",
+   "location": "Toronto",
+   "posted_at": "2026-12-15T20:33:46+00:00",
+   "posted_history": [
+    "2026-12-15T20:33:46+00:00"
+   ],
+   "reopened": 0,
+   "title": "Events Marketing Specialist",
+   "url": "https://jobs.ashbyhq.com/cohere/fbf800f5-d74f-4685-8b74-84627162f95a"
   },
   "fc5cb642-23df-430e-ae84-67215384be1c": {
    "closed_at": null,

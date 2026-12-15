@@ -223,6 +223,10 @@
   {
    "date": "2026-12-14",
    "open": 222
+  },
+  {
+   "date": "2026-12-15",
+   "open": 220
   }
  ],
  "jobs": {
@@ -317,7 +321,7 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/7694940003"
   },
   "7701909003": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-28T10:01:46+00:00",
@@ -332,7 +336,7 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/7701909003"
   },
   "7701911003": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-28T10:01:46+00:00",
@@ -3977,7 +3981,7 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8039805003"
   },
   "8040267003": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-27T09:20:56+00:00",
@@ -4963,11 +4967,11 @@
     "2026-11-09T19:25:30+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Software Engineer, Backend (Trust & Safety)",
+   "title": "Senior Software Engineer, Backend",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8197334003"
   },
   "8197336003": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-10T11:47:05+00:00",
@@ -5792,7 +5796,7 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8219408003"
   },
   "8219412003": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
@@ -5971,6 +5975,21 @@
    "title": "Analytics Lead, Full Stack (Merchant Pricing)",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8223056003"
   },
+  "8223487003": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "staff software engineer backend @ remote us",
+   "location": "Remote US",
+   "posted_at": "2026-12-15T23:08:38+00:00",
+   "posted_history": [
+    "2026-12-15T23:08:38+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Software Engineer, Backend (AI Enablement)",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8223487003"
+  },
   "8227155003": {
    "closed_at": null,
    "department": "",
@@ -5985,6 +6004,21 @@
    "reopened": 0,
    "title": "Technical Account Manager I",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8227155003"
+  },
+  "8228625003": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "manager software engineering @ remote canada",
+   "location": "Remote Canada",
+   "posted_at": "2026-12-15T22:57:31+00:00",
+   "posted_history": [
+    "2026-12-15T22:57:31+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manager, Software Engineering (Servicing Platforms)",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8228625003"
   },
   "8228810003": {
    "closed_at": null,
@@ -6061,8 +6095,23 @@
    "title": "Resolutions Associate II",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8233107003"
   },
-  "8234567003": {
+  "8233602003": {
    "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "small business account executive ii @ remote us",
+   "location": "Remote US",
+   "posted_at": "2026-12-15T20:40:55+00:00",
+   "posted_history": [
+    "2026-12-15T20:40:55+00:00"
+   ],
+   "reopened": 0,
+   "title": "Small Business Account Executive II",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8233602003"
+  },
+  "8234567003": {
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-14T20:01:51+00:00",
@@ -6075,6 +6124,21 @@
    "reopened": 0,
    "title": "Senior Recruiter I",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8234567003"
+  },
+  "8235893003": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "senior manager programs global expansion and new initiatives @ remote uk",
+   "location": "Remote UK",
+   "posted_at": "2026-12-15T18:18:57+00:00",
+   "posted_history": [
+    "2026-12-15T18:18:57+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Manager, Programs - Global Expansion and New Initiatives",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8235893003"
   }
  }
 }

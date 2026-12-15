@@ -223,6 +223,10 @@
   {
    "date": "2026-12-14",
    "open": 26
+  },
+  {
+   "date": "2026-12-15",
+   "open": 26
   }
  ],
  "jobs": {
@@ -872,7 +876,7 @@
    "url": "https://job-boards.eu.greenhouse.io/bitpanda/jobs/5003324101"
   },
   "5005854101": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1455,6 +1459,21 @@
    "reopened": 0,
    "title": "Senior Product Manager, Securities & Commodities",
    "url": "https://job-boards.eu.greenhouse.io/bitpanda/jobs/5059998101"
+  },
+  "5079306101": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "senior account manager partner success @ vienna, vienna, austria",
+   "location": "Vienna, Vienna, Austria",
+   "posted_at": "2026-12-15T13:14:33+00:00",
+   "posted_history": [
+    "2026-12-15T13:14:33+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Account Manager, Partner Success",
+   "url": "https://job-boards.eu.greenhouse.io/bitpanda/jobs/5079306101"
   }
  }
 }

@@ -223,6 +223,10 @@
   {
    "date": "2026-12-14",
    "open": 105
+  },
+  {
+   "date": "2026-12-15",
+   "open": 102
   }
  ],
  "jobs": {
@@ -617,7 +621,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8003041"
   },
   "8007449": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-05T12:38:14+00:00",
@@ -2027,7 +2031,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8247112"
   },
   "8247182": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2117,7 +2121,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8249615"
   },
   "8256114": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2612,7 +2616,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8280140"
   },
   "8280711": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-23T08:50:35+00:00",
@@ -2807,7 +2811,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8306760"
   },
   "8310632": {
-   "closed_at": "2026-12-14T20:01:51+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-13T11:35:01+00:00",
@@ -2817,7 +2821,7 @@
    "posted_history": [
     "2026-11-12T19:47:58+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Staff Product Designer",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8310632"
   },
@@ -3167,7 +3171,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8348199"
   },
   "8350195": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-25T13:30:19+00:00",
@@ -3407,7 +3411,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8383015"
   },
   "8383319": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-21T11:47:59+00:00",
@@ -3602,7 +3606,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8393933"
   },
   "8393935": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-17T12:29:08+00:00",
@@ -3737,7 +3741,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8405793"
   },
   "8405799": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-25T13:30:19+00:00",
@@ -3797,7 +3801,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8405805"
   },
   "8405807": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-21T11:47:59+00:00",
@@ -4112,7 +4116,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8417808"
   },
   "8419044": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
@@ -4155,6 +4159,21 @@
    "reopened": 0,
    "title": "Senior Web UX Designer",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8433710"
+  },
+  "8435213": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "technical support engineer 2 @ remote - colombia",
+   "location": "Remote - Colombia",
+   "posted_at": "2026-12-15T15:14:53+00:00",
+   "posted_history": [
+    "2026-12-15T15:14:53+00:00"
+   ],
+   "reopened": 0,
+   "title": "Technical Support Engineer 2",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8435213"
   },
   "8437959": {
    "closed_at": null,
@@ -4290,6 +4309,21 @@
    "reopened": 0,
    "title": "Sr. Customer Success Manager",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8447684"
+  },
+  "8447758": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "principal product manager @ remote - us",
+   "location": "Remote - US",
+   "posted_at": "2026-12-04T21:39:33+00:00",
+   "posted_history": [
+    "2026-12-04T21:39:33+00:00"
+   ],
+   "reopened": 0,
+   "title": "Principal Product Manager",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8447758"
   },
   "8447760": {
    "closed_at": null,
@@ -4516,6 +4550,21 @@
    "title": "Technical Support Engineer 2",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8473209"
   },
+  "8476045": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "new business account executive @ remote - singapore",
+   "location": "Remote - Singapore",
+   "posted_at": "2026-12-15T04:18:20+00:00",
+   "posted_history": [
+    "2026-12-15T04:18:20+00:00"
+   ],
+   "reopened": 0,
+   "title": "New Business Account Executive",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8476045"
+  },
   "8476922": {
    "closed_at": null,
    "department": "",
@@ -4560,6 +4609,51 @@
    "reopened": 0,
    "title": "Machine Learning Engineer L3",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8476926"
+  },
+  "8478015": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "av event engineer @ san francisco, california",
+   "location": "San Francisco, California",
+   "posted_at": "2026-12-15T15:31:45+00:00",
+   "posted_history": [
+    "2026-12-15T15:31:45+00:00"
+   ],
+   "reopened": 0,
+   "title": "AV & Event Engineer",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8478015"
+  },
+  "8485441": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "presales architect @ remote - brazil",
+   "location": "Remote - Brazil",
+   "posted_at": "2026-12-14T22:22:57+00:00",
+   "posted_history": [
+    "2026-12-14T22:22:57+00:00"
+   ],
+   "reopened": 0,
+   "title": "Presales Architect",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8485441"
+  },
+  "8486557": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "senior strategic account executive isv @ remote - us",
+   "location": "Remote - US",
+   "posted_at": "2026-12-15T18:34:09+00:00",
+   "posted_history": [
+    "2026-12-15T18:34:09+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Strategic Account Executive, ISV",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8486557"
   }
  }
 }

@@ -223,6 +223,10 @@
   {
    "date": "2026-12-14",
    "open": 148
+  },
+  {
+   "date": "2026-12-15",
+   "open": 147
   }
  ],
  "jobs": {
@@ -1877,7 +1881,7 @@
    "url": "https://app.careerpuck.com/job-board/lyft/job/8797069002?gh_jid=8797069002"
   },
   "8797376002": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3752,7 +3756,7 @@
    "url": "https://app.careerpuck.com/job-board/lyft/job/8927242002?gh_jid=8927242002"
   },
   "8927244002": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-04T11:35:04+00:00",
@@ -3962,7 +3966,7 @@
    "url": "https://app.careerpuck.com/job-board/lyft/job/8931413002?gh_jid=8931413002"
   },
   "8935229002": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-18T12:16:07+00:00",
@@ -4607,7 +4611,7 @@
    "url": "https://app.careerpuck.com/job-board/lyft/job/8968566002?gh_jid=8968566002"
   },
   "8969133002": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-04T04:49:01+00:00",
@@ -4980,6 +4984,51 @@
    "reopened": 0,
    "title": "Director, Indirect Tax",
    "url": "https://app.careerpuck.com/job-board/lyft/job/8984772002?gh_jid=8984772002"
+  },
+  "8985681002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "senior product manager rider products experience @ san francisco, ca",
+   "location": "San Francisco, CA",
+   "posted_at": "2026-12-14T21:22:58+00:00",
+   "posted_history": [
+    "2026-12-14T21:22:58+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Manager, Rider Products & Experience",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8985681002?gh_jid=8985681002"
+  },
+  "8985701002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "product manager core maps @ toronto, canada",
+   "location": "Toronto, Canada",
+   "posted_at": "2026-12-14T21:17:11+00:00",
+   "posted_history": [
+    "2026-12-14T21:17:11+00:00"
+   ],
+   "reopened": 0,
+   "title": "Product Manager, Core Maps",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8985701002?gh_jid=8985701002"
+  },
+  "8985801002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "senior product manager rider products experience @ new york, ny",
+   "location": "New York, NY",
+   "posted_at": "2026-12-14T21:23:00+00:00",
+   "posted_history": [
+    "2026-12-14T21:23:00+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Manager, Rider Products & Experience",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8985801002?gh_jid=8985801002"
   }
  }
 }

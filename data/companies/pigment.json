@@ -223,6 +223,10 @@
   {
    "date": "2026-12-14",
    "open": 123
+  },
+  {
+   "date": "2026-12-15",
+   "open": 122
   }
  ],
  "jobs": {
@@ -902,7 +906,7 @@
    "url": "https://jobs.lever.co/pigment/3ce95d71-0891-4a00-84b5-b8d1ecb87bfa"
   },
   "3e985eb9-fb58-40e8-a1c8-c1c1f2a625ae": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "Professional Services",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1427,7 +1431,7 @@
    "url": "https://jobs.lever.co/pigment/6fb57c21-03fc-4b2a-b94e-993476874c55"
   },
   "72f612fb-238d-4932-ba20-2870f1612cc8": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "Sales",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1785,6 +1789,21 @@
    "reopened": 0,
    "title": "Partner Sales Manager",
    "url": "https://jobs.lever.co/pigment/90a660c0-3a41-4e85-993b-359baea1fb0a"
+  },
+  "91e304ab-a5f3-444f-b36b-9ff4df62c170": {
+   "closed_at": null,
+   "department": "Customer Experience",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "customer success manager scaled team @ london or paris",
+   "location": "London or Paris",
+   "posted_at": "2026-12-15T10:55:16+00:00",
+   "posted_history": [
+    "2026-12-15T10:55:16+00:00"
+   ],
+   "reopened": 0,
+   "title": "Customer Success Manager, Scaled Team",
+   "url": "https://jobs.lever.co/pigment/91e304ab-a5f3-444f-b36b-9ff4df62c170"
   },
   "92918808-126e-425d-b4a7-023a9525afd2": {
    "closed_at": null,

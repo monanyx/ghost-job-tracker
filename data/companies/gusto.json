@@ -223,6 +223,10 @@
   {
    "date": "2026-12-14",
    "open": 85
+  },
+  {
+   "date": "2026-12-15",
+   "open": 87
   }
  ],
  "jobs": {
@@ -1401,14 +1405,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "staff product mobile engineer business money @ denver, co - hybrid; new york, ny - hybrid; san francisco, ca - hybrid",
+   "fp": "staff product mobile engineer consumer money @ denver, co - hybrid; new york, ny - hybrid; san francisco, ca - hybrid",
    "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
    "posted_at": "2026-09-25T17:39:41+00:00",
    "posted_history": [
     "2026-09-25T17:39:41+00:00"
    ],
    "reopened": 0,
-   "title": "Staff Product Mobile Engineer, Business Money",
+   "title": "Staff Product Mobile Engineer, Consumer Money",
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8192093"
   },
   "8203030": {
@@ -1547,7 +1551,7 @@
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8208119"
   },
   "8208422": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2282,7 +2286,7 @@
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8347750"
   },
   "8348189": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-07T10:41:11+00:00",
@@ -2596,6 +2600,21 @@
    "title": "Senior Privacy Attorney",
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8407340"
   },
+  "8407344": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "product counsel ai @ san francisco, ca - hybrid",
+   "location": "San Francisco, CA - Hybrid",
+   "posted_at": "2026-12-15T18:37:05+00:00",
+   "posted_history": [
+    "2026-12-15T18:37:05+00:00"
+   ],
+   "reopened": 0,
+   "title": "Product Counsel, AI",
+   "url": "https://job-boards.greenhouse.io/gusto/jobs/8407344"
+  },
   "8415853": {
    "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
@@ -2610,6 +2629,21 @@
    "reopened": 0,
    "title": "Software Engineer Internship (Summer 2027)",
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8415853"
+  },
+  "8417534": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "senior software engineer ai security @ denver, co - hybrid; new york, ny - hybrid; san francisco, ca - hybrid",
+   "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
+   "posted_at": "2026-12-15T23:36:37+00:00",
+   "posted_history": [
+    "2026-12-15T23:36:37+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Software Engineer, AI Security (Enterprise Security)",
+   "url": "https://job-boards.greenhouse.io/gusto/jobs/8417534"
   },
   "8417564": {
    "closed_at": null,
@@ -2716,6 +2750,21 @@
    "title": "Product Marketing Lead, Employee Benefits",
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8473715"
   },
+  "8473728": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "gtm platform builder gtm systems tooling @ denver, co - hybrid; san francisco, ca - hybrid",
+   "location": "Denver, CO - Hybrid; San Francisco, CA - Hybrid",
+   "posted_at": "2026-12-15T17:39:57+00:00",
+   "posted_history": [
+    "2026-12-15T17:39:57+00:00"
+   ],
+   "reopened": 0,
+   "title": "GTM Platform Builder - GTM Systems & Tooling",
+   "url": "https://job-boards.greenhouse.io/gusto/jobs/8473728"
+  },
   "8473732": {
    "closed_at": null,
    "department": "",
@@ -2775,6 +2824,21 @@
    "reopened": 0,
    "title": "Benefits Account Executive I, New Plans",
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8474301"
+  },
+  "8477588": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "i o partner gtm central @ denver, co - hybrid; new york, ny - hybrid; san francisco, ca - hybrid; toronto, on - hybrid",
+   "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Toronto, ON - Hybrid",
+   "posted_at": "2026-12-14T22:18:43+00:00",
+   "posted_history": [
+    "2026-12-14T22:18:43+00:00"
+   ],
+   "reopened": 0,
+   "title": "I&O Partner, GTM Central",
+   "url": "https://job-boards.greenhouse.io/gusto/jobs/8477588"
   }
  }
 }

@@ -223,6 +223,10 @@
   {
    "date": "2026-12-14",
    "open": 731
+  },
+  {
+   "date": "2026-12-15",
+   "open": 734
   }
  ],
  "jobs": {
@@ -617,7 +621,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=7235875"
   },
   "7277110": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1112,7 +1116,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=7553098"
   },
   "7554002": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1172,7 +1176,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=7576967"
   },
   "7584016": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1892,7 +1896,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=7858811"
   },
   "7861422": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3106,6 +3110,21 @@
    "title": "Technical Account Manager",
    "url": "https://stripe.com/jobs/search?gh_jid=8023524"
   },
+  "8024026": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "global head of specialist solutions architecture money management @ usa",
+   "location": "USA",
+   "posted_at": "2026-12-15T02:46:22+00:00",
+   "posted_history": [
+    "2026-12-15T02:46:22+00:00"
+   ],
+   "reopened": 0,
+   "title": "Global Head of Specialist Solutions Architecture, Money Management",
+   "url": "https://stripe.com/jobs/search?gh_jid=8024026"
+  },
   "8026689": {
    "closed_at": "2026-11-17T12:29:08+00:00",
    "department": "",
@@ -4172,7 +4191,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8082149"
   },
   "8083966": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5743,7 +5762,7 @@
     "2026-08-24T19:03:35+00:00"
    ],
    "reopened": 0,
-   "title": "Solutions Architect, Enterprise",
+   "title": "Solutions Architect, Enterprise (Pre-sales)",
    "url": "https://stripe.com/jobs/search?gh_jid=8144185"
   },
   "8144196": {
@@ -5766,14 +5785,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "solutions architect @ singapore",
+   "fp": "platforms solutions architect @ singapore",
    "location": "Singapore",
    "posted_at": "2026-08-21T05:13:27+00:00",
    "posted_history": [
     "2026-08-21T05:13:27+00:00"
    ],
    "reopened": 0,
-   "title": "Solutions Architect (China Market)",
+   "title": "Platforms Solutions Architect (China Market)",
    "url": "https://stripe.com/jobs/search?gh_jid=8144223"
   },
   "8144233": {
@@ -7198,7 +7217,7 @@
     "2026-09-11T19:24:59+00:00"
    ],
    "reopened": 0,
-   "title": "Manager, Solutions Architecture - Enterprise (East)",
+   "title": "Manager, Solutions Architecture - Enterprise",
    "url": "https://stripe.com/jobs/search?gh_jid=8175633"
   },
   "8175637": {
@@ -7952,7 +7971,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8185012"
   },
   "8186367": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -8057,7 +8076,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8187572"
   },
   "8187574": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-11T11:27:30+00:00",
@@ -8687,18 +8706,18 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8195440"
   },
   "8195478": {
-   "closed_at": "2026-12-10T18:56:55+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "account executive velocity smb hunter @ dublin",
+   "fp": "sales manager cee @ dublin",
    "location": "Dublin",
    "posted_at": "2026-09-25T16:46:47+00:00",
    "posted_history": [
     "2026-09-25T16:46:47+00:00"
    ],
-   "reopened": 0,
-   "title": "Account Executive, Velocity SMB Hunter",
+   "reopened": 1,
+   "title": "Sales Manager, CEE",
    "url": "https://stripe.com/jobs/search?gh_jid=8195478"
   },
   "8195480": {
@@ -10056,14 +10075,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "product manager payments experience bridge @ san francisco or new york",
+   "fp": "product manager fx bridge @ san francisco or new york",
    "location": "San Francisco Or New York",
    "posted_at": "2026-09-23T00:07:07+00:00",
    "posted_history": [
     "2026-09-23T00:07:07+00:00"
    ],
    "reopened": 0,
-   "title": "Product Manager - Payments Experience, Bridge",
+   "title": "Product Manager -FX, Bridge",
    "url": "https://stripe.com/jobs/search?gh_jid=8223723"
   },
   "8224607": {
@@ -12497,7 +12516,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8274927"
   },
   "8275259": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-19T12:10:18+00:00",
@@ -13247,7 +13266,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8293768"
   },
   "8293770": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-29T10:25:29+00:00",
@@ -14117,7 +14136,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8323907"
   },
   "8324207": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-27T09:20:56+00:00",
@@ -14192,7 +14211,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8325019"
   },
   "8325023": {
-   "closed_at": "2026-11-24T14:17:17+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-07T10:41:11+00:00",
@@ -14202,7 +14221,7 @@
    "posted_history": [
     "2026-11-06T16:59:32+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Head of Southern Europe, SMB & Commercial",
    "url": "https://stripe.com/jobs/search?gh_jid=8325023"
   },
@@ -14927,7 +14946,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8334554"
   },
   "8334556": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-14T10:56:25+00:00",
@@ -15345,6 +15364,21 @@
    "reopened": 0,
    "title": "OpenRouter Product Accounting",
    "url": "https://stripe.com/jobs/search?gh_jid=8348327"
+  },
+  "8348332": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "head of sales payments apac @ singapore",
+   "location": "Singapore",
+   "posted_at": "2026-12-15T12:55:29+00:00",
+   "posted_history": [
+    "2026-12-15T12:55:29+00:00"
+   ],
+   "reopened": 0,
+   "title": "Head of Sales, Payments APAC",
+   "url": "https://stripe.com/jobs/search?gh_jid=8348332"
   },
   "8348469": {
    "closed_at": "2026-11-12T11:51:19+00:00",
@@ -15797,7 +15831,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8354560"
   },
   "8354566": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-06T11:30:42+00:00",
@@ -17011,8 +17045,23 @@
    "title": "Finance & Strategy Analyst",
    "url": "https://stripe.com/jobs/search?gh_jid=8397987"
   },
-  "8399738": {
+  "8398395": {
    "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "account executive latam @ mexico city, mx",
+   "location": "Mexico City, MX",
+   "posted_at": "2026-12-15T18:15:16+00:00",
+   "posted_history": [
+    "2026-12-15T18:15:16+00:00"
+   ],
+   "reopened": 0,
+   "title": "Account Executive - LATAM (Hunter)",
+   "url": "https://stripe.com/jobs/search?gh_jid=8398395"
+  },
+  "8399738": {
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-21T11:47:59+00:00",
@@ -17042,7 +17091,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8399913"
   },
   "8400818": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-14T20:01:51+00:00",
@@ -17162,7 +17211,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8404131"
   },
   "8404140": {
-   "closed_at": "2026-12-14T20:01:51+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
@@ -17172,7 +17221,7 @@
    "posted_history": [
     "2026-11-30T15:18:53+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Customer Success Advisor",
    "url": "https://stripe.com/jobs/search?gh_jid=8404140"
   },
@@ -18211,6 +18260,21 @@
    "title": "Employee Relations Partner (Fixed Term Contract)",
    "url": "https://stripe.com/jobs/search?gh_jid=8444693"
   },
+  "8445138": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "openrouter startup partnerships lead @ south san francisco, new york city",
+   "location": "South San Francisco, New York City",
+   "posted_at": "2026-12-14T23:07:38+00:00",
+   "posted_history": [
+    "2026-12-14T23:07:38+00:00"
+   ],
+   "reopened": 0,
+   "title": "OpenRouter Startup Partnerships Lead",
+   "url": "https://stripe.com/jobs/search?gh_jid=8445138"
+  },
   "8445140": {
    "closed_at": null,
    "department": "",
@@ -18436,6 +18500,21 @@
    "title": "Design Engineer, Design AI",
    "url": "https://stripe.com/jobs/search?gh_jid=8464634"
   },
+  "8465119": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "program manager solutions architecture @ usa",
+   "location": "USA",
+   "posted_at": "2026-12-14T23:16:32+00:00",
+   "posted_history": [
+    "2026-12-14T23:16:32+00:00"
+   ],
+   "reopened": 0,
+   "title": "Program Manager, Solutions Architecture (Product Interlock)",
+   "url": "https://stripe.com/jobs/search?gh_jid=8465119"
+  },
   "8465121": {
    "closed_at": null,
    "department": "",
@@ -18496,6 +18575,21 @@
    "title": "Android Engineer, Terminal, US",
    "url": "https://stripe.com/jobs/search?gh_jid=8465328"
   },
+  "8466019": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "commercial counsel @ singapore , dublin , australia , tokyo",
+   "location": "Singapore , Dublin , Australia , Tokyo",
+   "posted_at": "2026-12-15T08:27:32+00:00",
+   "posted_history": [
+    "2026-12-15T08:27:32+00:00"
+   ],
+   "reopened": 0,
+   "title": "Commercial Counsel",
+   "url": "https://stripe.com/jobs/search?gh_jid=8466019"
+  },
   "8467481": {
    "closed_at": null,
    "department": "",
@@ -18525,6 +18619,21 @@
    "reopened": 0,
    "title": "SOX IT Controls Lead",
    "url": "https://stripe.com/jobs/search?gh_jid=8467493"
+  },
+  "8467496": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "specialist solutions architect money management @ nyc, sf, chi, remote",
+   "location": "NYC, SF, Chi, Remote",
+   "posted_at": "2026-12-15T15:18:45+00:00",
+   "posted_history": [
+    "2026-12-15T15:18:45+00:00"
+   ],
+   "reopened": 0,
+   "title": "Specialist Solutions Architect, Money Management",
+   "url": "https://stripe.com/jobs/search?gh_jid=8467496"
   },
   "8467498": {
    "closed_at": null,
@@ -18616,6 +18725,21 @@
    "title": "GTM Territory Operations, Senior Lead",
    "url": "https://stripe.com/jobs/search?gh_jid=8475690"
   },
+  "8476324": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "strategy operations business partner international renewals @ dublin",
+   "location": "Dublin",
+   "posted_at": "2026-12-15T16:49:47+00:00",
+   "posted_history": [
+    "2026-12-15T16:49:47+00:00"
+   ],
+   "reopened": 0,
+   "title": "Strategy & Operations Business Partner, International Renewals",
+   "url": "https://stripe.com/jobs/search?gh_jid=8476324"
+  },
   "8477185": {
    "closed_at": null,
    "department": "",
@@ -18630,6 +18754,96 @@
    "reopened": 0,
    "title": "Staff Software Engineer, Core Infrastructure",
    "url": "https://stripe.com/jobs/search?gh_jid=8477185"
+  },
+  "8477562": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "solutions architect canada @ toronto, canada",
+   "location": "Toronto, Canada",
+   "posted_at": "2026-12-15T19:13:17+00:00",
+   "posted_history": [
+    "2026-12-15T19:13:17+00:00"
+   ],
+   "reopened": 0,
+   "title": "Solutions Architect, Canada",
+   "url": "https://stripe.com/jobs/search?gh_jid=8477562"
+  },
+  "8477964": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "finance strategy analyst crypto @ sf, sea, nyc, chi",
+   "location": "SF, SEA, NYC, CHI ",
+   "posted_at": "2026-12-14T20:09:16+00:00",
+   "posted_history": [
+    "2026-12-14T20:09:16+00:00"
+   ],
+   "reopened": 0,
+   "title": "Finance & Strategy Analyst, Crypto",
+   "url": "https://stripe.com/jobs/search?gh_jid=8477964"
+  },
+  "8484847": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "sales strategy operations sales strategy operations analyst @ dublin",
+   "location": "Dublin ",
+   "posted_at": "2026-12-14T22:41:46+00:00",
+   "posted_history": [
+    "2026-12-14T22:41:46+00:00"
+   ],
+   "reopened": 0,
+   "title": "Sales Strategy & Operations, Sales Strategy & Operations Analyst",
+   "url": "https://stripe.com/jobs/search?gh_jid=8484847"
+  },
+  "8485422": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "employee relations partner @ mexico city",
+   "location": "Mexico City",
+   "posted_at": "2026-12-15T18:59:16+00:00",
+   "posted_history": [
+    "2026-12-15T18:59:16+00:00"
+   ],
+   "reopened": 0,
+   "title": "Employee Relations Partner",
+   "url": "https://stripe.com/jobs/search?gh_jid=8485422"
+  },
+  "8486684": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "security grc staff program manager @ us - premium",
+   "location": "US - Premium",
+   "posted_at": "2026-12-15T12:41:55+00:00",
+   "posted_history": [
+    "2026-12-15T12:41:55+00:00"
+   ],
+   "reopened": 0,
+   "title": "Security GRC, Staff Program Manager",
+   "url": "https://stripe.com/jobs/search?gh_jid=8486684"
+  },
+  "8486948": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "payments fraud investigator @ dublin, ireland",
+   "location": "Dublin, Ireland",
+   "posted_at": "2026-12-15T13:00:05+00:00",
+   "posted_history": [
+    "2026-12-15T13:00:05+00:00"
+   ],
+   "reopened": 0,
+   "title": "Payments Fraud Investigator",
+   "url": "https://stripe.com/jobs/search?gh_jid=8486948"
   }
  }
 }

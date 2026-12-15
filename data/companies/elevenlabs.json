@@ -223,6 +223,10 @@
   {
    "date": "2026-12-14",
    "open": 83
+  },
+  {
+   "date": "2026-12-15",
+   "open": 92
   }
  ],
  "jobs": {
@@ -354,17 +358,18 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/09936411-899b-466d-aae7-54f6873caea0"
   },
   "0a4415c0-d16e-4ae2-9e65-1c77f9dbdedf": {
-   "closed_at": "2026-12-11T20:08:02+00:00",
+   "closed_at": null,
    "department": "Revenue",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
    "fp": "global healthcare industry lead @ united states",
    "location": "United States",
-   "posted_at": "2026-11-30T16:13:00+00:00",
+   "posted_at": "2026-12-15T22:27:27+00:00",
    "posted_history": [
-    "2026-11-30T16:13:00+00:00"
+    "2026-11-30T16:13:00+00:00",
+    "2026-12-15T22:27:27+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Global Healthcare Industry Lead",
    "url": "https://jobs.ashbyhq.com/ElevenLabs/0a4415c0-d16e-4ae2-9e65-1c77f9dbdedf"
   },
@@ -399,7 +404,7 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/0ceda3d9-d02f-4daa-b9e6-c8d1ca1404bc"
   },
   "0dbfbe3e-7218-4045-ba78-28b0d2e5ab6d": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "Revenue",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -788,20 +793,21 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/27e92957-374f-409a-b787-166b10e0f042"
   },
   "2a99d0a0-adae-41b5-a7ef-f1d3faee60a7": {
-   "closed_at": "2026-11-02T11:41:30+00:00",
+   "closed_at": null,
    "department": "Engineering & Product",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "site reliability engineer @ london",
-   "location": "London",
-   "posted_at": "2026-10-21T11:57:45+00:00",
+   "fp": "site reliability engineer @ united kingdom",
+   "location": "United Kingdom",
+   "posted_at": "2026-11-02T20:40:59+00:00",
    "posted_history": [
     "2026-10-13T09:53:19+00:00",
-    "2026-10-21T11:57:45+00:00"
+    "2026-10-21T11:57:45+00:00",
+    "2026-11-02T20:40:59+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Site Reliability Engineer",
-   "url": "https://jobs.ashbyhq.com/elevenlabs/2a99d0a0-adae-41b5-a7ef-f1d3faee60a7"
+   "url": "https://jobs.ashbyhq.com/ElevenLabs/2a99d0a0-adae-41b5-a7ef-f1d3faee60a7"
   },
   "2ae519e9-1068-423b-8e07-dfdebbdca7b4": {
    "closed_at": null,
@@ -1290,20 +1296,36 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/4389da7f-b5c9-4660-aaf2-d097f4caba07"
   },
   "445bbe06-55ea-4bce-ac3c-2f4b85841872": {
-   "closed_at": "2026-12-11T20:08:02+00:00",
+   "closed_at": null,
    "department": "Legal",
    "evergreen": false,
    "first_seen": "2026-10-29T10:25:29+00:00",
    "fp": "public sector partnerships australia @ australia",
    "location": "Australia",
-   "posted_at": "2026-11-30T23:59:00+00:00",
+   "posted_at": "2026-12-14T23:12:55+00:00",
    "posted_history": [
     "2026-10-28T15:28:23+00:00",
-    "2026-11-30T23:59:00+00:00"
+    "2026-11-30T23:59:00+00:00",
+    "2026-12-14T23:12:55+00:00"
    ],
-   "reopened": 1,
+   "reopened": 2,
    "title": "Public Sector Partnerships - Australia",
    "url": "https://jobs.ashbyhq.com/ElevenLabs/445bbe06-55ea-4bce-ac3c-2f4b85841872"
+  },
+  "44f6bfc2-f5c3-45ff-98a2-229be504914b": {
+   "closed_at": null,
+   "department": "Engineering & Product",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "full stack engineer poland @ poland",
+   "location": "Poland",
+   "posted_at": "2026-12-15T17:15:59+00:00",
+   "posted_history": [
+    "2026-12-15T17:15:59+00:00"
+   ],
+   "reopened": 0,
+   "title": "Full-Stack Engineer - Poland",
+   "url": "https://jobs.ashbyhq.com/ElevenLabs/44f6bfc2-f5c3-45ff-98a2-229be504914b"
   },
   "4738893a-de4f-4a06-b104-315c6a4d366c": {
    "closed_at": null,
@@ -1488,6 +1510,21 @@
    "title": "Account Executive - Italy - SMB",
    "url": "https://jobs.ashbyhq.com/elevenlabs/5e43ae90-da6a-4a94-b497-458fd6b160e2"
   },
+  "5f83c6ff-bc79-4199-ba59-6abab6d69567": {
+   "closed_at": null,
+   "department": "Engineering & Product",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "full stack engineer elevenai @ united kingdom",
+   "location": "United Kingdom",
+   "posted_at": "2026-12-14T21:21:29+00:00",
+   "posted_history": [
+    "2026-12-14T21:21:29+00:00"
+   ],
+   "reopened": 0,
+   "title": "Full-Stack Engineer (Frontend Leaning) - ElevenAI",
+   "url": "https://jobs.ashbyhq.com/ElevenLabs/5f83c6ff-bc79-4199-ba59-6abab6d69567"
+  },
   "61192904-2123-48ff-83ad-5e3012d8601b": {
    "closed_at": "2026-10-31T09:57:28+00:00",
    "department": "Operations",
@@ -1600,10 +1637,11 @@
    "first_seen": "2026-10-19T21:35:52+00:00",
    "fp": "deployment strategist lead india @ india",
    "location": "India",
-   "posted_at": "2026-11-16T17:22:45+00:00",
+   "posted_at": "2026-12-15T15:52:27+00:00",
    "posted_history": [
     "2026-08-20T00:10:41+00:00",
-    "2026-11-16T17:22:45+00:00"
+    "2026-11-16T17:22:45+00:00",
+    "2026-12-15T15:52:27+00:00"
    ],
    "reopened": 1,
    "title": "Deployment Strategist Lead - India",
@@ -1718,17 +1756,18 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/71992118-5b37-4a4a-a862-99e82e02916f"
   },
   "71b1f886-593a-43a3-86db-1ab8e2a83496": {
-   "closed_at": "2026-11-20T12:11:54+00:00",
+   "closed_at": null,
    "department": "Legal",
    "evergreen": false,
    "first_seen": "2026-10-29T10:25:29+00:00",
    "fp": "public sector partnerships us @ united states",
    "location": "United States",
-   "posted_at": "2026-10-28T15:28:09+00:00",
+   "posted_at": "2026-12-14T23:13:04+00:00",
    "posted_history": [
-    "2026-10-28T15:28:09+00:00"
+    "2026-10-28T15:28:09+00:00",
+    "2026-12-14T23:13:04+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Public Sector Partnerships - US",
    "url": "https://jobs.ashbyhq.com/ElevenLabs/71b1f886-593a-43a3-86db-1ab8e2a83496"
   },
@@ -1856,6 +1895,21 @@
    "title": "Deployment Strategist, Public Sector (Federal & SLED) - North America",
    "url": "https://jobs.ashbyhq.com/ElevenLabs/7758cdc5-b5c9-4a5c-8c80-11678f7cba9d"
   },
+  "777342d9-9256-4227-8aaa-8bd8e4b6a08b": {
+   "closed_at": null,
+   "department": "Engineering & Product",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "full stack engineer poland @ poland",
+   "location": "Poland",
+   "posted_at": "2026-12-15T17:17:39+00:00",
+   "posted_history": [
+    "2026-12-15T17:17:39+00:00"
+   ],
+   "reopened": 0,
+   "title": "Full-Stack Engineer (Backend Leaning) - Poland",
+   "url": "https://jobs.ashbyhq.com/ElevenLabs/777342d9-9256-4227-8aaa-8bd8e4b6a08b"
+  },
   "78c564eb-ee87-46d9-b2fd-4322a223a547": {
    "closed_at": "2026-11-04T11:35:04+00:00",
    "department": "Revenue",
@@ -1965,17 +2019,18 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/7d29f7f7-158a-42e0-a6be-0ceba630863c"
   },
   "8087977b-f97b-489e-b144-c9444e3d04ad": {
-   "closed_at": "2026-12-11T20:08:02+00:00",
+   "closed_at": null,
    "department": "Revenue",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
    "fp": "global banking financial services industry lead @ united states",
    "location": "United States",
-   "posted_at": "2026-11-30T16:34:34+00:00",
+   "posted_at": "2026-12-15T22:27:39+00:00",
    "posted_history": [
-    "2026-11-30T16:34:34+00:00"
+    "2026-11-30T16:34:34+00:00",
+    "2026-12-15T22:27:39+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Global Banking & Financial Services Industry Lead",
    "url": "https://jobs.ashbyhq.com/ElevenLabs/8087977b-f97b-489e-b144-c9444e3d04ad"
   },
@@ -2576,19 +2631,20 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/a2910e63-1dcc-4da2-a8ee-bc2a044e4613"
   },
   "a3097257-a07a-4a7e-b9fe-b8555c1a0fa7": {
-   "closed_at": "2026-11-03T11:21:29+00:00",
+   "closed_at": null,
    "department": "Engineering & Product",
    "evergreen": false,
    "first_seen": "2026-10-23T08:50:35+00:00",
-   "fp": "engineering internal ai transformation @ london",
-   "location": "London",
-   "posted_at": "2026-10-22T18:10:57+00:00",
+   "fp": "engineering internal ai transformation @ united kingdom",
+   "location": "United Kingdom",
+   "posted_at": "2026-12-14T21:19:03+00:00",
    "posted_history": [
-    "2026-10-22T18:10:57+00:00"
+    "2026-10-22T18:10:57+00:00",
+    "2026-12-14T21:19:03+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Engineering - Internal AI Transformation",
-   "url": "https://jobs.ashbyhq.com/elevenlabs/a3097257-a07a-4a7e-b9fe-b8555c1a0fa7"
+   "url": "https://jobs.ashbyhq.com/ElevenLabs/a3097257-a07a-4a7e-b9fe-b8555c1a0fa7"
   },
   "a435a526-e2b3-4fcf-a732-0e70864178bb": {
    "closed_at": null,
@@ -2622,7 +2678,7 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/a571b8e4-8176-4e31-aab6-2287ee810236"
   },
   "a58cd00b-3bc3-4c2b-a1ee-cf6c36068a77": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "Revenue",
    "evergreen": false,
    "first_seen": "2026-12-05T12:38:14+00:00",
@@ -2668,19 +2724,20 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/a605e308-0d28-42b6-8cbb-03cc7799cecc"
   },
   "a787e8ee-f1c4-422d-95f8-61ffd4eefb95": {
-   "closed_at": "2026-11-06T11:30:42+00:00",
+   "closed_at": null,
    "department": "Engineering & Product",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
    "fp": "safety engineer @ united kingdom",
    "location": "United Kingdom",
-   "posted_at": "2026-10-14T17:46:58+00:00",
+   "posted_at": "2026-12-14T21:19:39+00:00",
    "posted_history": [
-    "2026-10-14T17:46:58+00:00"
+    "2026-10-14T17:46:58+00:00",
+    "2026-12-14T21:19:39+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Safety Engineer (Backend Leaning)",
-   "url": "https://jobs.ashbyhq.com/elevenlabs/a787e8ee-f1c4-422d-95f8-61ffd4eefb95"
+   "url": "https://jobs.ashbyhq.com/ElevenLabs/a787e8ee-f1c4-422d-95f8-61ffd4eefb95"
   },
   "a89a7892-3d9d-40ab-a3f1-1c6ed1f7b84f": {
    "closed_at": null,
@@ -3342,7 +3399,7 @@
    "url": "https://jobs.ashbyhq.com/elevenlabs/daaab5ab-88d1-4d67-a65f-d3c4ebb8fe71"
   },
   "daf083cd-feda-4f28-ae49-7922b1a26ed7": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "Revenue",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3653,17 +3710,18 @@
    "url": "https://jobs.ashbyhq.com/elevenlabs/ec07a96a-35c1-491e-8184-4c19c999a120"
   },
   "ec95ed66-4bf5-4821-bc69-96e0b1b54c16": {
-   "closed_at": "2026-12-04T04:49:01+00:00",
+   "closed_at": null,
    "department": "Growth",
    "evergreen": false,
    "first_seen": "2026-11-28T12:22:48+00:00",
    "fp": "b2b marketing france @ france",
    "location": "France",
-   "posted_at": "2026-11-28T10:30:12+00:00",
+   "posted_at": "2026-12-15T09:37:54+00:00",
    "posted_history": [
-    "2026-11-28T10:30:12+00:00"
+    "2026-11-28T10:30:12+00:00",
+    "2026-12-15T09:37:54+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "B2B Marketing - France",
    "url": "https://jobs.ashbyhq.com/ElevenLabs/ec95ed66-4bf5-4821-bc69-96e0b1b54c16"
   },
@@ -3696,6 +3754,21 @@
    "reopened": 0,
    "title": "Value Strategist",
    "url": "https://jobs.ashbyhq.com/elevenlabs/ede30aef-bc40-48b3-ae75-59cdc5d075b9"
+  },
+  "ee02db36-19e1-4a0c-9b74-4cc8cda524df": {
+   "closed_at": null,
+   "department": "Engineering & Product",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "full stack engineer poland @ poland",
+   "location": "Poland",
+   "posted_at": "2026-12-15T17:17:28+00:00",
+   "posted_history": [
+    "2026-12-15T17:17:28+00:00"
+   ],
+   "reopened": 0,
+   "title": "Full-Stack Engineer (Front-End Leaning) - Poland",
+   "url": "https://jobs.ashbyhq.com/ElevenLabs/ee02db36-19e1-4a0c-9b74-4cc8cda524df"
   },
   "eec0ee0e-ad68-47af-a0a8-8d2191aee4ba": {
    "closed_at": "2026-11-06T11:30:42+00:00",

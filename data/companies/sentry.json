@@ -223,6 +223,10 @@
   {
    "date": "2026-12-14",
    "open": 39
+  },
+  {
+   "date": "2026-12-15",
+   "open": 38
   }
  ],
  "jobs": {
@@ -347,7 +351,7 @@
    "url": "https://jobs.ashbyhq.com/sentry/29de413e-afbb-437f-9e69-e18ae5c4dd26"
   },
   "2b5e1ac5-9709-4280-9ceb-51bff95328e3": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "Support",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -779,7 +783,7 @@
     "2026-10-24T02:24:23+00:00"
    ],
    "reopened": 0,
-   "title": "Director of Engineering, Platform (Runtime & Stateful Systems)",
+   "title": "Director of Engineering, Platform",
    "url": "https://jobs.ashbyhq.com/sentry/b7c17591-c9f1-449a-b0c1-39f2d6ff650e"
   },
   "bb3d05fe-ccc5-418b-b242-3bf0f1335da2": {

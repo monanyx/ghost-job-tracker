@@ -223,6 +223,10 @@
   {
    "date": "2026-12-14",
    "open": 81
+  },
+  {
+   "date": "2026-12-15",
+   "open": 82
   }
  ],
  "jobs": {
@@ -285,6 +289,21 @@
    "reopened": 0,
    "title": "Director of Technology Partnerships",
    "url": "https://jobs.ashbyhq.com/supabase/090aa2a7-e0ee-49a6-837e-6817147d2d31"
+  },
+  "0cb7cb9d-adf2-4820-975e-f4ddd2028b01": {
+   "closed_at": null,
+   "department": "Product",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "product lead analytics olap @ remote, global",
+   "location": "Remote, Global",
+   "posted_at": "2026-12-15T12:24:12+00:00",
+   "posted_history": [
+    "2026-12-15T12:24:12+00:00"
+   ],
+   "reopened": 0,
+   "title": "Product Lead - Analytics & OLAP",
+   "url": "https://jobs.ashbyhq.com/supabase/0cb7cb9d-adf2-4820-975e-f4ddd2028b01"
   },
   "11beb619-0c25-4b11-9818-3f18e278c65b": {
    "closed_at": null,
@@ -765,6 +784,21 @@
    "reopened": 0,
    "title": "Procurement Lead",
    "url": "https://jobs.ashbyhq.com/supabase/603a39a9-7cbd-4a57-b27e-daae86885d82"
+  },
+  "620bcab3-787c-4ffe-bd37-5d45e209925e": {
+   "closed_at": null,
+   "department": "Engineering",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "api engineer @ remote, amer",
+   "location": "Remote, AMER",
+   "posted_at": "2026-12-15T10:38:26+00:00",
+   "posted_history": [
+    "2026-12-15T10:38:26+00:00"
+   ],
+   "reopened": 0,
+   "title": "API Engineer",
+   "url": "https://jobs.ashbyhq.com/supabase/620bcab3-787c-4ffe-bd37-5d45e209925e"
   },
   "621516b5-4d8f-4ee9-8287-2da12e63d023": {
    "closed_at": null,
@@ -1354,7 +1388,7 @@
    "url": "https://jobs.ashbyhq.com/supabase/b75ba81e-54cc-4393-a575-bc41776b0113"
   },
   "bd5ce178-84c9-469e-89f4-493c21b50622": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "Product",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",

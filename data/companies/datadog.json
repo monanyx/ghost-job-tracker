@@ -223,6 +223,10 @@
   {
    "date": "2026-12-14",
    "open": 400
+  },
+  {
+   "date": "2026-12-15",
+   "open": 403
   }
  ],
  "jobs": {
@@ -1217,7 +1221,7 @@
    "url": "https://careers.datadoghq.com/detail/7155024/?gh_jid=7155024"
   },
   "7172466": {
-   "closed_at": "2026-12-05T12:38:14+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-27T09:20:56+00:00",
@@ -1227,7 +1231,7 @@
    "posted_history": [
     "2025-08-18T20:51:24+00:00"
    ],
-   "reopened": 2,
+   "reopened": 3,
    "title": "Customer Success Associate - Boston",
    "url": "https://careers.datadoghq.com/detail/7172466/?gh_jid=7172466"
   },
@@ -1412,7 +1416,7 @@
    "url": "https://careers.datadoghq.com/detail/7405831/?gh_jid=7405831"
   },
   "7405834": {
-   "closed_at": "2026-11-20T12:11:54+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-12T11:51:19+00:00",
@@ -1422,7 +1426,7 @@
    "posted_history": [
     "2026-11-11T18:37:37+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Enterprise Sales Executive",
    "url": "https://careers.datadoghq.com/detail/7405834/?gh_jid=7405834"
   },
@@ -2387,7 +2391,7 @@
    "url": "https://careers.datadoghq.com/detail/7743369/?gh_jid=7743369"
   },
   "7759965": {
-   "closed_at": "2026-12-11T20:08:02+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
@@ -2397,7 +2401,7 @@
    "posted_history": [
     "2026-04-07T02:01:36+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Product Marketing Manager",
    "url": "https://careers.datadoghq.com/detail/7759965/?gh_jid=7759965"
   },
@@ -3602,7 +3606,7 @@
    "url": "https://careers.datadoghq.com/detail/8082391/?gh_jid=8082391"
   },
   "8083563": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-27T09:20:56+00:00",
@@ -5357,7 +5361,7 @@
    "url": "https://careers.datadoghq.com/detail/8188800/?gh_jid=8188800"
   },
   "8189660": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5477,7 +5481,7 @@
    "url": "https://careers.datadoghq.com/detail/8197852/?gh_jid=8197852"
   },
   "8200728": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-04T11:35:04+00:00",
@@ -5807,7 +5811,7 @@
    "url": "https://careers.datadoghq.com/detail/8220277/?gh_jid=8220277"
   },
   "8221611": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-10T11:47:05+00:00",
@@ -8057,7 +8061,7 @@
    "url": "https://careers.datadoghq.com/detail/8337954/?gh_jid=8337954"
   },
   "8345039": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-04T11:35:04+00:00",
@@ -8072,7 +8076,7 @@
    "url": "https://careers.datadoghq.com/detail/8345039/?gh_jid=8345039"
   },
   "8345094": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-04T11:35:04+00:00",
@@ -9242,7 +9246,7 @@
    "url": "https://careers.datadoghq.com/detail/8429089/?gh_jid=8429089"
   },
   "8429091": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-11T20:08:02+00:00",
@@ -9812,7 +9816,7 @@
    "url": "https://careers.datadoghq.com/detail/8456955/?gh_jid=8456955"
   },
   "8457140": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
@@ -9886,13 +9890,28 @@
    "title": "Staff Software Engineer - SRE",
    "url": "https://careers.datadoghq.com/detail/8462830/?gh_jid=8462830"
   },
+  "8463973": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "enterprise sales engineer nyc @ new york, new york, usa",
+   "location": "New York, New York, USA",
+   "posted_at": "2026-12-15T10:20:04+00:00",
+   "posted_history": [
+    "2026-12-15T10:20:04+00:00"
+   ],
+   "reopened": 0,
+   "title": "Enterprise Sales Engineer - NYC",
+   "url": "https://careers.datadoghq.com/detail/8463973/?gh_jid=8463973"
+  },
   "8469403": {
    "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-12T18:56:33+00:00",
-   "fp": "senior director mid market sales @ amsterdam, the netherlands; dublin, ireland",
-   "location": "Amsterdam, The Netherlands; Dublin, Ireland",
+   "fp": "senior director mid market sales @ amsterdam, the netherlands; dublin, ireland; london, united kingdom",
+   "location": "Amsterdam, The Netherlands; Dublin, Ireland; London, United Kingdom",
    "posted_at": "2026-12-11T22:28:29+00:00",
    "posted_history": [
     "2026-12-11T22:28:29+00:00"
@@ -9900,6 +9919,21 @@
    "reopened": 0,
    "title": "Senior Director, Mid Market Sales",
    "url": "https://careers.datadoghq.com/detail/8469403/?gh_jid=8469403"
+  },
+  "8469588": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "enterprise sales engineer @ indiana, usa, remote; kentucky, usa, remote; michigan, usa, remote; ohio, usa, remote",
+   "location": "Indiana, USA, Remote; Kentucky, USA, Remote; Michigan, USA, Remote; Ohio, USA, Remote",
+   "posted_at": "2026-12-15T16:55:36+00:00",
+   "posted_history": [
+    "2026-12-15T16:55:36+00:00"
+   ],
+   "reopened": 0,
+   "title": "Enterprise Sales Engineer",
+   "url": "https://careers.datadoghq.com/detail/8469588/?gh_jid=8469588"
   },
   "8471144": {
    "closed_at": null,
@@ -9915,6 +9949,21 @@
    "reopened": 0,
    "title": "Front Desk Associate",
    "url": "https://careers.datadoghq.com/detail/8471144/?gh_jid=8471144"
+  },
+  "8471177": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "partner marketing manager technology partnerships @ new york, new york, usa",
+   "location": "New York, New York, USA",
+   "posted_at": "2026-12-15T11:42:47+00:00",
+   "posted_history": [
+    "2026-12-15T11:42:47+00:00"
+   ],
+   "reopened": 0,
+   "title": "Partner Marketing Manager - Technology Partnerships",
+   "url": "https://careers.datadoghq.com/detail/8471177/?gh_jid=8471177"
   },
   "8472017": {
    "closed_at": null,
@@ -9961,6 +10010,21 @@
    "title": "Manager I, Engineering - Portal",
    "url": "https://careers.datadoghq.com/detail/8473350/?gh_jid=8473350"
   },
+  "8473393": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "commercial sales engineer @ boston, massachusetts, usa",
+   "location": "Boston, Massachusetts, USA",
+   "posted_at": "2026-12-15T20:05:26+00:00",
+   "posted_history": [
+    "2026-12-15T20:05:26+00:00"
+   ],
+   "reopened": 0,
+   "title": "Commercial Sales Engineer",
+   "url": "https://careers.datadoghq.com/detail/8473393/?gh_jid=8473393"
+  },
   "8473449": {
    "closed_at": null,
    "department": "",
@@ -9976,6 +10040,36 @@
    "title": "Senior Manager, Systems & Technology - Global Safety & Security",
    "url": "https://careers.datadoghq.com/detail/8473449/?gh_jid=8473449"
   },
+  "8473578": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "technical account manager iii @ jakarta, indonesia",
+   "location": "Jakarta, Indonesia",
+   "posted_at": "2026-12-15T01:46:05+00:00",
+   "posted_history": [
+    "2026-12-15T01:46:05+00:00"
+   ],
+   "reopened": 0,
+   "title": "Technical Account Manager III",
+   "url": "https://careers.datadoghq.com/detail/8473578/?gh_jid=8473578"
+  },
+  "8474295": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "director commercial sales latam @ denver, colorado, usa; sao paulo, brazil",
+   "location": "Denver, Colorado, USA; Sao Paulo, Brazil",
+   "posted_at": "2026-12-15T19:50:53+00:00",
+   "posted_history": [
+    "2026-12-15T19:50:53+00:00"
+   ],
+   "reopened": 0,
+   "title": "Director, Commercial Sales - LATAM (Portuguese-Speaking)",
+   "url": "https://careers.datadoghq.com/detail/8474295/?gh_jid=8474295"
+  },
   "8474694": {
    "closed_at": null,
    "department": "",
@@ -9990,6 +10084,36 @@
    "reopened": 0,
    "title": "Senior Partner Manager - Channels",
    "url": "https://careers.datadoghq.com/detail/8474694/?gh_jid=8474694"
+  },
+  "8484543": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "enterprise sales engineer israel @ tel aviv, israel",
+   "location": "Tel Aviv, Israel",
+   "posted_at": "2026-12-15T11:33:27+00:00",
+   "posted_history": [
+    "2026-12-15T11:33:27+00:00"
+   ],
+   "reopened": 0,
+   "title": "Enterprise Sales Engineer - Israel",
+   "url": "https://careers.datadoghq.com/detail/8484543/?gh_jid=8484543"
+  },
+  "8484994": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "commercial sales engineer @ dublin, ireland",
+   "location": "Dublin, Ireland",
+   "posted_at": "2026-12-15T09:56:59+00:00",
+   "posted_history": [
+    "2026-12-15T09:56:59+00:00"
+   ],
+   "reopened": 0,
+   "title": "Commercial Sales Engineer",
+   "url": "https://careers.datadoghq.com/detail/8484994/?gh_jid=8484994"
   },
   "8485455": {
    "closed_at": null,

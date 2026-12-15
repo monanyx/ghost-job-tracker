@@ -223,6 +223,10 @@
   {
    "date": "2026-12-14",
    "open": 28
+  },
+  {
+   "date": "2026-12-15",
+   "open": 28
   }
  ],
  "jobs": {
@@ -557,7 +561,7 @@
    "url": "https://job-boards.greenhouse.io/discord/jobs/8700605002"
   },
   "8703614002": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1251,14 +1255,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-03T03:08:35+00:00",
-   "fp": "senior developer advocate gaming advertising @ san francisco bay area",
+   "fp": "staff developer advocate gaming advertising @ san francisco bay area",
    "location": "San Francisco Bay Area",
    "posted_at": "2026-12-01T23:36:37+00:00",
    "posted_history": [
     "2026-12-01T23:36:37+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Developer Advocate, Gaming Advertising",
+   "title": "Staff Developer Advocate, Gaming Advertising",
    "url": "https://job-boards.greenhouse.io/discord/jobs/8953922002"
   },
   "8958889002": {
@@ -1322,7 +1326,7 @@
    "url": "https://job-boards.greenhouse.io/discord/jobs/8974495002"
   },
   "8979792002": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-11T20:08:02+00:00",
@@ -1335,6 +1339,36 @@
    "reopened": 0,
    "title": "APAC Law Enforcement Outreach Manager",
    "url": "https://job-boards.greenhouse.io/discord/jobs/8979792002"
+  },
+  "8986972002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "apac law enforcement outreach manager @ australia",
+   "location": "Australia",
+   "posted_at": "2026-12-15T18:41:25+00:00",
+   "posted_history": [
+    "2026-12-15T18:41:25+00:00"
+   ],
+   "reopened": 0,
+   "title": "APAC Law Enforcement Outreach Manager",
+   "url": "https://job-boards.greenhouse.io/discord/jobs/8986972002"
+  },
+  "8987422002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "qa automation engineer oracle erp @ san francisco bay area or remote (u.s.)",
+   "location": "San Francisco Bay Area or Remote (U.S.)",
+   "posted_at": "2026-12-15T20:10:42+00:00",
+   "posted_history": [
+    "2026-12-15T20:10:42+00:00"
+   ],
+   "reopened": 0,
+   "title": "QA Automation Engineer, Oracle ERP",
+   "url": "https://job-boards.greenhouse.io/discord/jobs/8987422002"
   }
  }
 }

@@ -223,6 +223,10 @@
   {
    "date": "2026-12-14",
    "open": 260
+  },
+  {
+   "date": "2026-12-15",
+   "open": 264
   }
  ],
  "jobs": {
@@ -1290,6 +1294,21 @@
    "reopened": 0,
    "title": "Engineering Manager, Software Core Connectivity",
    "url": "https://jobs.lever.co/zoox/2a5ffe65-9b0a-4f0e-a2d4-d7875b5c6f24"
+  },
+  "2a958af6-aa18-4bf3-b7b1-bd0d557dd2ba": {
+   "closed_at": null,
+   "department": "Base Operations",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "senior team lead vehicle technicians @ los angeles, ca",
+   "location": "Los Angeles, CA",
+   "posted_at": "2026-12-15T23:02:43+00:00",
+   "posted_history": [
+    "2026-12-15T23:02:43+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Team Lead, Vehicle Technicians (1st Shift)",
+   "url": "https://jobs.lever.co/zoox/2a958af6-aa18-4bf3-b7b1-bd0d557dd2ba"
   },
   "2aa94106-52ac-4f67-871b-1140f8644ea4": {
    "closed_at": null,
@@ -2866,6 +2885,21 @@
    "title": "Senior Trim & Lighting Engineer",
    "url": "https://jobs.lever.co/zoox/75cbaeec-967a-45e8-ba50-cb18bcb56afd"
   },
+  "769beb83-d5a1-4377-a629-074b4fc9cf33": {
+   "closed_at": null,
+   "department": "Base Operations",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "team lead ground operations @ los angeles, ca",
+   "location": "Los Angeles, CA",
+   "posted_at": "2026-12-15T23:09:39+00:00",
+   "posted_history": [
+    "2026-12-15T23:09:39+00:00"
+   ],
+   "reopened": 0,
+   "title": "Team Lead, Ground Operations (2nd Shift)",
+   "url": "https://jobs.lever.co/zoox/769beb83-d5a1-4377-a629-074b4fc9cf33"
+  },
   "78853f19-4a0b-49c8-8423-738b51b6b5a5": {
    "closed_at": null,
    "department": "Autonomy Software",
@@ -3058,7 +3092,7 @@
     "2026-11-02T17:53:04+00:00"
    ],
    "reopened": 0,
-   "title": "Team Lead, Vehicle Technicians",
+   "title": "Team Lead, Vehicle Technicians (1st Shift)",
    "url": "https://jobs.lever.co/zoox/80d8492a-0cf3-41d8-b381-5c0014874e59"
   },
   "8102c816-7ce1-49c8-8093-f46c8074652c": {
@@ -3555,6 +3589,21 @@
    "reopened": 0,
    "title": "Administrative Business Partner, Product",
    "url": "https://jobs.lever.co/zoox/8befaec7-bb9f-4cf3-a48c-46b5e3886bf3"
+  },
+  "8c5a323a-42be-4ec0-982d-cf72d7d0efee": {
+   "closed_at": null,
+   "department": "Places and Build",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "senior land use entitlements manager @ foster city, ca",
+   "location": "Foster City, CA",
+   "posted_at": "2026-12-15T20:34:47+00:00",
+   "posted_history": [
+    "2026-12-15T20:34:47+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Land Use & Entitlements Manager",
+   "url": "https://jobs.lever.co/zoox/8c5a323a-42be-4ec0-982d-cf72d7d0efee"
   },
   "8da03765-1087-49e7-922b-09c69c436633": {
    "closed_at": null,
@@ -4171,8 +4220,23 @@
    "title": "Hardware Engineer",
    "url": "https://jobs.lever.co/zoox/a90cfd71-9434-4013-adf1-85111e5ce65f"
   },
+  "a9d01083-406f-4517-8312-d1e6eb438f92": {
+   "closed_at": null,
+   "department": "Robotaxi Operations",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "team lead vehicle operations @ los angeles, ca",
+   "location": "Los Angeles, CA",
+   "posted_at": "2026-12-15T22:58:11+00:00",
+   "posted_history": [
+    "2026-12-15T22:58:11+00:00"
+   ],
+   "reopened": 0,
+   "title": "Team Lead, Vehicle Operations (3rd Shift)",
+   "url": "https://jobs.lever.co/zoox/a9d01083-406f-4517-8312-d1e6eb438f92"
+  },
   "ac1e86dd-aaea-4e5e-a9bb-1b95909da846": {
-   "closed_at": "2026-10-27T09:20:56+00:00",
+   "closed_at": null,
    "department": "Autonomy Software",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4182,7 +4246,7 @@
    "posted_history": [
     "2026-09-25T16:39:18+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Senior Software Engineer - Planner GPU Compute",
    "url": "https://jobs.lever.co/zoox/ac1e86dd-aaea-4e5e-a9bb-1b95909da846"
   },
@@ -4412,7 +4476,7 @@
    "url": "https://jobs.lever.co/zoox/b8eefee3-f699-4cc6-881c-0a4b739b50d0"
   },
   "ba1f2937-abf0-4bde-86e9-e302202a6b0e": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "Software Platforms and Product",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4457,7 +4521,7 @@
    "url": "https://jobs.lever.co/zoox/bc11276c-8db7-426e-9d00-d41c2097723a"
   },
   "bdeeba8c-947d-474d-9d90-d788d09d0ce6": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "Software Systems",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5340,6 +5404,21 @@
    "reopened": 0,
    "title": "Senior/Staff Technical Program Manager - Robot Platform",
    "url": "https://jobs.lever.co/zoox/edd3a8ae-bc78-49ac-a536-2033d7c02dd6"
+  },
+  "eec561d0-52d7-4934-bd94-d62689933b1e": {
+   "closed_at": null,
+   "department": "Base Operations",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "team lead ground operations @ atlanta, ga",
+   "location": "Atlanta, GA",
+   "posted_at": "2026-12-14T18:28:37+00:00",
+   "posted_history": [
+    "2026-12-14T18:28:37+00:00"
+   ],
+   "reopened": 0,
+   "title": "Team Lead, Ground Operations (2nd Shift)",
+   "url": "https://jobs.lever.co/zoox/eec561d0-52d7-4934-bd94-d62689933b1e"
   },
   "eed5bd1e-8f24-4180-ac1f-c757d67c775a": {
    "closed_at": "2026-11-19T12:10:18+00:00",

@@ -223,6 +223,10 @@
   {
    "date": "2026-12-14",
    "open": 227
+  },
+  {
+   "date": "2026-12-15",
+   "open": 235
   }
  ],
  "jobs": {
@@ -437,7 +441,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8591223002"
   },
   "8592555002": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3782,7 +3786,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8882519002"
   },
   "8883003002": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4341,14 +4345,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-24T08:24:32+00:00",
-   "fp": "strategic account executive financial services us east @ remote, united states",
+   "fp": "major account executive financial services us east @ remote, united states",
    "location": "Remote, United States",
    "posted_at": "2026-10-23T16:08:24+00:00",
    "posted_history": [
     "2026-10-23T16:08:24+00:00"
    ],
    "reopened": 0,
-   "title": "Strategic Account Executive, Financial Services - US East",
+   "title": "Major Account Executive, Financial Services - US East",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8897529002"
   },
   "8897543002": {
@@ -4356,15 +4360,30 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-19T12:10:18+00:00",
-   "fp": "strategic account executive financial services us central @ remote, united states",
+   "fp": "commercial account executive financial services us midwest @ remote, united states",
    "location": "Remote, United States",
    "posted_at": "2026-11-18T21:10:44+00:00",
    "posted_history": [
     "2026-11-18T21:10:44+00:00"
    ],
    "reopened": 0,
-   "title": "Strategic Account Executive, Financial Services - US Central",
+   "title": "Commercial Account Executive, Financial Services - US Midwest",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8897543002"
+  },
+  "8897559002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "strategic account executive financial services us central @ remote, united states",
+   "location": "Remote, United States",
+   "posted_at": "2026-12-15T04:34:02+00:00",
+   "posted_history": [
+    "2026-12-15T04:34:02+00:00"
+   ],
+   "reopened": 0,
+   "title": "Strategic Account Executive, Financial Services - US Central",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8897559002"
   },
   "8899972002": {
    "closed_at": "2026-11-20T12:11:54+00:00",
@@ -4592,7 +4611,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8912709002"
   },
   "8912848002": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-21T11:47:59+00:00",
@@ -4611,14 +4630,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-04T11:35:04+00:00",
-   "fp": "recruiter gtm @ remote ireland; remote, netherlands; remote, united kingdom",
+   "fp": "sales recruiter @ remote ireland; remote, netherlands; remote, united kingdom",
    "location": "Remote Ireland; Remote, Netherlands; Remote, United Kingdom",
    "posted_at": "2026-11-03T20:54:55+00:00",
    "posted_history": [
     "2026-11-03T20:54:55+00:00"
    ],
    "reopened": 0,
-   "title": "Recruiter, GTM (EMEA)",
+   "title": "Sales Recruiter (EMEA)",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8912969002"
   },
   "8913412002": {
@@ -6816,15 +6835,30 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-12T18:56:33+00:00",
-   "fp": "senior solutions architect latam @ remote, brazil",
+   "fp": "senior solutions architect latam multisector @ remote, brazil",
    "location": "Remote, Brazil",
    "posted_at": "2026-12-11T22:07:03+00:00",
    "posted_history": [
     "2026-12-11T22:07:03+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Solutions Architect, LATAM",
+   "title": "Senior Solutions Architect, LATAM Multisector",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8971670002"
+  },
+  "8971680002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "senior solutions architect latam public sector @ remote, brazil",
+   "location": "Remote, Brazil",
+   "posted_at": "2026-12-15T19:05:04+00:00",
+   "posted_history": [
+    "2026-12-15T19:05:04+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Solutions Architect, LATAM Public Sector",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8971680002"
   },
   "8972492002": {
    "closed_at": null,
@@ -6991,6 +7025,21 @@
    "title": "Director, Ecosystem Operations",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8976546002"
   },
+  "8976711002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "staff forward deployed engineer @ remote",
+   "location": "Remote",
+   "posted_at": "2026-12-15T22:39:37+00:00",
+   "posted_history": [
+    "2026-12-15T22:39:37+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Forward Deployed Engineer",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8976711002"
+  },
   "8977003002": {
    "closed_at": null,
    "department": "",
@@ -7005,6 +7054,21 @@
    "reopened": 0,
    "title": "Regional Sales Director - California",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8977003002"
+  },
+  "8977490002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "senior solutions architect @ remote",
+   "location": "Remote",
+   "posted_at": "2026-12-15T06:46:06+00:00",
+   "posted_history": [
+    "2026-12-15T06:46:06+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Solutions Architect (Japan)",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8977490002"
   },
   "8977518002": {
    "closed_at": null,
@@ -7051,6 +7115,21 @@
    "title": "Senior Pricing GTM Strategist",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8979205002"
   },
+  "8980155002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "senior manager of public sector professional services @ remote, united states",
+   "location": "Remote, United States",
+   "posted_at": "2026-12-14T20:37:02+00:00",
+   "posted_history": [
+    "2026-12-14T20:37:02+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Manager of Public Sector, Professional Services",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8980155002"
+  },
   "8980159002": {
    "closed_at": null,
    "department": "",
@@ -7081,20 +7160,110 @@
    "title": "Senior Solutions Architect (Australia)",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8980289002"
   },
+  "8981301002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "counsel senior compliance specialist @ remote",
+   "location": "Remote",
+   "posted_at": "2026-12-15T17:01:11+00:00",
+   "posted_history": [
+    "2026-12-15T17:01:11+00:00"
+   ],
+   "reopened": 0,
+   "title": "Counsel, Senior Compliance Specialist",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8981301002"
+  },
+  "8982284002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "staff product manager ai custom models @ remote, united states",
+   "location": "Remote, United States",
+   "posted_at": "2026-12-15T18:39:44+00:00",
+   "posted_history": [
+    "2026-12-15T18:39:44+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Product Manager, AI Custom Models",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8982284002"
+  },
   "8983737002": {
    "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-14T20:01:51+00:00",
-   "fp": "strategic account executive financial services atlanta @ remote, united states",
+   "fp": "major account executive financial services southeast @ remote, united states",
    "location": "Remote, United States",
    "posted_at": "2026-12-14T17:27:13+00:00",
    "posted_history": [
     "2026-12-14T17:27:13+00:00"
    ],
    "reopened": 0,
-   "title": "Strategic Account Executive, Financial Services - Atlanta",
+   "title": "Major Account Executive, Financial Services - Southeast",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8983737002"
+  },
+  "8985119002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "senior renewals manager germany @ remote ireland; remote, france; remote, germany; remote, spain; remote, united kingdom",
+   "location": "Remote Ireland; Remote, France; Remote, Germany; Remote, Spain; Remote, United Kingdom",
+   "posted_at": "2026-12-15T09:04:34+00:00",
+   "posted_history": [
+    "2026-12-15T09:04:34+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Renewals Manager - Germany",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8985119002"
+  },
+  "8985127002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "senior renewals manager france @ remote ireland; remote, france; remote, germany; remote, spain; remote, united kingdom",
+   "location": "Remote Ireland; Remote, France; Remote, Germany; Remote, Spain; Remote, United Kingdom",
+   "posted_at": "2026-12-15T09:00:39+00:00",
+   "posted_history": [
+    "2026-12-15T09:00:39+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Renewals Manager - France",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8985127002"
+  },
+  "8986627002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "strategic account executive spain @ remote, spain",
+   "location": "Remote, Spain",
+   "posted_at": "2026-12-15T17:09:26+00:00",
+   "posted_history": [
+    "2026-12-15T17:09:26+00:00"
+   ],
+   "reopened": 0,
+   "title": "Strategic Account Executive - Spain",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8986627002"
+  },
+  "8987324002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "staff product manager authentication @ remote, united kingdom",
+   "location": "Remote, United Kingdom",
+   "posted_at": "2026-12-15T22:44:48+00:00",
+   "posted_history": [
+    "2026-12-15T22:44:48+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Product Manager, Authentication",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8987324002"
   }
  }
 }

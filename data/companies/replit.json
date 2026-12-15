@@ -223,6 +223,10 @@
   {
    "date": "2026-12-14",
    "open": 35
+  },
+  {
+   "date": "2026-12-15",
+   "open": 33
   }
  ],
  "jobs": {
@@ -364,17 +368,18 @@
    "url": "https://jobs.ashbyhq.com/replit/22e99380-e48c-4bc3-a870-721411b22957"
   },
   "234c9a82-2857-4691-af83-308100806df3": {
-   "closed_at": "2026-12-07T14:13:44+00:00",
+   "closed_at": null,
    "department": "GTM",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
    "fp": "senior product marketing manager @ foster city, ca",
    "location": "Foster City, CA",
-   "posted_at": "2025-11-11T00:28:14+00:00",
+   "posted_at": "2026-12-14T21:56:52+00:00",
    "posted_history": [
-    "2025-11-11T00:28:14+00:00"
+    "2025-11-11T00:28:14+00:00",
+    "2026-12-14T21:56:52+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Senior/Product Marketing Manager",
    "url": "https://jobs.ashbyhq.com/replit/234c9a82-2857-4691-af83-308100806df3"
   },
@@ -620,7 +625,7 @@
    "url": "https://jobs.ashbyhq.com/replit/4e64e46f-f69d-4454-89b6-bd27302a464d"
   },
   "52bb2b5e-18b9-45bf-99a9-43310f556cf6": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "GTM",
    "evergreen": false,
    "first_seen": "2026-10-27T09:20:56+00:00",
@@ -727,7 +732,7 @@
    "url": "https://jobs.ashbyhq.com/replit/659a8e1e-69ba-44c0-a632-96665051a3e8"
   },
   "673adeda-0d98-47a2-b737-071b2382d86b": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "GTM",
    "evergreen": false,
    "first_seen": "2026-12-05T12:38:14+00:00",
@@ -1088,7 +1093,7 @@
    "url": "https://jobs.ashbyhq.com/replit/a8aa0921-38e1-4015-bb95-a08b090e218e"
   },
   "a99c17cf-656d-4f5c-a60f-35865a9999f5": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "G&A",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",

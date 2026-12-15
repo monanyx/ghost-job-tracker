@@ -223,6 +223,10 @@
   {
    "date": "2026-12-14",
    "open": 50
+  },
+  {
+   "date": "2026-12-15",
+   "open": 50
   }
  ],
  "jobs": {
@@ -827,7 +831,7 @@
    "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8223408"
   },
   "8223422": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1680,6 +1684,21 @@
    "reopened": 0,
    "title": "Senior Product Quality Engineer",
    "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8399981"
+  },
+  "8399983": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "manager global production scheduling @ new york, new york",
+   "location": "New York, New York",
+   "posted_at": "2026-12-15T15:30:25+00:00",
+   "posted_history": [
+    "2026-12-15T15:30:25+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manager, Global Production Scheduling",
+   "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8399983"
   },
   "8401009": {
    "closed_at": "2026-12-05T12:38:14+00:00",

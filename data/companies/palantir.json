@@ -223,6 +223,10 @@
   {
    "date": "2026-12-14",
    "open": 310
+  },
+  {
+   "date": "2026-12-15",
+   "open": 312
   }
  ],
  "jobs": {
@@ -287,7 +291,7 @@
    "url": "https://jobs.lever.co/palantir/0a838e66-1ab0-4fc4-b4d3-4671c0352278"
   },
   "0ccbe620-a3ef-41d1-a5c4-68e56b3c91d0": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "Business Development",
    "evergreen": false,
    "first_seen": "2026-10-23T08:50:35+00:00",
@@ -1907,7 +1911,7 @@
    "url": "https://jobs.lever.co/palantir/4abf26b4-795c-420a-bf22-1ab98db268b4"
   },
   "4bf39879-251f-43bd-be2a-c33a2663622d": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "People",
    "evergreen": false,
    "first_seen": "2026-10-23T08:50:35+00:00",
@@ -3346,6 +3350,21 @@
    "title": "Deployment Strategist - Warp Speed",
    "url": "https://jobs.lever.co/palantir/8c95f750-9d42-456e-91fd-464ad87e4b83"
   },
+  "8ed92b23-7e85-4659-84fb-87229d35632c": {
+   "closed_at": null,
+   "department": "Dev",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "full stack software engineer sovereign ai platform @ new york, ny",
+   "location": "New York, NY",
+   "posted_at": "2026-12-14T23:59:45+00:00",
+   "posted_history": [
+    "2026-12-14T23:59:45+00:00"
+   ],
+   "reopened": 0,
+   "title": "Full Stack Software Engineer - Sovereign AI Platform",
+   "url": "https://jobs.lever.co/palantir/8ed92b23-7e85-4659-84fb-87229d35632c"
+  },
   "8f15d728-99cc-4003-9add-928bd72a7f30": {
    "closed_at": null,
    "department": "Delta",
@@ -4095,6 +4114,21 @@
    "reopened": 1,
    "title": "Administrative Business Partner",
    "url": "https://jobs.lever.co/palantir/ac978161-6f46-4f6b-ad9e-a258e642751c"
+  },
+  "ae1addd8-f7f2-4ff5-b963-7ffb63f496e0": {
+   "closed_at": null,
+   "department": "Legal",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "senior government contracts strategist @ washington, d.c.",
+   "location": "Washington, D.C.",
+   "posted_at": "2024-06-27T08:46:30+00:00",
+   "posted_history": [
+    "2024-06-27T08:46:30+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Government Contracts Strategist",
+   "url": "https://jobs.lever.co/palantir/ae1addd8-f7f2-4ff5-b963-7ffb63f496e0"
   },
   "afea07a8-2721-45e6-a9ca-6580f3f9783c": {
    "closed_at": null,
@@ -5356,6 +5390,21 @@
    "title": "Forward Deployed Software Engineer - US Government",
    "url": "https://jobs.lever.co/palantir/e82b696e-a085-4bbf-8bcb-6d2c4f8cf2f7"
   },
+  "e8576397-de3b-41dd-8c34-34cad0e2ad4f": {
+   "closed_at": null,
+   "department": "Administrative",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "administrative business partner uk government @ london, united kingdom",
+   "location": "London, United Kingdom",
+   "posted_at": "2026-12-15T16:04:18+00:00",
+   "posted_history": [
+    "2026-12-15T16:04:18+00:00"
+   ],
+   "reopened": 0,
+   "title": "Administrative Business Partner - UK Government",
+   "url": "https://jobs.lever.co/palantir/e8576397-de3b-41dd-8c34-34cad0e2ad4f"
+  },
   "e8bfc01c-620c-4b6a-b3f8-cd275228db06": {
    "closed_at": null,
    "department": "Mission Operations",
@@ -5430,6 +5479,21 @@
    "reopened": 0,
    "title": "Deployment Strategist, Build to Apply - US Government",
    "url": "https://jobs.lever.co/palantir/ec006383-f48c-452c-a124-88657b5e3277"
+  },
+  "ed33f634-71ca-47d4-89c0-9bb1eaea1878": {
+   "closed_at": null,
+   "department": "Dev",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "full stack software engineer sovereign ai platform @ london, united kingdom",
+   "location": "London, United Kingdom",
+   "posted_at": "2026-12-15T00:03:40+00:00",
+   "posted_history": [
+    "2026-12-15T00:03:40+00:00"
+   ],
+   "reopened": 0,
+   "title": "Full Stack Software Engineer - Sovereign AI Platform",
+   "url": "https://jobs.lever.co/palantir/ed33f634-71ca-47d4-89c0-9bb1eaea1878"
   },
   "ee898794-f9cc-45f1-8a40-9a49e7db62bd": {
    "closed_at": null,

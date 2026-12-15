@@ -223,6 +223,10 @@
   {
    "date": "2026-12-14",
    "open": 80
+  },
+  {
+   "date": "2026-12-15",
+   "open": 78
   }
  ],
  "jobs": {
@@ -656,7 +660,7 @@
    "url": "https://jobs.ashbyhq.com/n8n/33e46e4f-85b9-49ca-a010-16586c118c50"
   },
   "343e9c53-f22c-496b-a26e-46f9f6bb418d": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "Marketing",
    "evergreen": false,
    "first_seen": "2026-10-29T10:25:29+00:00",
@@ -886,14 +890,14 @@
    "department": "Sales",
    "evergreen": false,
    "first_seen": "2026-12-05T12:38:14+00:00",
-   "fp": "renewals specialist remote @ germany",
+   "fp": "renewals manager remote @ germany",
    "location": "Germany",
    "posted_at": "2026-12-04T20:54:06+00:00",
    "posted_history": [
     "2026-12-04T20:54:06+00:00"
    ],
    "reopened": 0,
-   "title": "Renewals Specialist - Remote",
+   "title": "Renewals Manager - Remote",
    "url": "https://jobs.ashbyhq.com/n8n/4dc9d6a7-3e1a-414a-b4eb-936e12ea07a9"
   },
   "4ff9131b-5a83-4590-8231-022a17d211f6": {
@@ -989,18 +993,19 @@
    "url": "https://jobs.ashbyhq.com/n8n/588577b5-f7c6-4b46-9f07-4250000a40ed"
   },
   "58ff2bb3-d077-4d99-9ce3-d60739f09e6a": {
-   "closed_at": "2026-12-08T14:54:53+00:00",
+   "closed_at": null,
    "department": "Sales",
    "evergreen": false,
    "first_seen": "2026-10-22T08:55:54+00:00",
    "fp": "deployment strategist remote us east coast @ massachusetts, united states",
    "location": "Massachusetts, United States",
-   "posted_at": "2026-10-28T13:26:46+00:00",
+   "posted_at": "2026-12-15T09:29:28+00:00",
    "posted_history": [
     "2026-10-21T09:30:25+00:00",
-    "2026-10-28T13:26:46+00:00"
+    "2026-10-28T13:26:46+00:00",
+    "2026-12-15T09:29:28+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Deployment Strategist | Remote | US East Coast",
    "url": "https://jobs.ashbyhq.com/n8n/58ff2bb3-d077-4d99-9ce3-d60739f09e6a"
   },
@@ -1024,7 +1029,7 @@
    "department": "Sales",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "renewals specialist remote @ new york, united states",
+   "fp": "renewals manager remote @ new york, united states",
    "location": "New York, United States",
    "posted_at": "2026-11-16T15:42:36+00:00",
    "posted_history": [
@@ -1032,7 +1037,7 @@
     "2026-11-16T15:42:36+00:00"
    ],
    "reopened": 1,
-   "title": "Renewals Specialist - Remote (US East Coast)",
+   "title": "Renewals Manager - Remote (US East Coast)",
    "url": "https://jobs.ashbyhq.com/n8n/5bd16c97-aaa4-499b-81a4-9599852fe6e9"
   },
   "5d1a70e5-d4f2-4d11-81a6-ee49a333f3d4": {
@@ -1552,14 +1557,14 @@
    "department": "Sales",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
-   "fp": "sales leader large enterprise @ new york, united states",
-   "location": "New York, United States",
+   "fp": "sales leader large enterprise @ illinois, united states",
+   "location": "Illinois, United States",
    "posted_at": "2026-12-09T14:14:09+00:00",
    "posted_history": [
     "2026-12-09T14:14:09+00:00"
    ],
    "reopened": 0,
-   "title": "Sales Leader, Large Enterprise (US East/Central)",
+   "title": "Sales Leader, Large Enterprise (US Central)",
    "url": "https://jobs.ashbyhq.com/n8n/bb2f3e76-e521-47df-a953-89247f1b8a36"
   },
   "bc280555-bb85-4fee-836c-3a93bf58beff": {
@@ -1930,7 +1935,7 @@
    "url": "https://jobs.ashbyhq.com/n8n/e59937c7-8c6b-4023-83df-7f755accf6f7"
   },
   "e61a7d43-0383-464a-b401-11dadc093e5f": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "Finance & Legal",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1990,7 +1995,7 @@
    "url": "https://jobs.ashbyhq.com/n8n/f16af9d9-2c3e-4eed-98cc-4b25277e44e8"
   },
   "f46b6270-0fe9-410e-a52f-da82753ff719": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "Sales",
    "evergreen": false,
    "first_seen": "2026-12-05T12:38:14+00:00",

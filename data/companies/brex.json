@@ -223,11 +223,15 @@
   {
    "date": "2026-12-14",
    "open": 284
+  },
+  {
+   "date": "2026-12-15",
+   "open": 281
   }
  ],
  "jobs": {
   "7704415002": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-10T18:56:55+00:00",
@@ -242,7 +246,7 @@
    "url": "https://www.brex.com/careers/7704415002?gh_jid=7704415002"
   },
   "7704444002": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-10T18:56:55+00:00",
@@ -692,7 +696,7 @@
    "url": "https://www.brex.com/careers/8367553002?gh_jid=8367553002"
   },
   "8377280002": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-10T18:56:55+00:00",
@@ -707,7 +711,7 @@
    "url": "https://www.brex.com/careers/8377280002?gh_jid=8377280002"
   },
   "8399566002": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-10T18:56:55+00:00",
@@ -3497,7 +3501,7 @@
    "url": "https://www.brex.com/careers/8815834002?gh_jid=8815834002"
   },
   "8818967002": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3527,7 +3531,7 @@
    "url": "https://www.brex.com/careers/8818969002?gh_jid=8818969002"
   },
   "8818972002": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3542,7 +3546,7 @@
    "url": "https://www.brex.com/careers/8818972002?gh_jid=8818972002"
   },
   "8818973002": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3557,7 +3561,7 @@
    "url": "https://www.brex.com/careers/8818973002?gh_jid=8818973002"
   },
   "8818977002": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -7471,6 +7475,21 @@
    "title": "Commissions Analyst",
    "url": "https://www.brex.com/careers/8983403002?gh_jid=8983403002"
   },
+  "8983539002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "account executive mid market @ san francisco, california, united states",
+   "location": "San Francisco, California, United States",
+   "posted_at": "2026-12-15T17:50:45+00:00",
+   "posted_history": [
+    "2026-12-15T17:50:45+00:00"
+   ],
+   "reopened": 0,
+   "title": "Account Executive, Mid Market",
+   "url": "https://www.brex.com/careers/8983539002?gh_jid=8983539002"
+  },
   "8983606002": {
    "closed_at": null,
    "department": "",
@@ -7516,6 +7535,21 @@
    "title": "Senior Software Engineer, Cloud Infrastructure",
    "url": "https://www.brex.com/careers/8983663002?gh_jid=8983663002"
   },
+  "8983788002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "manager enterprise implementation @ vancouver, british columbia, canada",
+   "location": "Vancouver, British Columbia, Canada",
+   "posted_at": "2026-12-11T19:47:13+00:00",
+   "posted_history": [
+    "2026-12-11T19:47:13+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manager, Enterprise Implementation",
+   "url": "https://www.brex.com/careers/8983788002?gh_jid=8983788002"
+  },
   "8984568002": {
    "closed_at": null,
    "department": "",
@@ -7560,6 +7594,51 @@
    "reopened": 0,
    "title": "Head of Small Business & Startup Sales",
    "url": "https://www.brex.com/careers/8984570002?gh_jid=8984570002"
+  },
+  "8987131002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "account executive mid market @ seattle, washington, united states",
+   "location": "Seattle, Washington, United States",
+   "posted_at": "2026-12-15T17:51:22+00:00",
+   "posted_history": [
+    "2026-12-15T17:51:22+00:00"
+   ],
+   "reopened": 0,
+   "title": "Account Executive, Mid Market",
+   "url": "https://www.brex.com/careers/8987131002?gh_jid=8987131002"
+  },
+  "8987132002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "account executive mid market @ new york, new york, united states",
+   "location": "New York, New York, United States",
+   "posted_at": "2026-12-15T17:51:48+00:00",
+   "posted_history": [
+    "2026-12-15T17:51:48+00:00"
+   ],
+   "reopened": 0,
+   "title": "Account Executive, Mid Market",
+   "url": "https://www.brex.com/careers/8987132002?gh_jid=8987132002"
+  },
+  "8987139002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "account executive mid market @ vancouver, british columbia, canada",
+   "location": "Vancouver, British Columbia, Canada",
+   "posted_at": "2026-12-15T17:52:49+00:00",
+   "posted_history": [
+    "2026-12-15T17:52:49+00:00"
+   ],
+   "reopened": 0,
+   "title": "Account Executive, Mid Market",
+   "url": "https://www.brex.com/careers/8987139002?gh_jid=8987139002"
   }
  }
 }

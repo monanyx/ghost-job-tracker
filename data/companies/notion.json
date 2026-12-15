@@ -223,6 +223,10 @@
   {
    "date": "2026-12-14",
    "open": 171
+  },
+  {
+   "date": "2026-12-15",
+   "open": 171
   }
  ],
  "jobs": {
@@ -347,7 +351,7 @@
    "url": "https://jobs.ashbyhq.com/notion/06c2599d-4dd5-4f97-843f-7194b546f042"
   },
   "06e1d3a8-2706-4ed9-9fe6-8b69607de18e": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "Security",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -587,6 +591,21 @@
    "reopened": 0,
    "title": "Software Engineer, Trust & Safety",
    "url": "https://jobs.ashbyhq.com/notion/17338911-9313-4146-90f5-abd9fa5a17b0"
+  },
+  "1ae1eab7-731f-4cf9-9a7c-adb22dc737c5": {
+   "closed_at": null,
+   "department": "Security",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "customer security assurance analyst @ dublin, ireland",
+   "location": "Dublin, Ireland",
+   "posted_at": "2026-12-15T21:26:51+00:00",
+   "posted_history": [
+    "2026-12-15T21:26:51+00:00"
+   ],
+   "reopened": 0,
+   "title": "Customer Security Assurance Analyst",
+   "url": "https://jobs.ashbyhq.com/notion/1ae1eab7-731f-4cf9-9a7c-adb22dc737c5"
   },
   "1bee97c0-721a-43a0-8e76-5b6a28b4ab90": {
    "closed_at": null,

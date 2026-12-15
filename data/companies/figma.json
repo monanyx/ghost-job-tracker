@@ -223,6 +223,10 @@
   {
    "date": "2026-12-14",
    "open": 150
+  },
+  {
+   "date": "2026-12-15",
+   "open": 153
   }
  ],
  "jobs": {
@@ -497,7 +501,7 @@
    "url": "https://boards.greenhouse.io/figma/jobs/5579204004?gh_jid=5579204004"
   },
   "5620034004": {
-   "closed_at": "2026-12-01T21:57:44+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -507,7 +511,7 @@
    "posted_history": [
     "2025-08-15T18:40:21+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Manager, Strategic Sales",
    "url": "https://boards.greenhouse.io/figma/jobs/5620034004?gh_jid=5620034004"
   },
@@ -3182,7 +3186,7 @@
    "url": "https://boards.greenhouse.io/figma/jobs/6253326004?gh_jid=6253326004"
   },
   "6253947004": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-18T12:16:07+00:00",
@@ -3212,7 +3216,7 @@
    "url": "https://boards.greenhouse.io/figma/jobs/6253961004?gh_jid=6253961004"
   },
   "6256957004": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-13T11:35:01+00:00",
@@ -3662,7 +3666,7 @@
    "url": "https://boards.greenhouse.io/figma/jobs/6281313004?gh_jid=6281313004"
   },
   "6281612004": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-14T20:01:51+00:00",
@@ -3766,6 +3770,21 @@
    "title": "Solutions Consultant, Strategic",
    "url": "https://boards.greenhouse.io/figma/jobs/6284146004?gh_jid=6284146004"
   },
+  "6286031004": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "events manager partnerships @ san francisco, ca • new york, ny • united states",
+   "location": "San Francisco, CA • New York, NY • United States",
+   "posted_at": "2026-12-15T13:55:39+00:00",
+   "posted_history": [
+    "2026-12-15T13:55:39+00:00"
+   ],
+   "reopened": 0,
+   "title": "Events Manager, Partnerships",
+   "url": "https://boards.greenhouse.io/figma/jobs/6286031004?gh_jid=6286031004"
+  },
   "6288373004": {
    "closed_at": null,
    "department": "",
@@ -3796,6 +3815,36 @@
    "title": "Senior Account Executive, Expansion - Figma Weave (New York, United States)",
    "url": "https://boards.greenhouse.io/figma/jobs/6288746004?gh_jid=6288746004"
   },
+  "6288953004": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "senior customer success manager @ seoul, south korea",
+   "location": "Seoul, South Korea",
+   "posted_at": "2026-12-15T01:05:17+00:00",
+   "posted_history": [
+    "2026-12-15T01:05:17+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Customer Success Manager (Seoul, South Korea)",
+   "url": "https://boards.greenhouse.io/figma/jobs/6288953004?gh_jid=6288953004"
+  },
+  "6288962004": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "senior account executive figma weave @ singapore",
+   "location": "Singapore",
+   "posted_at": "2026-12-15T02:52:38+00:00",
+   "posted_history": [
+    "2026-12-15T02:52:38+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Account Executive - Figma Weave (Singapore)",
+   "url": "https://boards.greenhouse.io/figma/jobs/6288962004?gh_jid=6288962004"
+  },
   "6288969004": {
    "closed_at": null,
    "department": "",
@@ -3810,6 +3859,36 @@
    "reopened": 0,
    "title": "Senior Account Executive - Figma Weave (Tokyo, Japan)",
    "url": "https://boards.greenhouse.io/figma/jobs/6288969004?gh_jid=6288969004"
+  },
+  "6290543004": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "hris program manager integrations @ san francisco, ca • new york, ny • united states",
+   "location": "San Francisco, CA • New York, NY • United States",
+   "posted_at": "2026-12-15T15:18:36+00:00",
+   "posted_history": [
+    "2026-12-15T15:18:36+00:00"
+   ],
+   "reopened": 0,
+   "title": "HRIS Program Manager, Integrations",
+   "url": "https://boards.greenhouse.io/figma/jobs/6290543004?gh_jid=6290543004"
+  },
+  "6291419004": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "communications manager @ são paulo, brazil",
+   "location": "São Paulo, Brazil",
+   "posted_at": "2026-12-15T12:28:09+00:00",
+   "posted_history": [
+    "2026-12-15T12:28:09+00:00"
+   ],
+   "reopened": 0,
+   "title": "Communications Manager (São Paulo, Brazil)",
+   "url": "https://boards.greenhouse.io/figma/jobs/6291419004?gh_jid=6291419004"
   }
  }
 }

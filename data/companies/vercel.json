@@ -223,6 +223,10 @@
   {
    "date": "2026-12-14",
    "open": 77
+  },
+  {
+   "date": "2026-12-15",
+   "open": 76
   }
  ],
  "jobs": {
@@ -962,7 +966,7 @@
    "url": "https://job-boards.greenhouse.io/vercel/jobs/6115908004"
   },
   "6119765004": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",

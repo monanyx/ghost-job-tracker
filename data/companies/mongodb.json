@@ -223,6 +223,10 @@
   {
    "date": "2026-12-14",
    "open": 450
+  },
+  {
+   "date": "2026-12-15",
+   "open": 450
   }
  ],
  "jobs": {
@@ -3257,7 +3261,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8106099"
   },
   "8106167": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3587,7 +3591,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8128356"
   },
   "8128617": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4082,9 +4086,9 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8153173"
   },
   "8153218": {
-   "closed_at": "2026-12-10T18:56:55+00:00",
+   "closed_at": null,
    "department": "",
-   "evergreen": false,
+   "evergreen": true,
    "first_seen": "2026-10-19T21:35:52+00:00",
    "fp": "strategic customer success manager @ frankfurt; munich",
    "location": "Frankfurt; Munich",
@@ -4092,8 +4096,8 @@
    "posted_history": [
     "2026-09-08T09:18:55+00:00"
    ],
-   "reopened": 1,
-   "title": "Strategic Customer Success Manager",
+   "reopened": 2,
+   "title": "Strategic Customer Success Manager (Expression Of Interest)",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8153218"
   },
   "8153715": {
@@ -4532,7 +4536,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8173777"
   },
   "8173795": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -7696,6 +7700,21 @@
    "title": "Principal GTM Operations Analyst",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8335237"
   },
+  "8336793": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "manager product management atlas clusters @ new york city; palo alto; san francisco; seattle; united states",
+   "location": "New York City; Palo Alto; San Francisco; Seattle; United States",
+   "posted_at": "2026-12-15T14:33:38+00:00",
+   "posted_history": [
+    "2026-12-15T14:33:38+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manager, Product Management, Atlas Clusters",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8336793"
+  },
   "8337010": {
    "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
@@ -8850,6 +8869,21 @@
    "reopened": 0,
    "title": "Engineering Manager, Workload Resilience",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8383710"
+  },
+  "8383896": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "software engineer 2 atlas growth partner integrations @ new york city",
+   "location": "New York City",
+   "posted_at": "2026-12-15T20:38:55+00:00",
+   "posted_history": [
+    "2026-12-15T20:38:55+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Engineer 2, Atlas Growth Partner Integrations",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8383896"
   },
   "8384213": {
    "closed_at": null,
@@ -10026,14 +10060,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-03T03:08:35+00:00",
-   "fp": "solutions architect @ dublin",
+   "fp": "solutions architect dutch speaking @ dublin",
    "location": "Dublin",
    "posted_at": "2026-12-02T10:29:05+00:00",
    "posted_history": [
     "2026-12-02T10:29:05+00:00"
    ],
    "reopened": 0,
-   "title": "Solutions Architect",
+   "title": "Solutions Architect - Dutch Speaking",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8419377"
   },
   "8428072": {
@@ -10442,7 +10476,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8446433"
   },
   "8446535": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-05T12:38:14+00:00",
@@ -10457,7 +10491,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8446535"
   },
   "8446977": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-07T14:13:44+00:00",
@@ -10517,7 +10551,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8447090"
   },
   "8447129": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-05T12:38:14+00:00",
@@ -10776,14 +10810,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-08T14:54:53+00:00",
-   "fp": "senior manager marketing @ seattle",
+   "fp": "manager marketing @ seattle",
    "location": "Seattle",
    "posted_at": "2026-12-08T12:26:05+00:00",
    "posted_history": [
     "2026-12-08T12:26:05+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Manager, Marketing",
+   "title": "Manager, Marketing",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8462703"
   },
   "8462940": {
@@ -10877,7 +10911,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8462953"
   },
   "8462970": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-08T14:54:53+00:00",
@@ -11057,7 +11091,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8464412"
   },
   "8464509": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
@@ -11117,7 +11151,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8467935"
   },
   "8468096": {
-   "closed_at": null,
+   "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-14T20:01:51+00:00",
@@ -11160,6 +11194,21 @@
    "reopened": 0,
    "title": "Manager, Sales Development - GCP",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8468225"
+  },
+  "8468298": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "commercial account manager @ dublin, ireland",
+   "location": "Dublin, Ireland",
+   "posted_at": "2026-12-15T17:00:43+00:00",
+   "posted_history": [
+    "2026-12-15T17:00:43+00:00"
+   ],
+   "reopened": 0,
+   "title": "Commercial Account Manager",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8468298"
   },
   "8468330": {
    "closed_at": null,
@@ -11211,14 +11260,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-11T20:08:02+00:00",
-   "fp": "senior solutions architect @ boston",
+   "fp": "solutions architect @ boston",
    "location": "Boston",
    "posted_at": "2026-12-11T15:47:56+00:00",
    "posted_history": [
     "2026-12-11T15:47:56+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Solutions Architect",
+   "title": "Solutions Architect",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8469970"
   },
   "8472198": {
@@ -11281,6 +11330,21 @@
    "title": "Receptionist",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8473572"
   },
+  "8473744": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "senior business operations strategy analyst @ new york city",
+   "location": "New York City",
+   "posted_at": "2026-12-15T19:07:03+00:00",
+   "posted_history": [
+    "2026-12-15T19:07:03+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Business Operations & Strategy Analyst",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8473744"
+  },
   "8476006": {
    "closed_at": null,
    "department": "",
@@ -11326,6 +11390,21 @@
    "title": "Associate Recruiter",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8477445"
   },
+  "8477753": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "technical accounting manager @ palo alto",
+   "location": "Palo Alto",
+   "posted_at": "2026-12-15T08:45:45+00:00",
+   "posted_history": [
+    "2026-12-15T08:45:45+00:00"
+   ],
+   "reopened": 0,
+   "title": "Technical Accounting Manager",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8477753"
+  },
   "8484337": {
    "closed_at": null,
    "department": "",
@@ -11355,6 +11434,51 @@
    "reopened": 0,
    "title": "Senior Solutions Architect",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8484559"
+  },
+  "8486834": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "senior solutions architect @ malaysia",
+   "location": "Malaysia",
+   "posted_at": "2026-12-15T03:41:43+00:00",
+   "posted_history": [
+    "2026-12-15T03:41:43+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Solutions Architect (Thai Speaking)",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8486834"
+  },
+  "8487283": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "renewals specialist @ dublin, ireland",
+   "location": "Dublin, Ireland",
+   "posted_at": "2026-12-15T13:34:47+00:00",
+   "posted_history": [
+    "2026-12-15T13:34:47+00:00"
+   ],
+   "reopened": 0,
+   "title": "Renewals Specialist (Italian Speaker)",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8487283"
+  },
+  "8487846": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-15T23:50:08+00:00",
+   "fp": "solutions architect dutch speaking @ barcelona",
+   "location": "Barcelona",
+   "posted_at": "2026-12-15T16:55:24+00:00",
+   "posted_history": [
+    "2026-12-15T16:55:24+00:00"
+   ],
+   "reopened": 0,
+   "title": "Solutions Architect - Dutch Speaking",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8487846"
   }
  }
 }
