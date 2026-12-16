@@ -227,6 +227,10 @@
   {
    "date": "2026-12-15",
    "open": 554
+  },
+  {
+   "date": "2026-12-16",
+   "open": 554
   }
  ],
  "jobs": {
@@ -9006,7 +9010,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8357683?gh_jid=8357683"
   },
   "8357803": {
-   "closed_at": null,
+   "closed_at": "2026-12-16T14:52:30+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-10T11:47:05+00:00",
@@ -10476,7 +10480,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8404671?gh_jid=8404671"
   },
   "8404716": {
-   "closed_at": null,
+   "closed_at": "2026-12-16T14:52:30+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-20T12:11:54+00:00",
@@ -10491,7 +10495,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8404716?gh_jid=8404716"
   },
   "8404717": {
-   "closed_at": null,
+   "closed_at": "2026-12-16T14:52:30+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-20T12:11:54+00:00",
@@ -12439,6 +12443,51 @@
    "reopened": 0,
    "title": "Senior Solutions Architect, Cloudflare Developer Platform",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8485412?gh_jid=8485412"
+  },
+  "8487096": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-16T14:52:30+00:00",
+   "fp": "partner engineer middle east turkey @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-16T14:09:51+00:00",
+   "posted_history": [
+    "2026-12-16T14:09:51+00:00"
+   ],
+   "reopened": 0,
+   "title": "Partner Engineer, Middle East & Turkey",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8487096?gh_jid=8487096"
+  },
+  "8487231": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-16T14:52:30+00:00",
+   "fp": "senior product manager browser run @ hybrid; in-office",
+   "location": "Hybrid; In-Office",
+   "posted_at": "2026-12-16T11:08:22+00:00",
+   "posted_history": [
+    "2026-12-16T11:08:22+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Manager, Browser Run",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8487231?gh_jid=8487231"
+  },
+  "8487837": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-16T14:52:30+00:00",
+   "fp": "senior product manager data primitives @ hybrid; in-office",
+   "location": "Hybrid; In-Office",
+   "posted_at": "2026-12-16T11:40:55+00:00",
+   "posted_history": [
+    "2026-12-16T11:40:55+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Manager, Data Primitives",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8487837?gh_jid=8487837"
   },
   "8489170": {
    "closed_at": null,

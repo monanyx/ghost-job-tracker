@@ -227,6 +227,10 @@
   {
    "date": "2026-12-15",
    "open": 312
+  },
+  {
+   "date": "2026-12-16",
+   "open": 311
   }
  ],
  "jobs": {
@@ -4476,7 +4480,7 @@
    "url": "https://jobs.lever.co/palantir/bc087dba-1e41-49e0-83bd-36832122363d"
   },
   "bc803bd5-7793-452d-9ae5-9301ee24615a": {
-   "closed_at": null,
+   "closed_at": "2026-12-16T14:52:30+00:00",
    "department": "Information Security",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",

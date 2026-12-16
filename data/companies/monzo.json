@@ -227,6 +227,10 @@
   {
    "date": "2026-12-15",
    "open": 60
+  },
+  {
+   "date": "2026-12-16",
+   "open": 63
   }
  ],
  "jobs": {
@@ -2376,7 +2380,7 @@
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8419136"
   },
   "8419431": {
-   "closed_at": null,
+   "closed_at": "2026-12-16T14:52:30+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-27T13:07:58+00:00",
@@ -2585,6 +2589,21 @@
    "title": "Compliance Oversight Manager",
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8472994"
   },
+  "8476088": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-16T14:52:30+00:00",
+   "fp": "associate lead fincrime analyst @ cardiff, london or remote (uk)",
+   "location": "Cardiff, London or Remote (UK)",
+   "posted_at": "2026-12-16T12:13:35+00:00",
+   "posted_history": [
+    "2026-12-16T12:13:35+00:00"
+   ],
+   "reopened": 0,
+   "title": "Associate Lead Fincrime Analyst",
+   "url": "https://job-boards.greenhouse.io/monzo/jobs/8476088"
+  },
   "8485168": {
    "closed_at": null,
    "department": "",
@@ -2614,6 +2633,51 @@
    "reopened": 0,
    "title": "Supplier Ops Performance Manager, Vulnerable Customers",
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8488070"
+  },
+  "8493840": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-16T14:52:30+00:00",
+   "fp": "senior operations manager complaints @ remote (uk)",
+   "location": "Remote (UK)",
+   "posted_at": "2026-12-16T12:52:38+00:00",
+   "posted_history": [
+    "2026-12-16T12:52:38+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Operations Manager, Complaints",
+   "url": "https://job-boards.greenhouse.io/monzo/jobs/8493840"
+  },
+  "8493925": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-16T14:52:30+00:00",
+   "fp": "compliance advisory manager investments @ dublin",
+   "location": "Dublin",
+   "posted_at": "2026-12-16T12:39:42+00:00",
+   "posted_history": [
+    "2026-12-16T12:39:42+00:00"
+   ],
+   "reopened": 0,
+   "title": "Compliance Advisory Manager - Investments",
+   "url": "https://job-boards.greenhouse.io/monzo/jobs/8493925"
+  },
+  "8494043": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-16T14:52:30+00:00",
+   "fp": "risk and operational controls lead 6 month fixed term contract @ remote (uk)",
+   "location": "Remote (UK)",
+   "posted_at": "2026-12-16T12:29:59+00:00",
+   "posted_history": [
+    "2026-12-16T12:29:59+00:00"
+   ],
+   "reopened": 0,
+   "title": "Risk and Operational Controls Lead, 6 Month Fixed Term Contract",
+   "url": "https://job-boards.greenhouse.io/monzo/jobs/8494043"
   }
  }
 }

@@ -227,6 +227,10 @@
   {
    "date": "2026-12-15",
    "open": 304
+  },
+  {
+   "date": "2026-12-16",
+   "open": 306
   }
  ],
  "jobs": {
@@ -2241,7 +2245,7 @@
    "url": "https://www.samsara.com/company/careers/roles/8082091?gh_jid=8082091"
   },
   "8082093": {
-   "closed_at": "2026-11-04T11:35:04+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-29T10:25:29+00:00",
@@ -2251,7 +2255,7 @@
    "posted_history": [
     "2026-08-03T16:00:00+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Software Engineering Internship - London",
    "url": "https://www.samsara.com/company/careers/roles/8082093?gh_jid=8082093"
   },
@@ -3349,6 +3353,21 @@
    "reopened": 0,
    "title": "Principal Product Manager - Worker Safety",
    "url": "https://www.samsara.com/company/careers/roles/8186913?gh_jid=8186913"
+  },
+  "8186992": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-16T14:52:30+00:00",
+   "fp": "senior software engineer ii @ remote - sf bay area",
+   "location": "Remote - SF Bay Area",
+   "posted_at": "2026-09-09T14:02:18+00:00",
+   "posted_history": [
+    "2026-09-09T14:02:18+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Software Engineer II",
+   "url": "https://www.samsara.com/company/careers/roles/8186992?gh_jid=8186992"
   },
   "8187198": {
    "closed_at": "2026-10-29T10:25:29+00:00",
@@ -7716,7 +7735,7 @@
    "url": "https://www.samsara.com/company/careers/roles/8384752?gh_jid=8384752"
   },
   "8386022": {
-   "closed_at": null,
+   "closed_at": "2026-12-16T14:52:30+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-27T13:07:58+00:00",
@@ -7851,7 +7870,7 @@
    "url": "https://www.samsara.com/company/careers/roles/8392928?gh_jid=8392928"
   },
   "8392962": {
-   "closed_at": "2026-12-15T23:50:08+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
@@ -7861,7 +7880,7 @@
    "posted_history": [
     "2026-12-01T10:03:51+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Outbound Account Development Representative - BeNeLux",
    "url": "https://www.samsara.com/company/careers/roles/8392962?gh_jid=8392962"
   },

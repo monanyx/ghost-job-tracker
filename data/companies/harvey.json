@@ -227,6 +227,10 @@
   {
    "date": "2026-12-15",
    "open": 342
+  },
+  {
+   "date": "2026-12-16",
+   "open": 340
   }
  ],
  "jobs": {
@@ -627,14 +631,14 @@
    "department": "Go to Market",
    "evergreen": false,
    "first_seen": "2026-11-02T11:41:30+00:00",
-   "fp": "sales manager enterprise @ london",
+   "fp": "sales manager enterprise law firms @ london",
    "location": "London",
    "posted_at": "2026-11-02T10:09:15+00:00",
    "posted_history": [
     "2026-11-02T10:09:15+00:00"
    ],
    "reopened": 0,
-   "title": "Sales Manager, Enterprise",
+   "title": "Sales Manager, Enterprise, Law Firms",
    "url": "https://jobs.ashbyhq.com/harvey/0c5471bf-f296-4eaa-8f8b-700296387157"
   },
   "0cc0c934-ce13-483b-8a11-99583d7908a1": {
@@ -1378,7 +1382,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/20e2cd4e-52e5-44c9-a6c4-f772628ada18"
   },
   "21031616-e7b7-420a-a5b6-6c7006e55989": {
-   "closed_at": null,
+   "closed_at": "2026-12-16T14:52:30+00:00",
    "department": "Customer Experience",
    "evergreen": false,
    "first_seen": "2026-10-22T08:55:54+00:00",
@@ -5428,15 +5432,16 @@
    "department": "Human Resources",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "director global benefits @ san francisco",
+   "fp": "head of global benefits @ san francisco",
    "location": "San Francisco",
-   "posted_at": "2026-11-13T23:11:04+00:00",
+   "posted_at": "2026-12-16T04:17:32+00:00",
    "posted_history": [
     "2026-08-28T23:57:52+00:00",
-    "2026-11-13T23:11:04+00:00"
+    "2026-11-13T23:11:04+00:00",
+    "2026-12-16T04:17:32+00:00"
    ],
    "reopened": 1,
-   "title": "Director Global Benefits",
+   "title": "Head of Global Benefits",
    "url": "https://jobs.ashbyhq.com/harvey/940d071d-5093-44f3-97c8-afa5b78cd869"
   },
   "9429dc22-04a9-4704-a465-11e3b0f92416": {
@@ -7133,7 +7138,7 @@
    "department": "Go to Market",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "strategic account executive dach @ munich",
+   "fp": "account executive dach @ munich",
    "location": "Munich",
    "posted_at": "2026-12-14T09:34:27+00:00",
    "posted_history": [
@@ -7149,7 +7154,7 @@
     "2026-12-14T09:34:27+00:00"
    ],
    "reopened": 0,
-   "title": "Strategic Account Executive, DACH",
+   "title": "Account Executive, DACH",
    "url": "https://jobs.ashbyhq.com/harvey/c34ee114-fd2d-4507-9888-711397e037bd"
   },
   "c3709b39-8517-4301-be38-cca1105146e7": {
@@ -7337,15 +7342,16 @@
    "department": "Human Resources",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "director global benefits @ new york",
+   "fp": "head of global benefits @ new york",
    "location": "New York",
-   "posted_at": "2026-11-13T23:11:08+00:00",
+   "posted_at": "2026-12-16T04:18:19+00:00",
    "posted_history": [
     "2026-08-29T00:01:47+00:00",
-    "2026-11-13T23:11:08+00:00"
+    "2026-11-13T23:11:08+00:00",
+    "2026-12-16T04:18:19+00:00"
    ],
    "reopened": 1,
-   "title": "Director Global Benefits",
+   "title": "Head of Global Benefits",
    "url": "https://jobs.ashbyhq.com/harvey/c9432042-1f8c-4de0-82c0-9a4ecce71cf6"
   },
   "c9cea360-f0b6-4a93-b7b3-0f0145b02ffe": {
@@ -7410,7 +7416,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/cb936e5a-1b79-4207-b68e-5a4b905fd317"
   },
   "cbb288f0-8eb6-44dd-a8d7-2b5de901e101": {
-   "closed_at": null,
+   "closed_at": "2026-12-16T14:52:30+00:00",
    "department": "Customer Experience",
    "evergreen": false,
    "first_seen": "2026-10-22T08:55:54+00:00",
@@ -7718,7 +7724,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/d61a55d8-2480-40be-928d-e9f476ea76ce"
   },
   "d629fa64-599d-435c-b4ef-a925299ddac8": {
-   "closed_at": null,
+   "closed_at": "2026-12-16T14:52:30+00:00",
    "department": "Product",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -8610,14 +8616,15 @@
    "first_seen": "2026-10-19T21:35:52+00:00",
    "fp": "legal engineer product specialist @ london",
    "location": "London",
-   "posted_at": "2026-12-07T17:28:04+00:00",
+   "posted_at": "2026-12-16T09:44:13+00:00",
    "posted_history": [
     "2026-08-17T13:19:47+00:00",
     "2026-10-23T09:54:01+00:00",
-    "2026-12-07T17:28:04+00:00"
+    "2026-12-07T17:28:04+00:00",
+    "2026-12-16T09:44:13+00:00"
    ],
    "reopened": 1,
-   "title": "Legal Engineer, Product Specialist (in-house)",
+   "title": "Legal Engineer, Product Specialist",
    "url": "https://jobs.ashbyhq.com/harvey/ec9e2cd5-af31-4f9c-8b12-d2088a83753a"
   },
   "ecfc45be-fc15-4c16-a419-509c998b6c80": {
@@ -8649,6 +8656,21 @@
    "reopened": 0,
    "title": "Senior Business Recruiter, G&A",
    "url": "https://jobs.ashbyhq.com/harvey/ed0c64bc-3318-434d-8f59-bd0cadcb11b9"
+  },
+  "ee7c465d-cd2f-4678-963a-8bf578fbb0c1": {
+   "closed_at": null,
+   "department": "Go to Market",
+   "evergreen": false,
+   "first_seen": "2026-12-16T14:52:30+00:00",
+   "fp": "strategic account executive law firm @ london",
+   "location": "London",
+   "posted_at": "2026-12-16T11:13:06+00:00",
+   "posted_history": [
+    "2026-12-16T11:13:06+00:00"
+   ],
+   "reopened": 0,
+   "title": "Strategic Account Executive, Law Firm",
+   "url": "https://jobs.ashbyhq.com/harvey/ee7c465d-cd2f-4678-963a-8bf578fbb0c1"
   },
   "eef7831a-c39a-4c1d-af3d-3e61b7a27911": {
    "closed_at": "2026-10-28T10:01:46+00:00",

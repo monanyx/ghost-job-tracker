@@ -227,6 +227,10 @@
   {
    "date": "2026-12-15",
    "open": 450
+  },
+  {
+   "date": "2026-12-16",
+   "open": 452
   }
  ],
  "jobs": {
@@ -3246,7 +3250,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8104941"
   },
   "8106099": {
-   "closed_at": null,
+   "closed_at": "2026-12-16T14:52:30+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5511,7 +5515,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8223199"
   },
   "8224590": {
-   "closed_at": null,
+   "closed_at": "2026-12-16T14:52:30+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -9471,7 +9475,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8403216"
   },
   "8403226": {
-   "closed_at": "2026-12-14T20:01:51+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-25T13:30:19+00:00",
@@ -9481,7 +9485,7 @@
    "posted_history": [
     "2026-11-25T03:53:35+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "(Senior) Legal Counsel",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8403226"
   },
@@ -10460,6 +10464,21 @@
    "title": "Technical Services Engineer",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8445058"
   },
+  "8446335": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-16T14:52:30+00:00",
+   "fp": "senior solutions architect @ california",
+   "location": "California",
+   "posted_at": "2026-12-16T14:24:26+00:00",
+   "posted_history": [
+    "2026-12-16T14:24:26+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Solutions Architect (Search and AI Specialist)",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8446335"
+  },
   "8446433": {
    "closed_at": null,
    "department": "",
@@ -10626,7 +10645,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8456746"
   },
   "8456753": {
-   "closed_at": null,
+   "closed_at": "2026-12-16T14:52:30+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
@@ -11395,14 +11414,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-15T23:50:08+00:00",
-   "fp": "technical accounting manager @ palo alto",
+   "fp": "manager financial reporting technical accounting @ palo alto",
    "location": "Palo Alto",
    "posted_at": "2026-12-15T08:45:45+00:00",
    "posted_history": [
     "2026-12-15T08:45:45+00:00"
    ],
    "reopened": 0,
-   "title": "Technical Accounting Manager",
+   "title": "Manager, Financial Reporting & Technical Accounting",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8477753"
   },
   "8484337": {
@@ -11419,6 +11438,21 @@
    "reopened": 0,
    "title": "Solutions Architect",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8484337"
+  },
+  "8484523": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-16T14:52:30+00:00",
+   "fp": "solutions architect @ bengaluru",
+   "location": "Bengaluru",
+   "posted_at": "2026-12-16T04:43:27+00:00",
+   "posted_history": [
+    "2026-12-16T04:43:27+00:00"
+   ],
+   "reopened": 0,
+   "title": "Solutions Architect",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8484523"
   },
   "8484559": {
    "closed_at": null,
@@ -11479,6 +11513,36 @@
    "reopened": 0,
    "title": "Solutions Architect - Dutch Speaking",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8487846"
+  },
+  "8490743": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-16T14:52:30+00:00",
+   "fp": "enterprise account executive growth @ seoul",
+   "location": "Seoul",
+   "posted_at": "2026-12-16T07:08:25+00:00",
+   "posted_history": [
+    "2026-12-16T07:08:25+00:00"
+   ],
+   "reopened": 0,
+   "title": "Enterprise Account Executive, Growth",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8490743"
+  },
+  "8491171": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-16T14:52:30+00:00",
+   "fp": "senior engagement manager @ bengaluru",
+   "location": "Bengaluru",
+   "posted_at": "2026-12-16T09:05:56+00:00",
+   "posted_history": [
+    "2026-12-16T09:05:56+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Engagement Manager",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8491171"
   }
  }
 }

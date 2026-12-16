@@ -227,6 +227,10 @@
   {
    "date": "2026-12-15",
    "open": 102
+  },
+  {
+   "date": "2026-12-16",
+   "open": 102
   }
  ],
  "jobs": {
@@ -4521,7 +4525,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8470840"
   },
   "8470849": {
-   "closed_at": null,
+   "closed_at": "2026-12-16T14:52:30+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-12T18:56:33+00:00",
@@ -4639,6 +4643,21 @@
    "reopened": 0,
    "title": "Presales Architect",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8485441"
+  },
+  "8486142": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-16T14:52:30+00:00",
+   "fp": "technical support engineer 2 @ remote - india",
+   "location": "Remote - India",
+   "posted_at": "2026-12-16T10:43:24+00:00",
+   "posted_history": [
+    "2026-12-16T10:43:24+00:00"
+   ],
+   "reopened": 0,
+   "title": "Technical Support Engineer 2",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8486142"
   },
   "8486557": {
    "closed_at": null,

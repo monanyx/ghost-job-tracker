@@ -227,6 +227,10 @@
   {
    "date": "2026-12-15",
    "open": 734
+  },
+  {
+   "date": "2026-12-16",
+   "open": 736
   }
  ],
  "jobs": {
@@ -1176,18 +1180,18 @@
    "url": "https://stripe.com/jobs/search?gh_jid=7576967"
   },
   "7584016": {
-   "closed_at": "2026-12-15T23:50:08+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "campaign strategy operations manager @ san francisco, seattle, new york, chicago, remote in the us",
+   "fp": "event strategy operations manager @ san francisco, seattle, new york, chicago, remote in the us",
    "location": "San Francisco, Seattle, New York, Chicago, Remote in the US",
    "posted_at": "2026-03-04T23:00:55+00:00",
    "posted_history": [
     "2026-03-04T23:00:55+00:00"
    ],
-   "reopened": 1,
-   "title": "Campaign Strategy & Operations Manager",
+   "reopened": 2,
+   "title": "Event Strategy & Operations Manager",
    "url": "https://stripe.com/jobs/search?gh_jid=7584016"
   },
   "7586413": {
@@ -2526,7 +2530,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=7974211"
   },
   "7975698": {
-   "closed_at": "2026-11-19T12:10:18+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2536,7 +2540,7 @@
    "posted_history": [
     "2026-06-04T05:11:31+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Product Support Operations Associate, Weekend Shift",
    "url": "https://stripe.com/jobs/search?gh_jid=7975698"
   },
@@ -2620,14 +2624,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "technical customer support associate product support operations @ mx- mexico city",
+   "fp": "user operations associate product support operations @ mx- mexico city",
    "location": "MX- Mexico City",
    "posted_at": "2026-06-09T00:34:30+00:00",
    "posted_history": [
     "2026-06-09T00:34:30+00:00"
    ],
    "reopened": 0,
-   "title": "Technical Customer Support Associate - Product Support Operations (CDMX)",
+   "title": "User Operations Associate - Product Support Operations (CDMX)",
    "url": "https://stripe.com/jobs/search?gh_jid=7981587"
   },
   "7982720": {
@@ -7596,7 +7600,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8176730"
   },
   "8176733": {
-   "closed_at": null,
+   "closed_at": "2026-12-16T14:52:30+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -10266,7 +10270,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8227563"
   },
   "8227570": {
-   "closed_at": null,
+   "closed_at": "2026-12-16T14:52:30+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -10735,14 +10739,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-20T12:11:54+00:00",
-   "fp": "upo team lead @ bengaluru, india",
+   "fp": "team lead @ bengaluru, india",
    "location": "Bengaluru, India",
    "posted_at": "2026-11-20T04:49:48+00:00",
    "posted_history": [
     "2026-11-20T04:49:48+00:00"
    ],
    "reopened": 0,
-   "title": "UPO Team Lead (Operations)",
+   "title": "Team Lead (Risk Operations)",
    "url": "https://stripe.com/jobs/search?gh_jid=8236540"
   },
   "8237242": {
@@ -12831,7 +12835,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8284589"
   },
   "8284962": {
-   "closed_at": null,
+   "closed_at": "2026-12-16T14:52:30+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-24T08:24:32+00:00",
@@ -15126,7 +15130,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8336711"
   },
   "8336717": {
-   "closed_at": null,
+   "closed_at": "2026-12-16T14:52:30+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-10T11:47:05+00:00",
@@ -16640,6 +16644,21 @@
    "title": "Software Engineer, Vulnerability Management",
    "url": "https://stripe.com/jobs/search?gh_jid=8384567"
   },
+  "8384777": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-16T14:52:30+00:00",
+   "fp": "technical account manager @ sydney",
+   "location": "Sydney",
+   "posted_at": "2026-12-16T02:52:38+00:00",
+   "posted_history": [
+    "2026-12-16T02:52:38+00:00"
+   ],
+   "reopened": 0,
+   "title": "Technical Account Manager",
+   "url": "https://stripe.com/jobs/search?gh_jid=8384777"
+  },
   "8384780": {
    "closed_at": null,
    "department": "",
@@ -17436,7 +17455,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8411217"
   },
   "8411219": {
-   "closed_at": null,
+   "closed_at": "2026-12-16T14:52:30+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
@@ -18110,6 +18129,21 @@
    "title": "Manager, Recruiting and Interviewing Operations",
    "url": "https://stripe.com/jobs/search?gh_jid=8438345"
   },
+  "8438352": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-16T14:52:30+00:00",
+   "fp": "people operations specialist offboarding @ remote california, usa",
+   "location": "Remote California, USA",
+   "posted_at": "2026-12-14T20:55:25+00:00",
+   "posted_history": [
+    "2026-12-14T20:55:25+00:00"
+   ],
+   "reopened": 0,
+   "title": "People Operations Specialist, Offboarding",
+   "url": "https://stripe.com/jobs/search?gh_jid=8438352"
+  },
   "8439330": {
    "closed_at": null,
    "department": "",
@@ -18650,6 +18684,21 @@
    "title": "Account Executive, Product (Payouts Velocity Lifecycle)",
    "url": "https://stripe.com/jobs/search?gh_jid=8467498"
   },
+  "8468513": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-16T14:52:30+00:00",
+   "fp": "software engineer proserv operations @ dublin",
+   "location": "Dublin",
+   "posted_at": "2026-12-16T11:53:19+00:00",
+   "posted_history": [
+    "2026-12-16T11:53:19+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Engineer, ProServ Operations",
+   "url": "https://stripe.com/jobs/search?gh_jid=8468513"
+  },
   "8469387": {
    "closed_at": null,
    "department": "",
@@ -18724,6 +18773,21 @@
    "reopened": 0,
    "title": "GTM Territory Operations, Senior Lead",
    "url": "https://stripe.com/jobs/search?gh_jid=8475690"
+  },
+  "8476316": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-16T14:52:30+00:00",
+   "fp": "sales manager tax @ london",
+   "location": "London",
+   "posted_at": "2026-12-16T11:05:26+00:00",
+   "posted_history": [
+    "2026-12-16T11:05:26+00:00"
+   ],
+   "reopened": 0,
+   "title": "Sales Manager, Tax",
+   "url": "https://stripe.com/jobs/search?gh_jid=8476316"
   },
   "8476324": {
    "closed_at": null,
@@ -18814,6 +18878,21 @@
    "reopened": 0,
    "title": "Employee Relations Partner",
    "url": "https://stripe.com/jobs/search?gh_jid=8485422"
+  },
+  "8486680": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-16T14:52:30+00:00",
+   "fp": "monetization and contract success specialist @ sea",
+   "location": "SEA",
+   "posted_at": "2026-12-16T00:21:36+00:00",
+   "posted_history": [
+    "2026-12-16T00:21:36+00:00"
+   ],
+   "reopened": 0,
+   "title": "Monetization and Contract Success (MACS) Specialist",
+   "url": "https://stripe.com/jobs/search?gh_jid=8486680"
   },
   "8486684": {
    "closed_at": null,

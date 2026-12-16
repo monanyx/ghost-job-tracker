@@ -227,6 +227,10 @@
   {
    "date": "2026-12-15",
    "open": 220
+  },
+  {
+   "date": "2026-12-16",
+   "open": 218
   }
  ],
  "jobs": {
@@ -1131,7 +1135,7 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/7814652003"
   },
   "7815948003": {
-   "closed_at": null,
+   "closed_at": "2026-12-16T14:52:30+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1146,7 +1150,7 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/7815948003"
   },
   "7815950003": {
-   "closed_at": null,
+   "closed_at": "2026-12-16T14:52:30+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3741,7 +3745,7 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8033589003"
   },
   "8034645003": {
-   "closed_at": null,
+   "closed_at": "2026-12-16T14:52:30+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-28T10:01:46+00:00",
@@ -3756,7 +3760,7 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8034645003"
   },
   "8034647003": {
-   "closed_at": null,
+   "closed_at": "2026-12-16T14:52:30+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-28T10:01:46+00:00",
@@ -6004,6 +6008,36 @@
    "reopened": 0,
    "title": "Technical Account Manager I",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8227155003"
+  },
+  "8228475003": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-16T14:52:30+00:00",
+   "fp": "senior software engineer backend @ remote spain",
+   "location": "Remote Spain",
+   "posted_at": "2026-12-16T10:38:04+00:00",
+   "posted_history": [
+    "2026-12-16T10:38:04+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Software Engineer, Backend (Analytics Engineering EU)",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8228475003"
+  },
+  "8228477003": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-16T14:52:30+00:00",
+   "fp": "senior software engineer backend @ remote poland",
+   "location": "Remote Poland",
+   "posted_at": "2026-12-16T10:38:05+00:00",
+   "posted_history": [
+    "2026-12-16T10:38:05+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Software Engineer, Backend (Analytics Engineering EU)",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8228477003"
   },
   "8228625003": {
    "closed_at": null,

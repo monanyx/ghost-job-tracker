@@ -227,6 +227,10 @@
   {
    "date": "2026-12-15",
    "open": 21
+  },
+  {
+   "date": "2026-12-16",
+   "open": 22
   }
  ],
  "jobs": {
@@ -306,7 +310,7 @@
    "url": "https://www.gostudent.org/en-gb/job-position/?gh_jid=4588655101"
   },
   "4665885101": {
-   "closed_at": "2026-11-02T11:41:30+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -316,9 +320,24 @@
    "posted_history": [
     "2025-09-02T09:26:17+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Account Manager DACH (all genders)",
    "url": "https://www.gostudent.org/en-gb/job-position/?gh_jid=4665885101"
+  },
+  "4665891101": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-16T14:52:30+00:00",
+   "fp": "account manager dach @ madrid, spain",
+   "location": "Madrid, Spain",
+   "posted_at": "2025-09-02T09:26:15+00:00",
+   "posted_history": [
+    "2025-09-02T09:26:15+00:00"
+   ],
+   "reopened": 0,
+   "title": "Account Manager DACH (all genders)",
+   "url": "https://www.gostudent.org/en-gb/job-position/?gh_jid=4665891101"
   },
   "4665901101": {
    "closed_at": "2026-11-02T11:41:30+00:00",
@@ -1011,7 +1030,7 @@
    "url": "https://www.gostudent.org/en-gb/job-position/?gh_jid=5040053101"
   },
   "5041033101": {
-   "closed_at": null,
+   "closed_at": "2026-12-16T14:52:30+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-19T12:10:18+00:00",

@@ -227,6 +227,10 @@
   {
    "date": "2026-12-15",
    "open": 153
+  },
+  {
+   "date": "2026-12-16",
+   "open": 153
   }
  ],
  "jobs": {
@@ -1941,7 +1945,7 @@
    "url": "https://boards.greenhouse.io/figma/jobs/6187903004?gh_jid=6187903004"
   },
   "6189444004": {
-   "closed_at": "2026-11-26T13:10:16+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1951,7 +1955,7 @@
    "posted_history": [
     "2026-09-14T11:41:04+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Manager, Technical Support (London, United Kingdom)",
    "url": "https://boards.greenhouse.io/figma/jobs/6189444004?gh_jid=6189444004"
   },
@@ -2946,7 +2950,7 @@
    "url": "https://boards.greenhouse.io/figma/jobs/6239153004?gh_jid=6239153004"
   },
   "6239628004": {
-   "closed_at": null,
+   "closed_at": "2026-12-16T14:52:30+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-03T11:21:29+00:00",

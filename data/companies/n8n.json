@@ -227,6 +227,10 @@
   {
    "date": "2026-12-15",
    "open": 78
+  },
+  {
+   "date": "2026-12-16",
+   "open": 77
   }
  ],
  "jobs": {
@@ -1311,7 +1315,7 @@
    "url": "https://jobs.ashbyhq.com/n8n/96d809df-d383-417b-8906-37c6028304f2"
   },
   "98d8bc2f-ee58-4732-8977-61a761aac8b0": {
-   "closed_at": null,
+   "closed_at": "2026-12-16T14:52:30+00:00",
    "department": "Product",
    "evergreen": false,
    "first_seen": "2026-11-19T12:10:18+00:00",

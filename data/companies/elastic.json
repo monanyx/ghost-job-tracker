@@ -227,6 +227,10 @@
   {
    "date": "2026-12-15",
    "open": 302
+  },
+  {
+   "date": "2026-12-16",
+   "open": 303
   }
  ],
  "jobs": {
@@ -2241,7 +2245,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8113280&gh_jid=8113280"
   },
   "8114222": {
-   "closed_at": "2026-11-19T12:10:18+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2251,7 +2255,7 @@
    "posted_history": [
     "2026-08-07T15:21:22+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Regional Vice President - AI Natives",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8114222&gh_jid=8114222"
   },
@@ -4866,7 +4870,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8223674&gh_jid=8223674"
   },
   "8223681": {
-   "closed_at": null,
+   "closed_at": "2026-12-16T14:52:30+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4896,7 +4900,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8223682&gh_jid=8223682"
   },
   "8223688": {
-   "closed_at": null,
+   "closed_at": "2026-12-16T14:52:30+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6321,7 +6325,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8266958&gh_jid=8266958"
   },
   "8266960": {
-   "closed_at": null,
+   "closed_at": "2026-12-16T14:52:30+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-17T12:29:08+00:00",
@@ -7536,7 +7540,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8313433&gh_jid=8313433"
   },
   "8314141": {
-   "closed_at": "2026-11-18T12:16:07+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-02T11:41:30+00:00",
@@ -7546,7 +7550,7 @@
    "posted_history": [
     "2026-11-02T09:50:14+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Senior Full Stack Engineer - Observability APM UI",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8314141&gh_jid=8314141"
   },
@@ -8170,14 +8174,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-05T12:38:14+00:00",
-   "fp": "full stack engineer ii observability @ spain",
+   "fp": "software engineer ii ai observability @ spain",
    "location": "Spain",
    "posted_at": "2026-12-04T11:18:56+00:00",
    "posted_history": [
     "2026-12-04T11:18:56+00:00"
    ],
    "reopened": 0,
-   "title": "Full Stack Engineer II - Observability",
+   "title": "Software Engineer II - AI Observability",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8346198&gh_jid=8346198"
   },
   "8346201": {
@@ -8751,7 +8755,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8371794&gh_jid=8371794"
   },
   "8372378": {
-   "closed_at": "2026-12-09T17:22:39+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-20T12:11:54+00:00",
@@ -8761,7 +8765,7 @@
    "posted_history": [
     "2026-11-20T11:41:16+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Senior Software Engineer (TypeScript, Node) - SSC",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8372378&gh_jid=8372378"
   },
@@ -11110,14 +11114,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-05T12:38:14+00:00",
-   "fp": "full stack engineer ii observability @ greece",
+   "fp": "software engineer ii ai observability @ greece",
    "location": "Greece",
    "posted_at": "2026-12-04T11:20:29+00:00",
    "posted_history": [
     "2026-12-04T11:20:29+00:00"
    ],
    "reopened": 0,
-   "title": "Full Stack Engineer II - Observability",
+   "title": "Software Engineer II - AI Observability",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8446123&gh_jid=8446123"
   },
   "8446124": {
@@ -11125,14 +11129,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-05T12:38:14+00:00",
-   "fp": "full stack engineer ii observability @ portugal",
+   "fp": "software engineer ii ai observability @ portugal",
    "location": "Portugal",
    "posted_at": "2026-12-04T11:20:32+00:00",
    "posted_history": [
     "2026-12-04T11:20:32+00:00"
    ],
    "reopened": 0,
-   "title": "Full Stack Engineer II - Observability",
+   "title": "Software Engineer II - AI Observability",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8446124&gh_jid=8446124"
   },
   "8446448": {
@@ -11644,6 +11648,21 @@
    "reopened": 0,
    "title": "Enterprise Account Executive - SLED - Virginia, D.C.",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8485106&gh_jid=8485106"
+  },
+  "8487248": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-16T14:52:30+00:00",
+   "fp": "partner account manager @ stockholm, sweden",
+   "location": "Stockholm, Sweden",
+   "posted_at": "2026-12-16T14:42:52+00:00",
+   "posted_history": [
+    "2026-12-16T14:42:52+00:00"
+   ],
+   "reopened": 0,
+   "title": "Partner Account Manager",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8487248&gh_jid=8487248"
   },
   "8487262": {
    "closed_at": null,

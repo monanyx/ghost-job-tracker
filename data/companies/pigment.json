@@ -227,6 +227,10 @@
   {
    "date": "2026-12-15",
    "open": 122
+  },
+  {
+   "date": "2026-12-16",
+   "open": 120
   }
  ],
  "jobs": {
@@ -531,7 +535,7 @@
    "url": "https://jobs.lever.co/pigment/20fd974d-4a33-4a2c-a57e-13083d9273e5"
   },
   "24e3e6d8-56a3-4917-acbe-ec85d0c8cf13": {
-   "closed_at": null,
+   "closed_at": "2026-12-16T14:52:30+00:00",
    "department": "Engineering",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1656,7 +1660,7 @@
    "url": "https://jobs.lever.co/pigment/86a0b92e-b309-49a9-aeef-7ee3960df884"
   },
   "87e766dc-d567-4a2c-836d-c03cc084043b": {
-   "closed_at": null,
+   "closed_at": "2026-12-16T14:52:30+00:00",
    "department": "Marketing",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",

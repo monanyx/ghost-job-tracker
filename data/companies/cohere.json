@@ -227,6 +227,10 @@
   {
    "date": "2026-12-15",
    "open": 126
+  },
+  {
+   "date": "2026-12-16",
+   "open": 126
   }
  ],
  "jobs": {
@@ -1137,6 +1141,21 @@
    "reopened": 0,
    "title": "Senior Staff Data Engineer",
    "url": "https://jobs.ashbyhq.com/cohere/4ef5101e-b083-49cd-808a-54c754d159e5"
+  },
+  "5260ff02-cbdb-4590-b0d3-d08705e22ae0": {
+   "closed_at": null,
+   "department": "Modeling",
+   "evergreen": false,
+   "first_seen": "2026-12-16T14:52:30+00:00",
+   "fp": "security researcher @ prague",
+   "location": "Prague",
+   "posted_at": "2026-12-16T11:13:25+00:00",
+   "posted_history": [
+    "2026-12-16T11:13:25+00:00"
+   ],
+   "reopened": 0,
+   "title": "Security Researcher",
+   "url": "https://jobs.ashbyhq.com/cohere/5260ff02-cbdb-4590-b0d3-d08705e22ae0"
   },
   "529b2dd6-4be3-49db-97cd-781f4897540b": {
    "closed_at": null,
@@ -3010,7 +3029,7 @@
    "url": "https://jobs.ashbyhq.com/cohere/e645a8bc-73de-47e6-9600-3f418e6f5c8b"
   },
   "e824f0bd-72e6-4a9b-aecb-e604e3ca8ac2": {
-   "closed_at": null,
+   "closed_at": "2026-12-16T14:52:30+00:00",
    "department": "Revenue",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",

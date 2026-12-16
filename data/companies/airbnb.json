@@ -227,6 +227,10 @@
   {
    "date": "2026-12-15",
    "open": 172
+  },
+  {
+   "date": "2026-12-16",
+   "open": 173
   }
  ],
  "jobs": {
@@ -475,8 +479,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "machine learning engineer assistance engineering @ china",
-   "location": "China",
+   "fp": "machine learning engineer assistance engineering @ beijing, china",
+   "location": "Beijing, China",
    "posted_at": "2026-03-23T00:51:17+00:00",
    "posted_history": [
     "2026-03-23T00:51:17+00:00"
@@ -805,8 +809,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "senior machine learning engineer assistance engineering @ china",
-   "location": "China",
+   "fp": "senior machine learning engineer assistance engineering @ beijing, china",
+   "location": "Beijing, China",
    "posted_at": "2026-06-02T08:00:13+00:00",
    "posted_history": [
     "2026-06-02T08:00:13+00:00"
@@ -1060,8 +1064,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-11T20:08:02+00:00",
-   "fp": "marketing operations lead @ san francisco, ca",
-   "location": "San Francisco, CA",
+   "fp": "marketing operations lead @ united states",
+   "location": "United States",
    "posted_at": "2026-07-23T00:42:16+00:00",
    "posted_history": [
     "2026-07-23T00:42:16+00:00"
@@ -3981,7 +3985,7 @@
    "url": "https://careers.airbnb.com/positions/8326765?gh_jid=8326765"
   },
   "8327049": {
-   "closed_at": "2026-11-02T11:41:30+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-28T10:01:46+00:00",
@@ -3991,7 +3995,7 @@
    "posted_history": [
     "2026-10-28T02:33:51+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Supervisor - Trust and Safety Operations",
    "url": "https://careers.airbnb.com/positions/8327049?gh_jid=8327049"
   },
@@ -4600,8 +4604,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-04T11:35:04+00:00",
-   "fp": "senior market manager luxe @ japan",
-   "location": "Japan",
+   "fp": "senior market manager luxe @ tokyo, japan",
+   "location": "Tokyo, Japan",
    "posted_at": "2026-11-04T09:04:21+00:00",
    "posted_history": [
     "2026-11-04T09:04:21+00:00"
@@ -5721,7 +5725,7 @@
    "url": "https://careers.airbnb.com/positions/8412761?gh_jid=8412761"
   },
   "8412834": {
-   "closed_at": null,
+   "closed_at": "2026-12-16T14:52:30+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
@@ -6364,6 +6368,21 @@
    "reopened": 0,
    "title": "Senior Lead Program Manager, In House",
    "url": "https://careers.airbnb.com/positions/8486645?gh_jid=8486645"
+  },
+  "8491842": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-16T14:52:30+00:00",
+   "fp": "support specialist safety @ gurugram, india",
+   "location": "Gurugram, India",
+   "posted_at": "2026-12-16T09:22:08+00:00",
+   "posted_history": [
+    "2026-12-16T09:22:08+00:00"
+   ],
+   "reopened": 0,
+   "title": "Support Specialist, Safety",
+   "url": "https://careers.airbnb.com/positions/8491842?gh_jid=8491842"
   }
  }
 }

@@ -227,6 +227,10 @@
   {
    "date": "2026-12-15",
    "open": 24
+  },
+  {
+   "date": "2026-12-16",
+   "open": 24
   }
  ],
  "jobs": {
@@ -771,7 +775,7 @@
    "url": "http://www.squarespace.com/about/careers?gh_jid=8378691"
   },
   "8392750": {
-   "closed_at": null,
+   "closed_at": "2026-12-16T14:52:30+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-17T12:29:08+00:00",
@@ -949,6 +953,21 @@
    "reopened": 0,
    "title": "Senior Software Engineer Backend, Database",
    "url": "http://www.squarespace.com/about/careers?gh_jid=8472759"
+  },
+  "8494016": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-16T14:52:30+00:00",
+   "fp": "staff software engineer backend @ new york city",
+   "location": "New York City",
+   "posted_at": "2026-12-16T12:09:16+00:00",
+   "posted_history": [
+    "2026-12-16T12:09:16+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Software Engineer, Backend (Communications Platform)",
+   "url": "http://www.squarespace.com/about/careers?gh_jid=8494016"
   }
  }
 }
