@@ -231,6 +231,10 @@
   {
    "date": "2026-12-16",
    "open": 102
+  },
+  {
+   "date": "2026-12-17",
+   "open": 105
   }
  ],
  "jobs": {
@@ -3669,6 +3673,21 @@
    "title": "Executive Business Partner",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8396113"
   },
+  "8396149": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "sr architect machine learning identity fraud risk @ remote - us",
+   "location": "Remote - US",
+   "posted_at": "2026-12-16T22:39:54+00:00",
+   "posted_history": [
+    "2026-12-16T22:39:54+00:00"
+   ],
+   "reopened": 0,
+   "title": "Sr Architect, Machine Learning – Identity, Fraud & Risk",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8396149"
+  },
   "8396809": {
    "closed_at": null,
    "department": "",
@@ -3910,7 +3929,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8405824"
   },
   "8405829": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-24T14:17:17+00:00",
@@ -4135,7 +4154,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8419044"
   },
   "8420905": {
-   "closed_at": "2026-12-08T14:54:53+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
@@ -4145,7 +4164,7 @@
    "posted_history": [
     "2026-12-01T21:04:54+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Senior Executive Business Partner",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8420905"
   },
@@ -4299,8 +4318,23 @@
    "title": "Software Development Engineer (L3)",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8443792"
   },
-  "8447684": {
+  "8446611": {
    "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "demand creation regional campaign marketing manager @ remote - singapore",
+   "location": "Remote - Singapore",
+   "posted_at": "2026-12-17T02:09:27+00:00",
+   "posted_history": [
+    "2026-12-17T02:09:27+00:00"
+   ],
+   "reopened": 0,
+   "title": "Demand Creation Regional Campaign Marketing Manager",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8446611"
+  },
+  "8447684": {
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-05T12:38:14+00:00",
@@ -4673,6 +4707,36 @@
    "reopened": 0,
    "title": "Senior Strategic Account Executive, ISV",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8486557"
+  },
+  "8486559": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "strategic account executive 3 isv @ remote - us",
+   "location": "Remote - US",
+   "posted_at": "2026-12-16T16:30:43+00:00",
+   "posted_history": [
+    "2026-12-16T16:30:43+00:00"
+   ],
+   "reopened": 0,
+   "title": "Strategic Account Executive 3 - ISV",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8486559"
+  },
+  "8494645": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "forward deployed engineer @ remote - japan; remote - singapore",
+   "location": "Remote - Japan; Remote - Singapore",
+   "posted_at": "2026-12-17T00:44:15+00:00",
+   "posted_history": [
+    "2026-12-17T00:44:15+00:00"
+   ],
+   "reopened": 0,
+   "title": "Forward Deployed Engineer",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8494645"
   }
  }
 }

@@ -231,6 +231,10 @@
   {
    "date": "2026-12-16",
    "open": 247
+  },
+  {
+   "date": "2026-12-17",
+   "open": 252
   }
  ],
  "jobs": {
@@ -520,7 +524,7 @@
    "url": "https://job-boards.greenhouse.io/celonis/jobs/7618724003?gh_jid=7618724003"
   },
   "7627681003": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -535,7 +539,7 @@
    "url": "https://job-boards.greenhouse.io/celonis/jobs/7627681003?gh_jid=7627681003"
   },
   "7627708003": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1510,7 +1514,7 @@
    "url": "https://job-boards.greenhouse.io/celonis/jobs/7791427003?gh_jid=7791427003"
   },
   "7796205003": {
-   "closed_at": "2026-11-12T11:51:19+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1520,7 +1524,7 @@
    "posted_history": [
     "2026-07-17T19:53:33+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Lead Deployment Architect - AI",
    "url": "https://job-boards.greenhouse.io/celonis/jobs/7796205003?gh_jid=7796205003"
   },
@@ -2365,7 +2369,7 @@
    "url": "https://job-boards.greenhouse.io/celonis/jobs/7884206003?gh_jid=7884206003"
   },
   "7885753003": {
-   "closed_at": "2026-12-16T14:52:30+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2375,7 +2379,7 @@
    "posted_history": [
     "2026-08-19T08:22:57+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Senior Value Engineer - Life Sciences & Pharmaceutical",
    "url": "https://job-boards.greenhouse.io/celonis/jobs/7885753003?gh_jid=7885753003"
   },
@@ -2500,7 +2504,7 @@
    "url": "https://job-boards.greenhouse.io/celonis/jobs/7885977003?gh_jid=7885977003"
   },
   "7885985003": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-11T20:08:02+00:00",
@@ -2830,7 +2834,7 @@
    "url": "https://job-boards.greenhouse.io/celonis/jobs/7981557003?gh_jid=7981557003"
   },
   "7981565003": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-11T20:08:02+00:00",
@@ -2873,6 +2877,21 @@
    "reopened": 0,
    "title": "AI & Management Consulting Intern (Value Engineering - UKI Market)",
    "url": "https://job-boards.greenhouse.io/celonis/jobs/7986192003?gh_jid=7986192003"
+  },
+  "7986212003": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "associate applied value engineer orbit program @ madrid, spain",
+   "location": "Madrid, Spain",
+   "posted_at": "2026-12-16T15:44:58+00:00",
+   "posted_history": [
+    "2026-12-16T15:44:58+00:00"
+   ],
+   "reopened": 0,
+   "title": "Associate Applied (AI) Value Engineer (France) - Orbit Program",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/7986212003?gh_jid=7986212003"
   },
   "7986218003": {
    "closed_at": null,
@@ -4004,14 +4023,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "senior value engineer ai process optimization @ copenhagen, denmark",
+   "fp": "senior value engineer cpg retail @ copenhagen, denmark",
    "location": "Copenhagen, Denmark",
    "posted_at": "2026-10-13T13:39:44+00:00",
    "posted_history": [
     "2026-10-13T13:39:44+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Value Engineer - AI & Process Optimization",
+   "title": "Senior Value Engineer - CPG & Retail",
    "url": "https://job-boards.greenhouse.io/celonis/jobs/8030594003?gh_jid=8030594003"
   },
   "8032218003": {
@@ -5605,7 +5624,7 @@
    "url": "https://job-boards.greenhouse.io/celonis/jobs/8202426003?gh_jid=8202426003"
   },
   "8202446003": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-13T11:35:01+00:00",
@@ -6145,18 +6164,18 @@
    "url": "https://job-boards.greenhouse.io/celonis/jobs/8216843003?gh_jid=8216843003"
   },
   "8217043003": {
-   "closed_at": "2026-12-16T14:52:30+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-26T13:10:16+00:00",
-   "fp": "senior solution engineer life sciences pharmaceutical @ copenhagen, denmark",
+   "fp": "senior pre sales solution engineer life sciences @ copenhagen, denmark",
    "location": "Copenhagen, Denmark",
    "posted_at": "2026-11-25T15:18:57+00:00",
    "posted_history": [
     "2026-11-25T15:18:57+00:00"
    ],
-   "reopened": 0,
-   "title": "Senior Solution Engineer - Life Sciences & Pharmaceutical",
+   "reopened": 1,
+   "title": "Senior Pre-Sales & Solution Engineer - Life Sciences",
    "url": "https://job-boards.greenhouse.io/celonis/jobs/8217043003?gh_jid=8217043003"
   },
   "8218021003": {
@@ -6593,6 +6612,96 @@
    "reopened": 0,
    "title": "Associate Applied (AI) Value Engineer (Iberia/LatAm) - Orbit Program",
    "url": "https://job-boards.greenhouse.io/celonis/jobs/8234549003?gh_jid=8234549003"
+  },
+  "8236825003": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "senior deployment engineer brazil market @ madrid, spain",
+   "location": "Madrid, Spain",
+   "posted_at": "2026-12-16T19:10:11+00:00",
+   "posted_history": [
+    "2026-12-16T19:10:11+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Deployment Engineer - Brazil Market",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8236825003?gh_jid=8236825003"
+  },
+  "8236857003": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "senior deployment engineer latam @ madrid, spain",
+   "location": "Madrid, Spain",
+   "posted_at": "2026-12-16T17:10:17+00:00",
+   "posted_history": [
+    "2026-12-16T17:10:17+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Deployment Engineer - LATAM",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8236857003?gh_jid=8236857003"
+  },
+  "8236896003": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "account executive italy @ milan, italy",
+   "location": "Milan, Italy",
+   "posted_at": "2026-12-16T15:37:44+00:00",
+   "posted_history": [
+    "2026-12-16T15:37:44+00:00"
+   ],
+   "reopened": 0,
+   "title": "Account Executive Italy",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8236896003?gh_jid=8236896003"
+  },
+  "8237073003": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "associate solution consultant orbit program @ madrid, spain",
+   "location": "Madrid, Spain",
+   "posted_at": "2026-12-16T15:44:56+00:00",
+   "posted_history": [
+    "2026-12-16T15:44:56+00:00"
+   ],
+   "reopened": 0,
+   "title": "Associate (AI) Solution Consultant (France) - Orbit Program",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8237073003?gh_jid=8237073003"
+  },
+  "8237604003": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "senior pre sales solution engineer cpg retail @ copenhagen, denmark",
+   "location": "Copenhagen, Denmark",
+   "posted_at": "2026-12-17T09:55:33+00:00",
+   "posted_history": [
+    "2026-12-17T09:55:33+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Pre-Sales & Solution Engineer - CPG & Retail",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8237604003?gh_jid=8237604003"
+  },
+  "8237605003": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "forward deployed engineer cpg retail @ copenhagen, denmark",
+   "location": "Copenhagen, Denmark",
+   "posted_at": "2026-12-17T09:58:08+00:00",
+   "posted_history": [
+    "2026-12-17T09:58:08+00:00"
+   ],
+   "reopened": 0,
+   "title": "Forward Deployed Engineer - CPG & Retail",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8237605003?gh_jid=8237605003"
   }
  }
 }

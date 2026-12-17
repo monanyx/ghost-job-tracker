@@ -231,6 +231,10 @@
   {
    "date": "2026-12-16",
    "open": 225
+  },
+  {
+   "date": "2026-12-17",
+   "open": 225
   }
  ],
  "jobs": {
@@ -4104,6 +4108,21 @@
    "title": "Senior Staff, Compliance Technology",
    "url": "https://www.coinbase.com/careers/positions/8314298?gh_jid=8314298"
   },
+  "8314303": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "staff software engineer native mobile @ remote - usa",
+   "location": "Remote - USA",
+   "posted_at": "2026-12-16T23:45:51+00:00",
+   "posted_history": [
+    "2026-12-16T23:45:51+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Software Engineer, Native Mobile (iOS/Android)",
+   "url": "https://www.coinbase.com/careers/positions/8314303?gh_jid=8314303"
+  },
   "8318555": {
    "closed_at": null,
    "department": "",
@@ -6310,7 +6329,7 @@
    "url": "https://www.coinbase.com/careers/positions/8434561?gh_jid=8434561"
   },
   "8434564": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
@@ -6475,7 +6494,7 @@
    "url": "https://www.coinbase.com/careers/positions/8439450?gh_jid=8439450"
   },
   "8439452": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-04T04:49:01+00:00",
@@ -6818,6 +6837,21 @@
    "reopened": 0,
    "title": "Senior Technical Program Manager, CDP & Coinbase for Agents",
    "url": "https://www.coinbase.com/careers/positions/8480111?gh_jid=8480111"
+  },
+  "8497265": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "staff technical program manager @ remote - usa",
+   "location": "Remote - USA",
+   "posted_at": "2026-12-17T01:52:09+00:00",
+   "posted_history": [
+    "2026-12-17T01:52:09+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Technical Program Manager",
+   "url": "https://www.coinbase.com/careers/positions/8497265?gh_jid=8497265"
   }
  }
 }

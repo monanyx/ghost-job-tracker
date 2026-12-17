@@ -231,6 +231,10 @@
   {
    "date": "2026-12-16",
    "open": 179
+  },
+  {
+   "date": "2026-12-17",
+   "open": 180
   }
  ],
  "jobs": {
@@ -325,7 +329,7 @@
    "url": "https://job-boards.greenhouse.io/reddit/jobs/6960833"
   },
   "7131932": {
-   "closed_at": "2026-11-21T11:47:59+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -335,12 +339,12 @@
    "posted_history": [
     "2025-08-14T18:51:26+00:00"
    ],
-   "reopened": 1,
+   "reopened": 2,
    "title": "Machine Learning Engineer",
    "url": "https://job-boards.greenhouse.io/reddit/jobs/7131932"
   },
   "7131934": {
-   "closed_at": "2026-11-21T11:47:59+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -350,7 +354,7 @@
    "posted_history": [
     "2025-08-14T18:51:26+00:00"
    ],
-   "reopened": 1,
+   "reopened": 2,
    "title": "Machine Learning Engineer",
    "url": "https://job-boards.greenhouse.io/reddit/jobs/7131934"
   },
@@ -1825,7 +1829,7 @@
    "url": "https://job-boards.greenhouse.io/reddit/jobs/8175520"
   },
   "8178085": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2935,7 +2939,7 @@
    "url": "https://job-boards.greenhouse.io/reddit/jobs/8311209"
   },
   "8316086": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-24T08:24:32+00:00",
@@ -3760,7 +3764,7 @@
    "url": "https://job-boards.greenhouse.io/reddit/jobs/8411613"
   },
   "8411902": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-08T14:54:53+00:00",
@@ -3848,6 +3852,21 @@
    "reopened": 0,
    "title": "Lead GTM Strategy & Analytics Partner",
    "url": "https://job-boards.greenhouse.io/reddit/jobs/8414916"
+  },
+  "8414951": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "learning architect ai readiness @ chicago, il; los angeles, ca; new york city, ny; san francisco, ca",
+   "location": "Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA",
+   "posted_at": "2026-12-16T17:48:11+00:00",
+   "posted_history": [
+    "2026-12-16T17:48:11+00:00"
+   ],
+   "reopened": 0,
+   "title": "Learning Architect, AI Readiness",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8414951"
   },
   "8415027": {
    "closed_at": null,
@@ -4643,6 +4662,21 @@
    "reopened": 0,
    "title": "Global Head of Partner Enablement",
    "url": "https://job-boards.greenhouse.io/reddit/jobs/8487952"
+  },
+  "8495460": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "learning architect ai readiness @ london, united kingdom",
+   "location": "London, United Kingdom",
+   "posted_at": "2026-12-16T17:48:13+00:00",
+   "posted_history": [
+    "2026-12-16T17:48:13+00:00"
+   ],
+   "reopened": 0,
+   "title": "Learning Architect, AI Readiness",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8495460"
   }
  }
 }

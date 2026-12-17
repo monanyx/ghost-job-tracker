@@ -231,6 +231,10 @@
   {
    "date": "2026-12-16",
    "open": 101
+  },
+  {
+   "date": "2026-12-17",
+   "open": 103
   }
  ],
  "jobs": {
@@ -1900,7 +1904,7 @@
    "url": "https://epicgames.com/careers/jobs/6202675004?gh_jid=6202675004"
   },
   "6203696004": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1915,7 +1919,7 @@
    "url": "https://epicgames.com/careers/jobs/6203696004?gh_jid=6203696004"
   },
   "6203698004": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2515,7 +2519,7 @@
    "url": "https://epicgames.com/careers/jobs/6230312004?gh_jid=6230312004"
   },
   "6230434004": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-05T11:30:12+00:00",
@@ -2740,33 +2744,33 @@
    "url": "https://epicgames.com/careers/jobs/6239259004?gh_jid=6239259004"
   },
   "6239490004": {
-   "closed_at": "2026-11-11T11:27:30+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-04T11:35:04+00:00",
-   "fp": "environment art outsource lead @ cary,north carolina,united states",
+   "fp": "art director @ cary,north carolina,united states",
    "location": "Cary,North Carolina,United States",
    "posted_at": "2026-11-03T16:05:42+00:00",
    "posted_history": [
     "2026-11-03T16:05:42+00:00"
    ],
-   "reopened": 0,
-   "title": "Environment Art Outsource Lead",
+   "reopened": 1,
+   "title": "Art Director",
    "url": "https://epicgames.com/careers/jobs/6239490004?gh_jid=6239490004"
   },
   "6239492004": {
-   "closed_at": "2026-11-11T11:27:30+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-04T11:35:04+00:00",
-   "fp": "environment art outsource lead @ blank,blank,multiple locations",
+   "fp": "art director @ blank,blank,multiple locations",
    "location": "BLANK,BLANK,Multiple Locations",
    "posted_at": "2026-11-03T16:05:43+00:00",
    "posted_history": [
     "2026-11-03T16:05:43+00:00"
    ],
-   "reopened": 0,
-   "title": "Environment Art Outsource Lead",
+   "reopened": 1,
+   "title": "Art Director",
    "url": "https://epicgames.com/careers/jobs/6239492004?gh_jid=6239492004"
   },
   "6242257004": {
@@ -2815,7 +2819,7 @@
    "url": "https://epicgames.com/careers/jobs/6242339004?gh_jid=6242339004"
   },
   "6242379004": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-05T11:30:12+00:00",
@@ -3383,6 +3387,66 @@
    "reopened": 0,
    "title": "Développeur back-end sénior, plateforme de serveurs dédiés",
    "url": "https://epicgames.com/careers/jobs/6291841004?gh_jid=6291841004"
+  },
+  "6295553004": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "senior research engineer epic developer assistant @ cary,north carolina,united states",
+   "location": "Cary,North Carolina,United States",
+   "posted_at": "2026-12-16T16:00:59+00:00",
+   "posted_history": [
+    "2026-12-16T16:00:59+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Research Engineer, Epic Developer Assistant",
+   "url": "https://epicgames.com/careers/jobs/6295553004?gh_jid=6295553004"
+  },
+  "6295555004": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "senior research programmer epic developer assistant @ montreal,quebec,canada",
+   "location": "Montreal,Quebec,Canada",
+   "posted_at": "2026-12-16T16:01:04+00:00",
+   "posted_history": [
+    "2026-12-16T16:01:04+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Research Programmer, Epic Developer Assistant",
+   "url": "https://epicgames.com/careers/jobs/6295555004?gh_jid=6295555004"
+  },
+  "6296041004": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "senior research engineer epic developer assistant @ blank,blank,multiple locations",
+   "location": "BLANK,BLANK,Multiple Locations",
+   "posted_at": "2026-12-16T16:01:02+00:00",
+   "posted_history": [
+    "2026-12-16T16:01:02+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Research Engineer, Epic Developer Assistant",
+   "url": "https://epicgames.com/careers/jobs/6296041004?gh_jid=6296041004"
+  },
+  "6296056004": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "senior research programmer epic developer assistant @ vancouver,british columbia,canada",
+   "location": "Vancouver,British Columbia,Canada",
+   "posted_at": "2026-12-16T16:01:08+00:00",
+   "posted_history": [
+    "2026-12-16T16:01:08+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Research Programmer, Epic Developer Assistant",
+   "url": "https://epicgames.com/careers/jobs/6296056004?gh_jid=6296056004"
   }
  }
 }

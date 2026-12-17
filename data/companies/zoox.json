@@ -231,6 +231,10 @@
   {
    "date": "2026-12-16",
    "open": 266
+  },
+  {
+   "date": "2026-12-17",
+   "open": 270
   }
  ],
  "jobs": {
@@ -910,7 +914,7 @@
    "url": "https://jobs.lever.co/zoox/1cdcccf4-3a29-4a24-8cdc-f476da8f4821"
   },
   "1d0b1e72-53a7-40a6-bd13-804fb5bcfdeb": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "Robotaxi Operations",
    "evergreen": false,
    "first_seen": "2026-12-12T18:56:33+00:00",
@@ -1073,6 +1077,21 @@
    "reopened": 0,
    "title": "Manager, PEx Generalists and People Partner (HR for HR)",
    "url": "https://jobs.lever.co/zoox/205dea93-1a08-4b7e-b3b4-46783a3fb047"
+  },
+  "20db2c77-edc0-4a33-a98b-204419333310": {
+   "closed_at": null,
+   "department": "Robotaxi Operations",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "team lead vehicle operations @ san diego, ca",
+   "location": "San Diego, CA",
+   "posted_at": "2026-12-16T21:44:27+00:00",
+   "posted_history": [
+    "2026-12-16T21:44:27+00:00"
+   ],
+   "reopened": 0,
+   "title": "Team Lead, Vehicle Operations (2nd Shift)",
+   "url": "https://jobs.lever.co/zoox/20db2c77-edc0-4a33-a98b-204419333310"
   },
   "222978c8-80d6-4a55-aa40-3bb6eb15671c": {
    "closed_at": null,
@@ -1304,14 +1323,14 @@
    "department": "Base Operations",
    "evergreen": false,
    "first_seen": "2026-12-15T23:50:08+00:00",
-   "fp": "senior team lead vehicle technicians @ los angeles, ca",
+   "fp": "team lead vehicle technicians @ los angeles, ca",
    "location": "Los Angeles, CA",
    "posted_at": "2026-12-15T23:02:43+00:00",
    "posted_history": [
     "2026-12-15T23:02:43+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Team Lead, Vehicle Technicians (1st Shift)",
+   "title": "Team Lead, Vehicle Technicians (1st Shift)",
    "url": "https://jobs.lever.co/zoox/2a958af6-aa18-4bf3-b7b1-bd0d557dd2ba"
   },
   "2aa94106-52ac-4f67-871b-1140f8644ea4": {
@@ -1904,14 +1923,14 @@
    "department": "Robotaxi Operations",
    "evergreen": false,
    "first_seen": "2026-12-12T18:56:33+00:00",
-   "fp": "team lead vehicle operations @ houston, tx",
+   "fp": "shift team lead vehicle operations @ houston, tx",
    "location": "Houston, TX",
    "posted_at": "2026-12-11T20:18:00+00:00",
    "posted_history": [
     "2026-12-11T20:18:00+00:00"
    ],
    "reopened": 0,
-   "title": "Team Lead, Vehicle Operations (3rd Shift)",
+   "title": "Shift / Team Lead, Vehicle Operations (3rd Shift)",
    "url": "https://jobs.lever.co/zoox/480a59de-7db7-47df-834b-240ea8833cca"
   },
   "48639085-6179-4a14-94c5-5b5ba027879c": {
@@ -2169,6 +2188,21 @@
    "title": "Financial Analyst, Robot Platform",
    "url": "https://jobs.lever.co/zoox/54057cb7-173f-4dff-a435-7670f80fbf52"
   },
+  "540e1b23-9c86-48e1-a5a9-351b3ad60523": {
+   "closed_at": null,
+   "department": "Robotaxi Operations",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "team lead vehicle operations @ san francisco, ca",
+   "location": "San Francisco, CA",
+   "posted_at": "2026-12-16T21:21:07+00:00",
+   "posted_history": [
+    "2026-12-16T21:21:07+00:00"
+   ],
+   "reopened": 0,
+   "title": "Team Lead, Vehicle Operations (1st Shift)",
+   "url": "https://jobs.lever.co/zoox/540e1b23-9c86-48e1-a5a9-351b3ad60523"
+  },
   "54be0f19-9a45-466d-89bc-bc72dd3f9d68": {
    "closed_at": null,
    "department": "Software Platforms and Product",
@@ -2213,6 +2247,21 @@
    "reopened": 0,
    "title": "CAE Engineer - Safety occupant",
    "url": "https://jobs.lever.co/zoox/5569d46e-0af8-4f07-93ea-b635c7403f7d"
+  },
+  "5744993a-0ce1-466e-97df-35e7256047f8": {
+   "closed_at": null,
+   "department": "Robotaxi Operations",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "team lead vehicle operations @ san diego, ca",
+   "location": "San Diego, CA",
+   "posted_at": "2026-12-16T21:47:09+00:00",
+   "posted_history": [
+    "2026-12-16T21:47:09+00:00"
+   ],
+   "reopened": 0,
+   "title": "Team Lead, Vehicle Operations (3rd Shift)",
+   "url": "https://jobs.lever.co/zoox/5744993a-0ce1-466e-97df-35e7256047f8"
   },
   "587518db-01e7-4408-8a1f-683846567483": {
    "closed_at": null,
@@ -2485,7 +2534,7 @@
    "url": "https://jobs.lever.co/zoox/65ffe656-2b91-46d3-9223-cb6c88441b45"
   },
   "6727ef94-9a4b-4275-95c1-863ba7723364": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "Robotaxi Operations",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3010,7 +3059,7 @@
    "url": "https://jobs.lever.co/zoox/7bf2a9b3-8aa5-4950-b8b8-14306ef1069f"
   },
   "7c0ef41e-d323-499a-b8a4-980c92b00425": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "Robotaxi Operations",
    "evergreen": false,
    "first_seen": "2026-12-10T18:56:55+00:00",
@@ -3068,6 +3117,21 @@
    "reopened": 0,
    "title": "Calibration, Localization and Mapping System Safety Engineer",
    "url": "https://jobs.lever.co/zoox/7e395094-feb1-49c1-bc74-009a2074d686"
+  },
+  "7e869fac-be5b-4587-a05c-37cb6be4dc50": {
+   "closed_at": null,
+   "department": "Base Operations",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "team lead ground operations @ miami, fl",
+   "location": "Miami, FL",
+   "posted_at": "2026-12-16T23:00:30+00:00",
+   "posted_history": [
+    "2026-12-16T23:00:30+00:00"
+   ],
+   "reopened": 0,
+   "title": "Team Lead, Ground Operations (2nd Shift)",
+   "url": "https://jobs.lever.co/zoox/7e869fac-be5b-4587-a05c-37cb6be4dc50"
   },
   "7ff6f68a-52bd-48ab-87d4-029bcc43fa9f": {
    "closed_at": null,
@@ -4389,6 +4453,21 @@
    "title": "Program Manager, Fleet Support Specialists",
    "url": "https://jobs.lever.co/zoox/aee9fb25-2129-4bf8-9d59-65e71ecba5cb"
   },
+  "af58310e-4041-4363-a3cc-e4e1338e167a": {
+   "closed_at": null,
+   "department": "Robotaxi Operations",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "team lead vehicle operations @ phoenix, az",
+   "location": "Phoenix, AZ",
+   "posted_at": "2026-12-17T00:49:56+00:00",
+   "posted_history": [
+    "2026-12-17T00:49:56+00:00"
+   ],
+   "reopened": 0,
+   "title": "Team Lead, Vehicle Operations (3rd Shift)",
+   "url": "https://jobs.lever.co/zoox/af58310e-4041-4363-a3cc-e4e1338e167a"
+  },
   "affbfa7d-30c5-4639-aa56-2ba138200bd8": {
    "closed_at": "2026-12-11T20:08:02+00:00",
    "department": "Fleet Operations",
@@ -5154,6 +5233,21 @@
    "title": "Vehicle Test Technician (1st Shift)",
    "url": "https://jobs.lever.co/zoox/d8582506-eef9-4e69-b1c8-1e6b0c83b7a7"
   },
+  "d8ea8136-b256-4705-9ad5-ea6ff020aeaf": {
+   "closed_at": null,
+   "department": "Manufacturing Engineering",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "senior technical program manager manufacturing integration @ foster city, ca",
+   "location": "Foster City, CA",
+   "posted_at": "2026-12-17T02:18:56+00:00",
+   "posted_history": [
+    "2026-12-17T02:18:56+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Technical Program Manager, Manufacturing Integration",
+   "url": "https://jobs.lever.co/zoox/d8ea8136-b256-4705-9ad5-ea6ff020aeaf"
+  },
   "d939f359-805f-45c7-bac2-35e137d1f65b": {
    "closed_at": "2026-10-29T10:25:29+00:00",
    "department": "Quality and Reliability",
@@ -5318,6 +5412,21 @@
    "reopened": 0,
    "title": "AV Safety Data Reporting Engineer",
    "url": "https://jobs.lever.co/zoox/e36cc53e-5bd5-43b9-9a90-ec9b7c6abda9"
+  },
+  "e3a7ca8b-baf9-4b8e-9f78-6a934682912a": {
+   "closed_at": null,
+   "department": "Base Operations",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "team lead ground operations @ phoenix, az",
+   "location": "Phoenix, AZ",
+   "posted_at": "2026-12-17T00:43:54+00:00",
+   "posted_history": [
+    "2026-12-17T00:43:54+00:00"
+   ],
+   "reopened": 0,
+   "title": "Team Lead, Ground Operations (2nd Shift)",
+   "url": "https://jobs.lever.co/zoox/e3a7ca8b-baf9-4b8e-9f78-6a934682912a"
   },
   "e6a4bbe1-20ab-4f1f-af07-f06fabedeabd": {
    "closed_at": null,

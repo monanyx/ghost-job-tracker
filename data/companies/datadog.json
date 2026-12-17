@@ -231,6 +231,10 @@
   {
    "date": "2026-12-16",
    "open": 401
+  },
+  {
+   "date": "2026-12-17",
+   "open": 402
   }
  ],
  "jobs": {
@@ -2560,7 +2564,7 @@
    "url": "https://careers.datadoghq.com/detail/7857714/?gh_jid=7857714"
   },
   "7858788": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3850,7 +3854,7 @@
    "url": "https://careers.datadoghq.com/detail/8096105/?gh_jid=8096105"
   },
   "8096181": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3895,7 +3899,7 @@
    "url": "https://careers.datadoghq.com/detail/8096400/?gh_jid=8096400"
   },
   "8097533": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -9024,6 +9028,21 @@
    "title": "Vice President, Technical Solutions Operations",
    "url": "https://careers.datadoghq.com/detail/8414502/?gh_jid=8414502"
   },
+  "8415483": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "strategic account executive @ thailand, remote",
+   "location": "Thailand, Remote",
+   "posted_at": "2026-12-17T09:48:27+00:00",
+   "posted_history": [
+    "2026-12-17T09:48:27+00:00"
+   ],
+   "reopened": 0,
+   "title": "Strategic Account Executive (Thailand Market)",
+   "url": "https://careers.datadoghq.com/detail/8415483/?gh_jid=8415483"
+  },
   "8416577": {
    "closed_at": "2026-12-03T03:08:35+00:00",
    "department": "",
@@ -9280,7 +9299,7 @@
    "url": "https://careers.datadoghq.com/detail/8429091/?gh_jid=8429091"
   },
   "8429093": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-11T20:08:02+00:00",
@@ -9554,14 +9573,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-03T03:08:35+00:00",
-   "fp": "product manager ii open telemetry @ new york, new york, usa",
+   "fp": "product manager ii opentelemetry @ new york, new york, usa",
    "location": "New York, New York, USA",
    "posted_at": "2026-12-02T17:48:35+00:00",
    "posted_history": [
     "2026-12-02T17:48:35+00:00"
    ],
    "reopened": 0,
-   "title": "Product Manager II, Open Telemetry",
+   "title": "Product Manager II, OpenTelemetry",
    "url": "https://careers.datadoghq.com/detail/8438412/?gh_jid=8438412"
   },
   "8438577": {
@@ -10074,6 +10093,21 @@
    "title": "Senior Manager, Systems & Technology - Global Safety & Security",
    "url": "https://careers.datadoghq.com/detail/8473449/?gh_jid=8473449"
   },
+  "8473493": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "senior marketing manager emea executive programs @ london, united kingdom",
+   "location": "London, United Kingdom",
+   "posted_at": "2026-12-16T15:43:45+00:00",
+   "posted_history": [
+    "2026-12-16T15:43:45+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Marketing Manager - EMEA Executive Programs",
+   "url": "https://careers.datadoghq.com/detail/8473493/?gh_jid=8473493"
+  },
   "8473578": {
    "closed_at": null,
    "department": "",
@@ -10193,6 +10227,51 @@
    "reopened": 0,
    "title": "Senior Security Engineer, Security Incident Response Team (SIRT)",
    "url": "https://careers.datadoghq.com/detail/8485523/?gh_jid=8485523"
+  },
+  "8487425": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "field marketing manager @ madrid, spain",
+   "location": "Madrid, Spain",
+   "posted_at": "2026-12-16T17:04:03+00:00",
+   "posted_history": [
+    "2026-12-16T17:04:03+00:00"
+   ],
+   "reopened": 0,
+   "title": "Field Marketing Manager (EMEA South)",
+   "url": "https://careers.datadoghq.com/detail/8487425/?gh_jid=8487425"
+  },
+  "8487835": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "senior sales engineer majors @ germany, remote",
+   "location": "Germany, Remote",
+   "posted_at": "2026-12-16T16:29:27+00:00",
+   "posted_history": [
+    "2026-12-16T16:29:27+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Sales Engineer - Majors (Germany)",
+   "url": "https://careers.datadoghq.com/detail/8487835/?gh_jid=8487835"
+  },
+  "8491010": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "customer success associate @ sydney, australia",
+   "location": "Sydney, Australia",
+   "posted_at": "2026-12-17T08:53:02+00:00",
+   "posted_history": [
+    "2026-12-17T08:53:02+00:00"
+   ],
+   "reopened": 0,
+   "title": "Customer Success Associate",
+   "url": "https://careers.datadoghq.com/detail/8491010/?gh_jid=8491010"
   }
  }
 }

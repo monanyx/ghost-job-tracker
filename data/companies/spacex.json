@@ -231,6 +231,10 @@
   {
    "date": "2026-12-16",
    "open": 3439
+  },
+  {
+   "date": "2026-12-17",
+   "open": 3562
   }
  ],
  "jobs": {
@@ -5305,7 +5309,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8550020002?gh_jid=8550020002"
   },
   "8550162002": {
-   "closed_at": "2026-11-13T11:35:01+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5315,12 +5319,12 @@
    "posted_history": [
     "2026-05-14T21:33:23+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Sr. Terrestrial Services Sales Manager (Starlink Aviation)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8550162002?gh_jid=8550162002"
   },
   "8550231002": {
-   "closed_at": "2026-11-13T11:35:01+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5330,7 +5334,7 @@
    "posted_history": [
     "2026-05-14T21:33:24+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Sr. Terrestrial Services Sales Manager (Starlink Aviation)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8550231002?gh_jid=8550231002"
   },
@@ -9640,7 +9644,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8580473002?gh_jid=8580473002"
   },
   "8580498002": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -11290,7 +11294,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8601802002?gh_jid=8601802002"
   },
   "8601804002": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -11440,7 +11444,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8603628002?gh_jid=8603628002"
   },
   "8603677002": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -11515,7 +11519,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8604710002?gh_jid=8604710002"
   },
   "8604712002": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -12085,7 +12089,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8610872002?gh_jid=8610872002"
   },
   "8611035002": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -12869,14 +12873,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "mechanical engineer starship infrastructure @ starbase, tx",
+   "fp": "mechanical engineer structures @ starbase, tx",
    "location": "Starbase, TX",
    "posted_at": "2026-07-10T13:31:12+00:00",
    "posted_history": [
     "2026-07-10T13:31:12+00:00"
    ],
    "reopened": 0,
-   "title": "Mechanical Engineer (Structures), Starship Infrastructure",
+   "title": "Mechanical Engineer, Structures (Starship Infrastructure)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8617175002?gh_jid=8617175002"
   },
   "8617198002": {
@@ -15400,7 +15404,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8635589002?gh_jid=8635589002"
   },
   "8635662002": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -15610,7 +15614,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8637609002?gh_jid=8637609002"
   },
   "8637712002": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -15625,7 +15629,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8637712002?gh_jid=8637712002"
   },
   "8637713002": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -15640,7 +15644,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8637713002?gh_jid=8637713002"
   },
   "8637755002": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -15655,7 +15659,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8637755002?gh_jid=8637755002"
   },
   "8637756002": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -16780,7 +16784,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8642976002?gh_jid=8642976002"
   },
   "8643277002": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -16840,7 +16844,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8643531002?gh_jid=8643531002"
   },
   "8643595002": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -20695,7 +20699,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8680153002?gh_jid=8680153002"
   },
   "8680649002": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -26185,7 +26189,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8728528002?gh_jid=8728528002"
   },
   "8728563002": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -27565,7 +27569,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8742535002?gh_jid=8742535002"
   },
   "8742759002": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -27715,7 +27719,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8746215002?gh_jid=8746215002"
   },
   "8746320002": {
-   "closed_at": "2026-12-16T14:52:30+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -27725,12 +27729,12 @@
    "posted_history": [
     "2026-08-25T16:14:05+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Manager, Starlink Enterprise Sales",
    "url": "https://boards.greenhouse.io/spacex/jobs/8746320002?gh_jid=8746320002"
   },
   "8746321002": {
-   "closed_at": "2026-12-16T14:52:30+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -27740,12 +27744,12 @@
    "posted_history": [
     "2026-08-25T16:14:06+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Manager, Starlink Enterprise Sales",
    "url": "https://boards.greenhouse.io/spacex/jobs/8746321002?gh_jid=8746321002"
   },
   "8746323002": {
-   "closed_at": "2026-12-16T14:52:30+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -27755,7 +27759,7 @@
    "posted_history": [
     "2026-08-25T16:14:08+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Manager, Starlink Enterprise Sales",
    "url": "https://boards.greenhouse.io/spacex/jobs/8746323002?gh_jid=8746323002"
   },
@@ -28780,7 +28784,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8758307002?gh_jid=8758307002"
   },
   "8758321002": {
-   "closed_at": "2026-12-16T14:52:30+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -28790,7 +28794,7 @@
    "posted_history": [
     "2026-08-28T01:17:06+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Starlink Customer Success Manager (Transit)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8758321002?gh_jid=8758321002"
   },
@@ -28825,7 +28829,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8758461002?gh_jid=8758461002"
   },
   "8758566002": {
-   "closed_at": "2026-12-16T14:52:30+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -28835,7 +28839,7 @@
    "posted_history": [
     "2026-08-28T17:42:59+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Starlink Customer Success Manager (Land Mobile)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8758566002?gh_jid=8758566002"
   },
@@ -28855,7 +28859,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8758582002?gh_jid=8758582002"
   },
   "8758583002": {
-   "closed_at": "2026-12-16T14:52:30+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -28865,12 +28869,12 @@
    "posted_history": [
     "2026-08-28T17:43:04+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Starlink Customer Success Manager (Land Mobile)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8758583002?gh_jid=8758583002"
   },
   "8758585002": {
-   "closed_at": "2026-12-16T14:52:30+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -28880,7 +28884,7 @@
    "posted_history": [
     "2026-08-28T17:49:19+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Starlink Customer Success Manager (Latam Backhaul)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8758585002?gh_jid=8758585002"
   },
@@ -28900,7 +28904,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8758598002?gh_jid=8758598002"
   },
   "8758599002": {
-   "closed_at": "2026-12-16T14:52:30+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -28910,7 +28914,7 @@
    "posted_history": [
     "2026-08-28T17:49:24+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Starlink Customer Success Manager (Latam Backhaul)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8758599002?gh_jid=8758599002"
   },
@@ -32350,7 +32354,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8803646002?gh_jid=8803646002"
   },
   "8803653002": {
-   "closed_at": "2026-12-16T14:52:30+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -32360,7 +32364,7 @@
    "posted_history": [
     "2026-09-11T23:49:14+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Sr. Technical Sales Architect (Starlink)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8803653002?gh_jid=8803653002"
   },
@@ -35365,7 +35369,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8831610002?gh_jid=8831610002"
   },
   "8831624002": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -37210,7 +37214,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8854388002?gh_jid=8854388002"
   },
   "8854394002": {
-   "closed_at": "2026-12-03T03:08:35+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -37220,7 +37224,7 @@
    "posted_history": [
     "2026-09-29T01:09:01+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "New Graduate Engineer, Software (Starfall)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8854394002?gh_jid=8854394002"
   },
@@ -39490,7 +39494,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8871636002?gh_jid=8871636002"
   },
   "8871789002": {
-   "closed_at": "2026-12-16T14:52:30+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -39500,7 +39504,7 @@
    "posted_history": [
     "2026-10-14T16:24:13+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Business Development Manager, Retail Channel (Starlink Growth)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8871789002?gh_jid=8871789002"
   },
@@ -40045,7 +40049,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8877862002?gh_jid=8877862002"
   },
   "8878018002": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -40435,7 +40439,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8882063002?gh_jid=8882063002"
   },
   "8882074002": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -41170,7 +41174,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8886432002?gh_jid=8886432002"
   },
   "8886434002": {
-   "closed_at": "2026-12-16T14:52:30+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -41180,7 +41184,7 @@
    "posted_history": [
     "2026-10-14T16:00:18+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Ark Vessel Assistant Engineer",
    "url": "https://boards.greenhouse.io/spacex/jobs/8886434002?gh_jid=8886434002"
   },
@@ -41755,7 +41759,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8890001002?gh_jid=8890001002"
   },
   "8890012002": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -46450,7 +46454,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8922867002?gh_jid=8922867002"
   },
   "8922875002": {
-   "closed_at": "2026-12-16T14:52:30+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-29T10:25:29+00:00",
@@ -46460,7 +46464,7 @@
    "posted_history": [
     "2026-10-28T23:19:03+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Starlink Customer Success Specialist (Latin America)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8922875002?gh_jid=8922875002"
   },
@@ -49225,7 +49229,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8929466002?gh_jid=8929466002"
   },
   "8929486002": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-21T11:47:59+00:00",
@@ -51460,7 +51464,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8935292002?gh_jid=8935292002"
   },
   "8935330002": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-10T11:47:05+00:00",
@@ -52660,7 +52664,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8939530002?gh_jid=8939530002"
   },
   "8939697002": {
-   "closed_at": "2026-12-03T03:08:35+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-13T11:35:01+00:00",
@@ -52670,7 +52674,7 @@
    "posted_history": [
     "2026-11-12T17:56:08+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "New Graduate Engineer, Aerospace Software (Starfall)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8939697002?gh_jid=8939697002"
   },
@@ -53860,18 +53864,18 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8943044002?gh_jid=8943044002"
   },
   "8943057002": {
-   "closed_at": "2026-11-18T12:16:07+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-17T12:29:08+00:00",
-   "fp": "development technician 2nd shift @ redmond, wa",
+   "fp": "pcba development technician 2nd shift @ redmond, wa",
    "location": "Redmond, WA",
    "posted_at": "2026-11-16T23:01:39+00:00",
    "posted_history": [
     "2026-11-16T23:01:39+00:00"
    ],
-   "reopened": 0,
-   "title": "Development Technician (PCBA) - 2nd Shift (Starlink)",
+   "reopened": 1,
+   "title": "PCBA Development Technician – 2nd Shift (Starlink)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8943057002?gh_jid=8943057002"
   },
   "8943086002": {
@@ -54970,7 +54974,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8945669002?gh_jid=8945669002"
   },
   "8945694002": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-17T12:29:08+00:00",
@@ -55375,7 +55379,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8946053002?gh_jid=8946053002"
   },
   "8946055002": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-30T14:28:40+00:00",
@@ -56560,7 +56564,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8946290002?gh_jid=8946290002"
   },
   "8946292002": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-30T14:28:40+00:00",
@@ -59200,7 +59204,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8952023002?gh_jid=8952023002"
   },
   "8952112002": {
-   "closed_at": "2026-12-16T14:52:30+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-21T11:47:59+00:00",
@@ -59210,7 +59214,7 @@
    "posted_history": [
     "2026-11-20T15:21:13+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Manager, Supply Chain - New Supercomputer Deployment",
    "url": "https://boards.greenhouse.io/spacex/jobs/8952112002?gh_jid=8952112002"
   },
@@ -60460,7 +60464,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8956438002?gh_jid=8956438002"
   },
   "8956440002": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-21T11:47:59+00:00",
@@ -62964,6 +62968,21 @@
    "title": "Port Engineer, Marine & Transport Engineering",
    "url": "https://boards.greenhouse.io/spacex/jobs/8962221002?gh_jid=8962221002"
   },
+  "8962327002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "test specialist development ops @ bastrop, tx",
+   "location": "Bastrop, TX",
+   "posted_at": "2026-11-25T16:34:34+00:00",
+   "posted_history": [
+    "2026-11-25T16:34:34+00:00"
+   ],
+   "reopened": 0,
+   "title": "Test Specialist - Development Ops (Starlink)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8962327002?gh_jid=8962327002"
+  },
   "8962360002": {
    "closed_at": null,
    "department": "",
@@ -63445,7 +63464,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8962588002?gh_jid=8962588002"
   },
   "8962590002": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
@@ -63460,7 +63479,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8962590002?gh_jid=8962590002"
   },
   "8962592002": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
@@ -65564,14 +65583,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
-   "fp": "production coordinator multiple shifts @ vandenberg, ca",
+   "fp": "production coordinator 2nd shift @ vandenberg, ca",
    "location": "Vandenberg, CA",
    "posted_at": "2026-12-01T18:41:44+00:00",
    "posted_history": [
     "2026-12-01T18:41:44+00:00"
    ],
    "reopened": 0,
-   "title": "Production Coordinator - Multiple Shifts",
+   "title": "Production Coordinator - 2nd Shift",
    "url": "https://boards.greenhouse.io/spacex/jobs/8966247002?gh_jid=8966247002"
   },
   "8966270002": {
@@ -66579,6 +66598,21 @@
    "title": "Business Operations Analyst (Human Data)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8967351002?gh_jid=8967351002"
   },
+  "8967366002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "food services specialist @ vandenberg, ca",
+   "location": "Vandenberg, CA",
+   "posted_at": "2026-12-16T19:16:37+00:00",
+   "posted_history": [
+    "2026-12-16T19:16:37+00:00"
+   ],
+   "reopened": 0,
+   "title": "Food Services Specialist",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8967366002?gh_jid=8967366002"
+  },
   "8967419002": {
    "closed_at": null,
    "department": "",
@@ -66925,7 +66959,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8967793002?gh_jid=8967793002"
   },
   "8967814002": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-03T03:08:35+00:00",
@@ -72190,7 +72224,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8977233002?gh_jid=8977233002"
   },
   "8977239002": {
-   "closed_at": "2026-12-16T14:52:30+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
@@ -72200,7 +72234,7 @@
    "posted_history": [
     "2026-12-08T22:03:25+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Senior Brand Designer",
    "url": "https://boards.greenhouse.io/spacex/jobs/8977239002?gh_jid=8977239002"
   },
@@ -73634,14 +73668,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-10T18:56:55+00:00",
-   "fp": "electronics reliability engineer @ hawthorne, ca",
+   "fp": "electronics engineer @ hawthorne, ca",
    "location": "Hawthorne, CA",
    "posted_at": "2026-12-10T02:13:23+00:00",
    "posted_history": [
     "2026-12-10T02:13:23+00:00"
    ],
    "reopened": 0,
-   "title": "Electronics Reliability Engineer (Starship Avionics)",
+   "title": "Electronics Engineer (Starship Avionics)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8980216002?gh_jid=8980216002"
   },
   "8980217002": {
@@ -73973,6 +74007,21 @@
    "reopened": 0,
    "title": "Support Technician (Starship) - Production Temporary",
    "url": "https://boards.greenhouse.io/spacex/jobs/8981366002?gh_jid=8981366002"
+  },
+  "8981371002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "mold polisher tool die 2nd shift @ bastrop, tx",
+   "location": "Bastrop, TX",
+   "posted_at": "2026-12-16T21:45:22+00:00",
+   "posted_history": [
+    "2026-12-16T21:45:22+00:00"
+   ],
+   "reopened": 0,
+   "title": "Mold Polisher, Tool & Die - 2nd Shift",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8981371002?gh_jid=8981371002"
   },
   "8981376002": {
    "closed_at": null,
@@ -74334,6 +74383,21 @@
    "title": "Regional Manager, Field Sales (Starlink) - Midwest",
    "url": "https://boards.greenhouse.io/spacex/jobs/8982289002?gh_jid=8982289002"
   },
+  "8982304002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "sr supplier quality specialist pcb pcba electronics @ bastrop, tx",
+   "location": "Bastrop, TX",
+   "posted_at": "2026-12-16T15:49:22+00:00",
+   "posted_history": [
+    "2026-12-16T15:49:22+00:00"
+   ],
+   "reopened": 0,
+   "title": "Sr. Supplier Quality Specialist, PCB/PCBA/Electronics (Starlink)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8982304002?gh_jid=8982304002"
+  },
   "8982307002": {
    "closed_at": null,
    "department": "",
@@ -74489,15 +74553,45 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-11T20:08:02+00:00",
-   "fp": "lead electronics reliability engineer @ hawthorne, ca",
+   "fp": "lead electronics engineer @ hawthorne, ca",
    "location": "Hawthorne, CA",
    "posted_at": "2026-12-11T18:59:17+00:00",
    "posted_history": [
     "2026-12-11T18:59:17+00:00"
    ],
    "reopened": 0,
-   "title": "Lead, Electronics Reliability Engineer (Starship Avionics)",
+   "title": "Lead, Electronics Engineer (Starship Avionics)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8983078002?gh_jid=8983078002"
+  },
+  "8983424002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "full stack analyst marketing @ san francisco, ca",
+   "location": "San Francisco, CA",
+   "posted_at": "2026-12-16T17:47:05+00:00",
+   "posted_history": [
+    "2026-12-16T17:47:05+00:00"
+   ],
+   "reopened": 0,
+   "title": "Full Stack Analyst, Marketing",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8983424002?gh_jid=8983424002"
+  },
+  "8983531002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "marketing systems engineer @ san francisco, ca",
+   "location": "San Francisco, CA",
+   "posted_at": "2026-12-16T17:43:22+00:00",
+   "posted_history": [
+    "2026-12-16T17:43:22+00:00"
+   ],
+   "reopened": 0,
+   "title": "Marketing Systems Engineer",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8983531002?gh_jid=8983531002"
   },
   "8983617002": {
    "closed_at": null,
@@ -74785,7 +74879,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8984718002?gh_jid=8984718002"
   },
   "8985180002": {
-   "closed_at": "2026-12-16T14:52:30+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-15T23:50:08+00:00",
@@ -74795,7 +74889,7 @@
    "posted_history": [
     "2026-12-14T22:16:00+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Starlink Customer Success Specialist (LATAM Fixed-Site/Strategic Connectivity)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8985180002?gh_jid=8985180002"
   },
@@ -74828,6 +74922,21 @@
    "reopened": 0,
    "title": "Millwright (Development Technician) (Starlink)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8985378002?gh_jid=8985378002"
+  },
+  "8985498002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "construction supervisor @ starbase, tx",
+   "location": "Starbase, TX",
+   "posted_at": "2026-12-15T02:14:27+00:00",
+   "posted_history": [
+    "2026-12-15T02:14:27+00:00"
+   ],
+   "reopened": 0,
+   "title": "Construction Supervisor (Residential)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8985498002?gh_jid=8985498002"
   },
   "8985508002": {
    "closed_at": null,
@@ -74964,6 +75073,51 @@
    "title": "Technical Recruiter (Starlink)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8985697002?gh_jid=8985697002"
   },
+  "8985699002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "dynamics engineer @ starbase, tx",
+   "location": "Starbase, TX",
+   "posted_at": "2026-12-17T03:32:24+00:00",
+   "posted_history": [
+    "2026-12-17T03:32:24+00:00"
+   ],
+   "reopened": 0,
+   "title": "Dynamics Engineer (Supercompute Power Generation)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8985699002?gh_jid=8985699002"
+  },
+  "8985711002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "acoustics engineer @ starbase, tx",
+   "location": "Starbase, TX",
+   "posted_at": "2026-12-17T03:32:23+00:00",
+   "posted_history": [
+    "2026-12-17T03:32:23+00:00"
+   ],
+   "reopened": 0,
+   "title": "Acoustics Engineer (Supercomputer)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8985711002?gh_jid=8985711002"
+  },
+  "8985715002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "environmental engineer @ starbase, tx",
+   "location": "Starbase, TX",
+   "posted_at": "2026-12-17T03:32:26+00:00",
+   "posted_history": [
+    "2026-12-17T03:32:26+00:00"
+   ],
+   "reopened": 0,
+   "title": "Environmental Engineer (NVH)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8985715002?gh_jid=8985715002"
+  },
   "8985771002": {
    "closed_at": null,
    "department": "",
@@ -75040,7 +75194,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8985995002?gh_jid=8985995002"
   },
   "8985997002": {
-   "closed_at": "2026-12-16T14:52:30+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-15T23:50:08+00:00",
@@ -75050,7 +75204,7 @@
    "posted_history": [
     "2026-12-14T21:46:44+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Field Operations Manager, Starlink",
    "url": "https://boards.greenhouse.io/spacex/jobs/8985997002?gh_jid=8985997002"
   },
@@ -75249,6 +75403,36 @@
    "title": "Data Center Technician (TS/SCI)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8986187002?gh_jid=8986187002"
   },
+  "8986203002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "sr manufacturing engineer tool die machining 2nd shift @ bastrop, tx",
+   "location": "Bastrop, TX",
+   "posted_at": "2026-12-16T22:00:56+00:00",
+   "posted_history": [
+    "2026-12-16T22:00:56+00:00"
+   ],
+   "reopened": 0,
+   "title": "Sr. Manufacturing Engineer, Tool & Die Machining - 2nd Shift",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8986203002?gh_jid=8986203002"
+  },
+  "8986210002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "automation controls specialist tool die 2nd shift @ bastrop, tx",
+   "location": "Bastrop, TX",
+   "posted_at": "2026-12-16T22:18:11+00:00",
+   "posted_history": [
+    "2026-12-16T22:18:11+00:00"
+   ],
+   "reopened": 0,
+   "title": "Automation & Controls Specialist, Tool & Die - 2nd Shift",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8986210002?gh_jid=8986210002"
+  },
   "8986212002": {
    "closed_at": null,
    "department": "",
@@ -75293,6 +75477,21 @@
    "reopened": 0,
    "title": "Global Procurement Manager, Construction",
    "url": "https://boards.greenhouse.io/spacex/jobs/8986214002?gh_jid=8986214002"
+  },
+  "8986215002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "starlink specialist insource manufacturing 2nd shift @ bastrop, tx",
+   "location": "Bastrop, TX",
+   "posted_at": "2026-12-16T22:19:39+00:00",
+   "posted_history": [
+    "2026-12-16T22:19:39+00:00"
+   ],
+   "reopened": 0,
+   "title": "Starlink Specialist, Insource Manufacturing - 2nd Shift",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8986215002?gh_jid=8986215002"
   },
   "8986217002": {
    "closed_at": null,
@@ -75384,6 +75583,36 @@
    "title": "Fiber Operations Technician, Data Center",
    "url": "https://boards.greenhouse.io/spacex/jobs/8986892002?gh_jid=8986892002"
   },
+  "8986946002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "tooling designer injection molding @ bastrop, tx",
+   "location": "Bastrop, TX",
+   "posted_at": "2026-12-16T22:43:36+00:00",
+   "posted_history": [
+    "2026-12-16T22:43:36+00:00"
+   ],
+   "reopened": 0,
+   "title": "Tooling Designer, Injection Molding",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8986946002?gh_jid=8986946002"
+  },
+  "8986987002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "operations engineer ehs communications engagement @ hawthorne, ca",
+   "location": "Hawthorne, CA",
+   "posted_at": "2026-12-16T22:27:53+00:00",
+   "posted_history": [
+    "2026-12-16T22:27:53+00:00"
+   ],
+   "reopened": 0,
+   "title": "Operations Engineer, EHS Communications & Engagement",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8986987002?gh_jid=8986987002"
+  },
   "8987149002": {
    "closed_at": null,
    "department": "",
@@ -75414,6 +75643,21 @@
    "title": "Electrician, Mobile Construction",
    "url": "https://boards.greenhouse.io/spacex/jobs/8987171002?gh_jid=8987171002"
   },
+  "8987174002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "operations engineer ehs communications engagement @ mcgregor, tx",
+   "location": "McGregor, TX",
+   "posted_at": "2026-12-16T22:27:55+00:00",
+   "posted_history": [
+    "2026-12-16T22:27:55+00:00"
+   ],
+   "reopened": 0,
+   "title": "Operations Engineer, EHS Communications & Engagement",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8987174002?gh_jid=8987174002"
+  },
   "8987175002": {
    "closed_at": null,
    "department": "",
@@ -75443,6 +75687,36 @@
    "reopened": 0,
    "title": "Foreman, Mobile Construction",
    "url": "https://boards.greenhouse.io/spacex/jobs/8987177002?gh_jid=8987177002"
+  },
+  "8987178002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "operations engineer ehs communications engagement @ bastrop, tx",
+   "location": "Bastrop, TX",
+   "posted_at": "2026-12-16T22:27:57+00:00",
+   "posted_history": [
+    "2026-12-16T22:27:57+00:00"
+   ],
+   "reopened": 0,
+   "title": "Operations Engineer, EHS Communications & Engagement",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8987178002?gh_jid=8987178002"
+  },
+  "8987180002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "operations engineer ehs communications engagement @ starbase, tx",
+   "location": "Starbase, TX",
+   "posted_at": "2026-12-16T22:27:59+00:00",
+   "posted_history": [
+    "2026-12-16T22:27:59+00:00"
+   ],
+   "reopened": 0,
+   "title": "Operations Engineer, EHS Communications & Engagement",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8987180002?gh_jid=8987180002"
   },
   "8987212002": {
    "closed_at": null,
@@ -75684,6 +75958,21 @@
    "title": "Sr. Counsel, Construction, Real Estate and EPC",
    "url": "https://boards.greenhouse.io/spacex/jobs/8987267002?gh_jid=8987267002"
   },
+  "8987342002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "sous chef @ cape canaveral, fl",
+   "location": "Cape Canaveral, FL",
+   "posted_at": "2026-12-16T22:29:08+00:00",
+   "posted_history": [
+    "2026-12-16T22:29:08+00:00"
+   ],
+   "reopened": 0,
+   "title": "Sous Chef (Cape Canaveral)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8987342002?gh_jid=8987342002"
+  },
   "8987366002": {
    "closed_at": null,
    "department": "",
@@ -75714,6 +76003,21 @@
    "title": "Recruiter, Go-To-Market (SpaceXSI)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8987452002?gh_jid=8987452002"
   },
+  "8987456002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "sr recruiter go to market @ hawthorne, ca",
+   "location": "Hawthorne, CA",
+   "posted_at": "2026-12-16T22:35:05+00:00",
+   "posted_history": [
+    "2026-12-16T22:35:05+00:00"
+   ],
+   "reopened": 0,
+   "title": "Sr. Recruiter, Go-To-Market (SpaceXSI)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8987456002?gh_jid=8987456002"
+  },
   "8987492002": {
    "closed_at": null,
    "department": "",
@@ -75728,6 +76032,36 @@
    "reopened": 0,
    "title": "Build Reliability Engineer (Starship Structures)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8987492002?gh_jid=8987492002"
+  },
+  "8987572002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "materials engineer metals @ starbase, tx",
+   "location": "Starbase, TX",
+   "posted_at": "2026-12-16T22:56:54+00:00",
+   "posted_history": [
+    "2026-12-16T22:56:54+00:00"
+   ],
+   "reopened": 0,
+   "title": "Materials Engineer, Metals (Starship)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8987572002?gh_jid=8987572002"
+  },
+  "8987626002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "sr equipment engineer injection molding @ bastrop, tx",
+   "location": "Bastrop, TX",
+   "posted_at": "2026-12-16T23:39:26+00:00",
+   "posted_history": [
+    "2026-12-16T23:39:26+00:00"
+   ],
+   "reopened": 0,
+   "title": "Sr. Equipment Engineer, Injection Molding (Starlink)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8987626002?gh_jid=8987626002"
   },
   "8987648002": {
    "closed_at": null,
@@ -75803,6 +76137,1626 @@
    "reopened": 0,
    "title": "Manager, Data Center Operations",
    "url": "https://boards.greenhouse.io/spacex/jobs/8987673002?gh_jid=8987673002"
+  },
+  "8987860002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "integration technician @ hawthorne, ca",
+   "location": "Hawthorne, CA",
+   "posted_at": "2026-12-16T17:09:27+00:00",
+   "posted_history": [
+    "2026-12-16T17:09:27+00:00"
+   ],
+   "reopened": 0,
+   "title": "Integration Technician (Starshield)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8987860002?gh_jid=8987860002"
+  },
+  "8987871002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "sr network security administrator @ starbase, tx",
+   "location": "Starbase, TX",
+   "posted_at": "2026-12-16T23:55:18+00:00",
+   "posted_history": [
+    "2026-12-16T23:55:18+00:00"
+   ],
+   "reopened": 0,
+   "title": "Sr. Network Security Administrator",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8987871002?gh_jid=8987871002"
+  },
+  "8987882002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "project manager construction @ palo alto, ca",
+   "location": "Palo Alto, CA",
+   "posted_at": "2026-12-16T23:13:50+00:00",
+   "posted_history": [
+    "2026-12-16T23:13:50+00:00"
+   ],
+   "reopened": 0,
+   "title": "Project Manager, Construction (Palo Alto)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8987882002?gh_jid=8987882002"
+  },
+  "8988537002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "sourcing manager construction @ starbase, tx",
+   "location": "Starbase, TX",
+   "posted_at": "2026-12-16T16:02:27+00:00",
+   "posted_history": [
+    "2026-12-16T16:02:27+00:00"
+   ],
+   "reopened": 0,
+   "title": "Sourcing Manager, Construction",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8988537002?gh_jid=8988537002"
+  },
+  "8988578002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "maintenance specialist cooling systems @ starbase, tx",
+   "location": "Starbase, TX",
+   "posted_at": "2026-12-16T16:08:40+00:00",
+   "posted_history": [
+    "2026-12-16T16:08:40+00:00"
+   ],
+   "reopened": 0,
+   "title": "Maintenance Specialist, Cooling Systems",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8988578002?gh_jid=8988578002"
+  },
+  "8988950002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "accountant revenue @ hawthorne, ca",
+   "location": "Hawthorne, CA",
+   "posted_at": "2026-12-16T17:59:45+00:00",
+   "posted_history": [
+    "2026-12-16T17:59:45+00:00"
+   ],
+   "reopened": 0,
+   "title": "Accountant, Revenue",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8988950002?gh_jid=8988950002"
+  },
+  "8988971002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "maintenance specialist cooling systems @ starbase, tx",
+   "location": "Starbase, TX",
+   "posted_at": "2026-12-16T17:00:59+00:00",
+   "posted_history": [
+    "2026-12-16T17:00:59+00:00"
+   ],
+   "reopened": 0,
+   "title": "Maintenance Specialist, Cooling Systems",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8988971002?gh_jid=8988971002"
+  },
+  "8988985002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "outside plant engineer @ starbase, tx",
+   "location": "Starbase, TX",
+   "posted_at": "2026-12-16T17:03:27+00:00",
+   "posted_history": [
+    "2026-12-16T17:03:27+00:00"
+   ],
+   "reopened": 0,
+   "title": "Outside Plant Engineer",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8988985002?gh_jid=8988985002"
+  },
+  "8988988002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "fiber engineer @ starbase, tx",
+   "location": "Starbase, TX",
+   "posted_at": "2026-12-16T17:04:13+00:00",
+   "posted_history": [
+    "2026-12-16T17:04:13+00:00"
+   ],
+   "reopened": 0,
+   "title": "Fiber Engineer",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8988988002?gh_jid=8988988002"
+  },
+  "8989029002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "fiber supervisor 2nd shift @ starbase, tx",
+   "location": "Starbase, TX",
+   "posted_at": "2026-12-16T17:28:38+00:00",
+   "posted_history": [
+    "2026-12-16T17:28:38+00:00"
+   ],
+   "reopened": 0,
+   "title": "Fiber Supervisor - 2nd Shift",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989029002?gh_jid=8989029002"
+  },
+  "8989031002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "electric propulsion engineer mechanical @ hawthorne, ca",
+   "location": "Hawthorne, CA",
+   "posted_at": "2026-12-16T19:12:16+00:00",
+   "posted_history": [
+    "2026-12-16T19:12:16+00:00"
+   ],
+   "reopened": 0,
+   "title": "Electric Propulsion Engineer, Mechanical (Starshield)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989031002?gh_jid=8989031002"
+  },
+  "8989035002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "technical recruiter @ pecan island, la",
+   "location": "Pecan Island, LA",
+   "posted_at": "2026-12-16T17:22:57+00:00",
+   "posted_history": [
+    "2026-12-16T17:22:57+00:00"
+   ],
+   "reopened": 0,
+   "title": "Technical Recruiter",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989035002?gh_jid=8989035002"
+  },
+  "8989085002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "marketing systems engineer @ new york city, ny",
+   "location": "New York City, NY",
+   "posted_at": "2026-12-16T17:44:13+00:00",
+   "posted_history": [
+    "2026-12-16T17:44:13+00:00"
+   ],
+   "reopened": 0,
+   "title": "Marketing Systems Engineer",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989085002?gh_jid=8989085002"
+  },
+  "8989086002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "marketing systems engineer @ austin, tx",
+   "location": "Austin, TX",
+   "posted_at": "2026-12-16T17:45:06+00:00",
+   "posted_history": [
+    "2026-12-16T17:45:06+00:00"
+   ],
+   "reopened": 0,
+   "title": "Marketing Systems Engineer",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989086002?gh_jid=8989086002"
+  },
+  "8989089002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "marketing systems engineer @ bellevue, wa",
+   "location": "Bellevue, WA",
+   "posted_at": "2026-12-16T17:45:39+00:00",
+   "posted_history": [
+    "2026-12-16T17:45:39+00:00"
+   ],
+   "reopened": 0,
+   "title": "Marketing Systems Engineer",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989089002?gh_jid=8989089002"
+  },
+  "8989101002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "full stack analyst marketing @ new york city, ny",
+   "location": "New York City, NY",
+   "posted_at": "2026-12-16T17:47:36+00:00",
+   "posted_history": [
+    "2026-12-16T17:47:36+00:00"
+   ],
+   "reopened": 0,
+   "title": "Full Stack Analyst, Marketing",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989101002?gh_jid=8989101002"
+  },
+  "8989102002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "full stack analyst marketing @ austin, tx",
+   "location": "Austin, TX",
+   "posted_at": "2026-12-16T17:50:39+00:00",
+   "posted_history": [
+    "2026-12-16T17:50:39+00:00"
+   ],
+   "reopened": 0,
+   "title": "Full Stack Analyst, Marketing",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989102002?gh_jid=8989102002"
+  },
+  "8989110002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "full stack analyst marketing @ bellevue, wa",
+   "location": "Bellevue, WA",
+   "posted_at": "2026-12-16T17:51:18+00:00",
+   "posted_history": [
+    "2026-12-16T17:51:18+00:00"
+   ],
+   "reopened": 0,
+   "title": "Full Stack Analyst, Marketing",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989110002?gh_jid=8989110002"
+  },
+  "8989369002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "it operations technician @ memphis, tn",
+   "location": "Memphis, TN",
+   "posted_at": "2026-12-16T20:26:28+00:00",
+   "posted_history": [
+    "2026-12-16T20:26:28+00:00"
+   ],
+   "reopened": 0,
+   "title": "IT Operations Technician (OT)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989369002?gh_jid=8989369002"
+  },
+  "8989473002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "sourcing specialist construction @ starbase, tx",
+   "location": "Starbase, TX",
+   "posted_at": "2026-12-16T20:07:28+00:00",
+   "posted_history": [
+    "2026-12-16T20:07:28+00:00"
+   ],
+   "reopened": 0,
+   "title": "Sourcing Specialist, Construction",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989473002?gh_jid=8989473002"
+  },
+  "8989479002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "transfer pricing manager @ hawthorne, ca",
+   "location": "Hawthorne, CA",
+   "posted_at": "2026-12-16T22:56:01+00:00",
+   "posted_history": [
+    "2026-12-16T22:56:01+00:00"
+   ],
+   "reopened": 0,
+   "title": "Transfer Pricing Manager",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989479002?gh_jid=8989479002"
+  },
+  "8989495002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "ot technician @ memphis, tn",
+   "location": "Memphis, TN",
+   "posted_at": "2026-12-16T20:26:24+00:00",
+   "posted_history": [
+    "2026-12-16T20:26:24+00:00"
+   ],
+   "reopened": 0,
+   "title": "OT Technician (Operational Technology)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989495002?gh_jid=8989495002"
+  },
+  "8989587002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "metal spinning technician @ hawthorne, ca",
+   "location": "Hawthorne, CA",
+   "posted_at": "2026-12-16T23:43:52+00:00",
+   "posted_history": [
+    "2026-12-16T23:43:52+00:00"
+   ],
+   "reopened": 0,
+   "title": "Metal Spinning Technician (Falcon)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989587002?gh_jid=8989587002"
+  },
+  "8989731002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "manufacturing specialist v5 assembly 2nd shift @ bastrop, tx",
+   "location": "Bastrop, TX",
+   "posted_at": "2026-12-16T22:52:05+00:00",
+   "posted_history": [
+    "2026-12-16T22:52:05+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manufacturing Specialist, V5 Assembly (Starlink) - 2nd Shift",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989731002?gh_jid=8989731002"
+  },
+  "8989745002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "sr electrical safety engineer @ memphis, tn",
+   "location": "Memphis, TN",
+   "posted_at": "2026-12-16T23:10:52+00:00",
+   "posted_history": [
+    "2026-12-16T23:10:52+00:00"
+   ],
+   "reopened": 0,
+   "title": "Sr. Electrical Safety Engineer (AI Supercomputer)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989745002?gh_jid=8989745002"
+  },
+  "8989782002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "security operator 3 @ redmond, wa",
+   "location": "Redmond, WA",
+   "posted_at": "2026-12-16T23:12:50+00:00",
+   "posted_history": [
+    "2026-12-16T23:12:50+00:00"
+   ],
+   "reopened": 0,
+   "title": "Security Operator 3",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989782002?gh_jid=8989782002"
+  },
+  "8989820002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales west @ portland, or",
+   "location": "Portland, OR",
+   "posted_at": "2026-12-17T01:02:31+00:00",
+   "posted_history": [
+    "2026-12-17T01:02:31+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - West",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989820002?gh_jid=8989820002"
+  },
+  "8989833002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "software security engineer access control and secrets @ hawthorne, ca",
+   "location": "Hawthorne, CA",
+   "posted_at": "2026-12-17T00:09:54+00:00",
+   "posted_history": [
+    "2026-12-17T00:09:54+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Security Engineer, Access Control and Secrets (Starlink)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989833002?gh_jid=8989833002"
+  },
+  "8989836002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "software security engineer access control and secrets @ redmond, wa",
+   "location": "Redmond, WA",
+   "posted_at": "2026-12-17T00:09:56+00:00",
+   "posted_history": [
+    "2026-12-17T00:09:56+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Security Engineer, Access Control and Secrets (Starlink)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989836002?gh_jid=8989836002"
+  },
+  "8989838002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales east @ new york city, ny",
+   "location": "New York City, NY",
+   "posted_at": "2026-12-17T01:14:17+00:00",
+   "posted_history": [
+    "2026-12-17T01:14:17+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - East",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989838002?gh_jid=8989838002"
+  },
+  "8989843002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales west @ vancouver, wa",
+   "location": "Vancouver, WA",
+   "posted_at": "2026-12-17T01:53:23+00:00",
+   "posted_history": [
+    "2026-12-17T01:53:23+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - West",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989843002?gh_jid=8989843002"
+  },
+  "8989846002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales east @ huntington station, ny",
+   "location": "Huntington Station, NY",
+   "posted_at": "2026-12-17T01:14:19+00:00",
+   "posted_history": [
+    "2026-12-17T01:14:19+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - East",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989846002?gh_jid=8989846002"
+  },
+  "8989850002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales west @ sacramento, ca",
+   "location": "Sacramento, CA",
+   "posted_at": "2026-12-17T01:53:56+00:00",
+   "posted_history": [
+    "2026-12-17T01:53:56+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - West",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989850002?gh_jid=8989850002"
+  },
+  "8989851002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales west @ hanford, ca",
+   "location": "Hanford, CA",
+   "posted_at": "2026-12-17T01:54:00+00:00",
+   "posted_history": [
+    "2026-12-17T01:54:00+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - West",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989851002?gh_jid=8989851002"
+  },
+  "8989853002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales midwest @ indianapolis, in",
+   "location": "Indianapolis, IN",
+   "posted_at": "2026-12-17T00:44:40+00:00",
+   "posted_history": [
+    "2026-12-17T00:44:40+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - Midwest",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989853002?gh_jid=8989853002"
+  },
+  "8989855002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales west @ las vegas, nv",
+   "location": "Las Vegas, NV",
+   "posted_at": "2026-12-17T01:54:02+00:00",
+   "posted_history": [
+    "2026-12-17T01:54:02+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - West",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989855002?gh_jid=8989855002"
+  },
+  "8989859002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales west @ prescott, az",
+   "location": "Prescott, AZ",
+   "posted_at": "2026-12-17T01:54:04+00:00",
+   "posted_history": [
+    "2026-12-17T01:54:04+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - West",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989859002?gh_jid=8989859002"
+  },
+  "8989866002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales west @ albuquerque, nm",
+   "location": "Albuquerque, NM",
+   "posted_at": "2026-12-17T01:54:06+00:00",
+   "posted_history": [
+    "2026-12-17T01:54:06+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - West",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989866002?gh_jid=8989866002"
+  },
+  "8989867002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales west @ herriman, ut",
+   "location": "Herriman, UT",
+   "posted_at": "2026-12-17T01:54:08+00:00",
+   "posted_history": [
+    "2026-12-17T01:54:08+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - West",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989867002?gh_jid=8989867002"
+  },
+  "8989868002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales west @ boise, id",
+   "location": "Boise, ID",
+   "posted_at": "2026-12-17T01:54:10+00:00",
+   "posted_history": [
+    "2026-12-17T01:54:10+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - West",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989868002?gh_jid=8989868002"
+  },
+  "8989873002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales west @ denver, co",
+   "location": "Denver, CO",
+   "posted_at": "2026-12-17T01:54:12+00:00",
+   "posted_history": [
+    "2026-12-17T01:54:12+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - West",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989873002?gh_jid=8989873002"
+  },
+  "8989883002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales midwest @ greenfield, in",
+   "location": "Greenfield, IN",
+   "posted_at": "2026-12-17T01:04:18+00:00",
+   "posted_history": [
+    "2026-12-17T01:04:18+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - Midwest",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989883002?gh_jid=8989883002"
+  },
+  "8989886002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales central @ st. louis, mo",
+   "location": "St. Louis, MO",
+   "posted_at": "2026-12-17T01:53:50+00:00",
+   "posted_history": [
+    "2026-12-17T01:53:50+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - Central",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989886002?gh_jid=8989886002"
+  },
+  "8989897002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales east @ massapequa, ny",
+   "location": "Massapequa, NY",
+   "posted_at": "2026-12-17T01:15:54+00:00",
+   "posted_history": [
+    "2026-12-17T01:15:54+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - East",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989897002?gh_jid=8989897002"
+  },
+  "8989900002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "accountant @ hawthorne, ca",
+   "location": "Hawthorne, CA",
+   "posted_at": "2026-12-17T01:46:08+00:00",
+   "posted_history": [
+    "2026-12-17T01:46:08+00:00"
+   ],
+   "reopened": 0,
+   "title": "Accountant",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989900002?gh_jid=8989900002"
+  },
+  "8989904002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales west @ green river, wy",
+   "location": "Green River, WY",
+   "posted_at": "2026-12-17T01:54:14+00:00",
+   "posted_history": [
+    "2026-12-17T01:54:14+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - West",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989904002?gh_jid=8989904002"
+  },
+  "8989908002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "hris coordinator temporary @ hawthorne, ca",
+   "location": "Hawthorne, CA",
+   "posted_at": "2026-12-17T01:36:05+00:00",
+   "posted_history": [
+    "2026-12-17T01:36:05+00:00"
+   ],
+   "reopened": 0,
+   "title": "HRIS Coordinator - Temporary",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989908002?gh_jid=8989908002"
+  },
+  "8989910002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales west @ castle rock, co",
+   "location": "Castle Rock, CO",
+   "posted_at": "2026-12-17T01:54:18+00:00",
+   "posted_history": [
+    "2026-12-17T01:54:18+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - West",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989910002?gh_jid=8989910002"
+  },
+  "8989911002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales west @ carbondale, co",
+   "location": "Carbondale, CO",
+   "posted_at": "2026-12-17T01:54:20+00:00",
+   "posted_history": [
+    "2026-12-17T01:54:20+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - West",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989911002?gh_jid=8989911002"
+  },
+  "8989917002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales west @ billings, mt",
+   "location": "Billings, MT",
+   "posted_at": "2026-12-17T01:54:21+00:00",
+   "posted_history": [
+    "2026-12-17T01:54:21+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - West",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989917002?gh_jid=8989917002"
+  },
+  "8989934002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales west @ rapid city, sd",
+   "location": "Rapid City, SD",
+   "posted_at": "2026-12-17T01:54:23+00:00",
+   "posted_history": [
+    "2026-12-17T01:54:23+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - West",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989934002?gh_jid=8989934002"
+  },
+  "8989935002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales west @ kalispell, mt",
+   "location": "Kalispell, MT",
+   "posted_at": "2026-12-17T01:54:27+00:00",
+   "posted_history": [
+    "2026-12-17T01:54:27+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - West",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989935002?gh_jid=8989935002"
+  },
+  "8989936002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales west @ bismarck, nd",
+   "location": "Bismarck, ND",
+   "posted_at": "2026-12-17T01:54:29+00:00",
+   "posted_history": [
+    "2026-12-17T01:54:29+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - West",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989936002?gh_jid=8989936002"
+  },
+  "8989937002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales central @ kansas city, mo",
+   "location": "Kansas City, MO",
+   "posted_at": "2026-12-17T03:05:43+00:00",
+   "posted_history": [
+    "2026-12-17T03:05:43+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - Central",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989937002?gh_jid=8989937002"
+  },
+  "8989938002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales west @ kaneohe, hi",
+   "location": "Kaneohe, HI",
+   "posted_at": "2026-12-17T01:54:32+00:00",
+   "posted_history": [
+    "2026-12-17T01:54:32+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - West",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989938002?gh_jid=8989938002"
+  },
+  "8989939002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales west @ omaha, ne",
+   "location": "Omaha, NE",
+   "posted_at": "2026-12-17T01:54:34+00:00",
+   "posted_history": [
+    "2026-12-17T01:54:34+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - West",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989939002?gh_jid=8989939002"
+  },
+  "8989940002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales west @ overland park, ks",
+   "location": "Overland Park, KS",
+   "posted_at": "2026-12-17T01:54:36+00:00",
+   "posted_history": [
+    "2026-12-17T01:54:36+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - West",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989940002?gh_jid=8989940002"
+  },
+  "8989941002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales west @ edmond, ok",
+   "location": "Edmond, OK",
+   "posted_at": "2026-12-17T01:54:38+00:00",
+   "posted_history": [
+    "2026-12-17T01:54:38+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - West",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989941002?gh_jid=8989941002"
+  },
+  "8989944002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales central @ council bluffs, ia",
+   "location": "Council Bluffs, IA",
+   "posted_at": "2026-12-17T03:05:45+00:00",
+   "posted_history": [
+    "2026-12-17T03:05:45+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - Central",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989944002?gh_jid=8989944002"
+  },
+  "8989945002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales west @ broken arrow, ok",
+   "location": "Broken Arrow, OK",
+   "posted_at": "2026-12-17T01:54:40+00:00",
+   "posted_history": [
+    "2026-12-17T01:54:40+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - West",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989945002?gh_jid=8989945002"
+  },
+  "8989946002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales west @ austin, tx",
+   "location": "Austin, TX",
+   "posted_at": "2026-12-17T01:54:42+00:00",
+   "posted_history": [
+    "2026-12-17T01:54:42+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - West",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989946002?gh_jid=8989946002"
+  },
+  "8989947002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales central @ elgin, il",
+   "location": "Elgin, IL",
+   "posted_at": "2026-12-17T01:53:53+00:00",
+   "posted_history": [
+    "2026-12-17T01:53:53+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - Central",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989947002?gh_jid=8989947002"
+  },
+  "8989950002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales central @ joliet, il",
+   "location": "Joliet, IL",
+   "posted_at": "2026-12-17T01:53:55+00:00",
+   "posted_history": [
+    "2026-12-17T01:53:55+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - Central",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989950002?gh_jid=8989950002"
+  },
+  "8989951002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales central @ cedar rapids, ia",
+   "location": "Cedar Rapids, IA",
+   "posted_at": "2026-12-17T03:05:47+00:00",
+   "posted_history": [
+    "2026-12-17T03:05:47+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - Central",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989951002?gh_jid=8989951002"
+  },
+  "8989952002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales central @ new orleans, la",
+   "location": "New Orleans, LA",
+   "posted_at": "2026-12-17T03:05:49+00:00",
+   "posted_history": [
+    "2026-12-17T03:05:49+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - Central",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989952002?gh_jid=8989952002"
+  },
+  "8989953002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales central @ jackson, ms",
+   "location": "Jackson, MS",
+   "posted_at": "2026-12-17T03:05:51+00:00",
+   "posted_history": [
+    "2026-12-17T03:05:51+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - Central",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989953002?gh_jid=8989953002"
+  },
+  "8989961002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales midwest @ detroit, mi",
+   "location": "Detroit, MI",
+   "posted_at": "2026-12-17T02:19:55+00:00",
+   "posted_history": [
+    "2026-12-17T02:19:55+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - Midwest",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989961002?gh_jid=8989961002"
+  },
+  "8989962002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales midwest @ bay city, mi",
+   "location": "Bay City, MI",
+   "posted_at": "2026-12-17T02:22:57+00:00",
+   "posted_history": [
+    "2026-12-17T02:22:57+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - Midwest",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989962002?gh_jid=8989962002"
+  },
+  "8989963002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales midwest @ iron mountain, mi",
+   "location": "Iron Mountain, MI",
+   "posted_at": "2026-12-17T02:27:37+00:00",
+   "posted_history": [
+    "2026-12-17T02:27:37+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - Midwest",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989963002?gh_jid=8989963002"
+  },
+  "8989968002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales midwest @ toledo, oh",
+   "location": "Toledo, OH",
+   "posted_at": "2026-12-17T02:29:16+00:00",
+   "posted_history": [
+    "2026-12-17T02:29:16+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - Midwest",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989968002?gh_jid=8989968002"
+  },
+  "8989969002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales midwest @ dayton, oh",
+   "location": "Dayton, OH",
+   "posted_at": "2026-12-17T02:30:22+00:00",
+   "posted_history": [
+    "2026-12-17T02:30:22+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - Midwest",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989969002?gh_jid=8989969002"
+  },
+  "8989972002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales midwest @ canton, oh",
+   "location": "Canton, OH",
+   "posted_at": "2026-12-17T02:33:57+00:00",
+   "posted_history": [
+    "2026-12-17T02:33:57+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - Midwest",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989972002?gh_jid=8989972002"
+  },
+  "8989973002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales central @ birmingham, al",
+   "location": "Birmingham, AL",
+   "posted_at": "2026-12-17T03:05:54+00:00",
+   "posted_history": [
+    "2026-12-17T03:05:54+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - Central",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989973002?gh_jid=8989973002"
+  },
+  "8989974002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales midwest @ lima, oh",
+   "location": "Lima, OH",
+   "posted_at": "2026-12-17T02:34:57+00:00",
+   "posted_history": [
+    "2026-12-17T02:34:57+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - Midwest",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989974002?gh_jid=8989974002"
+  },
+  "8989975002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales central @ chicago, il",
+   "location": "Chicago, IL",
+   "posted_at": "2026-12-17T03:05:58+00:00",
+   "posted_history": [
+    "2026-12-17T03:05:58+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - Central",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989975002?gh_jid=8989975002"
+  },
+  "8989976002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales midwest @ paducah, ky",
+   "location": "Paducah, KY",
+   "posted_at": "2026-12-17T02:38:15+00:00",
+   "posted_history": [
+    "2026-12-17T02:38:15+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - Midwest",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989976002?gh_jid=8989976002"
+  },
+  "8989977002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales central @ peoria, il",
+   "location": "Peoria, IL",
+   "posted_at": "2026-12-17T03:06:00+00:00",
+   "posted_history": [
+    "2026-12-17T03:06:00+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - Central",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989977002?gh_jid=8989977002"
+  },
+  "8989978002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales central @ waukesha, wi",
+   "location": "Waukesha, WI",
+   "posted_at": "2026-12-17T03:06:02+00:00",
+   "posted_history": [
+    "2026-12-17T03:06:02+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - Central",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989978002?gh_jid=8989978002"
+  },
+  "8989979002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales midwest @ nashville, tn",
+   "location": "Nashville, TN",
+   "posted_at": "2026-12-17T02:40:45+00:00",
+   "posted_history": [
+    "2026-12-17T02:40:45+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - Midwest",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989979002?gh_jid=8989979002"
+  },
+  "8989980002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales central @ de pere, wi",
+   "location": "De Pere, WI",
+   "posted_at": "2026-12-17T03:06:05+00:00",
+   "posted_history": [
+    "2026-12-17T03:06:05+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - Central",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989980002?gh_jid=8989980002"
+  },
+  "8989981002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales midwest @ allentown, pa",
+   "location": "Allentown, PA",
+   "posted_at": "2026-12-17T02:42:09+00:00",
+   "posted_history": [
+    "2026-12-17T02:42:09+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - Midwest",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989981002?gh_jid=8989981002"
+  },
+  "8989982002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales central @ appleton, wi",
+   "location": "Appleton, WI",
+   "posted_at": "2026-12-17T03:06:07+00:00",
+   "posted_history": [
+    "2026-12-17T03:06:07+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - Central",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989982002?gh_jid=8989982002"
+  },
+  "8989983002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales midwest @ reading, pa",
+   "location": "Reading, PA",
+   "posted_at": "2026-12-17T02:43:44+00:00",
+   "posted_history": [
+    "2026-12-17T02:43:44+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - Midwest",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989983002?gh_jid=8989983002"
+  },
+  "8989984002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales central @ minneapolis, mn",
+   "location": "Minneapolis, MN",
+   "posted_at": "2026-12-17T03:06:09+00:00",
+   "posted_history": [
+    "2026-12-17T03:06:09+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - Central",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989984002?gh_jid=8989984002"
+  },
+  "8989985002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales midwest @ harrisburg, pa",
+   "location": "Harrisburg, PA",
+   "posted_at": "2026-12-17T02:45:01+00:00",
+   "posted_history": [
+    "2026-12-17T02:45:01+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - Midwest",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989985002?gh_jid=8989985002"
+  },
+  "8989986002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales central @ saint paul, mn",
+   "location": "Saint Paul, MN",
+   "posted_at": "2026-12-17T03:06:13+00:00",
+   "posted_history": [
+    "2026-12-17T03:06:13+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - Central",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989986002?gh_jid=8989986002"
+  },
+  "8989989002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "thermal hardware specialist @ starbase, tx",
+   "location": "Starbase, TX",
+   "posted_at": "2026-12-17T03:16:44+00:00",
+   "posted_history": [
+    "2026-12-17T03:16:44+00:00"
+   ],
+   "reopened": 0,
+   "title": "Thermal Hardware Specialist (Starship)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989989002?gh_jid=8989989002"
+  },
+  "8989991002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales midwest @ scranton, pa",
+   "location": "Scranton, PA",
+   "posted_at": "2026-12-17T02:48:30+00:00",
+   "posted_history": [
+    "2026-12-17T02:48:30+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - Midwest",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989991002?gh_jid=8989991002"
+  },
+  "8989992002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales central @ elk river, mn",
+   "location": "Elk River, MN",
+   "posted_at": "2026-12-17T03:06:16+00:00",
+   "posted_history": [
+    "2026-12-17T03:06:16+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - Central",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989992002?gh_jid=8989992002"
+  },
+  "8989993002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales midwest @ beaver falls, pa",
+   "location": "Beaver Falls, PA",
+   "posted_at": "2026-12-17T02:49:32+00:00",
+   "posted_history": [
+    "2026-12-17T02:49:32+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - Midwest",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8989993002?gh_jid=8989993002"
+  },
+  "8990062002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales east @ hopewell junction, ny",
+   "location": "Hopewell Junction, NY",
+   "posted_at": "2026-12-17T05:44:33+00:00",
+   "posted_history": [
+    "2026-12-17T05:44:33+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - East",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8990062002?gh_jid=8990062002"
+  },
+  "8990063002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales east @ syracuse, ny",
+   "location": "Syracuse, NY",
+   "posted_at": "2026-12-17T05:48:09+00:00",
+   "posted_history": [
+    "2026-12-17T05:48:09+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - East",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8990063002?gh_jid=8990063002"
+  },
+  "8990064002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales east @ buffalo, ny",
+   "location": "Buffalo, NY",
+   "posted_at": "2026-12-17T05:51:40+00:00",
+   "posted_history": [
+    "2026-12-17T05:51:40+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - East",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8990064002?gh_jid=8990064002"
+  },
+  "8990068002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales east @ monroe township, nj",
+   "location": "Monroe Township, NJ",
+   "posted_at": "2026-12-17T05:57:02+00:00",
+   "posted_history": [
+    "2026-12-17T05:57:02+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - East",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8990068002?gh_jid=8990068002"
+  },
+  "8990069002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales east @ phillipsburg, nj",
+   "location": "Phillipsburg, NJ",
+   "posted_at": "2026-12-17T05:58:43+00:00",
+   "posted_history": [
+    "2026-12-17T05:58:43+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - East",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8990069002?gh_jid=8990069002"
+  },
+  "8990072002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales east @ plymouth, ma",
+   "location": "Plymouth, MA",
+   "posted_at": "2026-12-17T06:00:52+00:00",
+   "posted_history": [
+    "2026-12-17T06:00:52+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - East",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8990072002?gh_jid=8990072002"
+  },
+  "8990074002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales east @ shrewsbury, ma",
+   "location": "Shrewsbury, MA",
+   "posted_at": "2026-12-17T06:03:04+00:00",
+   "posted_history": [
+    "2026-12-17T06:03:04+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - East",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8990074002?gh_jid=8990074002"
+  },
+  "8990077002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales east @ pittsfield, ma",
+   "location": "Pittsfield, MA",
+   "posted_at": "2026-12-17T06:07:00+00:00",
+   "posted_history": [
+    "2026-12-17T06:07:00+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - East",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8990077002?gh_jid=8990077002"
+  },
+  "8990079002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales east @ wakefield, ri",
+   "location": "Wakefield, RI",
+   "posted_at": "2026-12-17T06:08:44+00:00",
+   "posted_history": [
+    "2026-12-17T06:08:44+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - East",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8990079002?gh_jid=8990079002"
+  },
+  "8990080002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales east @ coventry, ri",
+   "location": "Coventry, RI",
+   "posted_at": "2026-12-17T06:10:48+00:00",
+   "posted_history": [
+    "2026-12-17T06:10:48+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - East",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8990080002?gh_jid=8990080002"
+  },
+  "8990086002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales east @ salem, nh",
+   "location": "Salem, NH",
+   "posted_at": "2026-12-17T06:16:54+00:00",
+   "posted_history": [
+    "2026-12-17T06:16:54+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - East",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8990086002?gh_jid=8990086002"
+  },
+  "8990102002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales east @ scarborough, me",
+   "location": "Scarborough, ME",
+   "posted_at": "2026-12-17T06:20:07+00:00",
+   "posted_history": [
+    "2026-12-17T06:20:07+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - East",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8990102002?gh_jid=8990102002"
+  },
+  "8990103002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales east @ colchester, vt",
+   "location": "Colchester, VT",
+   "posted_at": "2026-12-17T06:22:23+00:00",
+   "posted_history": [
+    "2026-12-17T06:22:23+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - East",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8990103002?gh_jid=8990103002"
+  },
+  "8990105002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales east @ baltimore, md",
+   "location": "Baltimore, MD",
+   "posted_at": "2026-12-17T06:24:55+00:00",
+   "posted_history": [
+    "2026-12-17T06:24:55+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - East",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8990105002?gh_jid=8990105002"
+  },
+  "8990106002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales east @ atlanta, ga",
+   "location": "Atlanta, GA",
+   "posted_at": "2026-12-17T06:28:00+00:00",
+   "posted_history": [
+    "2026-12-17T06:28:00+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - East",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8990106002?gh_jid=8990106002"
+  },
+  "8990107002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales east @ charlotte, nc",
+   "location": "Charlotte, NC",
+   "posted_at": "2026-12-17T06:29:53+00:00",
+   "posted_history": [
+    "2026-12-17T06:29:53+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - East",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8990107002?gh_jid=8990107002"
+  },
+  "8990110002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales east @ charleston, sc",
+   "location": "Charleston, SC",
+   "posted_at": "2026-12-17T06:32:04+00:00",
+   "posted_history": [
+    "2026-12-17T06:32:04+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - East",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8990110002?gh_jid=8990110002"
+  },
+  "8990111002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "supervisor field sales east @ chesapeake, va",
+   "location": "Chesapeake, VA",
+   "posted_at": "2026-12-17T06:33:07+00:00",
+   "posted_history": [
+    "2026-12-17T06:33:07+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Field Sales (Starlink) - East",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8990111002?gh_jid=8990111002"
   }
  }
 }

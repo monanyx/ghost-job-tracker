@@ -231,6 +231,10 @@
   {
    "date": "2026-12-16",
    "open": 303
+  },
+  {
+   "date": "2026-12-17",
+   "open": 310
   }
  ],
  "jobs": {
@@ -2140,7 +2144,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8108464&gh_jid=8108464"
   },
   "8108689": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-23T08:50:35+00:00",
@@ -3880,7 +3884,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8168938&gh_jid=8168938"
   },
   "8168982": {
-   "closed_at": "2026-10-27T09:20:56+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3890,7 +3894,7 @@
    "posted_history": [
     "2026-09-01T08:31:55+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Senior Sales Development Representative (Korean speaking)",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8168982&gh_jid=8168982"
   },
@@ -6925,7 +6929,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8289153&gh_jid=8289153"
   },
   "8301329": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-23T08:50:35+00:00",
@@ -9441,7 +9445,7 @@
     "2026-12-03T13:56:18+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Customer Architect",
+   "title": "Senior Customer Architect (French speaking)",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8405523&gh_jid=8405523"
   },
   "8405578": {
@@ -10195,7 +10199,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8412114&gh_jid=8412114"
   },
   "8412118": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-12T18:56:33+00:00",
@@ -11154,6 +11158,21 @@
    "title": "Senior Full Stack Engineer - Observability",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8446448&gh_jid=8446448"
   },
+  "8447534": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "senior data engineer marketing intelligence @ costa rica",
+   "location": "Costa Rica",
+   "posted_at": "2026-12-16T22:10:15+00:00",
+   "posted_history": [
+    "2026-12-16T22:10:15+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Data Engineer, Marketing Intelligence",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8447534&gh_jid=8447534"
+  },
   "8448281": {
    "closed_at": null,
    "department": "",
@@ -11168,6 +11187,21 @@
    "reopened": 0,
    "title": "Director, Demand Generation",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8448281&gh_jid=8448281"
+  },
+  "8448284": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "marketing intelligence analyst @ costa rica",
+   "location": "Costa Rica",
+   "posted_at": "2026-12-16T20:37:54+00:00",
+   "posted_history": [
+    "2026-12-16T20:37:54+00:00"
+   ],
+   "reopened": 0,
+   "title": "Marketing Intelligence Analyst",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8448284&gh_jid=8448284"
   },
   "8457046": {
    "closed_at": "2026-12-10T18:56:55+00:00",
@@ -11469,6 +11503,51 @@
    "title": "Software Engineering Manager - Search Relevance - Elasticsearch",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8468827&gh_jid=8468827"
   },
+  "8468914": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "principal security research engineer ai security @ united states",
+   "location": "United States",
+   "posted_at": "2026-12-16T20:03:36+00:00",
+   "posted_history": [
+    "2026-12-16T20:03:36+00:00"
+   ],
+   "reopened": 0,
+   "title": "Principal Security Research Engineer, AI Security (Endpoint)",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8468914&gh_jid=8468914"
+  },
+  "8468926": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "senior software engineer ai observability @ spain",
+   "location": "Spain",
+   "posted_at": "2026-12-16T16:44:39+00:00",
+   "posted_history": [
+    "2026-12-16T16:44:39+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Software Engineer, AI Observability",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8468926&gh_jid=8468926"
+  },
+  "8468932": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "senior software engineer agent framework @ spain",
+   "location": "Spain",
+   "posted_at": "2026-12-16T16:45:00+00:00",
+   "posted_history": [
+    "2026-12-16T16:45:00+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Software Engineer - Agent Framework",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8468932&gh_jid=8468932"
+  },
   "8469190": {
    "closed_at": null,
    "department": "",
@@ -11560,7 +11639,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8477200&gh_jid=8477200"
   },
   "8477757": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-12T18:56:33+00:00",
@@ -11575,7 +11654,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8477757&gh_jid=8477757"
   },
   "8477759": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-12T18:56:33+00:00",
@@ -11590,7 +11669,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8477759&gh_jid=8477759"
   },
   "8477762": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-12T18:56:33+00:00",
@@ -11605,7 +11684,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8477762&gh_jid=8477762"
   },
   "8477763": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-12T18:56:33+00:00",
@@ -11620,7 +11699,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8477763&gh_jid=8477763"
   },
   "8477764": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-12T18:56:33+00:00",
@@ -11648,6 +11727,21 @@
    "reopened": 0,
    "title": "Enterprise Account Executive - SLED - Virginia, D.C.",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8485106&gh_jid=8485106"
+  },
+  "8485537": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "sr analyst sales comp @ costa rica",
+   "location": "Costa Rica",
+   "posted_at": "2026-12-16T15:22:07+00:00",
+   "posted_history": [
+    "2026-12-16T15:22:07+00:00"
+   ],
+   "reopened": 0,
+   "title": "Sr Analyst, Sales Comp",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8485537&gh_jid=8485537"
   },
   "8487248": {
    "closed_at": null,
@@ -11693,6 +11787,126 @@
    "reopened": 0,
    "title": "Principal Software Engineer - Search Infra - Elasticsearch",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8487295&gh_jid=8487295"
+  },
+  "8488753": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "senior product design manager @ united states",
+   "location": "United States",
+   "posted_at": "2026-12-16T15:08:03+00:00",
+   "posted_history": [
+    "2026-12-16T15:08:03+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Design Manager",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8488753&gh_jid=8488753"
+  },
+  "8494028": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "senior software engineer ai observability @ united kingdom",
+   "location": "United Kingdom",
+   "posted_at": "2026-12-16T16:44:42+00:00",
+   "posted_history": [
+    "2026-12-16T16:44:42+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Software Engineer, AI Observability",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8494028&gh_jid=8494028"
+  },
+  "8494540": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "senior product design manager @ canada",
+   "location": "Canada",
+   "posted_at": "2026-12-16T15:09:39+00:00",
+   "posted_history": [
+    "2026-12-16T15:09:39+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Design Manager",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8494540&gh_jid=8494540"
+  },
+  "8495038": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "senior software engineer agent framework @ portugal",
+   "location": "Portugal",
+   "posted_at": "2026-12-16T16:45:05+00:00",
+   "posted_history": [
+    "2026-12-16T16:45:05+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Software Engineer - Agent Framework",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8495038&gh_jid=8495038"
+  },
+  "8495042": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "senior software engineer agent framework @ greece",
+   "location": "Greece",
+   "posted_at": "2026-12-16T16:45:08+00:00",
+   "posted_history": [
+    "2026-12-16T16:45:08+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Software Engineer - Agent Framework",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8495042&gh_jid=8495042"
+  },
+  "8495047": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "senior software engineer agent framework @ united kingdom",
+   "location": "United Kingdom",
+   "posted_at": "2026-12-16T16:45:11+00:00",
+   "posted_history": [
+    "2026-12-16T16:45:11+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Software Engineer - Agent Framework",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8495047&gh_jid=8495047"
+  },
+  "8495652": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "senior procurement attorney @ united states",
+   "location": "United States",
+   "posted_at": "2026-12-16T20:34:17+00:00",
+   "posted_history": [
+    "2026-12-16T20:34:17+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Procurement Attorney",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8495652&gh_jid=8495652"
+  },
+  "8496639": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "senior procurement attorney @ canada",
+   "location": "Canada",
+   "posted_at": "2026-12-16T20:36:07+00:00",
+   "posted_history": [
+    "2026-12-16T20:36:07+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Procurement Attorney",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8496639&gh_jid=8496639"
   }
  }
 }

@@ -231,6 +231,10 @@
   {
    "date": "2026-12-16",
    "open": 554
+  },
+  {
+   "date": "2026-12-17",
+   "open": 554
   }
  ],
  "jobs": {
@@ -2114,14 +2118,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "systems engineer data intelligence analytics team @ in-office",
+   "fp": "principal systems engineer data intelligence analytics team @ in-office",
    "location": "In-Office",
    "posted_at": "2026-07-09T15:17:49+00:00",
    "posted_history": [
     "2026-07-09T15:17:49+00:00"
    ],
    "reopened": 0,
-   "title": "Systems Engineer, Data Intelligence & Analytics Team",
+   "title": "Principal Systems Engineer, Data Intelligence & Analytics Team",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8050813?gh_jid=8050813"
   },
   "8051547": {
@@ -2515,7 +2519,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8081326?gh_jid=8081326"
   },
   "8082544": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3025,7 +3029,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8122875?gh_jid=8122875"
   },
   "8124227": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5245,7 +5249,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8210019?gh_jid=8210019"
   },
   "8211796": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -8335,7 +8339,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8329758?gh_jid=8329758"
   },
   "8330121": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-30T10:28:19+00:00",
@@ -8365,7 +8369,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8330512?gh_jid=8330512"
   },
   "8331153": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-30T10:28:19+00:00",
@@ -8875,7 +8879,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8352969?gh_jid=8352969"
   },
   "8354632": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-06T11:30:42+00:00",
@@ -8920,7 +8924,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8354680?gh_jid=8354680"
   },
   "8354692": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-06T11:30:42+00:00",
@@ -11140,7 +11144,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8416549?gh_jid=8416549"
   },
   "8416739": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-27T13:07:58+00:00",
@@ -11468,6 +11472,21 @@
    "reopened": 0,
    "title": "Account Executive, Commercial",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8420352?gh_jid=8420352"
+  },
+  "8421243": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "senior named account executive @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-16T21:11:32+00:00",
+   "posted_history": [
+    "2026-12-16T21:11:32+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Named Account Executive",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8421243?gh_jid=8421243"
   },
   "8430128": {
    "closed_at": null,
@@ -12324,6 +12343,21 @@
    "title": "Senior Partner Marketing Manager",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8474105?gh_jid=8474105"
   },
+  "8474725": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "engineering director deploy at scale @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-16T17:29:54+00:00",
+   "posted_history": [
+    "2026-12-16T17:29:54+00:00"
+   ],
+   "reopened": 0,
+   "title": "Engineering Director, Deploy at Scale",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8474725?gh_jid=8474725"
+  },
   "8476086": {
    "closed_at": null,
    "department": "",
@@ -12338,6 +12372,21 @@
    "reopened": 0,
    "title": "Senior Systems Engineer, AI Search",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8476086?gh_jid=8476086"
+  },
+  "8476762": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "network deployment engineer @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-16T16:17:40+00:00",
+   "posted_history": [
+    "2026-12-16T16:17:40+00:00"
+   ],
+   "reopened": 0,
+   "title": "Network Deployment Engineer",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8476762?gh_jid=8476762"
   },
   "8476869": {
    "closed_at": null,
@@ -12503,6 +12552,81 @@
    "reopened": 0,
    "title": "Senior Certificate Authority Process Engineer",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8489170?gh_jid=8489170"
+  },
+  "8491073": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "senior territory account executive @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-17T01:52:28+00:00",
+   "posted_history": [
+    "2026-12-17T01:52:28+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Territory Account Executive (Florida)",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8491073?gh_jid=8491073"
+  },
+  "8493747": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "senior product manager containers @ hybrid; in-office",
+   "location": "Hybrid; In-Office",
+   "posted_at": "2026-12-17T09:52:39+00:00",
+   "posted_history": [
+    "2026-12-17T09:52:39+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Manager, Containers",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8493747?gh_jid=8493747"
+  },
+  "8495232": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "senior systems engineer revenue engineering @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-16T17:05:14+00:00",
+   "posted_history": [
+    "2026-12-16T17:05:14+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Systems Engineer - Revenue Engineering",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8495232?gh_jid=8495232"
+  },
+  "8495498": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "senior customer engineer sled @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-16T22:35:09+00:00",
+   "posted_history": [
+    "2026-12-16T22:35:09+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Customer Engineer SLED (Chicago or St Louis)",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8495498?gh_jid=8495498"
+  },
+  "8496263": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "senior majors account executive san francisco bay area @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-16T19:06:11+00:00",
+   "posted_history": [
+    "2026-12-16T19:06:11+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Majors Account Executive - San Francisco/Bay Area (Frontier AI)",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8496263?gh_jid=8496263"
   }
  }
 }

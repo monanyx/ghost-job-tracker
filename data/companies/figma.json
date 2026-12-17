@@ -231,6 +231,10 @@
   {
    "date": "2026-12-16",
    "open": 153
+  },
+  {
+   "date": "2026-12-17",
+   "open": 155
   }
  ],
  "jobs": {
@@ -1544,14 +1548,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-20T08:53:12+00:00",
-   "fp": "manager software engineering ai infrastructure @ san francisco, ca • new york, ny • united states",
+   "fp": "manager software engineering ai platform @ san francisco, ca • new york, ny • united states",
    "location": "San Francisco, CA • New York, NY • United States",
    "posted_at": "2026-10-19T23:44:50+00:00",
    "posted_history": [
     "2026-10-19T23:44:50+00:00"
    ],
    "reopened": 0,
-   "title": "Manager, Software Engineering - AI Infrastructure",
+   "title": "Manager, Software Engineering - AI Platform",
    "url": "https://boards.greenhouse.io/figma/jobs/6138981004?gh_jid=6138981004"
   },
   "6142506004": {
@@ -2305,7 +2309,7 @@
    "url": "https://boards.greenhouse.io/figma/jobs/6215865004?gh_jid=6215865004"
   },
   "6216211004": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2440,7 +2444,7 @@
    "url": "https://boards.greenhouse.io/figma/jobs/6223693004?gh_jid=6223693004"
   },
   "6223879004": {
-   "closed_at": "2026-12-14T20:01:51+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2450,7 +2454,7 @@
    "posted_history": [
     "2026-10-19T10:00:36+00:00"
    ],
-   "reopened": 1,
+   "reopened": 2,
    "title": "Product Support Specialist (Bengaluru, India)",
    "url": "https://boards.greenhouse.io/figma/jobs/6223879004?gh_jid=6223879004"
   },
@@ -2849,8 +2853,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-03T11:21:29+00:00",
-   "fp": "solutions consultant mid market @ san francisco, ca • united states",
-   "location": "San Francisco, CA • United States",
+   "fp": "solutions consultant mid market @ san francisco, ca • new york, ny • united states",
+   "location": "San Francisco, CA • New York, NY • United States",
    "posted_at": "2026-11-02T16:26:11+00:00",
    "posted_history": [
     "2026-11-02T16:26:11+00:00"
@@ -2976,7 +2980,7 @@
     "2026-11-06T16:08:57+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Account Executive - Figma Weave (United States)",
+   "title": "Senior Account Executive - Figma Weave",
    "url": "https://boards.greenhouse.io/figma/jobs/6239959004?gh_jid=6239959004"
   },
   "6240900004": {
@@ -3879,6 +3883,21 @@
    "title": "HRIS Program Manager, Integrations",
    "url": "https://boards.greenhouse.io/figma/jobs/6290543004?gh_jid=6290543004"
   },
+  "6290596004": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "senior revenue accountant @ san francisco, ca • new york, ny • united states",
+   "location": "San Francisco, CA • New York, NY • United States",
+   "posted_at": "2026-12-16T19:24:29+00:00",
+   "posted_history": [
+    "2026-12-16T19:24:29+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Revenue Accountant",
+   "url": "https://boards.greenhouse.io/figma/jobs/6290596004?gh_jid=6290596004"
+  },
   "6291419004": {
    "closed_at": null,
    "department": "",
@@ -3893,6 +3912,21 @@
    "reopened": 0,
    "title": "Communications Manager (São Paulo, Brazil)",
    "url": "https://boards.greenhouse.io/figma/jobs/6291419004?gh_jid=6291419004"
+  },
+  "6291572004": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "manager sales figma weave @ new york, ny • united states",
+   "location": "New York, NY • United States",
+   "posted_at": "2026-12-16T21:17:31+00:00",
+   "posted_history": [
+    "2026-12-16T21:17:31+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manager, Sales - Figma Weave (New York, United States)",
+   "url": "https://boards.greenhouse.io/figma/jobs/6291572004?gh_jid=6291572004"
   }
  }
 }

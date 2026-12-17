@@ -231,6 +231,10 @@
   {
    "date": "2026-12-16",
    "open": 103
+  },
+  {
+   "date": "2026-12-17",
+   "open": 101
   }
  ],
  "jobs": {
@@ -3055,7 +3059,7 @@
    "url": "https://instacart.careers/job/?gh_jid=8415777"
   },
   "8417827": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-26T13:10:16+00:00",
@@ -3445,7 +3449,7 @@
    "url": "https://instacart.careers/job/?gh_jid=8465746"
   },
   "8469344": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-10T18:56:55+00:00",
@@ -3460,7 +3464,7 @@
    "url": "https://instacart.careers/job/?gh_jid=8469344"
   },
   "8469346": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-10T18:56:55+00:00",
@@ -3758,6 +3762,21 @@
    "reopened": 0,
    "title": "Senior Engineering Manager, CV Platform",
    "url": "https://instacart.careers/job/?gh_jid=8488266"
+  },
+  "8488275": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "data science phd intern @ united states - remote",
+   "location": "United States - Remote",
+   "posted_at": "2026-12-16T23:01:23+00:00",
+   "posted_history": [
+    "2026-12-16T23:01:23+00:00"
+   ],
+   "reopened": 0,
+   "title": "Data Science PhD Intern",
+   "url": "https://instacart.careers/job/?gh_jid=8488275"
   }
  }
 }

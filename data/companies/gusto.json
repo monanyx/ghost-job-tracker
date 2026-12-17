@@ -231,6 +231,10 @@
   {
    "date": "2026-12-16",
    "open": 89
+  },
+  {
+   "date": "2026-12-17",
+   "open": 89
   }
  ],
  "jobs": {
@@ -295,7 +299,7 @@
    "url": "https://job-boards.greenhouse.io/gusto/jobs/7283301"
   },
   "7357545": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2633,6 +2637,21 @@
    "reopened": 0,
    "title": "Software Engineer Internship (Summer 2027)",
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8415853"
+  },
+  "8417522": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "senior security engineer endpoint it security @ denver, co - hybrid; new york, ny - hybrid; san francisco, ca - hybrid",
+   "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
+   "posted_at": "2026-12-16T19:24:56+00:00",
+   "posted_history": [
+    "2026-12-16T19:24:56+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Security Engineer, Endpoint & IT Security",
+   "url": "https://job-boards.greenhouse.io/gusto/jobs/8417522"
   },
   "8417534": {
    "closed_at": null,

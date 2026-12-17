@@ -231,6 +231,10 @@
   {
    "date": "2026-12-16",
    "open": 237
+  },
+  {
+   "date": "2026-12-17",
+   "open": 238
   }
  ],
  "jobs": {
@@ -1105,7 +1109,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8687958002"
   },
   "8688078002": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1859,14 +1863,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "site reliability engineer infrastructure platforms uk @ remote",
-   "location": "Remote",
+   "fp": "site reliability engineer infrastructure platforms uk @ remote, united kingdom",
+   "location": "Remote, United Kingdom",
    "posted_at": "2026-09-08T17:52:41+00:00",
    "posted_history": [
     "2026-09-08T17:52:41+00:00"
    ],
    "reopened": 0,
-   "title": "Site Reliability Engineer, Infrastructure Platforms — UK (Intermediate to Senior Staff)",
+   "title": "Site Reliability Engineer, Infrastructure Platforms — UK (Intermediate to Staff)",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8773546002"
   },
   "8775136002": {
@@ -4540,7 +4544,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8907694002"
   },
   "8909192002": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-27T09:20:56+00:00",
@@ -4604,14 +4608,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-30T10:28:19+00:00",
-   "fp": "backendengineer source code repository services @ remote, united kingdom",
+   "fp": "backend engineer source code repository services @ remote, united kingdom",
    "location": "Remote, United Kingdom",
    "posted_at": "2026-10-29T18:56:06+00:00",
    "posted_history": [
     "2026-10-29T18:56:06+00:00"
    ],
    "reopened": 0,
-   "title": "BackendEngineer, Source Code: Repository Services (Ruby)",
+   "title": "Backend Engineer, Source Code: Repository Services (Ruby)",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8912709002"
   },
   "8912848002": {
@@ -6209,8 +6213,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-24T14:17:17+00:00",
-   "fp": "business development representative japan @ remote",
-   "location": "Remote",
+   "fp": "business development representative japan @ remote, japan",
+   "location": "Remote, Japan",
    "posted_at": "2026-11-24T02:05:22+00:00",
    "posted_history": [
     "2026-11-24T02:05:22+00:00"
@@ -6580,7 +6584,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8962373002"
   },
   "8962940002": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
@@ -6638,6 +6642,21 @@
    "reopened": 0,
    "title": "Strategic Account Executive, Financial Services - US West",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8965167002"
+  },
+  "8965446002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "senior engineering manager gitlab delivery @ remote, canada; remote, united states",
+   "location": "Remote, Canada; Remote, United States",
+   "posted_at": "2026-12-16T18:59:40+00:00",
+   "posted_history": [
+    "2026-12-16T18:59:40+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Engineering Manager, GitLab Delivery",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8965446002"
   },
   "8965449002": {
    "closed_at": null,
@@ -6864,6 +6883,21 @@
    "title": "Senior Solutions Architect, LATAM Public Sector",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8971680002"
   },
+  "8972130002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "strategic account executive france @ remote, france",
+   "location": "Remote, France",
+   "posted_at": "2026-12-16T15:31:49+00:00",
+   "posted_history": [
+    "2026-12-16T15:31:49+00:00"
+   ],
+   "reopened": 0,
+   "title": "Strategic Account Executive, France",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8972130002"
+  },
   "8972492002": {
    "closed_at": null,
    "department": "",
@@ -7034,14 +7068,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-15T23:50:08+00:00",
-   "fp": "staff forward deployed engineer @ remote",
-   "location": "Remote",
+   "fp": "staff solutions architect ai subject matter expert public sector @ remote, united states",
+   "location": "Remote, United States",
    "posted_at": "2026-12-15T22:39:37+00:00",
    "posted_history": [
     "2026-12-15T22:39:37+00:00"
    ],
    "reopened": 0,
-   "title": "Staff Forward Deployed Engineer",
+   "title": "Staff Solutions Architect AI Subject Matter Expert - Public Sector",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8976711002"
   },
   "8977003002": {
@@ -7184,8 +7218,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-15T23:50:08+00:00",
-   "fp": "counsel senior compliance specialist @ remote",
-   "location": "Remote",
+   "fp": "counsel senior compliance specialist @ remote, netherlands",
+   "location": "Remote, Netherlands",
    "posted_at": "2026-12-15T17:01:11+00:00",
    "posted_history": [
     "2026-12-15T17:01:11+00:00"
@@ -7313,6 +7347,36 @@
    "reopened": 0,
    "title": "Staff Product Manager, Authentication",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8987324002"
+  },
+  "8987667002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "senior ux designer marketing @ remote, canada; remote, united states",
+   "location": "Remote, Canada; Remote, United States",
+   "posted_at": "2026-12-16T16:51:18+00:00",
+   "posted_history": [
+    "2026-12-16T16:51:18+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior UX Designer, Marketing",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8987667002"
+  },
+  "8989026002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "site reliability engineer infrastructure platforms @ remote, poland",
+   "location": "Remote, Poland",
+   "posted_at": "2026-12-16T17:16:27+00:00",
+   "posted_history": [
+    "2026-12-16T17:16:27+00:00"
+   ],
+   "reopened": 0,
+   "title": "Site Reliability Engineer, Infrastructure Platforms — (Intermediate to Staff)",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8989026002"
   }
  }
 }

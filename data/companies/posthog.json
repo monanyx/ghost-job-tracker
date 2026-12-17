@@ -231,6 +231,10 @@
   {
    "date": "2026-12-16",
    "open": 11
+  },
+  {
+   "date": "2026-12-17",
+   "open": 10
   }
  ],
  "jobs": {
@@ -375,7 +379,7 @@
    "url": "https://jobs.ashbyhq.com/PostHog/82ef4227-e7a6-4e59-a128-2b3333951e21"
   },
   "8854fb74-8457-40cd-bc10-60125a0c0cd4": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "Sales & Customer Success",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",

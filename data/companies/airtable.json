@@ -231,11 +231,15 @@
   {
    "date": "2026-12-16",
    "open": 11
+  },
+  {
+   "date": "2026-12-17",
+   "open": 11
   }
  ],
  "jobs": {
   "7909563002": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-18T12:16:07+00:00",
@@ -443,6 +447,21 @@
    "reopened": 0,
    "title": "Junior Sales and Account Manager",
    "url": "https://job-boards.greenhouse.io/airtable/jobs/8970447002"
+  },
+  "8981359002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "deal desk senior manager @ remote - us",
+   "location": "Remote - US",
+   "posted_at": "2026-12-16T16:58:04+00:00",
+   "posted_history": [
+    "2026-12-16T16:58:04+00:00"
+   ],
+   "reopened": 0,
+   "title": "Deal Desk Senior Manager",
+   "url": "https://job-boards.greenhouse.io/airtable/jobs/8981359002"
   }
  }
 }

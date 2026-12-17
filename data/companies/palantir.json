@@ -231,6 +231,10 @@
   {
    "date": "2026-12-16",
    "open": 311
+  },
+  {
+   "date": "2026-12-17",
+   "open": 312
   }
  ],
  "jobs": {
@@ -2290,7 +2294,7 @@
    "url": "https://jobs.lever.co/palantir/5a28f3a5-8655-47f2-ab19-a79b8a319da8"
   },
   "5a99fe16-1bda-4313-ace2-a11ea6e58f0c": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "Product Development",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3685,7 +3689,7 @@
    "url": "https://jobs.lever.co/palantir/9aadca04-df88-4b46-95d8-c3b2628b30b0"
   },
   "9ace479e-a9e4-4610-a553-122d3831863a": {
-   "closed_at": "2026-11-13T11:35:01+00:00",
+   "closed_at": null,
    "department": "Echo",
    "evergreen": false,
    "first_seen": "2026-10-28T10:01:46+00:00",
@@ -3695,7 +3699,7 @@
    "posted_history": [
     "2021-10-28T04:13:08+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Deployment Strategist",
    "url": "https://jobs.lever.co/palantir/9ace479e-a9e4-4610-a553-122d3831863a"
   },
@@ -3773,6 +3777,21 @@
    "reopened": 0,
    "title": "Forward Deployed Site Reliability Engineer - US Government",
    "url": "https://jobs.lever.co/palantir/a194220b-684a-4b4e-b918-1f70154b464c"
+  },
+  "a20e5085-3a36-497e-bf09-11de7f3cb87e": {
+   "closed_at": null,
+   "department": "Delta",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "forward deployed software engineer commercial @ warsaw, poland",
+   "location": "Warsaw, Poland",
+   "posted_at": "2026-12-16T21:00:28+00:00",
+   "posted_history": [
+    "2026-12-16T21:00:28+00:00"
+   ],
+   "reopened": 0,
+   "title": "Forward Deployed Software Engineer - Commercial",
+   "url": "https://jobs.lever.co/palantir/a20e5085-3a36-497e-bf09-11de7f3cb87e"
   },
   "a237973c-cb29-41fe-9c80-416e6f42e087": {
    "closed_at": "2026-11-06T11:30:42+00:00",
@@ -4584,6 +4603,21 @@
    "title": "Contract Operations",
    "url": "https://jobs.lever.co/palantir/bf3792b7-f485-47a3-ad8c-97c2d793207b"
   },
+  "bf718bd3-b2ef-451e-8033-cb4d2d9c094b": {
+   "closed_at": null,
+   "department": "Delta",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "forward deployed software engineer @ warsaw, poland",
+   "location": "Warsaw, Poland",
+   "posted_at": "2021-07-20T16:34:21+00:00",
+   "posted_history": [
+    "2021-07-20T16:34:21+00:00"
+   ],
+   "reopened": 0,
+   "title": "Forward Deployed Software Engineer",
+   "url": "https://jobs.lever.co/palantir/bf718bd3-b2ef-451e-8033-cb4d2d9c094b"
+  },
   "c0b60d64-1244-4270-9d55-14115c97c24b": {
    "closed_at": null,
    "department": "Dev",
@@ -5320,7 +5354,7 @@
    "url": "https://jobs.lever.co/palantir/e6789b17-62fb-4226-a079-f8c17ff19e2d"
   },
   "e6be4159-c8d1-481d-ad15-13274861b795": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "Core Operations",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",

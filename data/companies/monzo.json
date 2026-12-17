@@ -231,6 +231,10 @@
   {
    "date": "2026-12-16",
    "open": 63
+  },
+  {
+   "date": "2026-12-17",
+   "open": 63
   }
  ],
  "jobs": {
@@ -578,6 +582,21 @@
    "reopened": 0,
    "title": "Senior Product Marketing Manager",
    "url": "https://job-boards.greenhouse.io/monzo/jobs/7861991"
+  },
+  "7904498": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "people governance and accountability senior manager @ cardiff, london or remote (uk)",
+   "location": "Cardiff, London or Remote (UK)",
+   "posted_at": "2026-05-08T12:31:26+00:00",
+   "posted_history": [
+    "2026-05-08T12:31:26+00:00"
+   ],
+   "reopened": 0,
+   "title": "People Governance and Accountability Senior Manager",
+   "url": "https://job-boards.greenhouse.io/monzo/jobs/7904498"
   },
   "7904675": {
    "closed_at": null,
@@ -1705,7 +1724,7 @@
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8330467"
   },
   "8331241": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-29T10:25:29+00:00",
@@ -2290,7 +2309,7 @@
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8396136"
   },
   "8398665": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-19T12:10:18+00:00",
@@ -2609,14 +2628,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-14T20:01:51+00:00",
-   "fp": "fp a analyst @ dublin",
+   "fp": "financial planning and analysis analyst @ dublin",
    "location": "Dublin",
    "posted_at": "2026-12-14T17:41:51+00:00",
    "posted_history": [
     "2026-12-14T17:41:51+00:00"
    ],
    "reopened": 0,
-   "title": "FP&A Analyst",
+   "title": "Financial Planning and Analysis (FP&A) Analyst",
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8485168"
   },
   "8488070": {
@@ -2678,6 +2697,21 @@
    "reopened": 0,
    "title": "Risk and Operational Controls Lead, 6 Month Fixed Term Contract",
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8494043"
+  },
+  "8494473": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "compliance advisory manager payments and digital assets @ cardiff, london or remote (uk)",
+   "location": "Cardiff, London or Remote (UK)",
+   "posted_at": "2026-12-16T16:27:02+00:00",
+   "posted_history": [
+    "2026-12-16T16:27:02+00:00"
+   ],
+   "reopened": 0,
+   "title": "Compliance Advisory Manager - Payments and Digital Assets",
+   "url": "https://job-boards.greenhouse.io/monzo/jobs/8494473"
   }
  }
 }

@@ -231,6 +231,10 @@
   {
    "date": "2026-12-16",
    "open": 218
+  },
+  {
+   "date": "2026-12-17",
+   "open": 218
   }
  ],
  "jobs": {
@@ -1795,7 +1799,7 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/7864959003"
   },
   "7871086003": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3220,7 +3224,7 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8011590003"
   },
   "8011718003": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-24T08:24:32+00:00",
@@ -3359,14 +3363,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "senior software engineer backend @ remote us",
+   "fp": "senior software engineer @ remote us",
    "location": "Remote US",
    "posted_at": "2026-10-13T19:47:31+00:00",
    "posted_history": [
     "2026-10-13T19:47:31+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Software Engineer, Backend (Lakehouse Infra)",
+   "title": "Senior Software Engineer",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8013442003"
   },
   "8013444003": {
@@ -3374,14 +3378,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "senior software engineer backend @ remote canada",
+   "fp": "senior software engineer @ remote canada",
    "location": "Remote Canada",
    "posted_at": "2026-10-13T19:47:33+00:00",
    "posted_history": [
     "2026-10-13T19:47:33+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Software Engineer, Backend (Lakehouse Infra)",
+   "title": "Senior Software Engineer",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8013444003"
   },
   "8013700003": {
@@ -5844,6 +5848,21 @@
    "title": "Internal Controls Specialist II",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8220089003"
   },
+  "8221683003": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "director strategy development @ remote uk",
+   "location": "Remote UK",
+   "posted_at": "2026-12-16T15:46:17+00:00",
+   "posted_history": [
+    "2026-12-16T15:46:17+00:00"
+   ],
+   "reopened": 0,
+   "title": "Director, Strategy & Development",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8221683003"
+  },
   "8221722003": {
    "closed_at": null,
    "department": "",
@@ -6051,7 +6070,7 @@
     "2026-12-15T22:57:31+00:00"
    ],
    "reopened": 0,
-   "title": "Manager, Software Engineering (Servicing Platforms)",
+   "title": "Manager, Software Engineering (Purchase Protection)",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8228625003"
   },
   "8228810003": {
@@ -6158,6 +6177,21 @@
    "reopened": 0,
    "title": "Senior Recruiter I",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8234567003"
+  },
+  "8234753003": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-17T10:34:05+00:00",
+   "fp": "affirm bank enterprise risk management manager @ remote us",
+   "location": "Remote US",
+   "posted_at": "2026-12-16T14:56:21+00:00",
+   "posted_history": [
+    "2026-12-16T14:56:21+00:00"
+   ],
+   "reopened": 0,
+   "title": "Affirm Bank Enterprise Risk Management Manager",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8234753003"
   },
   "8235893003": {
    "closed_at": null,
