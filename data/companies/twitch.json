@@ -235,6 +235,10 @@
   {
    "date": "2026-12-17",
    "open": 40
+  },
+  {
+   "date": "2026-12-18",
+   "open": 41
   }
  ],
  "jobs": {
@@ -1587,6 +1591,21 @@
    "reopened": 0,
    "title": "Software Engineer I, Ads",
    "url": "https://job-boards.greenhouse.io/twitch/jobs/8971865002"
+  },
+  "8986120002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "software engineer i creator monetization @ san francisco, ca",
+   "location": "San Francisco, CA",
+   "posted_at": "2026-12-17T21:23:55+00:00",
+   "posted_history": [
+    "2026-12-17T21:23:55+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Engineer I, Creator Monetization",
+   "url": "https://job-boards.greenhouse.io/twitch/jobs/8986120002"
   }
  }
 }

@@ -235,6 +235,10 @@
   {
    "date": "2026-12-17",
    "open": 127
+  },
+  {
+   "date": "2026-12-18",
+   "open": 130
   }
  ],
  "jobs": {
@@ -938,14 +942,15 @@
    "department": "Engineering & Infra",
    "evergreen": false,
    "first_seen": "2026-12-15T23:50:08+00:00",
-   "fp": "forward deployed engineer product infra performance @ canada",
+   "fp": "software engineer product infrastructure performance and scalability @ canada",
    "location": "Canada",
-   "posted_at": "2026-12-15T23:44:17+00:00",
+   "posted_at": "2026-12-18T02:22:52+00:00",
    "posted_history": [
-    "2026-12-15T23:44:17+00:00"
+    "2026-12-15T23:44:17+00:00",
+    "2026-12-18T02:22:52+00:00"
    ],
    "reopened": 0,
-   "title": "Forward Deployed Engineer - Product Infra - Performance",
+   "title": "Software Engineer, Product Infrastructure — Performance and Scalability",
    "url": "https://jobs.ashbyhq.com/cohere/35d85b09-5ba2-4855-87b0-eb195e2b6f91"
   },
   "36135ef8-0064-4445-88aa-6ab31ac03a33": {
@@ -1151,14 +1156,15 @@
    "department": "Engineering & Infra",
    "evergreen": false,
    "first_seen": "2026-12-17T10:34:05+00:00",
-   "fp": "forward deployed engineer product infra @ canada",
+   "fp": "software engineer product infrastructure cloud platform @ canada",
    "location": "Canada",
-   "posted_at": "2026-12-16T23:59:34+00:00",
+   "posted_at": "2026-12-18T02:17:27+00:00",
    "posted_history": [
-    "2026-12-16T23:59:34+00:00"
+    "2026-12-16T23:59:34+00:00",
+    "2026-12-18T02:17:27+00:00"
    ],
    "reopened": 0,
-   "title": "Forward Deployed Engineer - Product Infra",
+   "title": "Software Engineer, Product Infrastructure — Cloud Platform",
    "url": "https://jobs.ashbyhq.com/cohere/4c4ca464-3613-4d3d-96e1-980dc4f6e6c8"
   },
   "4e3694ee-d051-497f-bb3b-8cff3d7f578f": {
@@ -1222,17 +1228,18 @@
    "url": "https://jobs.ashbyhq.com/cohere/529b2dd6-4be3-49db-97cd-781f4897540b"
   },
   "52a2b83b-7537-4e88-af7b-e4e9630a96e0": {
-   "closed_at": "2026-12-01T21:57:44+00:00",
+   "closed_at": null,
    "department": "Engineering & Infra",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
    "fp": "forward deployed engineer infrastructure specialist @ ottawa",
    "location": "Ottawa",
-   "posted_at": "2026-09-01T22:47:04+00:00",
+   "posted_at": "2026-12-18T01:41:50+00:00",
    "posted_history": [
-    "2026-09-01T22:47:04+00:00"
+    "2026-09-01T22:47:04+00:00",
+    "2026-12-18T01:41:50+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Forward Deployed Engineer, Infrastructure Specialist (Public Sector)",
    "url": "https://jobs.ashbyhq.com/cohere/52a2b83b-7537-4e88-af7b-e4e9630a96e0"
   },
@@ -2213,6 +2220,21 @@
    "title": "Senior Account Executive -  Federal Civilian (US)",
    "url": "https://jobs.ashbyhq.com/cohere/98f69f63-2f54-4813-86ea-13d67336326e"
   },
+  "9a0abb63-0d77-404c-b6f5-1a7dec9944f1": {
+   "closed_at": null,
+   "department": "Business Operations",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "analyst relations manager @ toronto",
+   "location": "Toronto",
+   "posted_at": "2026-12-17T14:25:07+00:00",
+   "posted_history": [
+    "2026-12-17T14:25:07+00:00"
+   ],
+   "reopened": 0,
+   "title": "Analyst Relations Manager",
+   "url": "https://jobs.ashbyhq.com/cohere/9a0abb63-0d77-404c-b6f5-1a7dec9944f1"
+  },
   "9b596ab8-0df4-41aa-85da-e07578c082b2": {
    "closed_at": "2026-12-17T10:34:05+00:00",
    "department": "Engineering & Infra",
@@ -2656,14 +2678,15 @@
    "department": "Engineering & Infra",
    "evergreen": false,
    "first_seen": "2026-12-15T23:50:08+00:00",
-   "fp": "forward deployed engineer product infra reliability @ toronto",
+   "fp": "software engineer product infrastructure reliability observability @ toronto",
    "location": "Toronto",
-   "posted_at": "2026-12-15T22:26:06+00:00",
+   "posted_at": "2026-12-18T02:19:10+00:00",
    "posted_history": [
-    "2026-12-15T22:26:06+00:00"
+    "2026-12-15T22:26:06+00:00",
+    "2026-12-18T02:19:10+00:00"
    ],
    "reopened": 0,
-   "title": "Forward Deployed Engineer - Product Infra - Reliability",
+   "title": "Software Engineer, Product Infrastructure — Reliability & Observability",
    "url": "https://jobs.ashbyhq.com/cohere/c0643e5b-41e0-468d-bec9-62f93eae841c"
   },
   "c0cab8c2-7215-449b-92c8-44b48c313514": {
@@ -2982,6 +3005,21 @@
    "reopened": 0,
    "title": "Engineering Manager, Cohere APIs and DevEx",
    "url": "https://jobs.ashbyhq.com/cohere/dca93d1a-9ab8-442b-aa76-950595e8b9c3"
+  },
+  "dce2cef0-07cf-494a-b2ae-4270f6de6512": {
+   "closed_at": null,
+   "department": "Engineering & Infra",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "engineering manager fde agentic platform @ canada",
+   "location": "Canada",
+   "posted_at": "2026-12-17T23:25:44+00:00",
+   "posted_history": [
+    "2026-12-17T23:25:44+00:00"
+   ],
+   "reopened": 0,
+   "title": "Engineering Manager, FDE Agentic Platform",
+   "url": "https://jobs.ashbyhq.com/cohere/dce2cef0-07cf-494a-b2ae-4270f6de6512"
   },
   "dfbbab9a-cf3e-4907-b566-f8c200fac816": {
    "closed_at": null,

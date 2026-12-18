@@ -235,6 +235,10 @@
   {
    "date": "2026-12-17",
    "open": 323
+  },
+  {
+   "date": "2026-12-18",
+   "open": 321
   }
  ],
  "jobs": {
@@ -494,7 +498,7 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=7374300"
   },
   "7382506": {
-   "closed_at": "2026-12-10T18:56:55+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -504,7 +508,7 @@
    "posted_history": [
     "2025-11-07T21:29:52+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Senior Android Platform Engineer",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=7382506"
   },
@@ -1953,14 +1957,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "senior staff software engineer in car experience @ mountain view, ca, usa",
+   "fp": "senior staff tech lead manager android in car experience @ mountain view, ca, usa",
    "location": "Mountain View, CA, USA",
    "posted_at": "2026-05-18T21:15:15+00:00",
    "posted_history": [
     "2026-05-18T21:15:15+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Staff Software Engineer, In-Car Experience",
+   "title": "Senior Staff Tech Lead Manager, Android In-Car Experience",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=7932205"
   },
   "7939542": {
@@ -3629,7 +3633,7 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8143391"
   },
   "8144694": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-11T11:27:30+00:00",
@@ -4709,7 +4713,7 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8221198"
   },
   "8221714": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4814,7 +4818,7 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8222098"
   },
   "8223735": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5388,14 +5392,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "product manager network flows optimization @ san francisco, ca, usa; mountain view, ca, usa",
+   "fp": "senior product manager network flows optimization @ san francisco, ca, usa; mountain view, ca, usa",
    "location": "San Francisco, CA, USA; Mountain View, CA, USA",
    "posted_at": "2026-10-02T09:44:37+00:00",
    "posted_history": [
     "2026-10-02T09:44:37+00:00"
    ],
    "reopened": 0,
-   "title": "Product Manager, Network Flows Optimization",
+   "title": "Senior Product Manager, Network Flows Optimization",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8245284"
   },
   "8247216": {
@@ -6483,14 +6487,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-28T10:01:46+00:00",
-   "fp": "2027 summer intern ms phd sensor performance engineer intern @ mountain view, ca, usa",
+   "fp": "2027 summer intern ms phd sensor performance engineer @ mountain view, ca, usa",
    "location": "Mountain View, CA, USA ",
    "posted_at": "2026-10-27T16:19:18+00:00",
    "posted_history": [
     "2026-10-27T16:19:18+00:00"
    ],
    "reopened": 0,
-   "title": "2027 Summer Intern, MS/PhD, Sensor Performance Engineer Intern",
+   "title": "2027 Summer Intern, MS/PhD, Sensor Performance Engineer",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8319171"
   },
   "8319342": {
@@ -6603,14 +6607,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-10T11:47:05+00:00",
-   "fp": "safety assurance manager @ tokyo, japan",
+   "fp": "operations safety and readiness manager @ tokyo, japan",
    "location": "Tokyo, Japan",
    "posted_at": "2026-11-09T18:01:42+00:00",
    "posted_history": [
     "2026-11-09T18:01:42+00:00"
    ],
    "reopened": 0,
-   "title": "Safety Assurance Manager / 安全性保証マネージャー",
+   "title": "Operations Safety and Readiness Manager / 運用安全・準備マネージャー",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8329325"
   },
   "8329360": {
@@ -6678,14 +6682,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-31T09:57:28+00:00",
-   "fp": "2027 summer intern phd research scientist intern @ mountain view, ca, usa",
+   "fp": "2027 summer intern phd research scientist @ mountain view, ca, usa",
    "location": "Mountain View, CA, USA",
    "posted_at": "2026-10-30T20:19:59+00:00",
    "posted_history": [
     "2026-10-30T20:19:59+00:00"
    ],
    "reopened": 0,
-   "title": "2027 Summer Intern, PhD, Research Scientist Intern",
+   "title": "2027 Summer Intern, PhD, Research Scientist",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8337719"
   },
   "8346531": {
@@ -7233,14 +7237,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-07T10:41:11+00:00",
-   "fp": "2027 summer intern machine learning ms phd simulation realism @ mountain view, california, united states",
+   "fp": "2027 summer intern ms phd machine learning simulation realism @ mountain view, california, united states",
    "location": "Mountain View, California, United States",
    "posted_at": "2026-11-06T20:50:56+00:00",
    "posted_history": [
     "2026-11-06T20:50:56+00:00"
    ],
    "reopened": 0,
-   "title": "2027 Summer Intern, Machine Learning, MS/PhD, Simulation Realism (World Model)",
+   "title": "2027 Summer Intern, MS/PhD, Machine Learning, Simulation Realism (World Model)",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8358262"
   },
   "8360020": {

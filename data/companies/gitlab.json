@@ -235,6 +235,10 @@
   {
    "date": "2026-12-17",
    "open": 238
+  },
+  {
+   "date": "2026-12-18",
+   "open": 234
   }
  ],
  "jobs": {
@@ -1184,7 +1188,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8691770002"
   },
   "8691859002": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-12T18:56:33+00:00",
@@ -3089,7 +3093,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8860271002"
   },
   "8860273002": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3209,7 +3213,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8861782002"
   },
   "8861795002": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3374,7 +3378,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8869149002"
   },
   "8869167002": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4214,7 +4218,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8894457002"
   },
   "8894806002": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-24T08:24:32+00:00",
@@ -5414,7 +5418,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8931337002"
   },
   "8931347002": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-06T11:30:42+00:00",
@@ -5474,7 +5478,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8932248002"
   },
   "8932282002": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-10T11:47:05+00:00",
@@ -6059,7 +6063,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8948002002"
   },
   "8948050002": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-20T12:11:54+00:00",
@@ -6089,7 +6093,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8948559002"
   },
   "8948619002": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-25T13:30:19+00:00",
@@ -7063,8 +7067,23 @@
    "title": "Director, Ecosystem Operations",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8976546002"
   },
-  "8976711002": {
+  "8976624002": {
    "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "engineering manager architecture engineering @ remote, united kingdom",
+   "location": "Remote, United Kingdom",
+   "posted_at": "2026-12-17T16:15:32+00:00",
+   "posted_history": [
+    "2026-12-17T16:15:32+00:00"
+   ],
+   "reopened": 0,
+   "title": "Engineering Manager, Architecture Engineering",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8976624002"
+  },
+  "8976711002": {
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-15T23:50:08+00:00",
@@ -7243,6 +7262,21 @@
    "title": "Staff Product Manager, AI Custom Models",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8982284002"
   },
+  "8982507002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "staff product manager continuous deployment @ bangalore, india",
+   "location": "Bangalore, India",
+   "posted_at": "2026-12-18T05:02:55+00:00",
+   "posted_history": [
+    "2026-12-18T05:02:55+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Product Manager - Continuous Deployment",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8982507002"
+  },
   "8983737002": {
    "closed_at": null,
    "department": "",
@@ -7323,8 +7357,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-15T23:50:08+00:00",
-   "fp": "strategic account executive spain @ remote, france; remote, spain; remote, united kingdom",
-   "location": "Remote, France; Remote, Spain; Remote, United Kingdom",
+   "fp": "strategic account executive spain @ remote, spain",
+   "location": "Remote, Spain",
    "posted_at": "2026-12-15T17:09:26+00:00",
    "posted_history": [
     "2026-12-15T17:09:26+00:00"
@@ -7338,14 +7372,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-15T23:50:08+00:00",
-   "fp": "staff product manager authentication @ remote, united kingdom",
+   "fp": "senior product manager authentication @ remote, united kingdom",
    "location": "Remote, United Kingdom",
    "posted_at": "2026-12-15T22:44:48+00:00",
    "posted_history": [
     "2026-12-15T22:44:48+00:00"
    ],
    "reopened": 0,
-   "title": "Staff Product Manager, Authentication",
+   "title": "Senior Product Manager, Authentication",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8987324002"
   },
   "8987667002": {
@@ -7363,6 +7397,36 @@
    "title": "Senior UX Designer, Marketing",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8987667002"
   },
+  "8988355002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "senior backend engineer ai platform ai model services @ remote, poland; remote, united kingdom",
+   "location": "Remote, Poland; Remote, United Kingdom",
+   "posted_at": "2026-12-17T11:48:45+00:00",
+   "posted_history": [
+    "2026-12-17T11:48:45+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8988355002"
+  },
+  "8988862002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "solutions architect pubsec @ remote, united states",
+   "location": "Remote, United States",
+   "posted_at": "2026-12-17T17:27:38+00:00",
+   "posted_history": [
+    "2026-12-17T17:27:38+00:00"
+   ],
+   "reopened": 0,
+   "title": "Solutions Architect - PubSec",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8988862002"
+  },
   "8989026002": {
    "closed_at": null,
    "department": "",
@@ -7377,6 +7441,36 @@
    "reopened": 0,
    "title": "Site Reliability Engineer, Infrastructure Platforms — (Intermediate to Staff)",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8989026002"
+  },
+  "8989579002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "ecosystem sales manager scale @ remote, united states",
+   "location": "Remote, United States",
+   "posted_at": "2026-12-17T18:42:15+00:00",
+   "posted_history": [
+    "2026-12-17T18:42:15+00:00"
+   ],
+   "reopened": 0,
+   "title": "Ecosystem Sales Manager, Scale",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8989579002"
+  },
+  "8989582002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "ecosystem sales manager named @ remote, united states",
+   "location": "Remote, United States",
+   "posted_at": "2026-12-17T18:46:35+00:00",
+   "posted_history": [
+    "2026-12-17T18:46:35+00:00"
+   ],
+   "reopened": 0,
+   "title": "Ecosystem Sales Manager, Named",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8989582002"
   }
  }
 }

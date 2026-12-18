@@ -235,6 +235,10 @@
   {
    "date": "2026-12-17",
    "open": 301
+  },
+  {
+   "date": "2026-12-18",
+   "open": 305
   }
  ],
  "jobs": {
@@ -1139,7 +1143,7 @@
    "url": "https://careers.toasttab.com/jobs?gh_jid=7838947"
   },
   "7842772": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1889,7 +1893,7 @@
    "url": "https://careers.toasttab.com/jobs?gh_jid=8047274"
   },
   "8047287": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -9194,7 +9198,7 @@
    "url": "https://careers.toasttab.com/jobs?gh_jid=8375267"
   },
   "8375797": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-11T11:27:30+00:00",
@@ -9209,7 +9213,7 @@
    "url": "https://careers.toasttab.com/jobs?gh_jid=8375797"
   },
   "8375835": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-11T11:27:30+00:00",
@@ -10274,7 +10278,7 @@
    "url": "https://careers.toasttab.com/jobs?gh_jid=8397664"
   },
   "8397666": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-18T12:16:07+00:00",
@@ -10724,7 +10728,7 @@
    "url": "https://careers.toasttab.com/jobs?gh_jid=8405555"
   },
   "8405968": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-15T23:50:08+00:00",
@@ -10788,14 +10792,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-17T10:34:05+00:00",
-   "fp": "manager training delivery @ remote",
+   "fp": "senior manager training delivery @ remote",
    "location": "Remote",
    "posted_at": "2026-12-16T19:07:57+00:00",
    "posted_history": [
     "2026-12-16T19:07:57+00:00"
    ],
    "reopened": 0,
-   "title": "Manager, Training Delivery",
+   "title": "Senior Manager, Training Delivery",
    "url": "https://careers.toasttab.com/jobs?gh_jid=8406832"
   },
   "8406848": {
@@ -12029,7 +12033,7 @@
    "url": "https://careers.toasttab.com/jobs?gh_jid=8469603"
   },
   "8472679": {
-   "closed_at": "2026-12-15T23:50:08+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-10T18:56:55+00:00",
@@ -12039,7 +12043,7 @@
    "posted_history": [
     "2026-12-10T12:08:45+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Backend Software Engineer II, Funds Management",
    "url": "https://careers.toasttab.com/jobs?gh_jid=8472679"
   },
@@ -12328,6 +12332,21 @@
    "title": "Bilingual Strategic Cuisines Account Executive (Spanish) - Pasadena, TX",
    "url": "https://careers.toasttab.com/jobs?gh_jid=8486242"
   },
+  "8486316": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "onboarding consultant i smb mlo @ remote, us",
+   "location": "Remote, US",
+   "posted_at": "2026-12-17T23:18:50+00:00",
+   "posted_history": [
+    "2026-12-17T23:18:50+00:00"
+   ],
+   "reopened": 0,
+   "title": "Onboarding Consultant I, SMB MLO (Spanish)",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8486316"
+  },
   "8486426": {
    "closed_at": null,
    "department": "",
@@ -12344,18 +12363,18 @@
    "url": "https://careers.toasttab.com/jobs?gh_jid=8486426"
   },
   "8486737": {
-   "closed_at": "2026-12-17T10:34:05+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-15T23:50:08+00:00",
-   "fp": "customer growth account executive miami fl @ miami, fl",
-   "location": "Miami, FL",
+   "fp": "account manager smb @ mobile, al",
+   "location": "Mobile, AL",
    "posted_at": "2026-12-15T17:23:23+00:00",
    "posted_history": [
     "2026-12-15T17:23:23+00:00"
    ],
-   "reopened": 0,
-   "title": "Customer Growth Account Executive - Miami, FL",
+   "reopened": 1,
+   "title": "Account Manager, SMB",
    "url": "https://careers.toasttab.com/jobs?gh_jid=8486737"
   },
   "8486745": {
@@ -12868,6 +12887,21 @@
    "title": "Customer Growth Account Executive - Lima, OH",
    "url": "https://careers.toasttab.com/jobs?gh_jid=8487577"
   },
+  "8487597": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "sales enablement manager australia @ sydney, australia",
+   "location": "Sydney, Australia",
+   "posted_at": "2026-12-18T02:47:53+00:00",
+   "posted_history": [
+    "2026-12-18T02:47:53+00:00"
+   ],
+   "reopened": 0,
+   "title": "Sales Enablement Manager - Australia",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8487597"
+  },
   "8487839": {
    "closed_at": null,
    "department": "",
@@ -13078,6 +13112,21 @@
    "title": "Enterprise Onboarding Consultant III, Sports & Entertainment",
    "url": "https://careers.toasttab.com/jobs?gh_jid=8496338"
   },
+  "8496440": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "territory account executive smb newport ri @ newport, ri",
+   "location": "Newport, RI",
+   "posted_at": "2026-12-17T18:59:27+00:00",
+   "posted_history": [
+    "2026-12-17T18:59:27+00:00"
+   ],
+   "reopened": 0,
+   "title": "Territory Account Executive, SMB - Newport, RI",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8496440"
+  },
   "8496504": {
    "closed_at": null,
    "department": "",
@@ -13107,6 +13156,81 @@
    "reopened": 0,
    "title": "Bilingual Strategic Cuisines Account Executive (Spanish) - Central Coast, CA",
    "url": "https://careers.toasttab.com/jobs?gh_jid=8496507"
+  },
+  "8498652": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "account manager smb @ panama city, fl",
+   "location": "Panama City, FL",
+   "posted_at": "2026-12-17T17:05:48+00:00",
+   "posted_history": [
+    "2026-12-17T17:05:48+00:00"
+   ],
+   "reopened": 0,
+   "title": "Account Manager, SMB",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8498652"
+  },
+  "8498653": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "account manager smb @ jackson, ms",
+   "location": "Jackson, MS",
+   "posted_at": "2026-12-17T17:06:49+00:00",
+   "posted_history": [
+    "2026-12-17T17:06:49+00:00"
+   ],
+   "reopened": 0,
+   "title": "Account Manager, SMB",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8498653"
+  },
+  "8498683": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "bilingual strategic cuisines account executive east houston tx @ east houston, tx",
+   "location": "East Houston, TX",
+   "posted_at": "2026-12-17T17:14:40+00:00",
+   "posted_history": [
+    "2026-12-17T17:14:40+00:00"
+   ],
+   "reopened": 0,
+   "title": "Bilingual Strategic Cuisines Account Executive (Spanish) - East Houston, TX",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8498683"
+  },
+  "8498938": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "senior product manager payments @ remote - us",
+   "location": "Remote - US",
+   "posted_at": "2026-12-17T23:50:47+00:00",
+   "posted_history": [
+    "2026-12-17T23:50:47+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Manager, Payments",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8498938"
+  },
+  "8499119": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "account manager smb @ pittsburgh, pa",
+   "location": "Pittsburgh, PA",
+   "posted_at": "2026-12-17T18:52:47+00:00",
+   "posted_history": [
+    "2026-12-17T18:52:47+00:00"
+   ],
+   "reopened": 0,
+   "title": "Account Manager, SMB",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8499119"
   }
  }
 }

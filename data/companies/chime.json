@@ -235,6 +235,10 @@
   {
    "date": "2026-12-17",
    "open": 77
+  },
+  {
+   "date": "2026-12-18",
+   "open": 77
   }
  ],
  "jobs": {
@@ -978,8 +982,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "senior litigation paralegal @ san francisco, ca, usa",
-   "location": "San Francisco, CA, USA",
+   "fp": "senior litigation paralegal @ chicago, il, usa; new york, ny, usa; san francisco, ca, usa",
+   "location": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
    "posted_at": "2026-09-21T18:08:05+00:00",
    "posted_history": [
     "2026-09-21T18:08:05+00:00"
@@ -1799,7 +1803,7 @@
    "url": "https://boards.greenhouse.io/chime/jobs/8939592002?gh_jid=8939592002"
   },
   "8940707002": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-13T11:35:01+00:00",
@@ -2187,6 +2191,21 @@
    "reopened": 0,
    "title": "Senior Capital Markets Associate",
    "url": "https://boards.greenhouse.io/chime/jobs/8985589002?gh_jid=8985589002"
+  },
+  "8986901002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "it support technician @ new york, ny, usa",
+   "location": "New York, NY, USA",
+   "posted_at": "2026-12-17T19:26:42+00:00",
+   "posted_history": [
+    "2026-12-17T19:26:42+00:00"
+   ],
+   "reopened": 0,
+   "title": "IT Support Technician",
+   "url": "https://boards.greenhouse.io/chime/jobs/8986901002?gh_jid=8986901002"
   }
  }
 }

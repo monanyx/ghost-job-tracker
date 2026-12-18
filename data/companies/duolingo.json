@@ -235,6 +235,10 @@
   {
    "date": "2026-12-17",
    "open": 60
+  },
+  {
+   "date": "2026-12-18",
+   "open": 61
   }
  ],
  "jobs": {
@@ -1034,7 +1038,7 @@
    "url": "https://careers.duolingo.com/jobs/8858331002?gh_jid=8858331002"
   },
   "8858333002": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1677,6 +1681,36 @@
    "reopened": 0,
    "title": "Senior Engineering Manager, Growth",
    "url": "https://careers.duolingo.com/jobs/8982141002?gh_jid=8982141002"
+  },
+  "8990736002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "senior growth marketing manager japan @ tokyo, japan",
+   "location": "Tokyo, Japan",
+   "posted_at": "2026-12-17T16:47:10+00:00",
+   "posted_history": [
+    "2026-12-17T16:47:10+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Growth Marketing Manager, Japan",
+   "url": "https://careers.duolingo.com/jobs/8990736002?gh_jid=8990736002"
+  },
+  "8990927002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "creator social marketing manager @ remote - south korea",
+   "location": "Remote - South Korea",
+   "posted_at": "2026-12-17T18:01:02+00:00",
+   "posted_history": [
+    "2026-12-17T18:01:02+00:00"
+   ],
+   "reopened": 0,
+   "title": "Creator & Social Marketing Manager",
+   "url": "https://careers.duolingo.com/jobs/8990927002?gh_jid=8990927002"
   }
  }
 }

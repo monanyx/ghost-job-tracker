@@ -235,6 +235,10 @@
   {
    "date": "2026-12-17",
    "open": 402
+  },
+  {
+   "date": "2026-12-18",
+   "open": 402
   }
  ],
  "jobs": {
@@ -929,7 +933,7 @@
    "url": "https://careers.datadoghq.com/detail/7003239/?gh_jid=7003239"
   },
   "7016097": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-16T14:52:30+00:00",
@@ -2459,7 +2463,7 @@
    "url": "https://careers.datadoghq.com/detail/7792997/?gh_jid=7792997"
   },
   "7800409": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3063,8 +3067,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "director technical program management technical solutions operations @ boston, massachusetts, usa; new york, new york, usa",
-   "location": "Boston, Massachusetts, USA; New York, New York, USA",
+   "fp": "director technical program management technical solutions operations @ boston, massachusetts, usa; new york, new york, usa; san francisco, california, usa",
+   "location": "Boston, Massachusetts, USA; New York, New York, USA; San Francisco, California, USA",
    "posted_at": "2026-06-16T18:03:59+00:00",
    "posted_history": [
     "2026-06-16T18:03:59+00:00"
@@ -3809,7 +3813,7 @@
    "url": "https://careers.datadoghq.com/detail/8095166/?gh_jid=8095166"
   },
   "8095826": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -7154,7 +7158,7 @@
    "url": "https://careers.datadoghq.com/detail/8281751/?gh_jid=8281751"
   },
   "8282140": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -8879,7 +8883,7 @@
    "url": "https://careers.datadoghq.com/detail/8405546/?gh_jid=8405546"
   },
   "8405975": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-23T13:40:09+00:00",
@@ -9423,8 +9427,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-03T03:08:35+00:00",
-   "fp": "manager accounts payable @ california, usa, remote; colorado, usa, remote; massachusetts, usa, remote",
-   "location": "California, USA, Remote; Colorado, USA, Remote; Massachusetts, USA, Remote",
+   "fp": "manager accounts payable @ colorado, usa, remote; massachusetts, usa, remote",
+   "location": "Colorado, USA, Remote; Massachusetts, USA, Remote",
    "posted_at": "2026-12-02T20:08:50+00:00",
    "posted_history": [
     "2026-12-02T20:08:50+00:00"
@@ -9509,7 +9513,7 @@
    "url": "https://careers.datadoghq.com/detail/8435670/?gh_jid=8435670"
   },
   "8437261": {
-   "closed_at": "2026-12-09T17:22:39+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-05T12:38:14+00:00",
@@ -9519,7 +9523,7 @@
    "posted_history": [
     "2026-12-04T14:05:52+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Senior Partner Manager - Channels (Central EMEA)",
    "url": "https://careers.datadoghq.com/detail/8437261/?gh_jid=8437261"
   },
@@ -10093,6 +10097,21 @@
    "title": "Senior Manager, Systems & Technology - Global Safety & Security",
    "url": "https://careers.datadoghq.com/detail/8473449/?gh_jid=8473449"
   },
+  "8473467": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "field marketing manager @ san francisco, california, usa",
+   "location": "San Francisco, California, USA",
+   "posted_at": "2026-12-17T18:29:58+00:00",
+   "posted_history": [
+    "2026-12-17T18:29:58+00:00"
+   ],
+   "reopened": 0,
+   "title": "Field Marketing Manager (TOLA)",
+   "url": "https://careers.datadoghq.com/detail/8473467/?gh_jid=8473467"
+  },
   "8473493": {
    "closed_at": null,
    "department": "",
@@ -10243,6 +10262,21 @@
    "title": "Field Marketing Manager (EMEA South)",
    "url": "https://careers.datadoghq.com/detail/8487425/?gh_jid=8487425"
   },
+  "8487508": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "manager commercial sales @ boston, massachusetts, usa",
+   "location": "Boston, Massachusetts, USA",
+   "posted_at": "2026-12-17T14:31:36+00:00",
+   "posted_history": [
+    "2026-12-17T14:31:36+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manager, Commercial Sales",
+   "url": "https://careers.datadoghq.com/detail/8487508/?gh_jid=8487508"
+  },
   "8487835": {
    "closed_at": null,
    "department": "",
@@ -10272,6 +10306,36 @@
    "reopened": 0,
    "title": "Customer Success Associate",
    "url": "https://careers.datadoghq.com/detail/8491010/?gh_jid=8491010"
+  },
+  "8494463": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "legal operations analyst @ new york, new york, usa",
+   "location": "New York, New York, USA",
+   "posted_at": "2026-12-17T14:19:32+00:00",
+   "posted_history": [
+    "2026-12-17T14:19:32+00:00"
+   ],
+   "reopened": 0,
+   "title": "Legal Operations Analyst",
+   "url": "https://careers.datadoghq.com/detail/8494463/?gh_jid=8494463"
+  },
+  "8497765": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "manager i engineering error tracking @ madrid, spain; paris, france",
+   "location": "Madrid, Spain; Paris, France",
+   "posted_at": "2026-12-17T11:08:08+00:00",
+   "posted_history": [
+    "2026-12-17T11:08:08+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manager I, Engineering - Error Tracking",
+   "url": "https://careers.datadoghq.com/detail/8497765/?gh_jid=8497765"
   }
  }
 }

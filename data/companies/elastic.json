@@ -235,6 +235,10 @@
   {
    "date": "2026-12-17",
    "open": 310
+  },
+  {
+   "date": "2026-12-18",
+   "open": 310
   }
  ],
  "jobs": {
@@ -269,7 +273,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=7349982&gh_jid=7349982"
   },
   "7447236": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -299,7 +303,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=7447246&gh_jid=7447246"
   },
   "7447426": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1049,7 +1053,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8023149&gh_jid=8023149"
   },
   "8026175": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1248,14 +1252,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "public sector account executive @ london, united kingdom",
-   "location": "London, United Kingdom",
+   "fp": "public sector account executive @ united kingdom",
+   "location": "United Kingdom",
    "posted_at": "2026-07-08T17:07:35+00:00",
    "posted_history": [
     "2026-07-08T17:07:35+00:00"
    ],
    "reopened": 0,
-   "title": "Public Sector Account Executive (Education)",
+   "title": "Public Sector Account Executive",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8045325&gh_jid=8045325"
   },
   "8047165": {
@@ -3884,7 +3888,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8168938&gh_jid=8168938"
   },
   "8168982": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4109,7 +4113,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8175050&gh_jid=8175050"
   },
   "8176627": {
-   "closed_at": "2026-12-11T20:08:02+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4119,7 +4123,7 @@
    "posted_history": [
     "2026-09-18T10:02:03+00:00"
    ],
-   "reopened": 1,
+   "reopened": 2,
    "title": "Enterprise Account Executive",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8176627&gh_jid=8176627"
   },
@@ -7079,7 +7083,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8303268&gh_jid=8303268"
   },
   "8303377": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-29T10:25:29+00:00",
@@ -11743,6 +11747,21 @@
    "title": "Sr Analyst, Sales Comp",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8485537&gh_jid=8485537"
   },
+  "8487240": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "partner revenue strategy operations manager @ barcelona, spain",
+   "location": "Barcelona, Spain",
+   "posted_at": "2026-12-17T17:03:55+00:00",
+   "posted_history": [
+    "2026-12-17T17:03:55+00:00"
+   ],
+   "reopened": 0,
+   "title": "Partner Revenue Strategy & Operations Manager",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8487240&gh_jid=8487240"
+  },
   "8487248": {
    "closed_at": null,
    "department": "",
@@ -11907,6 +11926,51 @@
    "reopened": 0,
    "title": "Senior Procurement Attorney",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8496639&gh_jid=8496639"
+  },
+  "8496981": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "digital marketing manager global @ united states",
+   "location": "United States",
+   "posted_at": "2026-12-17T21:18:57+00:00",
+   "posted_history": [
+    "2026-12-17T21:18:57+00:00"
+   ],
+   "reopened": 0,
+   "title": "Digital Marketing Manager - Global",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8496981&gh_jid=8496981"
+  },
+  "8498362": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "enterprise account executive chicago il @ chicago, il",
+   "location": "Chicago, IL",
+   "posted_at": "2026-12-17T15:32:08+00:00",
+   "posted_history": [
+    "2026-12-17T15:32:08+00:00"
+   ],
+   "reopened": 0,
+   "title": "Enterprise Account Executive - Chicago, IL",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8498362&gh_jid=8498362"
+  },
+  "8498927": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "regional vice president @ united states",
+   "location": "United States",
+   "posted_at": "2026-12-17T18:55:23+00:00",
+   "posted_history": [
+    "2026-12-17T18:55:23+00:00"
+   ],
+   "reopened": 0,
+   "title": "Regional Vice President",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8498927&gh_jid=8498927"
   }
  }
 }

@@ -235,6 +235,10 @@
   {
    "date": "2026-12-17",
    "open": 270
+  },
+  {
+   "date": "2026-12-18",
+   "open": 274
   }
  ],
  "jobs": {
@@ -883,6 +887,21 @@
    "title": "Supply Chain AI Intern [Summer 2027]",
    "url": "https://jobs.lever.co/zoox/1a41e141-7e0b-4474-b4eb-bf89032bd7a8"
   },
+  "1a8361c4-350b-404e-9205-c1400ed3f2d9": {
+   "closed_at": null,
+   "department": "Quality and Reliability",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "director supplier quality and industrialization @ foster city, ca",
+   "location": "Foster City, CA",
+   "posted_at": "2026-12-18T01:13:52+00:00",
+   "posted_history": [
+    "2026-12-18T01:13:52+00:00"
+   ],
+   "reopened": 0,
+   "title": "Director, Supplier Quality and Industrialization",
+   "url": "https://jobs.lever.co/zoox/1a8361c4-350b-404e-9205-c1400ed3f2d9"
+  },
   "1c9dae67-e486-4e39-b6a5-ccac4d93b2df": {
    "closed_at": "2026-10-21T08:53:29+00:00",
    "department": "Business Applications",
@@ -1409,7 +1428,7 @@
    "url": "https://jobs.lever.co/zoox/2d73563c-8039-4d1b-844c-3953259ba6b1"
   },
   "2e4e91c3-f127-4c5b-9291-b93b8a340a2f": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "Product",
    "evergreen": false,
    "first_seen": "2026-11-14T10:56:25+00:00",
@@ -1557,6 +1576,21 @@
    "reopened": 0,
    "title": "Senior/Staff Software-Hardware Integration Technical Program Manager - Autonomy",
    "url": "https://jobs.lever.co/zoox/33225e1d-dd21-4ffe-b2bd-164d5a602457"
+  },
+  "336cf454-6cd2-4ebe-9bac-993c970dc6eb": {
+   "closed_at": null,
+   "department": "Base Operations",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "senior team lead vehicle technicians @ san diego, ca",
+   "location": "San Diego, CA",
+   "posted_at": "2026-12-17T17:10:00+00:00",
+   "posted_history": [
+    "2026-12-17T17:10:00+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Team Lead, Vehicle Technicians (1st Shift)",
+   "url": "https://jobs.lever.co/zoox/336cf454-6cd2-4ebe-9bac-993c970dc6eb"
   },
   "33ff94ab-ec61-4c17-9651-2286d74a7ca8": {
    "closed_at": null,
@@ -3059,17 +3093,17 @@
    "url": "https://jobs.lever.co/zoox/7bf2a9b3-8aa5-4950-b8b8-14306ef1069f"
   },
   "7c0ef41e-d323-499a-b8a4-980c92b00425": {
-   "closed_at": "2026-12-17T10:34:05+00:00",
+   "closed_at": null,
    "department": "Robotaxi Operations",
    "evergreen": false,
    "first_seen": "2026-12-10T18:56:55+00:00",
-   "fp": "manager market operations @ san francisco, ca",
-   "location": "San Francisco, CA",
+   "fp": "manager market operations @ phoenix, az",
+   "location": "Phoenix, AZ",
    "posted_at": "2026-12-10T02:03:52+00:00",
    "posted_history": [
     "2026-12-10T02:03:52+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Manager, Market Operations",
    "url": "https://jobs.lever.co/zoox/7c0ef41e-d323-499a-b8a4-980c92b00425"
   },
@@ -3808,6 +3842,21 @@
    "title": "Senior Software Engineer, Build Infrastructure",
    "url": "https://jobs.lever.co/zoox/909ee174-0c55-4bcb-9891-48569bcd7651"
   },
+  "90a74197-43d9-4098-bc53-2f273d8481f5": {
+   "closed_at": null,
+   "department": "Robotaxi Operations",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "senior team lead readiness response @ san diego, ca",
+   "location": "San Diego, CA",
+   "posted_at": "2026-12-17T17:05:13+00:00",
+   "posted_history": [
+    "2026-12-17T17:05:13+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Team Lead, Readiness & Response (2nd Shift)",
+   "url": "https://jobs.lever.co/zoox/90a74197-43d9-4098-bc53-2f273d8481f5"
+  },
   "90ee9fbc-f0e4-4b47-a337-09493ecf4902": {
    "closed_at": "2026-11-10T11:47:05+00:00",
    "department": "Manufacturing Engineering",
@@ -4330,8 +4379,23 @@
     "2026-12-15T22:58:11+00:00"
    ],
    "reopened": 0,
-   "title": "Team Lead, Vehicle Operations (3rd Shift)",
+   "title": "Team Lead, Vehicle Operations (2nd Shift)",
    "url": "https://jobs.lever.co/zoox/a9d01083-406f-4517-8312-d1e6eb438f92"
+  },
+  "aa14b0e1-2089-4ce8-b711-c737b8e980f4": {
+   "closed_at": null,
+   "department": "Sensor Engineering",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "senior staff embedded software engineer @ foster city, ca",
+   "location": "Foster City, CA",
+   "posted_at": "2026-12-17T18:21:45+00:00",
+   "posted_history": [
+    "2026-12-17T18:21:45+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior/Staff Embedded Software Engineer",
+   "url": "https://jobs.lever.co/zoox/aa14b0e1-2089-4ce8-b711-c737b8e980f4"
   },
   "ac1e86dd-aaea-4e5e-a9bb-1b95909da846": {
    "closed_at": null,
@@ -4934,7 +4998,7 @@
    "url": "https://jobs.lever.co/zoox/cc43bf88-ed84-408f-a557-3d1c7263ddff"
   },
   "cc60a930-5343-4e56-8e13-b7bce71e9945": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "Software Platforms and Product",
    "evergreen": false,
    "first_seen": "2026-10-24T08:24:32+00:00",
@@ -5457,6 +5521,21 @@
    "reopened": 0,
    "title": "Software Engineer - Planner Frameworks Pipeline",
    "url": "https://jobs.lever.co/zoox/e725749e-88f7-48e0-8e4c-8a4a3289b905"
+  },
+  "e7752a49-0a9f-42e0-a657-78e1c8c455f0": {
+   "closed_at": null,
+   "department": "Manufacturing Operations",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "senior technical program manager manufacturing operations @ foster city, ca",
+   "location": "Foster City, CA",
+   "posted_at": "2026-12-17T21:38:13+00:00",
+   "posted_history": [
+    "2026-12-17T21:38:13+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Technical Program Manager, Manufacturing Operations",
+   "url": "https://jobs.lever.co/zoox/e7752a49-0a9f-42e0-a657-78e1c8c455f0"
   },
   "e8a190f0-7a89-4c11-a6a0-452ff6234749": {
    "closed_at": "2026-11-11T11:27:30+00:00",

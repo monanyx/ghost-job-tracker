@@ -235,6 +235,10 @@
   {
    "date": "2026-12-17",
    "open": 255
+  },
+  {
+   "date": "2026-12-18",
+   "open": 253
   }
  ],
  "jobs": {
@@ -359,7 +363,7 @@
    "url": "https://careers.roblox.com/jobs/7449585?gh_jid=7449585"
   },
   "7463674": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -389,7 +393,7 @@
    "url": "https://careers.roblox.com/jobs/7482015?gh_jid=7482015"
   },
   "7528249": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1094,7 +1098,7 @@
    "url": "https://careers.roblox.com/jobs/7944233?gh_jid=7944233"
   },
   "7947153": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1379,7 +1383,7 @@
    "url": "https://careers.roblox.com/jobs/8020695?gh_jid=8020695"
   },
   "8024627": {
-   "closed_at": "2026-11-21T11:47:59+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1389,7 +1393,7 @@
    "posted_history": [
     "2026-06-24T19:16:13+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Principal Software Engineer - Compute (Kubernetes)",
    "url": "https://careers.roblox.com/jobs/8024627?gh_jid=8024627"
   },
@@ -1694,7 +1698,7 @@
    "url": "https://careers.roblox.com/jobs/8047829?gh_jid=8047829"
   },
   "8047859": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2489,7 +2493,7 @@
    "url": "https://careers.roblox.com/jobs/8129408?gh_jid=8129408"
   },
   "8129410": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2669,7 +2673,7 @@
    "url": "https://careers.roblox.com/jobs/8148696?gh_jid=8148696"
   },
   "8148698": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3434,7 +3438,7 @@
    "url": "https://careers.roblox.com/jobs/8209010?gh_jid=8209010"
   },
   "8209048": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4694,7 +4698,7 @@
    "url": "https://careers.roblox.com/jobs/8282505?gh_jid=8282505"
   },
   "8282674": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-22T08:55:54+00:00",
@@ -5488,19 +5492,34 @@
    "title": "Senior Software Engineer, Engine Infrastructure",
    "url": "https://careers.roblox.com/jobs/8346849?gh_jid=8346849"
   },
+  "8347779": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "analytics data product intern @ san mateo, ca, united states",
+   "location": "San Mateo, CA, United States",
+   "posted_at": "2026-12-18T00:23:06+00:00",
+   "posted_history": [
+    "2026-12-18T00:23:06+00:00"
+   ],
+   "reopened": 0,
+   "title": "[2027] Analytics Data Product Intern",
+   "url": "https://careers.roblox.com/jobs/8347779?gh_jid=8347779"
+  },
   "8348625": {
-   "closed_at": "2026-12-10T18:56:55+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-07T10:41:11+00:00",
-   "fp": "senior privacy engineer @ san mateo, ca, united states",
+   "fp": "senior technical program manager privacy @ san mateo, ca, united states",
    "location": "San Mateo, CA, United States",
    "posted_at": "2026-11-06T17:37:28+00:00",
    "posted_history": [
     "2026-11-06T17:37:28+00:00"
    ],
-   "reopened": 0,
-   "title": "Senior Privacy Engineer",
+   "reopened": 1,
+   "title": "Senior Technical Program Manager: Privacy",
    "url": "https://careers.roblox.com/jobs/8348625?gh_jid=8348625"
   },
   "8350310": {
@@ -6508,6 +6527,21 @@
    "title": "Senior Network Engineer, Backbone/ Edge Network",
    "url": "https://careers.roblox.com/jobs/8440678?gh_jid=8440678"
   },
+  "8440680": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "senior network reliability engineer physical @ san mateo, ca, united states",
+   "location": "San Mateo, CA, United States",
+   "posted_at": "2026-12-17T23:17:45+00:00",
+   "posted_history": [
+    "2026-12-17T23:17:45+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Network Reliability Engineer - Physical",
+   "url": "https://careers.roblox.com/jobs/8440680?gh_jid=8440680"
+  },
   "8440682": {
    "closed_at": null,
    "department": "",
@@ -6522,6 +6556,21 @@
    "reopened": 0,
    "title": "Senior Software Engineer - Compute Cells RKS",
    "url": "https://careers.roblox.com/jobs/8440682?gh_jid=8440682"
+  },
+  "8440816": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "security software engineer technical lead threat vulnerability management @ san mateo, ca, united states",
+   "location": "San Mateo, CA, United States",
+   "posted_at": "2026-12-17T22:38:13+00:00",
+   "posted_history": [
+    "2026-12-17T22:38:13+00:00"
+   ],
+   "reopened": 0,
+   "title": "Security Software Engineer Technical Lead - Threat Vulnerability Management",
+   "url": "https://careers.roblox.com/jobs/8440816?gh_jid=8440816"
   },
   "8443420": {
    "closed_at": "2026-12-10T18:56:55+00:00",
@@ -6552,6 +6601,21 @@
    "reopened": 0,
    "title": "Senior Software Engineer, Matchmaking",
    "url": "https://careers.roblox.com/jobs/8443488?gh_jid=8443488"
+  },
+  "8443993": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "quality analyst @ gurugram, haryana, india",
+   "location": "Gurugram, Haryana, India",
+   "posted_at": "2026-12-18T07:14:04+00:00",
+   "posted_history": [
+    "2026-12-18T07:14:04+00:00"
+   ],
+   "reopened": 0,
+   "title": "Quality Analyst",
+   "url": "https://careers.roblox.com/jobs/8443993?gh_jid=8443993"
   },
   "8444252": {
    "closed_at": null,

@@ -235,6 +235,10 @@
   {
    "date": "2026-12-17",
    "open": 25
+  },
+  {
+   "date": "2026-12-18",
+   "open": 24
   }
  ],
  "jobs": {
@@ -1154,7 +1158,7 @@
    "url": "https://job-boards.greenhouse.io/discord/jobs/8933480002"
   },
   "8935135002": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-18T12:16:07+00:00",
@@ -1278,8 +1282,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-26T13:10:16+00:00",
-   "fp": "senior software engineer enterprise platform @ san francisco bay area or remote (west coast)",
-   "location": "San Francisco Bay Area or Remote (West Coast)",
+   "fp": "senior software engineer enterprise platform @ san francisco bay area",
+   "location": "San Francisco Bay Area",
    "posted_at": "2026-11-26T00:39:44+00:00",
    "posted_history": [
     "2026-11-26T00:39:44+00:00"

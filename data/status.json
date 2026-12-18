@@ -3,25 +3,25 @@
   "ats": "greenhouse",
   "board": "affirm",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Affirm",
   "ok": true,
-  "open": 218
+  "open": 215
  },
  "airbnb": {
   "ats": "greenhouse",
   "board": "airbnb",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Airbnb",
   "ok": true,
-  "open": 176
+  "open": 180
  },
  "airtable": {
   "ats": "greenhouse",
   "board": "airtable",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Airtable",
   "ok": true,
   "open": 11
@@ -30,25 +30,25 @@
   "ats": "greenhouse",
   "board": "anthropic",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Anthropic",
   "ok": true,
-  "open": 719
+  "open": 720
  },
  "asana": {
   "ats": "greenhouse",
   "board": "asana",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Asana",
   "ok": true,
-  "open": 119
+  "open": 116
  },
  "binance": {
   "ats": "lever",
   "board": "binance",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Binance",
   "ok": true,
   "open": 4
@@ -57,7 +57,7 @@
   "ats": "greenhouse",
   "board": "bitpanda",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Bitpanda",
   "ok": true,
   "open": 26
@@ -66,7 +66,7 @@
   "ats": "smartrecruiters",
   "board": "BoschGroup",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Bosch",
   "ok": true,
   "open": 3000
@@ -75,7 +75,7 @@
   "ats": "greenhouse",
   "board": "brex",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Brex",
   "ok": true,
   "open": 274
@@ -84,16 +84,16 @@
   "ats": "greenhouse",
   "board": "celonis",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Celonis",
   "ok": true,
-  "open": 252
+  "open": 251
  },
  "chime": {
   "ats": "greenhouse",
   "board": "chime",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Chime",
   "ok": true,
   "open": 77
@@ -102,43 +102,43 @@
   "ats": "greenhouse",
   "board": "cloudflare",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Cloudflare",
   "ok": true,
-  "open": 554
+  "open": 557
  },
  "cohere": {
   "ats": "ashby",
   "board": "cohere",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Cohere",
   "ok": true,
-  "open": 127
+  "open": 130
  },
  "coinbase": {
   "ats": "greenhouse",
   "board": "coinbase",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Coinbase",
   "ok": true,
-  "open": 225
+  "open": 223
  },
  "contentful": {
   "ats": "greenhouse",
   "board": "contentful",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Contentful",
   "ok": true,
-  "open": 45
+  "open": 44
  },
  "cursor": {
   "ats": "ashby",
   "board": "cursor",
   "error": "board not found (404)",
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Cursor",
   "ok": false,
   "open": 86
@@ -147,16 +147,16 @@
   "ats": "greenhouse",
   "board": "databricks",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Databricks",
   "ok": true,
-  "open": 771
+  "open": 751
  },
  "datadog": {
   "ats": "greenhouse",
   "board": "datadog",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Datadog",
   "ok": true,
   "open": 402
@@ -165,43 +165,43 @@
   "ats": "greenhouse",
   "board": "discord",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Discord",
   "ok": true,
-  "open": 25
+  "open": 24
  },
  "doordash": {
   "ats": "greenhouse",
   "board": "doordashusa",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "DoorDash",
   "ok": true,
-  "open": 398
+  "open": 405
  },
  "dropbox": {
   "ats": "greenhouse",
   "board": "dropbox",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Dropbox",
   "ok": true,
-  "open": 81
+  "open": 85
  },
  "duolingo": {
   "ats": "greenhouse",
   "board": "duolingo",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Duolingo",
   "ok": true,
-  "open": 60
+  "open": 61
  },
  "elastic": {
   "ats": "greenhouse",
   "board": "elastic",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Elastic",
   "ok": true,
   "open": 310
@@ -210,7 +210,7 @@
   "ats": "ashby",
   "board": "elevenlabs",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "ElevenLabs",
   "ok": true,
   "open": 90
@@ -219,34 +219,34 @@
   "ats": "greenhouse",
   "board": "epicgames",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Epic Games",
   "ok": true,
-  "open": 103
+  "open": 105
  },
  "figma": {
   "ats": "greenhouse",
   "board": "figma",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Figma",
   "ok": true,
-  "open": 155
+  "open": 156
  },
  "gitlab": {
   "ats": "greenhouse",
   "board": "gitlab",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "GitLab",
   "ok": true,
-  "open": 238
+  "open": 234
  },
  "gostudent": {
   "ats": "greenhouse",
   "board": "gostudent",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "GoStudent",
   "ok": true,
   "open": 22
@@ -255,34 +255,34 @@
   "ats": "greenhouse",
   "board": "gusto",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Gusto",
   "ok": true,
-  "open": 89
+  "open": 79
  },
  "harvey": {
   "ats": "ashby",
   "board": "harvey",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Harvey",
   "ok": true,
-  "open": 333
+  "open": 319
  },
  "hellofresh": {
   "ats": "greenhouse",
   "board": "hellofresh",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "HelloFresh",
   "ok": true,
-  "open": 342
+  "open": 343
  },
  "hokify": {
   "ats": "personio",
   "board": "hokify",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "hokify",
   "ok": true,
   "open": 1
@@ -291,16 +291,16 @@
   "ats": "greenhouse",
   "board": "instacart",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Instacart",
   "ok": true,
-  "open": 101
+  "open": 89
  },
  "linear": {
   "ats": "ashby",
   "board": "linear",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Linear",
   "ok": true,
   "open": 32
@@ -309,25 +309,25 @@
   "ats": "ashby",
   "board": "lovable",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Lovable",
   "ok": true,
-  "open": 79
+  "open": 78
  },
  "lyft": {
   "ats": "greenhouse",
   "board": "lyft",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Lyft",
   "ok": true,
-  "open": 144
+  "open": 148
  },
  "mcdonald-s": {
   "ats": "smartrecruiters",
   "board": "McDonaldsCorporation",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "McDonald's",
   "ok": true,
   "open": 3
@@ -336,16 +336,16 @@
   "ats": "greenhouse",
   "board": "mongodb",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "MongoDB",
   "ok": true,
-  "open": 449
+  "open": 450
  },
  "monzo": {
   "ats": "greenhouse",
   "board": "monzo",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Monzo",
   "ok": true,
   "open": 63
@@ -354,7 +354,7 @@
   "ats": "greenhouse",
   "board": "n26",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "N26",
   "ok": true,
   "open": 24
@@ -363,7 +363,7 @@
   "ats": "ashby",
   "board": "n8n",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "n8n",
   "ok": true,
   "open": 76
@@ -372,61 +372,61 @@
   "ats": "ashby",
   "board": "notion",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Notion",
   "ok": true,
-  "open": 171
+  "open": 172
  },
  "okta": {
   "ats": "greenhouse",
   "board": "okta",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Okta",
   "ok": true,
-  "open": 336
+  "open": 337
  },
  "openai": {
   "ats": "ashby",
   "board": "openai",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "OpenAI",
   "ok": true,
-  "open": 898
+  "open": 891
  },
  "palantir": {
   "ats": "lever",
   "board": "palantir",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Palantir",
   "ok": true,
-  "open": 312
+  "open": 314
  },
  "peloton": {
   "ats": "greenhouse",
   "board": "peloton",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Peloton",
   "ok": true,
-  "open": 47
+  "open": 50
  },
  "perplexity": {
   "ats": "ashby",
   "board": "perplexity",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Perplexity",
   "ok": true,
-  "open": 146
+  "open": 152
  },
  "pigment": {
   "ats": "lever",
   "board": "pigment",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Pigment",
   "ok": true,
   "open": 120
@@ -435,88 +435,88 @@
   "ats": "greenhouse",
   "board": "pinterest",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Pinterest",
   "ok": true,
-  "open": 132
+  "open": 131
  },
  "posthog": {
   "ats": "ashby",
   "board": "posthog",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "PostHog",
   "ok": true,
-  "open": 10
+  "open": 7
  },
  "prewave": {
   "ats": "personio",
   "board": "prewave",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Prewave",
   "ok": true,
-  "open": 8
+  "open": 7
  },
  "ramp": {
   "ats": "ashby",
   "board": "ramp",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Ramp",
   "ok": true,
-  "open": 185
+  "open": 183
  },
  "reddit": {
   "ats": "greenhouse",
   "board": "reddit",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Reddit",
   "ok": true,
-  "open": 180
+  "open": 175
  },
  "replit": {
   "ats": "ashby",
   "board": "replit",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Replit",
   "ok": true,
-  "open": 34
+  "open": 33
  },
  "riot-games": {
   "ats": "greenhouse",
   "board": "riotgames",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Riot Games",
   "ok": true,
-  "open": 187
+  "open": 191
  },
  "robinhood": {
   "ats": "greenhouse",
   "board": "robinhood",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Robinhood",
   "ok": true,
-  "open": 212
+  "open": 214
  },
  "roblox": {
   "ats": "greenhouse",
   "board": "roblox",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Roblox",
   "ok": true,
-  "open": 255
+  "open": 253
  },
  "runway": {
   "ats": "ashby",
   "board": "runway",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Runway",
   "ok": true,
   "open": 3
@@ -525,25 +525,25 @@
   "ats": "greenhouse",
   "board": "samsara",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Samsara",
   "ok": true,
-  "open": 301
+  "open": 310
  },
  "scale-ai": {
   "ats": "greenhouse",
   "board": "scaleai",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Scale AI",
   "ok": true,
-  "open": 162
+  "open": 153
  },
  "sentry": {
   "ats": "ashby",
   "board": "sentry",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Sentry",
   "ok": true,
   "open": 38
@@ -552,16 +552,16 @@
   "ats": "greenhouse",
   "board": "spacex",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "SpaceX",
   "ok": true,
-  "open": 3562
+  "open": 3578
  },
  "spotify": {
   "ats": "lever",
   "board": "spotify",
   "error": "board returned 0 ads (had 103) \u2014 skipped tonight",
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Spotify",
   "ok": false,
   "open": 103
@@ -570,25 +570,25 @@
   "ats": "greenhouse",
   "board": "squarespace",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Squarespace",
   "ok": true,
-  "open": 24
+  "open": 23
  },
  "stripe": {
   "ats": "greenhouse",
   "board": "stripe",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Stripe",
   "ok": true,
-  "open": 737
+  "open": 742
  },
  "supabase": {
   "ats": "ashby",
   "board": "supabase",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Supabase",
   "ok": true,
   "open": 81
@@ -597,34 +597,34 @@
   "ats": "greenhouse",
   "board": "toast",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Toast",
   "ok": true,
-  "open": 301
+  "open": 305
  },
  "twilio": {
   "ats": "greenhouse",
   "board": "twilio",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Twilio",
   "ok": true,
-  "open": 105
+  "open": 108
  },
  "twitch": {
   "ats": "greenhouse",
   "board": "twitch",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Twitch",
   "ok": true,
-  "open": 40
+  "open": 41
  },
  "typeform": {
   "ats": "greenhouse",
   "board": "typeform",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Typeform",
   "ok": true,
   "open": 6
@@ -633,16 +633,16 @@
   "ats": "smartrecruiters",
   "board": "Ubisoft2",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Ubisoft",
   "ok": true,
-  "open": 241
+  "open": 237
  },
  "vanta": {
   "ats": "ashby",
   "board": "vanta",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Vanta",
   "ok": true,
   "open": 40
@@ -651,45 +651,45 @@
   "ats": "greenhouse",
   "board": "vercel",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Vercel",
   "ok": true,
-  "open": 78
+  "open": 83
  },
  "waymo": {
   "ats": "greenhouse",
   "board": "waymo",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Waymo",
   "ok": true,
-  "open": 323
+  "open": 321
  },
  "wolt": {
   "ats": "greenhouse",
   "board": "wolt",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Wolt",
   "ok": true,
-  "open": 202
+  "open": 197
  },
  "zapier": {
   "ats": "ashby",
   "board": "zapier",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Zapier",
   "ok": true,
-  "open": 3
+  "open": 2
  },
  "zoox": {
   "ats": "lever",
   "board": "zoox",
   "error": null,
-  "last_checked": "2026-12-17T10:34:05+00:00",
+  "last_checked": "2026-12-18T10:03:11+00:00",
   "name": "Zoox",
   "ok": true,
-  "open": 270
+  "open": 274
  }
 }

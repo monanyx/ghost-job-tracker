@@ -235,6 +235,10 @@
   {
    "date": "2026-12-17",
    "open": 218
+  },
+  {
+   "date": "2026-12-18",
+   "open": 215
   }
  ],
  "jobs": {
@@ -1023,14 +1027,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "senior software engineer backend @ remote us",
+   "fp": "senior software engineer @ remote us",
    "location": "Remote US",
    "posted_at": "2026-07-24T13:31:47+00:00",
    "posted_history": [
     "2026-07-24T13:31:47+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Software Engineer, Backend (PBA - Growth)",
+   "title": "Senior Software Engineer",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/7808384003"
   },
   "7808386003": {
@@ -1038,14 +1042,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "senior software engineer backend @ remote canada",
+   "fp": "senior software engineer @ remote canada",
    "location": "Remote Canada",
    "posted_at": "2026-07-24T13:31:48+00:00",
    "posted_history": [
     "2026-07-24T13:31:48+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Software Engineer, Backend (PBA - Growth)",
+   "title": "Senior Software Engineer",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/7808386003"
   },
   "7808667003": {
@@ -1649,33 +1653,33 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/7832326003"
   },
   "7833950003": {
-   "closed_at": "2026-10-31T09:57:28+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "staff software engineer @ remote us",
+   "fp": "staff software engineer backend @ remote us",
    "location": "Remote US",
    "posted_at": "2026-08-10T22:39:50+00:00",
    "posted_history": [
     "2026-08-10T22:39:50+00:00"
    ],
-   "reopened": 0,
-   "title": "Staff Software Engineer",
+   "reopened": 1,
+   "title": "Staff Software Engineer, Backend (Online Storage)",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/7833950003"
   },
   "7833952003": {
-   "closed_at": "2026-10-31T09:57:28+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "staff software engineer @ remote canada",
+   "fp": "staff software engineer backend @ remote canada",
    "location": "Remote Canada",
    "posted_at": "2026-08-10T22:39:50+00:00",
    "posted_history": [
     "2026-08-10T22:39:50+00:00"
    ],
-   "reopened": 0,
-   "title": "Staff Software Engineer",
+   "reopened": 1,
+   "title": "Staff Software Engineer, Backend (Online Storage)",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/7833952003"
   },
   "7849657003": {
@@ -2834,7 +2838,7 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8006331003"
   },
   "8006357003": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2849,7 +2853,7 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8006357003"
   },
   "8006359003": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2894,7 +2898,7 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8008483003"
   },
   "8008645003": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3284,7 +3288,7 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8012095003"
   },
   "8012129003": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3464,7 +3468,7 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8016835003"
   },
   "8016866003": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3479,7 +3483,7 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8016866003"
   },
   "8016868003": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4199,7 +4203,7 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8040790003"
   },
   "8040794003": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-27T09:20:56+00:00",
@@ -4559,7 +4563,7 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8045395003"
   },
   "8048119003": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-31T09:57:28+00:00",
@@ -4574,7 +4578,7 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8048119003"
   },
   "8048121003": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-31T09:57:28+00:00",
@@ -4664,7 +4668,7 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8098803003"
   },
   "8161169003": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-10T11:47:05+00:00",
@@ -6133,6 +6137,36 @@
    "title": "Staff Machine Learning Engineer (Credit International ML)",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8231491003"
   },
+  "8232056003": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "staff technical account manager @ remote us",
+   "location": "Remote US",
+   "posted_at": "2026-12-17T14:59:21+00:00",
+   "posted_history": [
+    "2026-12-17T14:59:21+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Technical Account Manager",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8232056003"
+  },
+  "8232058003": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "staff technical account manager @ remote canada",
+   "location": "Remote Canada",
+   "posted_at": "2026-12-17T14:59:23+00:00",
+   "posted_history": [
+    "2026-12-17T14:59:23+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Technical Account Manager",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8232058003"
+  },
   "8233107003": {
    "closed_at": null,
    "department": "",
@@ -6162,6 +6196,36 @@
    "reopened": 0,
    "title": "Small Business Account Executive II",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8233602003"
+  },
+  "8233606003": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "revenue operations lead @ remote us",
+   "location": "Remote US",
+   "posted_at": "2026-12-17T18:04:29+00:00",
+   "posted_history": [
+    "2026-12-17T18:04:29+00:00"
+   ],
+   "reopened": 0,
+   "title": "Revenue Operations Lead (Compensation)",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8233606003"
+  },
+  "8233608003": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "revenue operations lead @ remote canada",
+   "location": "Remote Canada",
+   "posted_at": "2026-12-17T18:04:44+00:00",
+   "posted_history": [
+    "2026-12-17T18:04:44+00:00"
+   ],
+   "reopened": 0,
+   "title": "Revenue Operations Lead (Compensation)",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8233608003"
   },
   "8234567003": {
    "closed_at": "2026-12-15T23:50:08+00:00",
@@ -6207,6 +6271,21 @@
    "reopened": 0,
    "title": "Senior Manager, Programs - Global Expansion and New Initiatives",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8235893003"
+  },
+  "8238129003": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "senior director revenue enablement @ remote us",
+   "location": "Remote US",
+   "posted_at": "2026-12-17T23:12:27+00:00",
+   "posted_history": [
+    "2026-12-17T23:12:27+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Director, Revenue Enablement",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8238129003"
   }
  }
 }

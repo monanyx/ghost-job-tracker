@@ -235,6 +235,10 @@
   {
    "date": "2026-12-17",
    "open": 24
+  },
+  {
+   "date": "2026-12-18",
+   "open": 23
   }
  ],
  "jobs": {
@@ -314,7 +318,7 @@
    "url": "http://www.squarespace.com/about/careers?gh_jid=7962046"
   },
   "8013777": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -824,7 +828,7 @@
    "url": "http://www.squarespace.com/about/careers?gh_jid=8402025"
   },
   "8406769": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-21T11:47:59+00:00",
@@ -972,6 +976,21 @@
    "reopened": 0,
    "title": "Staff Software Engineer, Backend (Communications Platform)",
    "url": "http://www.squarespace.com/about/careers?gh_jid=8494016"
+  },
+  "8498112": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "executive assistant engineering product @ new york city",
+   "location": "New York City",
+   "posted_at": "2026-12-17T14:21:20+00:00",
+   "posted_history": [
+    "2026-12-17T14:21:20+00:00"
+   ],
+   "reopened": 0,
+   "title": "Executive Assistant, Engineering & Product",
+   "url": "http://www.squarespace.com/about/careers?gh_jid=8498112"
   }
  }
 }

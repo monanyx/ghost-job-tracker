@@ -235,6 +235,10 @@
   {
    "date": "2026-12-17",
    "open": 63
+  },
+  {
+   "date": "2026-12-18",
+   "open": 63
   }
  ],
  "jobs": {
@@ -618,14 +622,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-22T08:55:54+00:00",
-   "fp": "senior product marketing manager @ cardiff, london or remote (uk)",
+   "fp": "product marketing lead @ cardiff, london or remote (uk)",
    "location": "Cardiff, London or Remote (UK)",
    "posted_at": "2026-05-29T15:19:46+00:00",
    "posted_history": [
     "2026-05-29T15:19:46+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Product Marketing Manager",
+   "title": "Product Marketing Lead",
    "url": "https://job-boards.greenhouse.io/monzo/jobs/7966820"
   },
   "7991227": {
@@ -779,7 +783,7 @@
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8071017"
   },
   "8083280": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1109,7 +1113,7 @@
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8185694"
   },
   "8188282": {
-   "closed_at": "2026-12-11T20:08:02+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-16T12:03:27+00:00",
@@ -1119,7 +1123,7 @@
    "posted_history": [
     "2026-11-16T09:36:46+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Global Director of Sales",
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8188282"
   },
@@ -1229,7 +1233,7 @@
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8213285"
   },
   "8222576": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1934,7 +1938,7 @@
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8355433"
   },
   "8355488": {
-   "closed_at": "2026-11-19T12:10:18+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-10T11:47:05+00:00",
@@ -1944,7 +1948,7 @@
    "posted_history": [
     "2026-11-09T14:57:25+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Partner Risk Delivery Lead",
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8355488"
   },
@@ -2069,7 +2073,7 @@
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8365302"
   },
   "8365388": {
-   "closed_at": "2026-12-14T20:01:51+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-10T11:47:05+00:00",
@@ -2079,8 +2083,8 @@
    "posted_history": [
     "2026-11-09T18:32:44+00:00"
    ],
-   "reopened": 1,
-   "title": "Senior Manager, Supplier Performance (Vulnerable Customers)",
+   "reopened": 2,
+   "title": "Senior Manager, Supplier Performance",
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8365388"
   },
   "8367351": {
@@ -2339,7 +2343,7 @@
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8411167"
   },
   "8411444": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-24T14:17:17+00:00",
@@ -2382,6 +2386,21 @@
    "reopened": 0,
    "title": "Social Content Manager",
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8414122"
+  },
+  "8416864": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "director of savings @ london",
+   "location": "London",
+   "posted_at": "2026-12-17T16:02:41+00:00",
+   "posted_history": [
+    "2026-12-17T16:02:41+00:00"
+   ],
+   "reopened": 0,
+   "title": "Director of Savings",
+   "url": "https://job-boards.greenhouse.io/monzo/jobs/8416864"
   },
   "8419136": {
    "closed_at": null,
@@ -2444,7 +2463,7 @@
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8437963"
   },
   "8438006": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-03T03:08:35+00:00",
@@ -2459,7 +2478,7 @@
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8438006"
   },
   "8438007": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-03T03:08:35+00:00",
@@ -2637,6 +2656,21 @@
    "reopened": 0,
    "title": "Financial Planning and Analysis (FP&A) Analyst",
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8485168"
+  },
+  "8487400": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "credit data commercial specialist @ cardiff, london or remote (uk)",
+   "location": "Cardiff, London or Remote (UK)",
+   "posted_at": "2026-12-17T13:48:17+00:00",
+   "posted_history": [
+    "2026-12-17T13:48:17+00:00"
+   ],
+   "reopened": 0,
+   "title": "Credit Data Commercial Specialist",
+   "url": "https://job-boards.greenhouse.io/monzo/jobs/8487400"
   },
   "8488070": {
    "closed_at": null,

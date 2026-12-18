@@ -235,6 +235,10 @@
   {
    "date": "2026-12-17",
    "open": 144
+  },
+  {
+   "date": "2026-12-18",
+   "open": 148
   }
  ],
  "jobs": {
@@ -269,7 +273,7 @@
    "url": "https://app.careerpuck.com/job-board/lyft/job/8421525002?gh_jid=8421525002"
   },
   "8430552002": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5067,6 +5071,81 @@
    "reopened": 0,
    "title": "Data Scientist, Algorithms - Integrity & Identity",
    "url": "https://app.careerpuck.com/job-board/lyft/job/8986952002?gh_jid=8986952002"
+  },
+  "8988738002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "staff data scientist rider experience @ san francisco, ca",
+   "location": "San Francisco, CA",
+   "posted_at": "2026-12-17T20:07:37+00:00",
+   "posted_history": [
+    "2026-12-17T20:07:37+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Data Scientist, Rider Experience",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8988738002?gh_jid=8988738002"
+  },
+  "8989165002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "staff data scientist rider experience @ new york, ny",
+   "location": "New York, NY",
+   "posted_at": "2026-12-17T20:07:39+00:00",
+   "posted_history": [
+    "2026-12-17T20:07:39+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Data Scientist, Rider Experience",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8989165002?gh_jid=8989165002"
+  },
+  "8989741002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "executive business partner @ new york, ny",
+   "location": "New York, NY",
+   "posted_at": "2026-12-17T22:05:40+00:00",
+   "posted_history": [
+    "2026-12-17T22:05:40+00:00"
+   ],
+   "reopened": 0,
+   "title": "Executive Business Partner",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8989741002?gh_jid=8989741002"
+  },
+  "8989760002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "claims partner manager @ u.s. anywhere",
+   "location": "U.S. Anywhere",
+   "posted_at": "2026-12-17T14:47:01+00:00",
+   "posted_history": [
+    "2026-12-17T14:47:01+00:00"
+   ],
+   "reopened": 0,
+   "title": "Claims Partner Manager",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8989760002?gh_jid=8989760002"
+  },
+  "8989764002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "customs compliance manager @ new york, ny",
+   "location": "New York, NY",
+   "posted_at": "2026-12-17T23:42:58+00:00",
+   "posted_history": [
+    "2026-12-17T23:42:58+00:00"
+   ],
+   "reopened": 0,
+   "title": "Customs Compliance Manager",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8989764002?gh_jid=8989764002"
   }
  }
 }

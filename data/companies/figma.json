@@ -235,6 +235,10 @@
   {
    "date": "2026-12-17",
    "open": 155
+  },
+  {
+   "date": "2026-12-18",
+   "open": 156
   }
  ],
  "jobs": {
@@ -1964,7 +1968,7 @@
    "url": "https://boards.greenhouse.io/figma/jobs/6189444004?gh_jid=6189444004"
   },
   "6191697004": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2969,7 +2973,7 @@
    "url": "https://boards.greenhouse.io/figma/jobs/6239628004?gh_jid=6239628004"
   },
   "6239959004": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-07T10:41:11+00:00",
@@ -3673,6 +3677,21 @@
    "title": "L&D & Onboarding Partner",
    "url": "https://boards.greenhouse.io/figma/jobs/6281313004?gh_jid=6281313004"
   },
+  "6281440004": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "growth marketing manager @ san francisco, ca • new york, ny • united states",
+   "location": "San Francisco, CA • New York, NY • United States",
+   "posted_at": "2026-12-17T15:30:35+00:00",
+   "posted_history": [
+    "2026-12-17T15:30:35+00:00"
+   ],
+   "reopened": 0,
+   "title": "Growth Marketing Manager",
+   "url": "https://boards.greenhouse.io/figma/jobs/6281440004?gh_jid=6281440004"
+  },
   "6281612004": {
    "closed_at": "2026-12-15T23:50:08+00:00",
    "department": "",
@@ -3927,6 +3946,36 @@
    "reopened": 0,
    "title": "Manager, Sales - Figma Weave (New York, United States)",
    "url": "https://boards.greenhouse.io/figma/jobs/6291572004?gh_jid=6291572004"
+  },
+  "6293029004": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "international communications manager @ london, england",
+   "location": "London, England",
+   "posted_at": "2026-12-17T15:31:03+00:00",
+   "posted_history": [
+    "2026-12-17T15:31:03+00:00"
+   ],
+   "reopened": 0,
+   "title": "International Communications Manager (London, United Kingdom)",
+   "url": "https://boards.greenhouse.io/figma/jobs/6293029004?gh_jid=6293029004"
+  },
+  "6295398004": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "sales operations manager @ london, england",
+   "location": "London, England",
+   "posted_at": "2026-12-18T09:57:33+00:00",
+   "posted_history": [
+    "2026-12-18T09:57:33+00:00"
+   ],
+   "reopened": 0,
+   "title": "Sales Operations Manager (London, United Kingdom)",
+   "url": "https://boards.greenhouse.io/figma/jobs/6295398004?gh_jid=6295398004"
   }
  }
 }

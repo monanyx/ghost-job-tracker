@@ -235,11 +235,15 @@
   {
    "date": "2026-12-17",
    "open": 10
+  },
+  {
+   "date": "2026-12-18",
+   "open": 7
   }
  ],
  "jobs": {
   "0be1b52c-2401-4ae2-b7fc-5d018c1ff96f": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "Sales & Customer Success",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -287,7 +291,7 @@
    "url": "https://jobs.ashbyhq.com/PostHog/20ab9628-20ff-4ae3-bd6a-46ae7e9dc6b8"
   },
   "2a78f2f8-4fd3-413b-9c7d-55db568e68c1": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "Finance",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -348,7 +352,7 @@
    "url": "https://jobs.ashbyhq.com/posthog/43dbf072-0fc1-48c9-8c1e-7416db7d4a14"
   },
   "4a8a1ee5-aa45-447e-a438-919b4577f14d": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "Marketing",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",

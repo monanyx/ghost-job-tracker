@@ -235,6 +235,10 @@
   {
    "date": "2026-12-17",
    "open": 105
+  },
+  {
+   "date": "2026-12-18",
+   "open": 108
   }
  ],
  "jobs": {
@@ -2039,7 +2043,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8247112"
   },
   "8247182": {
-   "closed_at": "2026-12-15T23:50:08+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2049,7 +2053,7 @@
    "posted_history": [
     "2026-10-13T19:12:15+00:00"
    ],
-   "reopened": 3,
+   "reopened": 4,
    "title": "Software Engineer (L2) Messaging Channels Team",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8247182"
   },
@@ -2848,6 +2852,21 @@
    "title": "Compliance Operations Specialist",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8312421"
   },
+  "8316004": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "staff product designer @ remote - us",
+   "location": "Remote - US",
+   "posted_at": "2026-12-17T17:27:53+00:00",
+   "posted_history": [
+    "2026-12-17T17:27:53+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Product Designer",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8316004"
+  },
   "8316035": {
    "closed_at": null,
    "department": "",
@@ -3209,7 +3228,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8350197"
   },
   "8350289": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-05T11:30:12+00:00",
@@ -4737,6 +4756,36 @@
    "reopened": 0,
    "title": "Forward Deployed Engineer",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8494645"
+  },
+  "8494787": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "senior program manager disaster recovery @ remote - us",
+   "location": "Remote - US",
+   "posted_at": "2026-12-17T21:46:35+00:00",
+   "posted_history": [
+    "2026-12-17T21:46:35+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Program Manager - Disaster Recovery",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8494787"
+  },
+  "8499302": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "principal product manager @ remote - colombia",
+   "location": "Remote - Colombia",
+   "posted_at": "2026-12-17T22:51:49+00:00",
+   "posted_history": [
+    "2026-12-17T22:51:49+00:00"
+   ],
+   "reopened": 0,
+   "title": "Principal Product Manager",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8499302"
   }
  }
 }

@@ -235,6 +235,10 @@
   {
    "date": "2026-12-17",
    "open": 185
+  },
+  {
+   "date": "2026-12-18",
+   "open": 183
   }
  ],
  "jobs": {
@@ -857,7 +861,7 @@
    "url": "https://jobs.ashbyhq.com/ramp/314d4881-e8f2-4e61-a102-3469f9566759"
   },
   "318e7138-151e-4ed2-8b85-a017d234ef12": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "Sales",
    "evergreen": false,
    "first_seen": "2026-11-01T10:48:55+00:00",
@@ -1069,7 +1073,7 @@
    "url": "https://jobs.ashbyhq.com/ramp/40f43993-21e8-4db1-a9f4-7a3e6098a9ba"
   },
   "415997bf-a1c2-472d-ad54-04bd0d95259b": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "Engineering",
    "evergreen": false,
    "first_seen": "2026-11-13T11:35:01+00:00",
@@ -1219,7 +1223,7 @@
    "url": "https://jobs.ashbyhq.com/ramp/4745807e-82f4-4b1a-857c-dc8dadc73076"
   },
   "47a75895-24af-49b7-9858-1be0ec0e7c71": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "Engineering",
    "evergreen": false,
    "first_seen": "2026-10-21T08:53:29+00:00",
@@ -1608,6 +1612,21 @@
    "reopened": 0,
    "title": "Manager, Account Executive | Mid-Market",
    "url": "https://jobs.ashbyhq.com/ramp/60ed4fac-3833-4495-9b0f-75e6dfe4b36c"
+  },
+  "611472be-800f-4c85-907d-d864d515fbe2": {
+   "closed_at": null,
+   "department": "Finance",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "bank controller @ new york, ny (hq)",
+   "location": "New York, NY (HQ)",
+   "posted_at": "2026-12-17T18:48:31+00:00",
+   "posted_history": [
+    "2026-12-17T18:48:31+00:00"
+   ],
+   "reopened": 0,
+   "title": "Bank Controller",
+   "url": "https://jobs.ashbyhq.com/ramp/611472be-800f-4c85-907d-d864d515fbe2"
   },
   "623abf6f-84c6-49d2-8276-385c1ffec097": {
    "closed_at": null,
@@ -2125,8 +2144,8 @@
    "department": "Finance",
    "evergreen": false,
    "first_seen": "2026-12-14T20:01:51+00:00",
-   "fp": "senior revenue accountant @ new york, ny (hq)",
-   "location": "New York, NY (HQ)",
+   "fp": "senior revenue accountant @ san francisco, ca",
+   "location": "San Francisco, CA",
    "posted_at": "2026-12-14T13:58:41+00:00",
    "posted_history": [
     "2026-12-14T13:58:41+00:00"
@@ -3023,7 +3042,7 @@
    "url": "https://jobs.ashbyhq.com/ramp/af262319-1c4f-4a36-93bd-ef260cb02aed"
   },
   "afe866c3-3725-4416-9e5f-530ed89b295d": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "Sales",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3719,6 +3738,21 @@
    "reopened": 0,
    "title": "Travel Operations Lead",
    "url": "https://jobs.ashbyhq.com/ramp/dba53e68-4c96-449d-af4d-27dc475b814c"
+  },
+  "ddceca80-3bf8-42c0-84ca-39d5ad09f736": {
+   "closed_at": null,
+   "department": "Business Development",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "country launcher @ london, uk",
+   "location": "London, UK",
+   "posted_at": "2026-12-17T21:19:36+00:00",
+   "posted_history": [
+    "2026-12-17T21:19:36+00:00"
+   ],
+   "reopened": 0,
+   "title": "Country Launcher",
+   "url": "https://jobs.ashbyhq.com/ramp/ddceca80-3bf8-42c0-84ca-39d5ad09f736"
   },
   "deca582c-a1d0-4705-9975-60aed81ba89f": {
    "closed_at": "2026-10-23T08:50:35+00:00",

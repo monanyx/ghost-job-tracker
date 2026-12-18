@@ -235,6 +235,10 @@
   {
    "date": "2026-12-17",
    "open": 737
+  },
+  {
+   "date": "2026-12-18",
+   "open": 742
   }
  ],
  "jobs": {
@@ -494,7 +498,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=6717520"
   },
   "7120766": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1694,7 +1698,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=7774312"
   },
   "7776179": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2654,7 +2658,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=7982720"
   },
   "7983076": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -7574,7 +7578,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8176726"
   },
   "8176728": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -8444,17 +8448,17 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8191704"
   },
   "8191706": {
-   "closed_at": "2026-12-10T18:56:55+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "sales manager startups hunter @ chicago",
-   "location": "Chicago",
+   "fp": "sales manager startups hunter @ san francisco",
+   "location": "San Francisco",
    "posted_at": "2026-09-17T18:04:16+00:00",
    "posted_history": [
     "2026-09-17T18:04:16+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Sales Manager, Startups - Hunter",
    "url": "https://stripe.com/jobs/search?gh_jid=8191706"
   },
@@ -9044,7 +9048,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8202299"
   },
   "8202831": {
-   "closed_at": "2026-12-17T10:34:05+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -9054,7 +9058,7 @@
    "posted_history": [
     "2026-09-15T11:05:28+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Benefits Program Manager, EMEA",
    "url": "https://stripe.com/jobs/search?gh_jid=8202831"
   },
@@ -11144,7 +11148,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8241333"
   },
   "8241345": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -12599,7 +12603,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8275556"
   },
   "8275558": {
-   "closed_at": "2026-12-11T20:08:02+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-29T10:25:29+00:00",
@@ -12609,7 +12613,7 @@
    "posted_history": [
     "2026-10-28T14:28:34+00:00"
    ],
-   "reopened": 3,
+   "reopened": 4,
    "title": "Customer Support Specialist, Clerky",
    "url": "https://stripe.com/jobs/search?gh_jid=8275558"
   },
@@ -13019,7 +13023,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8287486"
   },
   "8287910": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-21T11:47:59+00:00",
@@ -13169,7 +13173,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8288561"
   },
   "8288876": {
-   "closed_at": null,
+   "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -14233,6 +14237,21 @@
    "title": "Head of Southern Europe, SMB & Commercial",
    "url": "https://stripe.com/jobs/search?gh_jid=8325023"
   },
+  "8325189": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "finance strategy analyst rotational program @ san francisco",
+   "location": "San Francisco",
+   "posted_at": "2026-12-17T18:01:53+00:00",
+   "posted_history": [
+    "2026-12-17T18:01:53+00:00"
+   ],
+   "reopened": 0,
+   "title": "Finance & Strategy Analyst Rotational Program",
+   "url": "https://stripe.com/jobs/search?gh_jid=8325189"
+  },
   "8325807": {
    "closed_at": null,
    "department": "",
@@ -14823,8 +14842,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-30T10:28:19+00:00",
-   "fp": "strategic account executive existing business @ poland or romania",
-   "location": "Poland OR Romania",
+   "fp": "strategic account executive existing business @ poland or romania or dublin",
+   "location": "Poland OR Romania OR Dublin",
    "posted_at": "2026-10-29T14:16:01+00:00",
    "posted_history": [
     "2026-10-29T14:16:01+00:00"
@@ -16829,7 +16848,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8392755"
   },
   "8393107": {
-   "closed_at": "2026-12-01T21:57:44+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-17T12:29:08+00:00",
@@ -16839,7 +16858,7 @@
    "posted_history": [
     "2026-11-16T15:33:12+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Engineering Manager, Collaboration Engineering",
    "url": "https://stripe.com/jobs/search?gh_jid=8393107"
   },
@@ -18303,14 +18322,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-08T14:54:53+00:00",
-   "fp": "security grc analyst bbsa @ luxembourg",
+   "fp": "security grc program manager @ luxembourg",
    "location": "Luxembourg",
    "posted_at": "2026-12-07T21:01:17+00:00",
    "posted_history": [
     "2026-12-07T21:01:17+00:00"
    ],
    "reopened": 1,
-   "title": "Security GRC Analyst, BBSA",
+   "title": "Security GRC, Program Manager",
    "url": "https://stripe.com/jobs/search?gh_jid=8443028"
   },
   "8443759": {
@@ -18708,8 +18727,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-15T23:50:08+00:00",
-   "fp": "commercial counsel @ singapore , dublin , australia , tokyo",
-   "location": "Singapore , Dublin , Australia , Tokyo",
+   "fp": "commercial counsel @ singapore , australia , tokyo",
+   "location": "Singapore , Australia , Tokyo",
    "posted_at": "2026-12-15T08:27:32+00:00",
    "posted_history": [
     "2026-12-15T08:27:32+00:00"
@@ -18943,6 +18962,21 @@
    "title": "Engineering Manager, Dashboard Agentic Experiences",
    "url": "https://stripe.com/jobs/search?gh_jid=8477558"
   },
+  "8477560": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "solutions architect canada @ toronto, canada",
+   "location": "Toronto, Canada",
+   "posted_at": "2026-12-17T21:21:02+00:00",
+   "posted_history": [
+    "2026-12-17T21:21:02+00:00"
+   ],
+   "reopened": 0,
+   "title": "Solutions Architect, Canada",
+   "url": "https://stripe.com/jobs/search?gh_jid=8477560"
+  },
   "8477562": {
    "closed_at": null,
    "department": "",
@@ -18957,6 +18991,21 @@
    "reopened": 0,
    "title": "Solutions Architect, Canada",
    "url": "https://stripe.com/jobs/search?gh_jid=8477562"
+  },
+  "8477960": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "implementation specialist gtm accelerate @ dublin",
+   "location": "Dublin",
+   "posted_at": "2026-12-17T11:46:30+00:00",
+   "posted_history": [
+    "2026-12-17T11:46:30+00:00"
+   ],
+   "reopened": 0,
+   "title": "Implementation Specialist, GTM Accelerate (French Speaking)",
+   "url": "https://stripe.com/jobs/search?gh_jid=8477960"
   },
   "8477964": {
    "closed_at": null,
@@ -19033,6 +19082,36 @@
    "title": "International People Risk & Compliance Lead",
    "url": "https://stripe.com/jobs/search?gh_jid=8485426"
   },
+  "8485545": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "product designer revenue @ united states",
+   "location": "United States",
+   "posted_at": "2026-12-17T19:28:24+00:00",
+   "posted_history": [
+    "2026-12-17T19:28:24+00:00"
+   ],
+   "reopened": 0,
+   "title": "Product Designer, Revenue",
+   "url": "https://stripe.com/jobs/search?gh_jid=8485545"
+  },
+  "8486347": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "program manager deal operations @ dublin",
+   "location": "Dublin",
+   "posted_at": "2026-12-17T16:34:51+00:00",
+   "posted_history": [
+    "2026-12-17T16:34:51+00:00"
+   ],
+   "reopened": 0,
+   "title": "Program Manager, Deal Operations",
+   "url": "https://stripe.com/jobs/search?gh_jid=8486347"
+  },
   "8486680": {
    "closed_at": null,
    "department": "",
@@ -19092,6 +19171,51 @@
    "reopened": 0,
    "title": "GTM Business Operations, Manager",
    "url": "https://stripe.com/jobs/search?gh_jid=8486956"
+  },
+  "8488861": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "staff program manager security business enablement @ us - national",
+   "location": "US - National",
+   "posted_at": "2026-12-17T13:02:26+00:00",
+   "posted_history": [
+    "2026-12-17T13:02:26+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Program Manager, Security Business Enablement",
+   "url": "https://stripe.com/jobs/search?gh_jid=8488861"
+  },
+  "8496305": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "finance strategy intern @ san francisco, new york",
+   "location": "San Francisco, New York",
+   "posted_at": "2026-12-17T18:01:49+00:00",
+   "posted_history": [
+    "2026-12-17T18:01:49+00:00"
+   ],
+   "reopened": 0,
+   "title": "Finance & Strategy Intern",
+   "url": "https://stripe.com/jobs/search?gh_jid=8496305"
+  },
+  "8499408": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-18T10:03:11+00:00",
+   "fp": "ai transformation lead marketing @ seattle, san francisco, new york, chicago, atlanta, remote in the us, canada",
+   "location": "Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada",
+   "posted_at": "2026-12-17T19:58:09+00:00",
+   "posted_history": [
+    "2026-12-17T19:58:09+00:00"
+   ],
+   "reopened": 0,
+   "title": "AI Transformation Lead, Marketing",
+   "url": "https://stripe.com/jobs/search?gh_jid=8499408"
   }
  }
 }
