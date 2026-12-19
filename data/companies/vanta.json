@@ -239,6 +239,10 @@
   {
    "date": "2026-12-18",
    "open": 40
+  },
+  {
+   "date": "2026-12-19",
+   "open": 37
   }
  ],
  "jobs": {
@@ -453,7 +457,7 @@
    "url": "https://jobs.ashbyhq.com/vanta/102dbbdc-882a-4bcf-bf69-ec9fe9351a29"
   },
   "112c82ea-5825-4121-a43f-5e1902bec35c": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "Software Engineering",
    "evergreen": false,
    "first_seen": "2026-10-27T09:20:56+00:00",
@@ -1507,7 +1511,7 @@
    "url": "https://jobs.ashbyhq.com/vanta/bbaea4cf-1439-4996-b7b1-c10425413c3f"
   },
   "bcdcc8fc-a277-43c3-98f5-2b0e536f28b2": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "Software Engineering",
    "evergreen": false,
    "first_seen": "2026-10-27T09:20:56+00:00",
@@ -1582,7 +1586,7 @@
    "url": "https://jobs.ashbyhq.com/vanta/c3b74285-982c-4648-bb79-d62c5b0adaf4"
   },
   "c4652ceb-a50d-4dad-ab08-a386617a53f5": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "Revenue",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",

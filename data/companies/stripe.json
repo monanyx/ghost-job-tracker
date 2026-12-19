@@ -239,6 +239,10 @@
   {
    "date": "2026-12-18",
    "open": 742
+  },
+  {
+   "date": "2026-12-19",
+   "open": 741
   }
  ],
  "jobs": {
@@ -258,7 +262,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=5416444"
   },
   "5423044": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-14T20:01:51+00:00",
@@ -378,7 +382,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=6348471"
   },
   "6447175": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-21T08:53:29+00:00",
@@ -453,7 +457,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=6570253"
   },
   "6570259": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-04T11:35:04+00:00",
@@ -1008,7 +1012,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=7517535"
   },
   "7523947": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1338,7 +1342,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=7644950"
   },
   "7650177": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1623,7 +1627,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=7746721"
   },
   "7747640": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4472,8 +4476,23 @@
    "title": "Engagement Manager, Professional Services (SEA/GCN)",
    "url": "https://stripe.com/jobs/search?gh_jid=8102337"
   },
-  "8103750": {
+  "8102597": {
    "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "operations associate financial crimes edd pep @ bangalore",
+   "location": "Bangalore ",
+   "posted_at": "2026-08-26T09:59:47+00:00",
+   "posted_history": [
+    "2026-08-26T09:59:47+00:00"
+   ],
+   "reopened": 0,
+   "title": "Operations Associate, Financial Crimes EDD/PEP",
+   "url": "https://stripe.com/jobs/search?gh_jid=8102597"
+  },
+  "8103750": {
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -7683,7 +7702,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8177860"
   },
   "8178563": {
-   "closed_at": "2026-12-10T18:56:55+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -7693,7 +7712,7 @@
    "posted_history": [
     "2026-09-09T17:35:24+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Risk Partnerships Manager, Banking",
    "url": "https://stripe.com/jobs/search?gh_jid=8178563"
   },
@@ -10143,7 +10162,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8224617"
   },
   "8224620": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -11373,7 +11392,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8247120"
   },
   "8247127": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -11958,7 +11977,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8262027"
   },
   "8262029": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -12813,7 +12832,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8283782"
   },
   "8283786": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-30T10:28:19+00:00",
@@ -13308,17 +13327,17 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8299647"
   },
   "8299649": {
-   "closed_at": "2026-12-01T21:57:44+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-28T10:01:46+00:00",
-   "fp": "head of ai startups emea @ dublin, london, paris, berlin, stockholm",
-   "location": "Dublin, London, Paris, Berlin, Stockholm",
+   "fp": "head of ai startups emea @ dublin, london, paris, berlin, sweden (remote)",
+   "location": "Dublin, London, Paris, Berlin, Sweden (Remote)",
    "posted_at": "2026-10-23T10:01:24+00:00",
    "posted_history": [
     "2026-10-23T10:01:24+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Head of AI Startups, EMEA",
    "url": "https://stripe.com/jobs/search?gh_jid=8299649"
   },
@@ -15213,7 +15232,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8336819"
   },
   "8337362": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-04T11:35:04+00:00",
@@ -17568,7 +17587,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8412977"
   },
   "8412981": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-26T13:10:16+00:00",
@@ -18121,6 +18140,21 @@
    "reopened": 0,
    "title": "Account Executive, Enterprise (Grower)",
    "url": "https://stripe.com/jobs/search?gh_jid=8431967"
+  },
+  "8432336": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "staff product designer @ canada",
+   "location": "Canada",
+   "posted_at": "2026-12-15T21:14:11+00:00",
+   "posted_history": [
+    "2026-12-15T21:14:11+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Product Designer",
+   "url": "https://stripe.com/jobs/search?gh_jid=8432336"
   },
   "8432344": {
    "closed_at": null,
@@ -18722,6 +18756,21 @@
    "title": "Android Engineer, Terminal, US",
    "url": "https://stripe.com/jobs/search?gh_jid=8465328"
   },
+  "8465988": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "specialist solutions architect payments @ usa",
+   "location": "USA",
+   "posted_at": "2026-12-18T18:46:46+00:00",
+   "posted_history": [
+    "2026-12-18T18:46:46+00:00"
+   ],
+   "reopened": 0,
+   "title": "Specialist Solutions Architect, Payments (OCS)",
+   "url": "https://stripe.com/jobs/search?gh_jid=8465988"
+  },
   "8466019": {
    "closed_at": null,
    "department": "",
@@ -18797,19 +18846,34 @@
    "title": "Account Executive, Product (Payouts Velocity Lifecycle)",
    "url": "https://stripe.com/jobs/search?gh_jid=8467498"
   },
+  "8467511": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "head of specialist solutions architecture revenue suite @ usa",
+   "location": "USA",
+   "posted_at": "2026-12-18T18:50:48+00:00",
+   "posted_history": [
+    "2026-12-18T18:50:48+00:00"
+   ],
+   "reopened": 0,
+   "title": "Head of Specialist Solutions Architecture, Revenue Suite (Billing)",
+   "url": "https://stripe.com/jobs/search?gh_jid=8467511"
+  },
   "8468513": {
-   "closed_at": "2026-12-17T10:34:05+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-16T14:52:30+00:00",
-   "fp": "software engineer proserv operations @ dublin",
+   "fp": "business systems engineer proserv operations @ dublin",
    "location": "Dublin",
    "posted_at": "2026-12-16T11:53:19+00:00",
    "posted_history": [
     "2026-12-16T11:53:19+00:00"
    ],
-   "reopened": 0,
-   "title": "Software Engineer, ProServ Operations",
+   "reopened": 1,
+   "title": "Business Systems Engineer, ProServ Operations",
    "url": "https://stripe.com/jobs/search?gh_jid=8468513"
   },
   "8469387": {
@@ -18931,6 +18995,21 @@
    "reopened": 0,
    "title": "Strategy & Operations Business Partner, International Renewals",
    "url": "https://stripe.com/jobs/search?gh_jid=8476324"
+  },
+  "8477061": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "product lead terminal hardware @ san francisco, california",
+   "location": "San Francisco, California",
+   "posted_at": "2026-12-18T18:34:08+00:00",
+   "posted_history": [
+    "2026-12-18T18:34:08+00:00"
+   ],
+   "reopened": 0,
+   "title": "Product Lead, Terminal Hardware",
+   "url": "https://stripe.com/jobs/search?gh_jid=8477061"
   },
   "8477185": {
    "closed_at": "2026-12-17T10:34:05+00:00",
@@ -19172,6 +19251,21 @@
    "title": "GTM Business Operations, Manager",
    "url": "https://stripe.com/jobs/search?gh_jid=8486956"
   },
+  "8487886": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "head of emea expansion and payment methods partnerships @ united kingdom",
+   "location": "United Kingdom",
+   "posted_at": "2026-12-18T16:39:48+00:00",
+   "posted_history": [
+    "2026-12-18T16:39:48+00:00"
+   ],
+   "reopened": 0,
+   "title": "Head of EMEA Expansion and Payment Methods Partnerships",
+   "url": "https://stripe.com/jobs/search?gh_jid=8487886"
+  },
   "8488861": {
    "closed_at": null,
    "department": "",
@@ -19202,6 +19296,21 @@
    "title": "Finance & Strategy Intern",
    "url": "https://stripe.com/jobs/search?gh_jid=8496305"
   },
+  "8498667": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "head of amer deal strategy @ us",
+   "location": "US",
+   "posted_at": "2026-12-18T15:36:16+00:00",
+   "posted_history": [
+    "2026-12-18T15:36:16+00:00"
+   ],
+   "reopened": 0,
+   "title": "Head of AMER Deal Strategy",
+   "url": "https://stripe.com/jobs/search?gh_jid=8498667"
+  },
   "8499408": {
    "closed_at": null,
    "department": "",
@@ -19216,6 +19325,36 @@
    "reopened": 0,
    "title": "AI Transformation Lead, Marketing",
    "url": "https://stripe.com/jobs/search?gh_jid=8499408"
+  },
+  "8501360": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "staff software engineer transactional databases @ seattle",
+   "location": "Seattle",
+   "posted_at": "2026-12-18T17:50:50+00:00",
+   "posted_history": [
+    "2026-12-18T17:50:50+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Software Engineer, Transactional Databases",
+   "url": "https://stripe.com/jobs/search?gh_jid=8501360"
+  },
+  "8501550": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "customer success manager issuing @ chicago, il; atlanta, ga",
+   "location": "Chicago, IL; Atlanta, GA",
+   "posted_at": "2026-12-18T18:32:59+00:00",
+   "posted_history": [
+    "2026-12-18T18:32:59+00:00"
+   ],
+   "reopened": 0,
+   "title": "Customer Success Manager, Issuing",
+   "url": "https://stripe.com/jobs/search?gh_jid=8501550"
   }
  }
 }

@@ -239,6 +239,10 @@
   {
    "date": "2026-12-18",
    "open": 180
+  },
+  {
+   "date": "2026-12-19",
+   "open": 189
   }
  ],
  "jobs": {
@@ -2643,7 +2647,7 @@
    "url": "https://careers.airbnb.com/positions/8259185?gh_jid=8259185"
   },
   "8259224": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-21T11:47:59+00:00",
@@ -2868,7 +2872,7 @@
    "url": "https://careers.airbnb.com/positions/8265896?gh_jid=8265896"
   },
   "8271903": {
-   "closed_at": "2026-12-11T20:08:02+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2878,8 +2882,8 @@
    "posted_history": [
     "2026-10-12T09:23:07+00:00"
    ],
-   "reopened": 0,
-   "title": "Market Manager, UK (Hotels)",
+   "reopened": 1,
+   "title": "Market Manager, UK",
    "url": "https://careers.airbnb.com/positions/8271903?gh_jid=8271903"
   },
   "8272848": {
@@ -4968,7 +4972,7 @@
    "url": "https://careers.airbnb.com/positions/8372424?gh_jid=8372424"
   },
   "8374427": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-20T12:11:54+00:00",
@@ -5793,7 +5797,7 @@
    "url": "https://careers.airbnb.com/positions/8417975?gh_jid=8417975"
   },
   "8418573": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-27T13:07:58+00:00",
@@ -6412,8 +6416,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-17T10:34:05+00:00",
-   "fp": "market manager @ tennessee, united states",
-   "location": "Tennessee, United States",
+   "fp": "market manager @ tennessee, united states or north carolina, united states",
+   "location": "Tennessee, United States or North Carolina, United States",
    "posted_at": "2026-12-16T18:58:59+00:00",
    "posted_history": [
     "2026-12-16T18:58:59+00:00"
@@ -6558,7 +6562,7 @@
    "url": "https://careers.airbnb.com/positions/8495472?gh_jid=8495472"
   },
   "8495674": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-18T10:03:11+00:00",
@@ -6571,6 +6575,21 @@
    "reopened": 0,
    "title": "Senior Fullstack Software Engineer",
    "url": "https://careers.airbnb.com/positions/8495674?gh_jid=8495674"
+  },
+  "8495898": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "market associate @ milan, italy",
+   "location": "Milan, Italy",
+   "posted_at": "2026-12-18T17:34:44+00:00",
+   "posted_history": [
+    "2026-12-18T17:34:44+00:00"
+   ],
+   "reopened": 0,
+   "title": "Market Associate (12 Month Fixed-Term Contract)",
+   "url": "https://careers.airbnb.com/positions/8495898?gh_jid=8495898"
   },
   "8496231": {
    "closed_at": null,
@@ -6617,6 +6636,36 @@
    "title": "Senior Software Engineer, Dev Tools",
    "url": "https://careers.airbnb.com/positions/8496968?gh_jid=8496968"
   },
+  "8497092": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "senior platform manager luxe supply @ san francisco, united states",
+   "location": "San Francisco, United States",
+   "posted_at": "2026-12-18T20:02:05+00:00",
+   "posted_history": [
+    "2026-12-18T20:02:05+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Platform Manager, Luxe Supply",
+   "url": "https://careers.airbnb.com/positions/8497092?gh_jid=8497092"
+  },
+  "8497123": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "senior platform manager api supply @ san francisco, united states",
+   "location": "San Francisco, United States",
+   "posted_at": "2026-12-18T20:01:58+00:00",
+   "posted_history": [
+    "2026-12-18T20:01:58+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Platform Manager, API Supply",
+   "url": "https://careers.airbnb.com/positions/8497123?gh_jid=8497123"
+  },
   "8498206": {
    "closed_at": null,
    "department": "",
@@ -6646,6 +6695,141 @@
    "reopened": 0,
    "title": "Business Operations and Growth Lead",
    "url": "https://careers.airbnb.com/positions/8498326?gh_jid=8498326"
+  },
+  "8499981": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "lead platform manager airbnb org @ san francisco, united states",
+   "location": "San Francisco, United States",
+   "posted_at": "2026-12-18T18:18:47+00:00",
+   "posted_history": [
+    "2026-12-18T18:18:47+00:00"
+   ],
+   "reopened": 0,
+   "title": "Lead Platform Manager, Airbnb.org",
+   "url": "https://careers.airbnb.com/positions/8499981?gh_jid=8499981"
+  },
+  "8501288": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "market coordinator @ milan, italy",
+   "location": "Milan, Italy",
+   "posted_at": "2026-12-18T17:32:28+00:00",
+   "posted_history": [
+    "2026-12-18T17:32:28+00:00"
+   ],
+   "reopened": 0,
+   "title": "Market Coordinator (12 Month Fixed-Term Contract)",
+   "url": "https://careers.airbnb.com/positions/8501288?gh_jid=8501288"
+  },
+  "8501301": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "market coordinator @ paris, france",
+   "location": "Paris, France",
+   "posted_at": "2026-12-18T18:01:04+00:00",
+   "posted_history": [
+    "2026-12-18T18:01:04+00:00"
+   ],
+   "reopened": 0,
+   "title": "Market Coordinator (12 Month Fixed-Term Contract)",
+   "url": "https://careers.airbnb.com/positions/8501301?gh_jid=8501301"
+  },
+  "8501392": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "account executive @ milan, italy",
+   "location": "Milan, Italy",
+   "posted_at": "2026-12-18T18:09:40+00:00",
+   "posted_history": [
+    "2026-12-18T18:09:40+00:00"
+   ],
+   "reopened": 0,
+   "title": "Account Executive (12 Month Fixed-Term Contract)",
+   "url": "https://careers.airbnb.com/positions/8501392?gh_jid=8501392"
+  },
+  "8501719": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "account executive @ paris, france",
+   "location": "Paris, France",
+   "posted_at": "2026-12-18T20:07:29+00:00",
+   "posted_history": [
+    "2026-12-18T20:07:29+00:00"
+   ],
+   "reopened": 0,
+   "title": "Account Executive (12 Month Fixed-Term Contract)",
+   "url": "https://careers.airbnb.com/positions/8501719?gh_jid=8501719"
+  },
+  "8501812": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "market associate @ paris, france",
+   "location": "Paris, France",
+   "posted_at": "2026-12-18T20:08:03+00:00",
+   "posted_history": [
+    "2026-12-18T20:08:03+00:00"
+   ],
+   "reopened": 0,
+   "title": "Market Associate (12 Month Fixed-Term Contract)",
+   "url": "https://careers.airbnb.com/positions/8501812?gh_jid=8501812"
+  },
+  "8501993": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "market manager @ sao paulo, brazil",
+   "location": "Sao Paulo, Brazil",
+   "posted_at": "2026-12-18T21:43:07+00:00",
+   "posted_history": [
+    "2026-12-18T21:43:07+00:00"
+   ],
+   "reopened": 0,
+   "title": "Market Manager",
+   "url": "https://careers.airbnb.com/positions/8501993?gh_jid=8501993"
+  },
+  "8502033": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "market manager hotels @ mexico city, mexico",
+   "location": "Mexico City, Mexico",
+   "posted_at": "2026-12-18T21:48:07+00:00",
+   "posted_history": [
+    "2026-12-18T21:48:07+00:00"
+   ],
+   "reopened": 0,
+   "title": "Market Manager, Hotels",
+   "url": "https://careers.airbnb.com/positions/8502033?gh_jid=8502033"
+  },
+  "8502065": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "market manager @ mexico",
+   "location": "Mexico",
+   "posted_at": "2026-12-18T21:46:21+00:00",
+   "posted_history": [
+    "2026-12-18T21:46:21+00:00"
+   ],
+   "reopened": 0,
+   "title": "Market Manager",
+   "url": "https://careers.airbnb.com/positions/8502065?gh_jid=8502065"
   }
  }
 }

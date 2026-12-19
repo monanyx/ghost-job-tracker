@@ -239,6 +239,10 @@
   {
    "date": "2026-12-18",
    "open": 50
+  },
+  {
+   "date": "2026-12-19",
+   "open": 50
   }
  ],
  "jobs": {
@@ -753,7 +757,7 @@
    "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8177500"
   },
   "8177503": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1233,7 +1237,7 @@
    "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8289908"
   },
   "8301127": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-21T08:53:29+00:00",
@@ -1563,7 +1567,7 @@
    "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8399937"
   },
   "8399952": {
-   "closed_at": "2026-12-18T10:03:11+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-11T20:08:02+00:00",
@@ -1573,7 +1577,7 @@
    "posted_history": [
     "2026-12-10T22:42:44+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Senior Hardware Test Technician",
    "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8399952"
   },
@@ -1848,7 +1852,7 @@
    "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8413965"
   },
   "8414009": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
@@ -2116,6 +2120,36 @@
    "reopened": 0,
    "title": "Senior Android Engineer",
    "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8495237"
+  },
+  "8499224": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "associate studio experience uk studio @ london, england",
+   "location": "London, England",
+   "posted_at": "2026-12-18T19:26:47+00:00",
+   "posted_history": [
+    "2026-12-18T19:26:47+00:00"
+   ],
+   "reopened": 0,
+   "title": "Associate, Studio Experience - UK Studio",
+   "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8499224"
+  },
+  "8499705": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "production assistant uk studio @ london, england",
+   "location": "London, England",
+   "posted_at": "2026-12-18T22:45:37+00:00",
+   "posted_history": [
+    "2026-12-18T22:45:37+00:00"
+   ],
+   "reopened": 0,
+   "title": "Production Assistant - UK Studio",
+   "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8499705"
   }
  }
 }

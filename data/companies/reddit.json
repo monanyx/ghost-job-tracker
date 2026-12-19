@@ -239,6 +239,10 @@
   {
    "date": "2026-12-18",
    "open": 175
+  },
+  {
+   "date": "2026-12-19",
+   "open": 175
   }
  ],
  "jobs": {
@@ -1068,7 +1072,7 @@
    "url": "https://job-boards.greenhouse.io/reddit/jobs/8049518"
   },
   "8049762": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1383,7 +1387,7 @@
    "url": "https://job-boards.greenhouse.io/reddit/jobs/8120503"
   },
   "8120566": {
-   "closed_at": "2026-11-05T11:30:12+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1393,7 +1397,7 @@
    "posted_history": [
     "2026-08-10T22:01:06+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Staff Product Designer, Presence",
    "url": "https://job-boards.greenhouse.io/reddit/jobs/8120566"
   },
@@ -1548,7 +1552,7 @@
    "url": "https://job-boards.greenhouse.io/reddit/jobs/8131228"
   },
   "8139781": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3393,7 +3397,7 @@
    "url": "https://job-boards.greenhouse.io/reddit/jobs/8369767"
   },
   "8372525": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-11T11:27:30+00:00",
@@ -4726,6 +4730,36 @@
    "reopened": 0,
    "title": "Revenue Strategy & Operations Lead",
    "url": "https://job-boards.greenhouse.io/reddit/jobs/8498140"
+  },
+  "8500842": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "trust safety policy user rights policy senior specialist @ remote - ireland",
+   "location": "Remote - Ireland",
+   "posted_at": "2026-12-18T15:07:54+00:00",
+   "posted_history": [
+    "2026-12-18T15:07:54+00:00"
+   ],
+   "reopened": 0,
+   "title": "Trust & Safety Policy - User Rights Policy Senior Specialist (IE)",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8500842"
+  },
+  "8501777": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "senior business engineer ads @ remote - united states",
+   "location": "Remote - United States",
+   "posted_at": "2026-12-18T19:32:22+00:00",
+   "posted_history": [
+    "2026-12-18T19:32:22+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Business Engineer - Ads",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8501777"
   }
  }
 }

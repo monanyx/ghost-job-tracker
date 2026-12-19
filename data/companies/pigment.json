@@ -239,6 +239,10 @@
   {
    "date": "2026-12-18",
    "open": 120
+  },
+  {
+   "date": "2026-12-19",
+   "open": 120
   }
  ],
  "jobs": {
@@ -783,7 +787,7 @@
    "url": "https://jobs.lever.co/pigment/3401c965-2e1a-426d-8d58-9ca56c5054bf"
   },
   "3490358b-f973-467c-a929-ea1189e56ef9": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "Marketing",
    "evergreen": false,
    "first_seen": "2026-12-03T03:08:35+00:00",
@@ -1127,6 +1131,21 @@
    "title": "Engineering Manager - Frontend (UK)",
    "url": "https://jobs.lever.co/pigment/53ed8643-ced2-410a-83df-8448e5c4a674"
   },
+  "54590fd0-21db-452c-8df7-0df9334ffe11": {
+   "closed_at": null,
+   "department": "Engineering",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "chief of staff to r d @ paris",
+   "location": "Paris",
+   "posted_at": "2026-12-18T11:12:17+00:00",
+   "posted_history": [
+    "2026-12-18T11:12:17+00:00"
+   ],
+   "reopened": 0,
+   "title": "Chief of Staff to R&D",
+   "url": "https://jobs.lever.co/pigment/54590fd0-21db-452c-8df7-0df9334ffe11"
+  },
   "54821204-de7b-4887-840f-ffdbbc5a0831": {
    "closed_at": "2026-10-24T08:24:32+00:00",
    "department": "Marketing",
@@ -1203,7 +1222,7 @@
    "url": "https://jobs.lever.co/pigment/596f508a-6d73-41e9-b0cc-4ac0b5b2a931"
   },
   "5afbde72-ff75-4841-9ab5-2a95decbc6f2": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "Engineering",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1548,7 +1567,7 @@
    "url": "https://jobs.lever.co/pigment/80165087-4ae7-40b9-bad3-433e0da379ae"
   },
   "80b6b73c-eccf-4844-b3fd-31e6f8765249": {
-   "closed_at": "2026-11-18T12:16:07+00:00",
+   "closed_at": null,
    "department": "Business Automation",
    "evergreen": false,
    "first_seen": "2026-11-10T11:47:05+00:00",
@@ -1558,7 +1577,7 @@
    "posted_history": [
     "2025-07-28T12:47:41+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Junior Data & Automation Engineer",
    "url": "https://jobs.lever.co/pigment/80b6b73c-eccf-4844-b3fd-31e6f8765249"
   },

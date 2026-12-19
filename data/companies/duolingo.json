@@ -239,6 +239,10 @@
   {
    "date": "2026-12-18",
    "open": 61
+  },
+  {
+   "date": "2026-12-19",
+   "open": 61
   }
  ],
  "jobs": {
@@ -813,7 +817,7 @@
    "url": "https://careers.duolingo.com/jobs/8747099002?gh_jid=8747099002"
   },
   "8747171002": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1711,6 +1715,21 @@
    "reopened": 0,
    "title": "Creator & Social Marketing Manager",
    "url": "https://careers.duolingo.com/jobs/8990927002?gh_jid=8990927002"
+  },
+  "8992840002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "senior ai research engineer chess @ new york, ny",
+   "location": "New York, NY",
+   "posted_at": "2026-12-18T17:03:41+00:00",
+   "posted_history": [
+    "2026-12-18T17:03:41+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior AI Research Engineer, Chess",
+   "url": "https://careers.duolingo.com/jobs/8992840002?gh_jid=8992840002"
   }
  }
 }

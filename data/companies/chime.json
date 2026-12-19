@@ -239,6 +239,10 @@
   {
    "date": "2026-12-18",
    "open": 77
+  },
+  {
+   "date": "2026-12-19",
+   "open": 76
   }
  ],
  "jobs": {
@@ -393,7 +397,7 @@
    "url": "https://boards.greenhouse.io/chime/jobs/8564916002?gh_jid=8564916002"
   },
   "8569267002": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -873,7 +877,7 @@
    "url": "https://boards.greenhouse.io/chime/jobs/8770314002?gh_jid=8770314002"
   },
   "8779819002": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1878,7 +1882,7 @@
    "url": "https://boards.greenhouse.io/chime/jobs/8945757002?gh_jid=8945757002"
   },
   "8948694002": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-20T12:11:54+00:00",
@@ -1968,7 +1972,7 @@
    "url": "https://boards.greenhouse.io/chime/jobs/8954542002?gh_jid=8954542002"
   },
   "8958817002": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-24T14:17:17+00:00",
@@ -1983,7 +1987,7 @@
    "url": "https://boards.greenhouse.io/chime/jobs/8958817002?gh_jid=8958817002"
   },
   "8958818002": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-24T14:17:17+00:00",
@@ -2162,6 +2166,21 @@
    "title": "Senior Manager, Learning Programs & Training Delivery",
    "url": "https://boards.greenhouse.io/chime/jobs/8975337002?gh_jid=8975337002"
   },
+  "8982114002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "sr program manager ai and support experience operations @ san francisco, ca, usa",
+   "location": "San Francisco, CA, USA",
+   "posted_at": "2026-12-18T21:56:27+00:00",
+   "posted_history": [
+    "2026-12-18T21:56:27+00:00"
+   ],
+   "reopened": 0,
+   "title": "Sr. Program Manager, AI and Support Experience Operations",
+   "url": "https://boards.greenhouse.io/chime/jobs/8982114002?gh_jid=8982114002"
+  },
   "8984282002": {
    "closed_at": null,
    "department": "",
@@ -2182,8 +2201,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-17T10:34:05+00:00",
-   "fp": "senior capital markets associate @ new york, ny, usa; san francisco, ca, usa",
-   "location": "New York, NY, USA; San Francisco, CA, USA",
+   "fp": "senior capital markets associate @ san francisco, ca, usa",
+   "location": "San Francisco, CA, USA",
    "posted_at": "2026-12-16T16:28:28+00:00",
    "posted_history": [
     "2026-12-16T16:28:28+00:00"
@@ -2206,6 +2225,51 @@
    "reopened": 0,
    "title": "IT Support Technician",
    "url": "https://boards.greenhouse.io/chime/jobs/8986901002?gh_jid=8986901002"
+  },
+  "8993858002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "sr program manager ai and support experience operations @ new york, ny, usa",
+   "location": "New York, NY, USA",
+   "posted_at": "2026-12-18T21:56:24+00:00",
+   "posted_history": [
+    "2026-12-18T21:56:24+00:00"
+   ],
+   "reopened": 0,
+   "title": "Sr. Program Manager, AI and Support Experience Operations",
+   "url": "https://boards.greenhouse.io/chime/jobs/8993858002?gh_jid=8993858002"
+  },
+  "8993859002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "sr program manager ai and support experience operations @ chicago, il, usa",
+   "location": "Chicago, IL, USA",
+   "posted_at": "2026-12-18T21:56:22+00:00",
+   "posted_history": [
+    "2026-12-18T21:56:22+00:00"
+   ],
+   "reopened": 0,
+   "title": "Sr. Program Manager, AI and Support Experience Operations",
+   "url": "https://boards.greenhouse.io/chime/jobs/8993859002?gh_jid=8993859002"
+  },
+  "8994076002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "senior capital markets associate @ new york, ny, usa",
+   "location": "New York, NY, USA",
+   "posted_at": "2026-12-18T22:33:48+00:00",
+   "posted_history": [
+    "2026-12-18T22:33:48+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Capital Markets Associate",
+   "url": "https://boards.greenhouse.io/chime/jobs/8994076002?gh_jid=8994076002"
   }
  }
 }

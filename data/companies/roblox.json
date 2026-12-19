@@ -239,6 +239,10 @@
   {
    "date": "2026-12-18",
    "open": 253
+  },
+  {
+   "date": "2026-12-19",
+   "open": 258
   }
  ],
  "jobs": {
@@ -393,7 +397,7 @@
    "url": "https://careers.roblox.com/jobs/7482015?gh_jid=7482015"
   },
   "7528249": {
-   "closed_at": "2026-12-18T10:03:11+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -403,7 +407,7 @@
    "posted_history": [
     "2026-01-14T16:53:02+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Director of Product - Ads Performance",
    "url": "https://careers.roblox.com/jobs/7528249?gh_jid=7528249"
   },
@@ -1803,7 +1807,7 @@
    "url": "https://careers.roblox.com/jobs/8052237?gh_jid=8052237"
   },
   "8052466": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2326,6 +2330,21 @@
    "reopened": 0,
    "title": "Senior Product Support Specialist",
    "url": "https://careers.roblox.com/jobs/8111889?gh_jid=8111889"
+  },
+  "8115877": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "principal product manager game monetization @ san mateo, ca, united states",
+   "location": "San Mateo, CA, United States",
+   "posted_at": "2026-12-18T17:48:09+00:00",
+   "posted_history": [
+    "2026-12-18T17:48:09+00:00"
+   ],
+   "reopened": 0,
+   "title": "Principal Product Manager, Game Monetization",
+   "url": "https://careers.roblox.com/jobs/8115877?gh_jid=8115877"
   },
   "8115917": {
    "closed_at": "2026-10-28T10:01:46+00:00",
@@ -4878,7 +4897,7 @@
    "url": "https://careers.roblox.com/jobs/8287516?gh_jid=8287516"
   },
   "8287614": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-28T10:01:46+00:00",
@@ -5702,6 +5721,21 @@
    "title": "Software Engineer, ROS Open Platform & AI Enablement",
    "url": "https://careers.roblox.com/jobs/8356764?gh_jid=8356764"
   },
+  "8356968": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "principal frontend software engineer communications @ san mateo, ca, united states",
+   "location": "San Mateo, CA, United States",
+   "posted_at": "2026-12-18T21:50:08+00:00",
+   "posted_history": [
+    "2026-12-18T21:50:08+00:00"
+   ],
+   "reopened": 0,
+   "title": "Principal Frontend Software Engineer - Communications",
+   "url": "https://careers.roblox.com/jobs/8356968?gh_jid=8356968"
+  },
   "8357655": {
    "closed_at": "2026-11-14T10:56:25+00:00",
    "department": "",
@@ -5812,14 +5846,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-10T11:47:05+00:00",
-   "fp": "principal product manager creation platform @ san mateo, ca, united states",
+   "fp": "principal director product manager creation platform @ san mateo, ca, united states",
    "location": "San Mateo, CA, United States",
    "posted_at": "2026-11-09T23:20:52+00:00",
    "posted_history": [
     "2026-11-09T23:20:52+00:00"
    ],
    "reopened": 0,
-   "title": "Principal Product Manager, Creation Platform",
+   "title": "Principal/Director Product Manager, Creation Platform",
    "url": "https://careers.roblox.com/jobs/8364312?gh_jid=8364312"
   },
   "8366921": {
@@ -6302,6 +6336,21 @@
    "title": "Senior Data Scientist, Ads Systems",
    "url": "https://careers.roblox.com/jobs/8412794?gh_jid=8412794"
   },
+  "8412820": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "principal software engineer developer frameworks tools @ san mateo, ca, united states",
+   "location": "San Mateo, CA, United States",
+   "posted_at": "2026-12-18T19:35:29+00:00",
+   "posted_history": [
+    "2026-12-18T19:35:29+00:00"
+   ],
+   "reopened": 0,
+   "title": "Principal Software Engineer, Developer Frameworks & Tools",
+   "url": "https://careers.roblox.com/jobs/8412820?gh_jid=8412820"
+  },
   "8412822": {
    "closed_at": null,
    "department": "",
@@ -6453,7 +6502,7 @@
    "url": "https://careers.roblox.com/jobs/8435831?gh_jid=8435831"
   },
   "8438941": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-15T23:50:08+00:00",
@@ -6532,14 +6581,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-18T10:03:11+00:00",
-   "fp": "senior network reliability engineer physical @ san mateo, ca, united states",
+   "fp": "senior network reliability engineer cloud networking @ san mateo, ca, united states",
    "location": "San Mateo, CA, United States",
    "posted_at": "2026-12-17T23:17:45+00:00",
    "posted_history": [
     "2026-12-17T23:17:45+00:00"
    ],
    "reopened": 0,
-   "title": "Senior Network Reliability Engineer - Physical",
+   "title": "Senior Network Reliability Engineer - Cloud Networking",
    "url": "https://careers.roblox.com/jobs/8440680?gh_jid=8440680"
   },
   "8440682": {
@@ -6648,7 +6697,7 @@
    "url": "https://careers.roblox.com/jobs/8444254?gh_jid=8444254"
   },
   "8445237": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-17T10:34:05+00:00",
@@ -6691,6 +6740,21 @@
    "reopened": 0,
    "title": "Senior Software Engineer - Compute",
    "url": "https://careers.roblox.com/jobs/8447898?gh_jid=8447898"
+  },
+  "8448356": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "software engineer continuous integration @ san mateo, ca, united states",
+   "location": "San Mateo, CA, United States",
+   "posted_at": "2026-12-18T19:52:21+00:00",
+   "posted_history": [
+    "2026-12-18T19:52:21+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Engineer, Continuous Integration",
+   "url": "https://careers.roblox.com/jobs/8448356?gh_jid=8448356"
   },
   "8448432": {
    "closed_at": null,
@@ -6767,6 +6831,66 @@
    "title": "Senior Software Engineer - Account Authentication",
    "url": "https://careers.roblox.com/jobs/8469702?gh_jid=8469702"
   },
+  "8469704": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "software engineer account authentication @ san mateo, ca, united states",
+   "location": "San Mateo, CA, United States",
+   "posted_at": "2026-12-18T19:29:19+00:00",
+   "posted_history": [
+    "2026-12-18T19:29:19+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Engineer, Account Authentication",
+   "url": "https://careers.roblox.com/jobs/8469704?gh_jid=8469704"
+  },
+  "8469871": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "senior sales enablement manager @ san mateo, ca, united states",
+   "location": "San Mateo, CA, United States",
+   "posted_at": "2026-12-18T22:32:57+00:00",
+   "posted_history": [
+    "2026-12-18T22:32:57+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Sales Enablement Manager",
+   "url": "https://careers.roblox.com/jobs/8469871?gh_jid=8469871"
+  },
+  "8469873": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "senior trade marketing manager @ san mateo, ca, united states",
+   "location": "San Mateo, CA, United States",
+   "posted_at": "2026-12-18T22:32:37+00:00",
+   "posted_history": [
+    "2026-12-18T22:32:37+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Trade Marketing Manager",
+   "url": "https://careers.roblox.com/jobs/8469873?gh_jid=8469873"
+  },
+  "8469893": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "account manager toys @ san mateo, ca, united states",
+   "location": "San Mateo, CA, United States",
+   "posted_at": "2026-12-18T18:48:01+00:00",
+   "posted_history": [
+    "2026-12-18T18:48:01+00:00"
+   ],
+   "reopened": 0,
+   "title": "Account Manager, Toys",
+   "url": "https://careers.roblox.com/jobs/8469893?gh_jid=8469893"
+  },
   "8470079": {
    "closed_at": null,
    "department": "",
@@ -6783,7 +6907,7 @@
    "url": "https://careers.roblox.com/jobs/8470079?gh_jid=8470079"
   },
   "8473612": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-15T23:50:08+00:00",
@@ -6811,6 +6935,21 @@
    "reopened": 0,
    "title": "Lead, Payment Risk Operations",
    "url": "https://careers.roblox.com/jobs/8474122?gh_jid=8474122"
+  },
+  "8475761": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "software engineer creator content @ san mateo, ca, united states",
+   "location": "San Mateo, CA, United States",
+   "posted_at": "2026-12-18T19:29:30+00:00",
+   "posted_history": [
+    "2026-12-18T19:29:30+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Engineer, Creator Content",
+   "url": "https://careers.roblox.com/jobs/8475761?gh_jid=8475761"
   },
   "8486186": {
    "closed_at": null,

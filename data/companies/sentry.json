@@ -239,6 +239,10 @@
   {
    "date": "2026-12-18",
    "open": 38
+  },
+  {
+   "date": "2026-12-19",
+   "open": 36
   }
  ],
  "jobs": {
@@ -724,7 +728,7 @@
    "url": "https://jobs.ashbyhq.com/sentry/9b7ba790-75d1-404c-bf9f-c3776179f7f2"
   },
   "ac1cb3c4-5408-4912-8591-eea2a84480b7": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "Security",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -739,7 +743,7 @@
    "url": "https://jobs.ashbyhq.com/sentry/ac1cb3c4-5408-4912-8591-eea2a84480b7"
   },
   "ac8fd540-f3a2-4306-b52c-195fdbd2b998": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "Security",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",

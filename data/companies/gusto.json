@@ -239,6 +239,10 @@
   {
    "date": "2026-12-18",
    "open": 79
+  },
+  {
+   "date": "2026-12-19",
+   "open": 82
   }
  ],
  "jobs": {
@@ -423,7 +427,7 @@
    "url": "https://job-boards.greenhouse.io/gusto/jobs/7673999"
   },
   "7674093": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -648,7 +652,7 @@
    "url": "https://job-boards.greenhouse.io/gusto/jobs/7984008"
   },
   "7986047": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1067,6 +1071,21 @@
    "title": "Staff Software Engineer, Business Insurance",
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8110106"
   },
+  "8111984": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "senior staff designer product experiences @ denver, co - hybrid; new york, ny - hybrid; san francisco, ca - hybrid",
+   "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
+   "posted_at": "2026-08-14T19:27:51+00:00",
+   "posted_history": [
+    "2026-08-14T19:27:51+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Staff Designer, Product Experiences",
+   "url": "https://job-boards.greenhouse.io/gusto/jobs/8111984"
+  },
   "8119978": {
    "closed_at": "2026-11-10T11:47:05+00:00",
    "department": "",
@@ -1473,7 +1492,7 @@
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8204399"
   },
   "8204403": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1533,7 +1552,7 @@
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8205628"
   },
   "8205633": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1968,7 +1987,7 @@
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8257983"
   },
   "8260099": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-07T10:41:11+00:00",
@@ -2222,6 +2241,21 @@
    "title": "Senior Recruiter, Product + Data",
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8319106"
   },
+  "8325629": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "gpro expansion sales manager @ atlanta, ga - remote; denver, co - hybrid",
+   "location": "Atlanta, GA - Remote; Denver, CO - Hybrid",
+   "posted_at": "2026-12-18T14:25:02+00:00",
+   "posted_history": [
+    "2026-12-18T14:25:02+00:00"
+   ],
+   "reopened": 0,
+   "title": "GPro Expansion Sales Manager",
+   "url": "https://job-boards.greenhouse.io/gusto/jobs/8325629"
+  },
   "8329271": {
    "closed_at": null,
    "department": "",
@@ -2433,7 +2467,7 @@
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8357701"
   },
   "8360497": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-10T11:47:05+00:00",
@@ -2702,6 +2736,21 @@
    "title": "Staff Software Engineer, Gustie Assist",
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8417564"
   },
+  "8417572": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "staff software engineer gustie assist @ denver, co - hybrid; new york, ny - hybrid; san francisco, ca - hybrid; toronto, on - hybrid",
+   "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Toronto, ON - Hybrid",
+   "posted_at": "2026-12-18T22:06:07+00:00",
+   "posted_history": [
+    "2026-12-18T22:06:07+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Software Engineer, Gustie Assist",
+   "url": "https://job-boards.greenhouse.io/gusto/jobs/8417572"
+  },
   "8429935": {
    "closed_at": null,
    "department": "",
@@ -2822,6 +2871,21 @@
    "title": "Head of Indirect GTM Operations",
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8473732"
   },
+  "8473736": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "re enablement recovery specialist @ denver, co - hybrid",
+   "location": "Denver, CO - Hybrid",
+   "posted_at": "2026-12-18T20:13:44+00:00",
+   "posted_history": [
+    "2026-12-18T20:13:44+00:00"
+   ],
+   "reopened": 0,
+   "title": "Re-enablement & Recovery Specialist",
+   "url": "https://job-boards.greenhouse.io/gusto/jobs/8473736"
+  },
   "8474251": {
    "closed_at": null,
    "department": "",
@@ -2867,6 +2931,36 @@
    "title": "Benefits Account Executive I, New Plans",
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8474301"
   },
+  "8477513": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "credit operations analyst @ denver, co - hybrid",
+   "location": "Denver, CO - Hybrid",
+   "posted_at": "2026-12-18T20:13:36+00:00",
+   "posted_history": [
+    "2026-12-18T20:13:36+00:00"
+   ],
+   "reopened": 0,
+   "title": "Credit Operations Analyst",
+   "url": "https://job-boards.greenhouse.io/gusto/jobs/8477513"
+  },
+  "8477517": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "risk operations specialist smb banking @ denver, co - hybrid",
+   "location": "Denver, CO - Hybrid",
+   "posted_at": "2026-12-18T23:56:48+00:00",
+   "posted_history": [
+    "2026-12-18T23:56:48+00:00"
+   ],
+   "reopened": 0,
+   "title": "Risk Operations Specialist, SMB Banking",
+   "url": "https://job-boards.greenhouse.io/gusto/jobs/8477517"
+  },
   "8477588": {
    "closed_at": null,
    "department": "",
@@ -2881,6 +2975,51 @@
    "reopened": 0,
    "title": "I&O Partner, GTM Central",
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8477588"
+  },
+  "8499055": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "senior social influencer lead accountants @ denver, co - hybrid; new york, ny - hybrid; san francisco, ca - hybrid; toronto, on - hybrid",
+   "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Toronto, ON - Hybrid",
+   "posted_at": "2026-12-18T18:15:48+00:00",
+   "posted_history": [
+    "2026-12-18T18:15:48+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Social & Influencer Lead, Accountants",
+   "url": "https://job-boards.greenhouse.io/gusto/jobs/8499055"
+  },
+  "8499059": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "executive communications lead @ denver, co - hybrid; new york, ny - hybrid; san francisco, ca - hybrid",
+   "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
+   "posted_at": "2026-12-18T18:09:10+00:00",
+   "posted_history": [
+    "2026-12-18T18:09:10+00:00"
+   ],
+   "reopened": 0,
+   "title": "Executive Communications Lead",
+   "url": "https://job-boards.greenhouse.io/gusto/jobs/8499059"
+  },
+  "8499063": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "social community manager @ denver, co - hybrid; new york, ny - hybrid; san francisco, ca - hybrid",
+   "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
+   "posted_at": "2026-12-18T18:21:20+00:00",
+   "posted_history": [
+    "2026-12-18T18:21:20+00:00"
+   ],
+   "reopened": 0,
+   "title": "Social Community Manager",
+   "url": "https://job-boards.greenhouse.io/gusto/jobs/8499063"
   }
  }
 }

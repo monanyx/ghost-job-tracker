@@ -239,6 +239,10 @@
   {
    "date": "2026-12-18",
    "open": 720
+  },
+  {
+   "date": "2026-12-19",
+   "open": 726
   }
  ],
  "jobs": {
@@ -1383,7 +1387,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5079916008"
   },
   "5082402008": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5208,7 +5212,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5385626008"
   },
   "5385634008": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5268,7 +5272,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5386182008"
   },
   "5386214008": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-05T11:30:12+00:00",
@@ -9063,7 +9067,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5433950008"
   },
   "5433952008": {
-   "closed_at": "2026-10-23T08:50:35+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -9073,7 +9077,7 @@
    "posted_history": [
     "2026-09-25T19:02:39+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Senior Compliance Program Manager, Political Law",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5433952008"
   },
@@ -10231,6 +10235,21 @@
    "reopened": 1,
    "title": "Senior Analyst, Travel & Expense",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5445989008"
+  },
+  "5446014008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "associate applied ai rotational program @ san francisco, ca",
+   "location": "San Francisco, CA",
+   "posted_at": "2026-12-18T17:47:41+00:00",
+   "posted_history": [
+    "2026-12-18T17:47:41+00:00"
+   ],
+   "reopened": 0,
+   "title": "Associate Applied AI, Rotational Program",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5446014008"
   },
   "5446029008": {
    "closed_at": null,
@@ -12348,7 +12367,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5465578008"
   },
   "5465637008": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-18T12:16:07+00:00",
@@ -13143,7 +13162,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5473198008"
   },
   "5473216008": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-05T11:30:12+00:00",
@@ -13188,7 +13207,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5473362008"
   },
   "5473862008": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-06T11:30:42+00:00",
@@ -13293,7 +13312,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5475099008"
   },
   "5475136008": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-11T11:27:30+00:00",
@@ -13696,6 +13715,21 @@
    "reopened": 0,
    "title": "Corporate Philanthropy Lead, Public Benefit",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5480623008"
+  },
+  "5480866008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "engineering manager access programs @ new york city, ny; san francisco, ca; seattle, wa",
+   "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+   "posted_at": "2026-12-18T21:07:31+00:00",
+   "posted_history": [
+    "2026-12-18T21:07:31+00:00"
+   ],
+   "reopened": 0,
+   "title": "Engineering Manager, Access Programs",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5480866008"
   },
   "5480875008": {
    "closed_at": null,
@@ -15337,8 +15371,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-17T10:34:05+00:00",
-   "fp": "policy development technical ai governance @ new york city, ny; san francisco, ca",
-   "location": "New York City, NY; San Francisco, CA",
+   "fp": "policy development technical ai governance @ new york city, ny; san francisco, ca; washington, dc",
+   "location": "New York City, NY; San Francisco, CA; Washington, DC",
    "posted_at": "2026-12-16T17:57:32+00:00",
    "posted_history": [
     "2026-12-16T17:57:32+00:00"
@@ -16158,7 +16192,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504226008"
   },
   "5504262008": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-08T14:54:53+00:00",
@@ -16972,14 +17006,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-11T20:08:02+00:00",
-   "fp": "enterprise account executive cybersecurity @ bangalore, india",
+   "fp": "cybersecurity sales specialist india @ bangalore, india",
    "location": "Bangalore, India",
    "posted_at": "2026-12-11T13:07:37+00:00",
    "posted_history": [
     "2026-12-11T13:07:37+00:00"
    ],
    "reopened": 0,
-   "title": "Enterprise Account Executive, Cybersecurity",
+   "title": "Cybersecurity Sales Specialist  - India",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508615008"
   },
   "5508906008": {
@@ -17177,6 +17211,36 @@
    "title": "Legal Operations Engineer",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5510279008"
   },
+  "5510545008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "infrastructure capex accounting @ san francisco, ca; seattle, wa",
+   "location": "San Francisco, CA; Seattle, WA",
+   "posted_at": "2026-12-18T15:01:58+00:00",
+   "posted_history": [
+    "2026-12-18T15:01:58+00:00"
+   ],
+   "reopened": 0,
+   "title": "Infrastructure Capex Accounting",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5510545008"
+  },
+  "5510700008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "infrastructure supply chain accounting @ san francisco, ca; seattle, wa",
+   "location": "San Francisco, CA; Seattle, WA",
+   "posted_at": "2026-12-18T15:03:06+00:00",
+   "posted_history": [
+    "2026-12-18T15:03:06+00:00"
+   ],
+   "reopened": 0,
+   "title": "Infrastructure Supply Chain Accounting",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5510700008"
+  },
   "5510744008": {
    "closed_at": null,
    "department": "",
@@ -17372,6 +17436,21 @@
    "title": "SOX and Internal Audit Lead, IT",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5512137008"
   },
+  "5512147008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "recruiter public sector @ washington, dc",
+   "location": "Washington, DC",
+   "posted_at": "2026-12-18T21:10:45+00:00",
+   "posted_history": [
+    "2026-12-18T21:10:45+00:00"
+   ],
+   "reopened": 0,
+   "title": "Recruiter, Public Sector",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5512147008"
+  },
   "5512232008": {
    "closed_at": null,
    "department": "",
@@ -17521,6 +17600,126 @@
    "reopened": 0,
    "title": "Security Engineer - Threat Intel",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513924008"
+  },
+  "5514023008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "site lead data center security operations @ lubbock, texas",
+   "location": "Lubbock, Texas",
+   "posted_at": "2026-12-18T21:16:08+00:00",
+   "posted_history": [
+    "2026-12-18T21:16:08+00:00"
+   ],
+   "reopened": 0,
+   "title": "Site Lead, Data Center Security Operations",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514023008"
+  },
+  "5514347008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "financial controls governance corporate controllership @ san francisco, ca; seattle, wa",
+   "location": "San Francisco, CA; Seattle, WA",
+   "posted_at": "2026-12-19T00:12:20+00:00",
+   "posted_history": [
+    "2026-12-19T00:12:20+00:00"
+   ],
+   "reopened": 0,
+   "title": "Financial Controls & Governance, Corporate Controllership",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514347008"
+  },
+  "5514362008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "order management lead @ san francisco, ca; seattle, wa",
+   "location": "San Francisco, CA; Seattle, WA",
+   "posted_at": "2026-12-18T23:41:14+00:00",
+   "posted_history": [
+    "2026-12-18T23:41:14+00:00"
+   ],
+   "reopened": 0,
+   "title": "Order Management Lead",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514362008"
+  },
+  "5514376008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "contracts manager @ new york city, ny; san francisco, ca; seattle, wa",
+   "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+   "posted_at": "2026-12-18T18:18:12+00:00",
+   "posted_history": [
+    "2026-12-18T18:18:12+00:00"
+   ],
+   "reopened": 0,
+   "title": "Contracts Manager",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514376008"
+  },
+  "5514560008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "research operations security labs @ san francisco, ca",
+   "location": "San Francisco, CA",
+   "posted_at": "2026-12-19T03:48:28+00:00",
+   "posted_history": [
+    "2026-12-19T03:48:28+00:00"
+   ],
+   "reopened": 0,
+   "title": "Research Operations, Security Labs",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514560008"
+  },
+  "5515203008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "applied ai architect cyber partnerships @ san francisco, ca | new york city, ny",
+   "location": "San Francisco, CA | New York City, NY",
+   "posted_at": "2026-12-18T18:26:54+00:00",
+   "posted_history": [
+    "2026-12-18T18:26:54+00:00"
+   ],
+   "reopened": 0,
+   "title": "Applied AI Architect, Cyber Partnerships",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515203008"
+  },
+  "5515271008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "staff security engineer public sector @ washington, dc",
+   "location": "Washington, DC",
+   "posted_at": "2026-12-18T19:45:31+00:00",
+   "posted_history": [
+    "2026-12-18T19:45:31+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff+ Security Engineer, Public Sector",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515271008"
+  },
+  "5515668008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "staff hypervisor engineer security labs @ san francisco, ca",
+   "location": "San Francisco, CA",
+   "posted_at": "2026-12-19T01:08:15+00:00",
+   "posted_history": [
+    "2026-12-19T01:08:15+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff+ Hypervisor Engineer, Security Labs",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515668008"
   }
  }
 }

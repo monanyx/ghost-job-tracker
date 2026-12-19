@@ -239,6 +239,10 @@
   {
    "date": "2026-12-18",
    "open": 90
+  },
+  {
+   "date": "2026-12-19",
+   "open": 87
   }
  ],
  "jobs": {
@@ -352,7 +356,7 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/084978b8-b63d-4c61-8a15-362da4348ef4"
   },
   "09936411-899b-466d-aae7-54f6873caea0": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "Revenue",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -708,7 +712,7 @@
    "url": "https://jobs.ashbyhq.com/elevenlabs/22034ea4-b563-425f-b5d2-8a113e6d172d"
   },
   "24710bb7-62de-48d4-82c5-748c0d8aade2": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "Revenue",
    "evergreen": false,
    "first_seen": "2026-10-24T08:24:32+00:00",
@@ -787,7 +791,7 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/277de6ad-3db5-4b96-afb5-cec3d797e788"
   },
   "27e92957-374f-409a-b787-166b10e0f042": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "Revenue",
    "evergreen": false,
    "first_seen": "2026-10-27T09:20:56+00:00",
@@ -1938,7 +1942,7 @@
    "url": "https://jobs.ashbyhq.com/elevenlabs/78c564eb-ee87-46d9-b2fd-4322a223a547"
   },
   "78fdf018-aa20-456b-8cc1-66eb7d4fed67": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "Operations",
    "evergreen": false,
    "first_seen": "2026-11-26T13:10:16+00:00",
@@ -3258,19 +3262,20 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/cdcf48bf-b6cf-41ce-88ee-34674768fb0d"
   },
   "ce3d5a59-fb8c-482b-bc3f-60e44576c5e0": {
-   "closed_at": "2026-12-01T21:57:44+00:00",
+   "closed_at": null,
    "department": "Engineering & Product",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
    "fp": "full stack engineer platform engineering @ remote",
    "location": "Remote",
-   "posted_at": "2026-11-17T17:14:57+00:00",
+   "posted_at": "2026-12-18T14:30:21+00:00",
    "posted_history": [
     "2026-10-14T10:03:44+00:00",
     "2026-11-02T19:36:14+00:00",
-    "2026-11-17T17:14:57+00:00"
+    "2026-11-17T17:14:57+00:00",
+    "2026-12-18T14:30:21+00:00"
    ],
-   "reopened": 2,
+   "reopened": 3,
    "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
    "url": "https://jobs.ashbyhq.com/ElevenLabs/ce3d5a59-fb8c-482b-bc3f-60e44576c5e0"
   },
@@ -3350,7 +3355,7 @@
    "url": "https://jobs.ashbyhq.com/elevenlabs/d1caf988-ab4a-4b72-9ed9-d18e986fb7f1"
   },
   "d2443707-b19e-49c2-b2ec-de0c4c889089": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "Operations",
    "evergreen": false,
    "first_seen": "2026-11-03T11:21:29+00:00",
@@ -3521,19 +3526,20 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/e2bc0a9f-15b5-49a1-a796-2dc9b2f5b7ac"
   },
   "e4e0450f-d139-4f8e-b210-2f326a680d90": {
-   "closed_at": "2026-12-01T21:57:44+00:00",
+   "closed_at": null,
    "department": "Engineering & Product",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
    "fp": "full stack engineer payments engineering @ remote",
    "location": "Remote",
-   "posted_at": "2026-11-17T17:16:54+00:00",
+   "posted_at": "2026-12-18T14:30:58+00:00",
    "posted_history": [
     "2026-10-14T10:04:28+00:00",
     "2026-11-02T19:36:35+00:00",
-    "2026-11-17T17:16:54+00:00"
+    "2026-11-17T17:16:54+00:00",
+    "2026-12-18T14:30:58+00:00"
    ],
-   "reopened": 2,
+   "reopened": 3,
    "title": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
    "url": "https://jobs.ashbyhq.com/ElevenLabs/e4e0450f-d139-4f8e-b210-2f326a680d90"
   },

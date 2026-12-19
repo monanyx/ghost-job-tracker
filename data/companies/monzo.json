@@ -239,6 +239,10 @@
   {
    "date": "2026-12-18",
    "open": 63
+  },
+  {
+   "date": "2026-12-19",
+   "open": 58
   }
  ],
  "jobs": {
@@ -708,7 +712,7 @@
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8025854"
   },
   "8041029": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -723,7 +727,7 @@
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8041029"
   },
   "8050756": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -888,7 +892,7 @@
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8102814"
   },
   "8103509": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -903,7 +907,7 @@
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8103509"
   },
   "8121191": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1428,7 +1432,7 @@
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8261197"
   },
   "8264501": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1518,7 +1522,7 @@
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8281382"
   },
   "8281671": {
-   "closed_at": "2026-11-10T11:47:05+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1528,7 +1532,7 @@
    "posted_history": [
     "2026-10-15T12:48:16+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Sales Account Executive",
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8281671"
   },
@@ -1788,7 +1792,7 @@
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8336327"
   },
   "8336434": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-02T11:41:30+00:00",
@@ -2448,7 +2452,7 @@
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8433229"
   },
   "8437963": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-03T03:08:35+00:00",
@@ -2568,7 +2572,7 @@
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8468515"
   },
   "8468562": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
@@ -2746,6 +2750,36 @@
    "reopened": 0,
    "title": "Compliance Advisory Manager - Payments and Digital Assets",
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8494473"
+  },
+  "8498522": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "senior fincrime fraud analyst @ dublin",
+   "location": "Dublin",
+   "posted_at": "2026-12-18T12:02:10+00:00",
+   "posted_history": [
+    "2026-12-18T12:02:10+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior FinCrime & Fraud Analyst",
+   "url": "https://job-boards.greenhouse.io/monzo/jobs/8498522"
+  },
+  "8500417": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "lead financial crime analyst transaction monitoring @ cardiff, london or remote (uk)",
+   "location": "Cardiff, London or Remote (UK)",
+   "posted_at": "2026-12-18T14:27:41+00:00",
+   "posted_history": [
+    "2026-12-18T14:27:41+00:00"
+   ],
+   "reopened": 0,
+   "title": "Lead Financial Crime Analyst, Transaction Monitoring (12-month Fixed Term Contract)",
+   "url": "https://job-boards.greenhouse.io/monzo/jobs/8500417"
   }
  }
 }

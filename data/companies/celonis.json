@@ -239,6 +239,10 @@
   {
    "date": "2026-12-18",
    "open": 251
+  },
+  {
+   "date": "2026-12-19",
+   "open": 251
   }
  ],
  "jobs": {
@@ -3228,7 +3232,7 @@
    "url": "https://job-boards.greenhouse.io/celonis/jobs/7995501003?gh_jid=7995501003"
   },
   "7995509003": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6631,6 +6635,21 @@
    "reopened": 0,
    "title": "Deployment Engineer",
    "url": "https://job-boards.greenhouse.io/celonis/jobs/8231506003?gh_jid=8231506003"
+  },
+  "8234226003": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "accounts payable analyst @ madrid, spain",
+   "location": "Madrid, Spain",
+   "posted_at": "2026-12-18T14:59:26+00:00",
+   "posted_history": [
+    "2026-12-18T14:59:26+00:00"
+   ],
+   "reopened": 0,
+   "title": "Accounts Payable Analyst",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8234226003?gh_jid=8234226003"
   },
   "8234549003": {
    "closed_at": null,

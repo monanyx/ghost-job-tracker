@@ -239,6 +239,10 @@
   {
    "date": "2026-12-18",
    "open": 108
+  },
+  {
+   "date": "2026-12-19",
+   "open": 103
   }
  ],
  "jobs": {
@@ -603,7 +607,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8000178"
   },
   "8001804": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1323,7 +1327,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8160279"
   },
   "8160532": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1428,7 +1432,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8172315"
   },
   "8175075": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2808,7 +2812,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8306461"
   },
   "8306760": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-10T18:56:55+00:00",
@@ -4293,7 +4297,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8438361"
   },
   "8443786": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-05T12:38:14+00:00",
@@ -4308,7 +4312,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8443786"
   },
   "8443790": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-05T12:38:14+00:00",
@@ -4323,7 +4327,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8443790"
   },
   "8443792": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-05T12:38:14+00:00",
@@ -4428,7 +4432,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8448058"
   },
   "8456952": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-08T14:54:53+00:00",
@@ -4682,6 +4686,21 @@
    "title": "AV & Event Engineer",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8478015"
   },
+  "8484656": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "technical support engineer 3 @ remote - us",
+   "location": "Remote - US",
+   "posted_at": "2026-12-18T21:08:15+00:00",
+   "posted_history": [
+    "2026-12-18T21:08:15+00:00"
+   ],
+   "reopened": 0,
+   "title": "Technical Support Engineer 3",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8484656"
+  },
   "8485441": {
    "closed_at": null,
    "department": "",
@@ -4742,6 +4761,21 @@
    "title": "Strategic Account Executive 3 - ISV",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8486559"
   },
+  "8494639": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "strategic account executive @ remote - united kingdom",
+   "location": "Remote - United Kingdom",
+   "posted_at": "2026-12-17T10:58:14+00:00",
+   "posted_history": [
+    "2026-12-17T10:58:14+00:00"
+   ],
+   "reopened": 0,
+   "title": "Strategic Account Executive",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8494639"
+  },
   "8494645": {
    "closed_at": null,
    "department": "",
@@ -4756,6 +4790,36 @@
    "reopened": 0,
    "title": "Forward Deployed Engineer",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8494645"
+  },
+  "8494647": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "software engineer supernetwork @ remote - ireland",
+   "location": "Remote - Ireland",
+   "posted_at": "2026-12-16T15:46:52+00:00",
+   "posted_history": [
+    "2026-12-16T15:46:52+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Engineer Supernetwork",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8494647"
+  },
+  "8494651": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-19T09:39:09+00:00",
+   "fp": "software engineer supernetwork @ remote - estonia",
+   "location": "Remote - Estonia",
+   "posted_at": "2026-12-18T20:24:40+00:00",
+   "posted_history": [
+    "2026-12-18T20:24:40+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Engineer (L2) Supernetwork",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8494651"
   },
   "8494787": {
    "closed_at": null,
@@ -4773,7 +4837,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8494787"
   },
   "8499302": {
-   "closed_at": null,
+   "closed_at": "2026-12-19T09:39:09+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-18T10:03:11+00:00",
