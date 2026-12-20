@@ -243,6 +243,10 @@
   {
    "date": "2026-12-19",
    "open": 3584
+  },
+  {
+   "date": "2026-12-20",
+   "open": 3584
   }
  ],
  "jobs": {
@@ -43826,14 +43830,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-23T08:50:35+00:00",
-   "fp": "manager facilities @ starbase, tx",
+   "fp": "manager facilities residential @ starbase, tx",
    "location": "Starbase, TX",
    "posted_at": "2026-10-23T02:15:00+00:00",
    "posted_history": [
     "2026-10-23T02:15:00+00:00"
    ],
    "reopened": 1,
-   "title": "Manager, Facilities (Starbase)",
+   "title": "Manager, Facilities - Residential (Spaceport)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8907632002?gh_jid=8907632002"
   },
   "8907665002": {
@@ -55856,8 +55860,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-30T14:28:40+00:00",
-   "fp": "forward deployed strategist @ remote - ny",
-   "location": "Remote - NY",
+   "fp": "forward deployed strategist @ new york city, ny",
+   "location": "New York City, NY",
    "posted_at": "2026-11-30T04:15:18+00:00",
    "posted_history": [
     "2026-11-30T04:15:18+00:00"
@@ -59411,8 +59415,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-30T14:28:40+00:00",
-   "fp": "forward deployed strategist @ remote - ca",
-   "location": "Remote - CA",
+   "fp": "forward deployed strategist @ san francisco, ca",
+   "location": "San Francisco, CA",
    "posted_at": "2026-11-30T04:15:20+00:00",
    "posted_history": [
     "2026-11-30T04:15:20+00:00"

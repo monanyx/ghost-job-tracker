@@ -243,6 +243,10 @@
   {
    "date": "2026-12-19",
    "open": 272
+  },
+  {
+   "date": "2026-12-20",
+   "open": 273
   }
  ],
  "jobs": {
@@ -3727,7 +3731,7 @@
    "url": "https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20"
   },
   "8befaec7-bb9f-4cf3-a48c-46b5e3886bf3": {
-   "closed_at": "2026-12-05T12:38:14+00:00",
+   "closed_at": null,
    "department": "Product and Experience",
    "evergreen": false,
    "first_seen": "2026-10-22T08:55:54+00:00",
@@ -3737,7 +3741,7 @@
    "posted_history": [
     "2026-10-21T17:34:11+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Administrative Business Partner, Product",
    "url": "https://jobs.lever.co/zoox/8befaec7-bb9f-4cf3-a48c-46b5e3886bf3"
   },

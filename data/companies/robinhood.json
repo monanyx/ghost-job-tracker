@@ -243,6 +243,10 @@
   {
    "date": "2026-12-19",
    "open": 214
+  },
+  {
+   "date": "2026-12-20",
+   "open": 215
   }
  ],
  "jobs": {
@@ -727,7 +731,7 @@
    "url": "https://boards.greenhouse.io/robinhood/jobs/7950769?t=gh_src=&gh_jid=7950769"
   },
   "7958748": {
-   "closed_at": "2026-12-19T09:39:09+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -737,7 +741,7 @@
    "posted_history": [
     "2026-05-27T17:34:57+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Customer Experience Representative, Concierge",
    "url": "https://boards.greenhouse.io/robinhood/jobs/7958748?t=gh_src=&gh_jid=7958748"
   },

@@ -243,6 +243,10 @@
   {
    "date": "2026-12-19",
    "open": 3000
+  },
+  {
+   "date": "2026-12-20",
+   "open": 3000
   }
  ],
  "jobs": {
@@ -30952,7 +30956,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000154025189"
   },
   "744000154025699": {
-   "closed_at": "2026-12-16T14:52:30+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -30962,7 +30966,7 @@
    "posted_history": [
     "2026-10-07T07:34:46+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Manufacturing Technician MFO4.2",
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000154025699"
   },
@@ -36712,7 +36716,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000155046501"
   },
   "744000155050819": {
-   "closed_at": null,
+   "closed_at": "2026-12-20T09:45:07+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -85747,7 +85751,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162405979"
   },
   "744000162424969": {
-   "closed_at": null,
+   "closed_at": "2026-12-20T09:45:07+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-19T12:10:18+00:00",
@@ -124910,6 +124914,21 @@
    "reopened": 0,
    "title": "Video Production Intern - Summer 2027 - Diablo Tools",
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167960469"
+  },
+  "744000168030299": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-20T09:45:07+00:00",
+   "fp": "cost accountant financial analyst @ juárez, chih., mexico",
+   "location": "Juárez, Chih., Mexico",
+   "posted_at": "2026-12-20T02:11:33+00:00",
+   "posted_history": [
+    "2026-12-20T02:11:33+00:00"
+   ],
+   "reopened": 0,
+   "title": "Cost Accountant - Financial Analyst",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168030299"
   }
  }
 }
