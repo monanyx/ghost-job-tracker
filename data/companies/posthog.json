@@ -247,6 +247,10 @@
   {
    "date": "2026-12-20",
    "open": 6
+  },
+  {
+   "date": "2026-12-21",
+   "open": 5
   }
  ],
  "jobs": {
@@ -452,7 +456,7 @@
    "url": "https://jobs.ashbyhq.com/PostHog/b0362f5c-ce12-42cd-9e8d-f2d3085b00a0"
   },
   "d7d97802-bff0-4b4a-afb2-186f719bc7df": {
-   "closed_at": null,
+   "closed_at": "2026-12-21T11:13:10+00:00",
    "department": "Marketing",
    "evergreen": false,
    "first_seen": "2026-12-08T14:54:53+00:00",

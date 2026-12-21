@@ -247,6 +247,10 @@
   {
    "date": "2026-12-20",
    "open": 331
+  },
+  {
+   "date": "2026-12-21",
+   "open": 335
   }
  ],
  "jobs": {
@@ -1570,6 +1574,21 @@
    "title": "AE, Okta & Auth0",
    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7992071"
   },
+  "7992342": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": true,
+   "first_seen": "2026-12-21T11:13:10+00:00",
+   "fp": "sales development representative join our talent community @ tokyo, japan",
+   "location": "Tokyo, Japan",
+   "posted_at": "2026-06-10T08:05:26+00:00",
+   "posted_history": [
+    "2026-06-10T08:05:26+00:00"
+   ],
+   "reopened": 0,
+   "title": "Sales Development Representative - Join our Talent Community",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7992342"
+  },
   "8001002": {
    "closed_at": "2026-12-05T12:38:14+00:00",
    "department": "",
@@ -1826,7 +1845,7 @@
    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8022950"
   },
   "8022979": {
-   "closed_at": "2026-12-19T09:39:09+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-18T12:16:07+00:00",
@@ -1836,7 +1855,7 @@
    "posted_history": [
     "2026-11-18T06:27:01+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Senior Product Designer",
    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8022979"
   },
@@ -4631,7 +4650,7 @@
    "url": "https://www.okta.com/company/careers/opportunity/8213721?gh_jid=8213721"
   },
   "8213755": {
-   "closed_at": null,
+   "closed_at": "2026-12-21T11:13:10+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -7436,7 +7455,7 @@
    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8301847"
   },
   "8302473": {
-   "closed_at": null,
+   "closed_at": "2026-12-21T11:13:10+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-23T08:50:35+00:00",
@@ -11155,6 +11174,21 @@
    "title": "Partner Marketing Manager, GSI/SI, Solution Providers",
    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8500028"
   },
+  "8501105": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-21T11:13:10+00:00",
+   "fp": "manager engineering @ bengaluru",
+   "location": "Bengaluru",
+   "posted_at": "2026-12-21T05:18:22+00:00",
+   "posted_history": [
+    "2026-12-21T05:18:22+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manager, Engineering",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8501105"
+  },
   "8501352": {
    "closed_at": null,
    "department": "",
@@ -11184,6 +11218,51 @@
    "reopened": 0,
    "title": "Staff Product Manager - Infrastructure (Security Initiatives and Growth Bets)",
    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8501519"
+  },
+  "8505863": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-21T11:13:10+00:00",
+   "fp": "senior software engineer security @ bengaluru",
+   "location": "Bengaluru",
+   "posted_at": "2026-12-21T09:00:00+00:00",
+   "posted_history": [
+    "2026-12-21T09:00:00+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Software Engineer, Security",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8505863"
+  },
+  "8505865": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-21T11:13:10+00:00",
+   "fp": "senior engineering technical program manager @ bengaluru",
+   "location": "Bengaluru",
+   "posted_at": "2026-12-21T08:59:36+00:00",
+   "posted_history": [
+    "2026-12-21T08:59:36+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Engineering Technical Program Manager",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8505865"
+  },
+  "8505874": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-21T11:13:10+00:00",
+   "fp": "staff software engineer security engineering @ bengaluru",
+   "location": "Bengaluru",
+   "posted_at": "2026-12-21T09:38:22+00:00",
+   "posted_history": [
+    "2026-12-21T09:38:22+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Software Engineer, Security Engineering",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8505874"
   }
  }
 }

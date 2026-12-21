@@ -247,6 +247,10 @@
   {
    "date": "2026-12-20",
    "open": 120
+  },
+  {
+   "date": "2026-12-21",
+   "open": 120
   }
  ],
  "jobs": {
@@ -1901,7 +1905,7 @@
    "url": "https://jobs.lever.co/pigment/933ba637-60ca-43aa-9c4a-f537be227f19"
   },
   "94474b0b-a64a-4816-adb4-73037fcd8b97": {
-   "closed_at": null,
+   "closed_at": "2026-12-21T11:13:10+00:00",
    "department": "Customer Experience",
    "evergreen": false,
    "first_seen": "2026-10-21T08:53:29+00:00",
@@ -3054,6 +3058,21 @@
    "reopened": 0,
    "title": "Enterprise Sales Manager",
    "url": "https://jobs.lever.co/pigment/f7cd6dc2-0e7b-4afb-abfe-d6977bbef71d"
+  },
+  "f88f2b48-3ad3-4ca9-8b3c-2e6478126297": {
+   "closed_at": null,
+   "department": "Sales",
+   "evergreen": false,
+   "first_seen": "2026-12-21T11:13:10+00:00",
+   "fp": "mid market account executive @ paris",
+   "location": "Paris",
+   "posted_at": "2025-04-09T15:21:15+00:00",
+   "posted_history": [
+    "2025-04-09T15:21:15+00:00"
+   ],
+   "reopened": 0,
+   "title": "Mid-Market Account Executive",
+   "url": "https://jobs.lever.co/pigment/f88f2b48-3ad3-4ca9-8b3c-2e6478126297"
   },
   "f956c6f3-3bf8-4df9-8c92-753ee4ee18c2": {
    "closed_at": null,

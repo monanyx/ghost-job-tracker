@@ -247,6 +247,10 @@
   {
    "date": "2026-12-20",
    "open": 183
+  },
+  {
+   "date": "2026-12-21",
+   "open": 182
   }
  ],
  "jobs": {
@@ -1282,7 +1286,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/7547095"
   },
   "7547321": {
-   "closed_at": null,
+   "closed_at": "2026-12-21T11:13:10+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3307,7 +3311,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8223321"
   },
   "8230146": {
-   "closed_at": null,
+   "closed_at": "2026-12-21T11:13:10+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6815,6 +6819,21 @@
    "reopened": 0,
    "title": "Interim Store Team Lead",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8494372"
+  },
+  "8495124": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-21T11:13:10+00:00",
+   "fp": "restaurant development manager north @ haifa, israel",
+   "location": "Haifa, Israel",
+   "posted_at": "2026-12-20T14:45:48+00:00",
+   "posted_history": [
+    "2026-12-20T14:45:48+00:00"
+   ],
+   "reopened": 0,
+   "title": "Restaurant Development Manager - North",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/8495124"
   },
   "8497779": {
    "closed_at": null,

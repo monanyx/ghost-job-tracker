@@ -247,6 +247,10 @@
   {
    "date": "2026-12-20",
    "open": 745
+  },
+  {
+   "date": "2026-12-21",
+   "open": 742
   }
  ],
  "jobs": {
@@ -6926,7 +6930,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569526002"
   },
   "8569528002": {
-   "closed_at": null,
+   "closed_at": "2026-12-21T11:13:10+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-31T09:57:28+00:00",
@@ -6939,6 +6943,21 @@
    "reopened": 0,
    "title": "Lakebase Sales Specialist, Benelux",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569528002"
+  },
+  "8569531002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-21T11:13:10+00:00",
+   "fp": "lakebase sales specialist benelux @ amsterdam, netherlands",
+   "location": "Amsterdam, Netherlands",
+   "posted_at": "2026-12-21T10:35:26+00:00",
+   "posted_history": [
+    "2026-12-21T10:35:26+00:00"
+   ],
+   "reopened": 0,
+   "title": "Lakebase Sales Specialist, Benelux",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569531002"
   },
   "8569533002": {
    "closed_at": null,
@@ -7076,7 +7095,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569574002"
   },
   "8569578002": {
-   "closed_at": null,
+   "closed_at": "2026-12-21T11:13:10+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-30T10:28:19+00:00",
@@ -11280,14 +11299,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-14T20:01:51+00:00",
-   "fp": "manager sr manager fde @ remote - india",
+   "fp": "sr manager fde @ remote - india",
    "location": "Remote - India",
    "posted_at": "2026-12-14T11:01:16+00:00",
    "posted_history": [
     "2026-12-14T11:01:16+00:00"
    ],
    "reopened": 0,
-   "title": "Manager/Sr Manager, FDE",
+   "title": "Sr Manager - FDE (Forward Deployed Engineering)",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8741936002"
   },
   "8742059002": {
@@ -15251,7 +15270,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8885067002"
   },
   "8885069002": {
-   "closed_at": null,
+   "closed_at": "2026-12-21T11:13:10+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-03T03:08:35+00:00",
@@ -17066,7 +17085,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8924302002"
   },
   "8924844002": {
-   "closed_at": null,
+   "closed_at": "2026-12-21T11:13:10+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-30T10:28:19+00:00",
@@ -18026,7 +18045,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8937342002"
   },
   "8937350002": {
-   "closed_at": null,
+   "closed_at": "2026-12-21T11:13:10+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-26T13:10:16+00:00",
@@ -19839,6 +19858,21 @@
    "reopened": 0,
    "title": "Solutions Architect - Financial Services (Insurance)",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8992199002"
+  },
+  "8994844002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-21T11:13:10+00:00",
+   "fp": "technical program manager @ brisbane, australia; melbourne, australia; sydney, australia",
+   "location": "Brisbane, Australia; Melbourne, Australia; Sydney, Australia",
+   "posted_at": "2026-12-21T03:43:38+00:00",
+   "posted_history": [
+    "2026-12-21T03:43:38+00:00"
+   ],
+   "reopened": 0,
+   "title": "Technical Program Manager",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8994844002"
   }
  }
 }

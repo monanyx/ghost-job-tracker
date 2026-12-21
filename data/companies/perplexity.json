@@ -247,6 +247,10 @@
   {
    "date": "2026-12-20",
    "open": 152
+  },
+  {
+   "date": "2026-12-21",
+   "open": 151
   }
  ],
  "jobs": {
@@ -2569,7 +2573,7 @@
    "url": "https://jobs.ashbyhq.com/Perplexity/affd3040-91e4-4e0c-bd2f-4b022c613f91"
   },
   "b00cbb00-f672-4909-a7be-bbd02c7d7b5f": {
-   "closed_at": null,
+   "closed_at": "2026-12-21T11:13:10+00:00",
    "department": "AI Products",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",

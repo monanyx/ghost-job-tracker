@@ -247,6 +247,10 @@
   {
    "date": "2026-12-20",
    "open": 228
+  },
+  {
+   "date": "2026-12-21",
+   "open": 229
   }
  ],
  "jobs": {
@@ -3120,14 +3124,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "major account executive netherlands @ remote, netherlands",
+   "fp": "strategic account executive netherlands @ remote, netherlands",
    "location": "Remote, Netherlands",
    "posted_at": "2026-10-02T15:32:31+00:00",
    "posted_history": [
     "2026-10-02T15:32:31+00:00"
    ],
    "reopened": 0,
-   "title": "Major Account Executive Netherlands",
+   "title": "Strategic Account Executive Netherlands",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8860275002"
   },
   "8860281002": {
@@ -4031,7 +4035,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8889193002"
   },
   "8890389002": {
-   "closed_at": null,
+   "closed_at": "2026-12-21T11:13:10+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-22T08:55:54+00:00",
@@ -7360,6 +7364,21 @@
    "title": "Staff Product Manager - Continuous Deployment",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8982507002"
   },
+  "8982684002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-21T11:13:10+00:00",
+   "fp": "staff backend engineer application lifecycle @ remote, united kingdom",
+   "location": "Remote, United Kingdom",
+   "posted_at": "2026-12-21T09:17:40+00:00",
+   "posted_history": [
+    "2026-12-21T09:17:40+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Backend Engineer (Go), Application Lifecycle",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8982684002"
+  },
   "8983737002": {
    "closed_at": null,
    "department": "",
@@ -7614,6 +7633,21 @@
    "reopened": 0,
    "title": "Ecosystem Sales Manager - Benelux",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8992489002"
+  },
+  "8992693002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-21T11:13:10+00:00",
+   "fp": "commercial account executive benelux @ remote, netherlands",
+   "location": "Remote, Netherlands",
+   "posted_at": "2026-12-21T10:24:38+00:00",
+   "posted_history": [
+    "2026-12-21T10:24:38+00:00"
+   ],
+   "reopened": 0,
+   "title": "Commercial Account Executive, Benelux",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8992693002"
   }
  }
 }
