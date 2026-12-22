@@ -251,6 +251,10 @@
   {
    "date": "2026-12-21",
    "open": 311
+  },
+  {
+   "date": "2026-12-22",
+   "open": 311
   }
  ],
  "jobs": {
@@ -3795,7 +3799,7 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8157691"
   },
   "8157766": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-21T08:53:29+00:00",
@@ -4183,6 +4187,21 @@
    "reopened": 0,
    "title": "Staff Android Engineer, In-Car Experience",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8193298"
+  },
+  "8193731": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "2027 summer intern ms phd software engineer @ san francisco, california",
+   "location": "San Francisco, California",
+   "posted_at": "2026-09-14T16:08:24+00:00",
+   "posted_history": [
+    "2026-09-14T16:08:24+00:00"
+   ],
+   "reopened": 0,
+   "title": "2027 Summer Intern, MS/PhD, Software Engineer",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8193731"
   },
   "8196499": {
    "closed_at": "2026-12-19T09:39:09+00:00",
@@ -5235,7 +5254,7 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8238692"
   },
   "8240198": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6734,6 +6753,21 @@
    "title": "Security Operations Technical Program Manager",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8346963"
   },
+  "8347361": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "senior software engineer fleet optimization @ mountain view, ca, usa; san francisco, ca, usa",
+   "location": "Mountain View, CA, USA; San Francisco, CA, USA",
+   "posted_at": "2026-12-21T22:19:12+00:00",
+   "posted_history": [
+    "2026-12-21T22:19:12+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Software Engineer, Fleet Optimization",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8347361"
+  },
   "8347682": {
    "closed_at": "2026-12-08T14:54:53+00:00",
    "department": "",
@@ -7665,7 +7699,7 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8396527"
   },
   "8396592": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-18T12:16:07+00:00",
@@ -7680,7 +7714,7 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8396592"
   },
   "8396989": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-19T12:10:18+00:00",
@@ -8044,14 +8078,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
-   "fp": "2027 summer intern bs ms machine learning engineer @ mountain view, california",
+   "fp": "2027 summer intern ms phd machine learning engineer @ mountain view, california",
    "location": "Mountain View, California",
    "posted_at": "2026-12-08T20:02:42+00:00",
    "posted_history": [
     "2026-12-08T20:02:42+00:00"
    ],
    "reopened": 0,
-   "title": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
+   "title": "2027 Summer Intern, MS/PhD, Machine Learning Engineer",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8464008"
   },
   "8465430": {
@@ -8278,6 +8312,36 @@
    "reopened": 0,
    "title": "Strategic Partnerships Development Manager - International Ride Hailing Operations",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8495497"
+  },
+  "8501906": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "staff tech lead ml inference scalability @ mountain view ca, usa",
+   "location": "Mountain View CA, USA",
+   "posted_at": "2026-12-21T20:25:42+00:00",
+   "posted_history": [
+    "2026-12-21T20:25:42+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Tech Lead, ML Inference Scalability",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8501906"
+  },
+  "8504748": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "software engineer motion control @ mountain view, ca, usa",
+   "location": "Mountain View, CA, USA",
+   "posted_at": "2026-12-21T23:59:36+00:00",
+   "posted_history": [
+    "2026-12-21T23:59:36+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Engineer, Motion Control",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8504748"
   }
  }
 }

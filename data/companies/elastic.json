@@ -251,6 +251,10 @@
   {
    "date": "2026-12-21",
    "open": 322
+  },
+  {
+   "date": "2026-12-22",
+   "open": 329
   }
  ],
  "jobs": {
@@ -495,7 +499,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=7734579&gh_jid=7734579"
   },
   "7768040": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3105,7 +3109,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8156266&gh_jid=8156266"
   },
   "8156268": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5670,7 +5674,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8243234&gh_jid=8243234"
   },
   "8244449": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -8070,7 +8074,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8337797&gh_jid=8337797"
   },
   "8337827": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-17T12:29:08+00:00",
@@ -10395,7 +10399,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8414873&gh_jid=8414873"
   },
   "8416373": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-25T13:30:19+00:00",
@@ -10980,7 +10984,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8439174&gh_jid=8439174"
   },
   "8441086": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-04T04:49:01+00:00",
@@ -11779,8 +11783,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-17T10:34:05+00:00",
-   "fp": "sr analyst sales comp @ costa rica",
-   "location": "Costa Rica",
+   "fp": "sr analyst sales comp @ brazil; costa rica",
+   "location": "Brazil; Costa Rica",
    "posted_at": "2026-12-16T15:22:07+00:00",
    "posted_history": [
     "2026-12-16T15:22:07+00:00"
@@ -11788,6 +11792,21 @@
    "reopened": 0,
    "title": "Sr Analyst, Sales Comp",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8485537&gh_jid=8485537"
+  },
+  "8486320": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "senior ai platform engineer revtech engineering @ united states",
+   "location": "United States",
+   "posted_at": "2026-12-21T20:16:29+00:00",
+   "posted_history": [
+    "2026-12-21T20:16:29+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior AI Platform Engineer, RevTech Engineering",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8486320&gh_jid=8486320"
   },
   "8487240": {
    "closed_at": null,
@@ -11908,6 +11927,21 @@
    "reopened": 0,
    "title": "Senior Software Engineer, AI Observability",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8494028&gh_jid=8494028"
+  },
+  "8494462": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "senior product manager security solutions @ united states",
+   "location": "United States",
+   "posted_at": "2026-12-21T21:25:33+00:00",
+   "posted_history": [
+    "2026-12-21T21:25:33+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8494462&gh_jid=8494462"
   },
   "8494540": {
    "closed_at": null,
@@ -12104,6 +12138,21 @@
    "title": "Sales Development Representative (Japanese speaking)",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8500541&gh_jid=8500541"
   },
+  "8500543": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "senior solutions architect @ germany",
+   "location": "Germany",
+   "posted_at": "2026-12-21T14:09:46+00:00",
+   "posted_history": [
+    "2026-12-21T14:09:46+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Solutions Architect",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8500543&gh_jid=8500543"
+  },
   "8501597": {
    "closed_at": null,
    "department": "",
@@ -12193,6 +12242,156 @@
    "reopened": 0,
    "title": "Software Engineer II - Kibana Platform Security",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8501891&gh_jid=8501891"
+  },
+  "8507421": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "senior product manager security solutions @ canada",
+   "location": "Canada",
+   "posted_at": "2026-12-21T21:29:00+00:00",
+   "posted_history": [
+    "2026-12-21T21:29:00+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8507421&gh_jid=8507421"
+  },
+  "8507430": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "senior product manager security solutions @ spain",
+   "location": "Spain",
+   "posted_at": "2026-12-21T22:08:36+00:00",
+   "posted_history": [
+    "2026-12-21T22:08:36+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8507430&gh_jid=8507430"
+  },
+  "8507431": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "senior product manager security solutions @ greece",
+   "location": "Greece",
+   "posted_at": "2026-12-21T22:08:38+00:00",
+   "posted_history": [
+    "2026-12-21T22:08:38+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8507431&gh_jid=8507431"
+  },
+  "8507433": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "senior product manager security solutions @ ireland",
+   "location": "Ireland",
+   "posted_at": "2026-12-21T22:08:40+00:00",
+   "posted_history": [
+    "2026-12-21T22:08:40+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8507433&gh_jid=8507433"
+  },
+  "8507438": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "senior product manager security solutions @ poland",
+   "location": "Poland",
+   "posted_at": "2026-12-21T22:08:42+00:00",
+   "posted_history": [
+    "2026-12-21T22:08:42+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8507438&gh_jid=8507438"
+  },
+  "8507439": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "senior product manager security solutions @ switzerland",
+   "location": "Switzerland",
+   "posted_at": "2026-12-21T22:08:44+00:00",
+   "posted_history": [
+    "2026-12-21T22:08:44+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8507439&gh_jid=8507439"
+  },
+  "8507441": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "senior product manager security solutions @ poland",
+   "location": "Poland",
+   "posted_at": "2026-12-21T22:08:46+00:00",
+   "posted_history": [
+    "2026-12-21T22:08:46+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8507441&gh_jid=8507441"
+  },
+  "8507443": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "senior product manager security solutions @ portugal",
+   "location": "Portugal",
+   "posted_at": "2026-12-21T22:08:48+00:00",
+   "posted_history": [
+    "2026-12-21T22:08:48+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8507443&gh_jid=8507443"
+  },
+  "8507445": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "senior product manager security solutions @ israel",
+   "location": "Israel",
+   "posted_at": "2026-12-21T22:08:50+00:00",
+   "posted_history": [
+    "2026-12-21T22:08:50+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8507445&gh_jid=8507445"
+  },
+  "8507448": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "senior product manager security solutions @ united kingdom",
+   "location": "United Kingdom",
+   "posted_at": "2026-12-21T22:08:52+00:00",
+   "posted_history": [
+    "2026-12-21T22:08:52+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8507448&gh_jid=8507448"
   }
  }
 }

@@ -251,6 +251,10 @@
   {
    "date": "2026-12-21",
    "open": 319
+  },
+  {
+   "date": "2026-12-22",
+   "open": 320
   }
  ],
  "jobs": {
@@ -753,7 +757,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/0d750bf9-d3f2-4816-9e28-23d12a0ef2e2"
   },
   "0eeba998-e84a-4f37-a8f5-2ddd7399bd50": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "Go to Market",
    "evergreen": false,
    "first_seen": "2026-11-18T12:16:07+00:00",
@@ -1054,17 +1058,18 @@
    "url": "https://jobs.ashbyhq.com/harvey/15ded4d6-3cc1-4f27-b849-3ad686bd3b28"
   },
   "161de0e8-7def-4650-8205-7c8566489453": {
-   "closed_at": "2026-12-17T10:34:05+00:00",
+   "closed_at": null,
    "department": "Customer Success",
    "evergreen": false,
    "first_seen": "2026-12-15T23:50:08+00:00",
    "fp": "customer success manager enterprise public sector @ new york",
    "location": "New York",
-   "posted_at": "2026-12-15T01:29:06+00:00",
+   "posted_at": "2026-12-21T21:09:45+00:00",
    "posted_history": [
-    "2026-12-15T01:29:06+00:00"
+    "2026-12-15T01:29:06+00:00",
+    "2026-12-21T21:09:45+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Customer Success Manager, Enterprise Public Sector",
    "url": "https://jobs.ashbyhq.com/harvey/161de0e8-7def-4650-8205-7c8566489453"
   },
@@ -1681,7 +1686,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/26b1c092-b466-47b6-9493-402eed406b7a"
   },
   "2704ed71-6584-4af5-94e5-f16564c8379b": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "IT",
    "evergreen": false,
    "first_seen": "2026-11-21T11:47:59+00:00",
@@ -1863,7 +1868,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/2aaa1dab-b27a-4f4d-b4ac-ca8886d37411"
   },
   "2adc1183-4d71-4277-871e-314b7669a241": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "IT",
    "evergreen": false,
    "first_seen": "2026-11-21T11:47:59+00:00",
@@ -1967,6 +1972,21 @@
    "title": "Legal Engineer Manager, Product Specialist, Paris",
    "url": "https://jobs.ashbyhq.com/harvey/2d109d85-fce6-4633-9233-4ac6007da981"
   },
+  "2d41230f-fb9d-43eb-9adc-8983b4f07adb": {
+   "closed_at": null,
+   "department": "Customer Success",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "customer success manager enterprise public sector @ washington dc",
+   "location": "Washington DC",
+   "posted_at": "2026-12-21T21:17:22+00:00",
+   "posted_history": [
+    "2026-12-21T21:17:22+00:00"
+   ],
+   "reopened": 0,
+   "title": "Customer Success Manager, Enterprise Public Sector",
+   "url": "https://jobs.ashbyhq.com/harvey/2d41230f-fb9d-43eb-9adc-8983b4f07adb"
+  },
   "2d57d615-084c-4762-a158-1c7edf51fd38": {
    "closed_at": "2026-10-22T08:55:54+00:00",
    "department": "Customer Success",
@@ -2011,6 +2031,21 @@
    "reopened": 0,
    "title": "Corporate Business Development Manager, Legal Data",
    "url": "https://jobs.ashbyhq.com/harvey/2e064aa4-effe-40db-ad73-daa8fa325b7d"
+  },
+  "2e682657-7222-4778-87e9-24fc1b157413": {
+   "closed_at": null,
+   "department": "Customer Success",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "customer success manager mid market emea @ milan",
+   "location": "Milan",
+   "posted_at": "2026-12-21T16:27:32+00:00",
+   "posted_history": [
+    "2026-12-21T16:27:32+00:00"
+   ],
+   "reopened": 0,
+   "title": "Customer Success Manager, Mid Market, EMEA",
+   "url": "https://jobs.ashbyhq.com/harvey/2e682657-7222-4778-87e9-24fc1b157413"
   },
   "2efd8803-3b24-4271-9c86-98a8b35be9ed": {
    "closed_at": null,
@@ -2437,7 +2472,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/3adf9734-7339-4b21-b361-96288a9a6224"
   },
   "3ae2aecf-16c4-4e6e-a8fd-0db33ebeb16c": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "Engineering",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3302,6 +3337,21 @@
    "title": "Senior Infrastructure Engineer",
    "url": "https://jobs.ashbyhq.com/harvey/54770fc2-8dc0-4812-bfc5-0f4d628b97d9"
   },
+  "5527941b-9956-4654-a590-c0c592392943": {
+   "closed_at": null,
+   "department": "Legal",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "law school manager international apac @ sydney",
+   "location": "Sydney",
+   "posted_at": "2026-12-22T06:30:21+00:00",
+   "posted_history": [
+    "2026-12-22T06:30:21+00:00"
+   ],
+   "reopened": 0,
+   "title": "Law School Manager, International, APAC",
+   "url": "https://jobs.ashbyhq.com/harvey/5527941b-9956-4654-a590-c0c592392943"
+  },
   "562ff9e0-709d-4830-b2ce-2d40153d2a90": {
    "closed_at": null,
    "department": "Go to Market",
@@ -3407,6 +3457,21 @@
    "reopened": 0,
    "title": "Forward Deployed Finance Engineer, Real Estate",
    "url": "https://jobs.ashbyhq.com/harvey/576271e5-a578-40de-8706-b8d932b5788c"
+  },
+  "57a50100-0035-45eb-95a7-81b472ee302d": {
+   "closed_at": null,
+   "department": "Legal",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "law school manager international apac @ tokyo",
+   "location": "Tokyo",
+   "posted_at": "2026-12-22T06:30:28+00:00",
+   "posted_history": [
+    "2026-12-22T06:30:28+00:00"
+   ],
+   "reopened": 0,
+   "title": "Law School Manager, International, APAC",
+   "url": "https://jobs.ashbyhq.com/harvey/57a50100-0035-45eb-95a7-81b472ee302d"
   },
   "5803bb75-c647-45d4-ac3b-b97e83facc8d": {
    "closed_at": null,
@@ -3545,7 +3610,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/5c10c348-0ad1-4dbe-a58a-dc32ba882d97"
   },
   "5c95d264-44d9-40cd-86be-2257266f47be": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "Customer Success",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3860,6 +3925,21 @@
    "reopened": 0,
    "title": "CX Specialist",
    "url": "https://jobs.ashbyhq.com/harvey/63e795a4-a2c5-44a9-b903-13938d23b048"
+  },
+  "6555da83-51ca-4d57-b301-82be090f1447": {
+   "closed_at": null,
+   "department": "Business Development",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "partner manager @ london",
+   "location": "London",
+   "posted_at": "2026-12-21T19:53:16+00:00",
+   "posted_history": [
+    "2026-12-21T19:53:16+00:00"
+   ],
+   "reopened": 0,
+   "title": "Partner Manager",
+   "url": "https://jobs.ashbyhq.com/harvey/6555da83-51ca-4d57-b301-82be090f1447"
   },
   "65f46384-53c0-46ab-b87a-ab228c562f55": {
    "closed_at": "2026-12-09T17:22:39+00:00",
@@ -4362,7 +4442,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/6fef4451-dbbf-40e7-a41c-5569641bcc16"
   },
   "701eaa6e-926e-4d23-8c1e-7d8f3f25b085": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "Go to Market",
    "evergreen": false,
    "first_seen": "2026-11-24T14:17:17+00:00",
@@ -4435,6 +4515,21 @@
    "reopened": 0,
    "title": "Sales Manager, Enterprise, India",
    "url": "https://jobs.ashbyhq.com/harvey/710bcb7e-c80d-4f38-99e9-5e9704a54aaf"
+  },
+  "715fb8ba-fdc2-4de6-bfe6-9b85a41b2ce3": {
+   "closed_at": null,
+   "department": "Go to Market",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "director legal engineer product specialist amer @ san francisco",
+   "location": "San Francisco",
+   "posted_at": "2026-12-21T19:31:05+00:00",
+   "posted_history": [
+    "2026-12-21T19:31:05+00:00"
+   ],
+   "reopened": 0,
+   "title": "Director, Legal Engineer, Product Specialist, AMER",
+   "url": "https://jobs.ashbyhq.com/harvey/715fb8ba-fdc2-4de6-bfe6-9b85a41b2ce3"
   },
   "724731a2-ad58-4cb4-a784-c90386309501": {
    "closed_at": "2026-12-19T09:39:09+00:00",
@@ -4907,7 +5002,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/811bcdd3-8f87-4f7e-9550-3f47ce3698a9"
   },
   "812cdf8b-1702-460e-84b4-ffbfb2088ceb": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "Marketing",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5011,6 +5106,21 @@
    "title": "Forward Deployed Investment Professional, Private Credit",
    "url": "https://jobs.ashbyhq.com/harvey/8407b840-8645-471b-8bbf-f4c6c8861a2d"
   },
+  "84b48daf-e6c7-4038-9f6c-9e10871304bb": {
+   "closed_at": null,
+   "department": "Go to Market",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "head of legal engineering central europe @ munich",
+   "location": "Munich",
+   "posted_at": "2026-12-21T19:35:47+00:00",
+   "posted_history": [
+    "2026-12-21T19:35:47+00:00"
+   ],
+   "reopened": 0,
+   "title": "Head of Legal Engineering, Central Europe",
+   "url": "https://jobs.ashbyhq.com/harvey/84b48daf-e6c7-4038-9f6c-9e10871304bb"
+  },
   "84e271cf-36b2-4960-9957-5c7f7b7520f0": {
    "closed_at": null,
    "department": "Customer Success",
@@ -5102,7 +5212,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/864392c2-9ff4-4b95-9e06-46bf46bf6522"
   },
   "8680cdfe-c725-485d-9309-c96d5d64a82f": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "IT",
    "evergreen": false,
    "first_seen": "2026-11-21T11:47:59+00:00",
@@ -5205,6 +5315,21 @@
    "reopened": 0,
    "title": "Customer Success Leader, Southern Europe & DACH",
    "url": "https://jobs.ashbyhq.com/harvey/891889e0-0a4b-4496-85a6-3d42fb05304d"
+  },
+  "8930ecee-89c6-4089-9d07-1d6289ec5bfc": {
+   "closed_at": null,
+   "department": "Go to Market",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "director legal engineering amer @ new york",
+   "location": "New York",
+   "posted_at": "2026-12-21T19:31:33+00:00",
+   "posted_history": [
+    "2026-12-21T19:31:33+00:00"
+   ],
+   "reopened": 0,
+   "title": "Director, Legal Engineering AMER",
+   "url": "https://jobs.ashbyhq.com/harvey/8930ecee-89c6-4089-9d07-1d6289ec5bfc"
   },
   "8933bce6-f85b-4a74-9530-d5c8916af055": {
    "closed_at": null,
@@ -5370,6 +5495,21 @@
    "reopened": 0,
    "title": "Mid-Market Customer Success Manager (Chicago)",
    "url": "https://jobs.ashbyhq.com/harvey/8da5efb4-4659-4ff7-aca9-b9a88c040ba3"
+  },
+  "8dad26e3-60ec-42ee-8d28-a22777462601": {
+   "closed_at": null,
+   "department": "Go to Market",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "head of legal engineer custom solutions amer @ new york",
+   "location": "New York",
+   "posted_at": "2026-12-21T19:31:17+00:00",
+   "posted_history": [
+    "2026-12-21T19:31:17+00:00"
+   ],
+   "reopened": 0,
+   "title": "Head of Legal Engineer, Custom Solutions, AMER",
+   "url": "https://jobs.ashbyhq.com/harvey/8dad26e3-60ec-42ee-8d28-a22777462601"
   },
   "8e420b36-6711-49dd-8a64-f246270af7d3": {
    "closed_at": null,
@@ -5722,6 +5862,21 @@
    "title": "Legal Engineer (In-House)",
    "url": "https://jobs.ashbyhq.com/harvey/963db922-ea97-47f1-9731-ed0ec1dc026a"
   },
+  "973725f3-860e-4a9f-96d2-67a82a5d136d": {
+   "closed_at": null,
+   "department": "Go to Market",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "senior solutions architect emea @ london",
+   "location": "London",
+   "posted_at": "2026-12-21T20:19:27+00:00",
+   "posted_history": [
+    "2026-12-21T20:19:27+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Solutions Architect, EMEA",
+   "url": "https://jobs.ashbyhq.com/harvey/973725f3-860e-4a9f-96d2-67a82a5d136d"
+  },
   "977e6184-2dc4-422b-8ab3-bc26bb73f778": {
    "closed_at": "2026-12-01T21:57:44+00:00",
    "department": "Go to Market",
@@ -5767,6 +5922,21 @@
    "reopened": 0,
    "title": "Sales Development Representative (English Speaking)",
    "url": "https://jobs.ashbyhq.com/harvey/98572b27-b6fc-4682-a441-62874eb10265"
+  },
+  "9866d1ef-094a-4e98-84e0-036353e45159": {
+   "closed_at": null,
+   "department": "Go to Market",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "head of legal engineering northern europe @ london",
+   "location": "London",
+   "posted_at": "2026-12-21T19:31:43+00:00",
+   "posted_history": [
+    "2026-12-21T19:31:43+00:00"
+   ],
+   "reopened": 0,
+   "title": "Head of Legal Engineering, Northern Europe",
+   "url": "https://jobs.ashbyhq.com/harvey/9866d1ef-094a-4e98-84e0-036353e45159"
   },
   "992183a0-4526-4ea6-be3d-799a2401da4f": {
    "closed_at": "2026-11-30T14:28:40+00:00",
@@ -5814,7 +5984,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/993e43fa-a9a1-45be-9d74-3a96c7c303ef"
   },
   "994d18db-236e-4516-a949-ab6af1df3499": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "IT",
    "evergreen": false,
    "first_seen": "2026-11-21T11:47:59+00:00",
@@ -5842,6 +6012,21 @@
    "reopened": 0,
    "title": "Account Executive, Mid-Market",
    "url": "https://jobs.ashbyhq.com/harvey/99aceabe-916e-4491-97e9-42f2471bf087"
+  },
+  "99b8dd9e-76ef-42bc-9ad4-f8e52b45a889": {
+   "closed_at": null,
+   "department": "Go to Market",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "head of legal engineering in house amer west @ san francisco",
+   "location": "San Francisco",
+   "posted_at": "2026-12-21T19:31:27+00:00",
+   "posted_history": [
+    "2026-12-21T19:31:27+00:00"
+   ],
+   "reopened": 0,
+   "title": "Head of Legal Engineering, In-House, AMER West",
+   "url": "https://jobs.ashbyhq.com/harvey/99b8dd9e-76ef-42bc-9ad4-f8e52b45a889"
   },
   "9a1e4202-5a40-4e92-8689-d4bfd92483c8": {
    "closed_at": null,
@@ -6130,8 +6315,23 @@
    "title": "Law School Student Ambassador",
    "url": "https://jobs.ashbyhq.com/harvey/a194c24f-38ee-4c7e-908b-060a16dfaa9d"
   },
-  "a270eb52-ef1c-41f5-9821-5e50de50c19c": {
+  "a1a3df86-a657-4526-917e-92022d6333a3": {
    "closed_at": null,
+   "department": "Go to Market",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "director legal engineer product specialist amer @ new york",
+   "location": "New York",
+   "posted_at": "2026-12-21T19:31:01+00:00",
+   "posted_history": [
+    "2026-12-21T19:31:01+00:00"
+   ],
+   "reopened": 0,
+   "title": "Director, Legal Engineer, Product Specialist, AMER",
+   "url": "https://jobs.ashbyhq.com/harvey/a1a3df86-a657-4526-917e-92022d6333a3"
+  },
+  "a270eb52-ef1c-41f5-9821-5e50de50c19c": {
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "Marketing",
    "evergreen": false,
    "first_seen": "2026-11-03T11:21:29+00:00",
@@ -6507,6 +6707,21 @@
    "reopened": 0,
    "title": "Account Executive, Mid Market",
    "url": "https://jobs.ashbyhq.com/harvey/ad501e84-8f0e-45a9-a692-9bab240c692d"
+  },
+  "adda0930-2164-4d2b-96bd-edf8d04d8e12": {
+   "closed_at": null,
+   "department": "Go to Market",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "head of legal engineer product specialist in house amer east @ new york",
+   "location": "New York",
+   "posted_at": "2026-12-21T19:31:22+00:00",
+   "posted_history": [
+    "2026-12-21T19:31:22+00:00"
+   ],
+   "reopened": 0,
+   "title": "Head of Legal Engineer, Product Specialist In-House, AMER East",
+   "url": "https://jobs.ashbyhq.com/harvey/adda0930-2164-4d2b-96bd-edf8d04d8e12"
   },
   "ae1111f2-f6ff-4923-a5ef-d3f2710b54d9": {
    "closed_at": null,
@@ -7773,7 +7988,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/d1669780-6956-4e5b-bc84-590267c565ea"
   },
   "d16bd223-cb68-46f3-8bf6-41267b9770cb": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "Security",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -8421,7 +8636,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/e293b2cc-4269-4009-be34-850b000ef6c5"
   },
   "e2976ecf-f785-4524-8545-bbd519ffdaae": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "Engineering",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -8434,6 +8649,21 @@
    "reopened": 0,
    "title": "Engineering Manager, Enterprise",
    "url": "https://jobs.ashbyhq.com/harvey/e2976ecf-f785-4524-8545-bbd519ffdaae"
+  },
+  "e38971de-40a3-4418-b2f1-63c8b6cfe6e8": {
+   "closed_at": null,
+   "department": "Go to Market",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "head of legal engineering southern europe @ paris",
+   "location": "Paris",
+   "posted_at": "2026-12-21T19:32:39+00:00",
+   "posted_history": [
+    "2026-12-21T19:32:39+00:00"
+   ],
+   "reopened": 0,
+   "title": "Head of Legal Engineering, Southern Europe",
+   "url": "https://jobs.ashbyhq.com/harvey/e38971de-40a3-4418-b2f1-63c8b6cfe6e8"
   },
   "e3d380e5-e376-44a2-93cd-e4f9983cd4d6": {
    "closed_at": "2026-11-13T11:35:01+00:00",
@@ -8541,7 +8771,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/e5be83a1-5546-4ee9-a79b-be91df8a4548"
   },
   "e5d29a61-9a84-4987-8a9c-b9d3425e9e3c": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "Marketing",
    "evergreen": false,
    "first_seen": "2026-11-03T11:21:29+00:00",
@@ -9057,7 +9287,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/f30a1b59-279c-43cb-bf56-1745a84dfd82"
   },
   "f35bede4-366e-4da6-832f-616917c95605": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "IT",
    "evergreen": false,
    "first_seen": "2026-11-21T11:47:59+00:00",
@@ -9358,7 +9588,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/fc038666-be6f-4365-be8d-fb46e520473d"
   },
   "fcfdeffe-5890-49b0-a98f-8689a930c151": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "Go to Market",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",

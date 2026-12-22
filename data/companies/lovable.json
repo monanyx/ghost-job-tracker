@@ -251,11 +251,15 @@
   {
    "date": "2026-12-21",
    "open": 78
+  },
+  {
+   "date": "2026-12-22",
+   "open": 77
   }
  ],
  "jobs": {
   "00ad65ae-2d29-41cf-898e-248ddf8ca7ae": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "EPD",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -525,6 +529,21 @@
    "title": "Mid-Market Account Executive, Nordics",
    "url": "https://jobs.ashbyhq.com/lovable/379953a7-bd23-44cc-a64e-5901cf9b4eaa"
   },
+  "38ca4208-27ff-487e-b98e-6c8f7ed71cf6": {
+   "closed_at": null,
+   "department": "Customer Experience",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "technical support engineer @ remote",
+   "location": "Remote",
+   "posted_at": "2026-12-21T14:36:33+00:00",
+   "posted_history": [
+    "2026-12-21T14:36:33+00:00"
+   ],
+   "reopened": 0,
+   "title": "Technical Support Engineer (APAC)",
+   "url": "https://jobs.ashbyhq.com/lovable/38ca4208-27ff-487e-b98e-6c8f7ed71cf6"
+  },
   "3944f55e-910f-4248-ba28-2c1e6143eb28": {
    "closed_at": null,
    "department": "GTM",
@@ -546,7 +565,7 @@
    "department": "GTM",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "partner systems engineer @ stockholm",
+   "fp": "partner systems operations @ stockholm",
    "location": "Stockholm",
    "posted_at": "2026-12-17T18:51:58+00:00",
    "posted_history": [
@@ -555,7 +574,7 @@
     "2026-12-17T18:51:58+00:00"
    ],
    "reopened": 0,
-   "title": "Partner Systems Engineer",
+   "title": "Partner Systems & Operations",
    "url": "https://jobs.ashbyhq.com/lovable/3b4a9b39-b1b9-4ec3-8f43-57f26c16ee66"
   },
   "3b6525b4-8229-4b7e-a307-a550646d0483": {
@@ -664,7 +683,7 @@
    "url": "https://jobs.ashbyhq.com/lovable/4f26af7a-43ad-48f4-9902-1e779c05af66"
   },
   "513393c6-1887-41b5-96fb-38982130bd36": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "EPD",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1129,7 +1148,7 @@
    "url": "https://jobs.ashbyhq.com/lovable/84f8b1ba-1b6c-4ee8-a822-f2f2ba095bef"
   },
   "85d689a5-3e1d-410e-8aaf-eb6480198a83": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "EPD",
    "evergreen": false,
    "first_seen": "2026-11-14T10:56:25+00:00",
@@ -1220,7 +1239,7 @@
    "url": "https://jobs.ashbyhq.com/lovable/8dd92c40-b45d-41b2-ae6b-1680b0a05d92"
   },
   "8e09291b-304a-4b73-b786-95e498a301e6": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "EPD",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1480,8 +1499,23 @@
    "title": "Sales Manager, Enterprise & Strategic",
    "url": "https://jobs.ashbyhq.com/lovable/bd7b3e44-1bda-42dd-9610-b89d070d7277"
   },
-  "c02c4ac0-77e4-4f7e-aad1-506c8a910170": {
+  "bfae376c-aafd-4ecd-9699-a787db5b8ef4": {
    "closed_at": null,
+   "department": "Customer Experience",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "technical support engineer @ stockholm",
+   "location": "Stockholm",
+   "posted_at": "2026-12-21T14:47:08+00:00",
+   "posted_history": [
+    "2026-12-21T14:47:08+00:00"
+   ],
+   "reopened": 0,
+   "title": "Technical Support Engineer (Full-time)",
+   "url": "https://jobs.ashbyhq.com/lovable/bfae376c-aafd-4ecd-9699-a787db5b8ef4"
+  },
+  "c02c4ac0-77e4-4f7e-aad1-506c8a910170": {
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "FDN",
    "evergreen": false,
    "first_seen": "2026-11-14T10:56:25+00:00",
@@ -1510,6 +1544,21 @@
    "reopened": 0,
    "title": "Data Scientist, Product",
    "url": "https://jobs.ashbyhq.com/lovable/c5bc3891-8482-4276-816e-fe38302b1a3c"
+  },
+  "c6d8c117-44e7-4938-80e7-3ed5ade05199": {
+   "closed_at": null,
+   "department": "EPD",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "organic discovery growth engineer @ london",
+   "location": "London",
+   "posted_at": "2026-12-21T18:02:47+00:00",
+   "posted_history": [
+    "2026-12-21T18:02:47+00:00"
+   ],
+   "reopened": 0,
+   "title": "Organic Discovery, Growth Engineer",
+   "url": "https://jobs.ashbyhq.com/lovable/c6d8c117-44e7-4938-80e7-3ed5ade05199"
   },
   "cf5c382b-95a1-4c94-b3f4-f1181126bb2b": {
    "closed_at": null,
@@ -1845,6 +1894,21 @@
    "reopened": 0,
    "title": "Staff Forward Deployed Engineer",
    "url": "https://jobs.ashbyhq.com/lovable/f16a20b6-d3a2-4507-944c-86becd975766"
+  },
+  "f4dc556c-820c-42e4-9f8f-d68dc8178ecb": {
+   "closed_at": null,
+   "department": "EPD",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "marketing growth engineer @ london",
+   "location": "London",
+   "posted_at": "2026-12-21T18:04:20+00:00",
+   "posted_history": [
+    "2026-12-21T18:04:20+00:00"
+   ],
+   "reopened": 0,
+   "title": "Marketing Growth Engineer",
+   "url": "https://jobs.ashbyhq.com/lovable/f4dc556c-820c-42e4-9f8f-d68dc8178ecb"
   },
   "f7ffd722-a5bc-4229-9a9f-1d2c952dd7ba": {
    "closed_at": "2026-12-04T04:49:01+00:00",

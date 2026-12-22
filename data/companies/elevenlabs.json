@@ -251,6 +251,10 @@
   {
    "date": "2026-12-21",
    "open": 84
+  },
+  {
+   "date": "2026-12-22",
+   "open": 79
   }
  ],
  "jobs": {
@@ -1135,7 +1139,7 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/3abf96ca-2937-4290-9d23-5208aece08b2"
   },
   "3acbcb5a-605b-4192-baeb-3999004233a6": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "Finance",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1243,7 +1247,7 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/3de30992-2ee2-442e-9f9d-67955eb1e104"
   },
   "3e9f8e45-cd55-4fb9-9452-0ebbd6e15de6": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "Finance",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1687,7 +1691,7 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/6c4c57c1-ec72-42ba-af3a-eb7aebbde2e6"
   },
   "6d4c4080-b53b-4b00-8b1d-3ec1e0955135": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "Revenue",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2331,7 +2335,7 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/90cc8a34-1707-4aef-b509-94f94389d149"
   },
   "91dd600a-d0dd-4a75-a53d-f59aa9855626": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "Revenue",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2673,7 +2677,7 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/a3097257-a07a-4a7e-b9fe-b8555c1a0fa7"
   },
   "a435a526-e2b3-4fcf-a732-0e70864178bb": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "Finance",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3318,19 +3322,20 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/cf173c80-b9b9-4e27-85fa-a26c68693ea9"
   },
   "cfcb55a7-17ce-43b5-ad4e-2111adff393a": {
-   "closed_at": "2026-10-29T10:25:29+00:00",
+   "closed_at": null,
    "department": "Engineering & Product",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
    "fp": "deployment strategist south korea @ korea",
    "location": "Korea",
-   "posted_at": "2026-10-14T08:27:44+00:00",
+   "posted_at": "2026-12-21T17:58:50+00:00",
    "posted_history": [
-    "2026-10-14T08:27:44+00:00"
+    "2026-10-14T08:27:44+00:00",
+    "2026-12-21T17:58:50+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Deployment Strategist - South Korea",
-   "url": "https://jobs.ashbyhq.com/elevenlabs/cfcb55a7-17ce-43b5-ad4e-2111adff393a"
+   "url": "https://jobs.ashbyhq.com/ElevenLabs/cfcb55a7-17ce-43b5-ad4e-2111adff393a"
   },
   "d16a7ad6-ffbd-4655-8716-4872263f99ce": {
    "closed_at": null,
@@ -3925,7 +3930,7 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/f2bf078d-d104-4a7b-96fd-5187a550f4a0"
   },
   "f591a101-0ffe-44ba-8ff3-a913c86442b6": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "Legal",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",

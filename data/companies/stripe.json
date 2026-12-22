@@ -251,6 +251,10 @@
   {
    "date": "2026-12-21",
    "open": 734
+  },
+  {
+   "date": "2026-12-22",
+   "open": 731
   }
  ],
  "jobs": {
@@ -2029,14 +2033,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "account executive startup @ singapore",
+   "fp": "account executive smb @ singapore",
    "location": "Singapore",
    "posted_at": "2026-05-06T08:59:55+00:00",
    "posted_history": [
     "2026-05-06T08:59:55+00:00"
    ],
    "reopened": 0,
-   "title": "Account Executive, Startup (China Market)",
+   "title": "Account Executive, SMB (China Market)",
    "url": "https://stripe.com/jobs/search?gh_jid=7893199"
   },
   "7895284": {
@@ -2340,7 +2344,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=7943804"
   },
   "7947546": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3165,7 +3169,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8026689"
   },
   "8029043": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4575,7 +4579,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8104767"
   },
   "8106775": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6915,7 +6919,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8171928"
   },
   "8172111": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -7305,7 +7309,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8175651"
   },
   "8175656": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -7515,7 +7519,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8175830"
   },
   "8175832": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -9450,7 +9454,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8209626"
   },
   "8209633": {
-   "closed_at": "2026-12-01T21:57:44+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -9460,7 +9464,7 @@
    "posted_history": [
     "2026-09-25T20:40:47+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Program Manager, Deal Operations",
    "url": "https://stripe.com/jobs/search?gh_jid=8209633"
   },
@@ -12679,8 +12683,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-23T08:50:35+00:00",
-   "fp": "program manager commercial solutions @ us-remote",
-   "location": "US-Remote",
+   "fp": "program manager commercial solutions @ sf, nyc, seattle, chicago, remote",
+   "location": "SF, NYC, Seattle, Chicago, Remote",
    "posted_at": "2026-10-23T00:46:30+00:00",
    "posted_history": [
     "2026-10-23T00:46:30+00:00"
@@ -13740,7 +13744,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8314283"
   },
   "8314318": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-29T10:25:29+00:00",
@@ -13978,6 +13982,21 @@
    "reopened": 0,
    "title": "Second-Line Manager, Enterprise Sales",
    "url": "https://stripe.com/jobs/search?gh_jid=8318719"
+  },
+  "8318745": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "backend engineer datalake @ dublin",
+   "location": "Dublin",
+   "posted_at": "2026-12-21T14:31:58+00:00",
+   "posted_history": [
+    "2026-12-21T14:31:58+00:00"
+   ],
+   "reopened": 0,
+   "title": "Backend Engineer, Datalake",
+   "url": "https://stripe.com/jobs/search?gh_jid=8318745"
   },
   "8319452": {
    "closed_at": "2026-12-08T14:54:53+00:00",
@@ -14640,7 +14659,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8330791"
   },
   "8330795": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-29T10:25:29+00:00",
@@ -14955,7 +14974,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8333122"
   },
   "8334539": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-14T10:56:25+00:00",
@@ -15495,7 +15514,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8348835"
   },
   "8348839": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-04T11:35:04+00:00",
@@ -15630,7 +15649,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8350920"
   },
   "8350923": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-07T10:41:11+00:00",
@@ -15645,7 +15664,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8350923"
   },
   "8351500": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-04T11:35:04+00:00",
@@ -17119,8 +17138,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-08T14:54:53+00:00",
-   "fp": "deal pricing lead @ sf, nyc, seattle, chicago, remote",
-   "location": "SF, NYC, Seattle, Chicago, Remote",
+   "fp": "deal pricing lead @ chicago, remote",
+   "location": "Chicago, Remote",
    "posted_at": "2026-12-08T03:14:21+00:00",
    "posted_history": [
     "2026-12-08T03:14:21+00:00"
@@ -18255,7 +18274,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8438345"
   },
   "8438352": {
-   "closed_at": "2026-12-21T11:13:10+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-16T14:52:30+00:00",
@@ -18265,7 +18284,7 @@
    "posted_history": [
     "2026-12-14T20:55:25+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "People Operations Specialist, Offboarding",
    "url": "https://stripe.com/jobs/search?gh_jid=8438352"
   },
@@ -18659,6 +18678,21 @@
    "title": "Market Researcher, Pricing Strategy",
    "url": "https://stripe.com/jobs/search?gh_jid=8461052"
   },
+  "8462861": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "account executive startup @ singapore",
+   "location": "Singapore",
+   "posted_at": "2026-12-22T08:08:05+00:00",
+   "posted_history": [
+    "2026-12-22T08:08:05+00:00"
+   ],
+   "reopened": 0,
+   "title": "Account Executive, Startup (China Market)",
+   "url": "https://stripe.com/jobs/search?gh_jid=8462861"
+  },
   "8462863": {
    "closed_at": null,
    "department": "",
@@ -18959,6 +18993,21 @@
    "title": "Account Executive, Enterprise (Grower)",
    "url": "https://stripe.com/jobs/search?gh_jid=8470912"
   },
+  "8474043": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "hr operations specialist @ mexico city",
+   "location": "Mexico City",
+   "posted_at": "2026-12-21T20:11:20+00:00",
+   "posted_history": [
+    "2026-12-21T20:11:20+00:00"
+   ],
+   "reopened": 0,
+   "title": "HR Operations Specialist (Centralized Operations)",
+   "url": "https://stripe.com/jobs/search?gh_jid=8474043"
+  },
   "8474306": {
    "closed_at": null,
    "department": "",
@@ -19219,14 +19268,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-16T14:52:30+00:00",
-   "fp": "monetization and contract success specialist @ sea",
+   "fp": "deal and contract operations specialist @ sea",
    "location": "SEA",
    "posted_at": "2026-12-16T00:21:36+00:00",
    "posted_history": [
     "2026-12-16T00:21:36+00:00"
    ],
    "reopened": 0,
-   "title": "Monetization and Contract Success (MACS) Specialist",
+   "title": "Deal and Contract Operations Specialist",
    "url": "https://stripe.com/jobs/search?gh_jid=8486680"
   },
   "8486684": {
@@ -19289,6 +19338,21 @@
    "title": "Head of EMEA Expansion and Payment Methods Partnerships",
    "url": "https://stripe.com/jobs/search?gh_jid=8487886"
   },
+  "8488438": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "solutions architect platforms @ madrid",
+   "location": "Madrid",
+   "posted_at": "2026-12-21T14:21:17+00:00",
+   "posted_history": [
+    "2026-12-21T14:21:17+00:00"
+   ],
+   "reopened": 0,
+   "title": "Solutions Architect, Platforms (Spanish Fluency)",
+   "url": "https://stripe.com/jobs/search?gh_jid=8488438"
+  },
   "8488861": {
    "closed_at": null,
    "department": "",
@@ -19349,6 +19413,21 @@
    "title": "Head of AMER Deal Strategy",
    "url": "https://stripe.com/jobs/search?gh_jid=8498667"
   },
+  "8498670": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "account executive product buy now pay later @ chicago",
+   "location": "Chicago",
+   "posted_at": "2026-12-21T21:26:30+00:00",
+   "posted_history": [
+    "2026-12-21T21:26:30+00:00"
+   ],
+   "reopened": 0,
+   "title": "Account Executive, Product - Buy Now Pay Later",
+   "url": "https://stripe.com/jobs/search?gh_jid=8498670"
+  },
   "8499408": {
    "closed_at": null,
    "department": "",
@@ -19363,6 +19442,21 @@
    "reopened": 0,
    "title": "AI Transformation Lead, Marketing",
    "url": "https://stripe.com/jobs/search?gh_jid=8499408"
+  },
+  "8499999": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "operations program manager @ san francisco, nyc",
+   "location": "San Francisco, NYC",
+   "posted_at": "2026-12-21T13:10:50+00:00",
+   "posted_history": [
+    "2026-12-21T13:10:50+00:00"
+   ],
+   "reopened": 0,
+   "title": "Operations Program Manager (Collections)",
+   "url": "https://stripe.com/jobs/search?gh_jid=8499999"
   },
   "8501360": {
    "closed_at": null,
@@ -19399,15 +19493,30 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-21T11:13:10+00:00",
-   "fp": "global product licensing expansion manager @ us-sf",
+   "fp": "licensing expansion manager @ us-sf",
    "location": "US-SF",
    "posted_at": "2026-12-20T19:01:43+00:00",
    "posted_history": [
     "2026-12-20T19:01:43+00:00"
    ],
    "reopened": 0,
-   "title": "Global Product, Licensing & Expansion Manager",
+   "title": "Licensing & Expansion Manager",
    "url": "https://stripe.com/jobs/search?gh_jid=8502393"
+  },
+  "8505825": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "solutions architect @ singapore",
+   "location": "Singapore",
+   "posted_at": "2026-12-22T05:04:00+00:00",
+   "posted_history": [
+    "2026-12-22T05:04:00+00:00"
+   ],
+   "reopened": 0,
+   "title": "Solutions Architect (Southeast Asia)",
+   "url": "https://stripe.com/jobs/search?gh_jid=8505825"
   }
  }
 }

@@ -251,6 +251,10 @@
   {
    "date": "2026-12-21",
    "open": 61
+  },
+  {
+   "date": "2026-12-22",
+   "open": 64
   }
  ],
  "jobs": {
@@ -2100,7 +2104,7 @@
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8365388"
   },
   "8367351": {
-   "closed_at": "2026-11-23T13:40:09+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-10T11:47:05+00:00",
@@ -2110,7 +2114,7 @@
    "posted_history": [
     "2026-11-10T09:52:22+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Senior Manager, Supplier Performance, FinCrime, Fraud & Disputes",
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8367351"
   },
@@ -2565,7 +2569,7 @@
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8468465"
   },
   "8468515": {
-   "closed_at": "2026-12-14T20:01:51+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
@@ -2575,12 +2579,12 @@
    "posted_history": [
     "2026-12-09T13:27:15+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Change Partner, FTC",
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8468515"
   },
   "8468562": {
-   "closed_at": "2026-12-19T09:39:09+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
@@ -2590,7 +2594,7 @@
    "posted_history": [
     "2026-12-09T14:20:03+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Change Partner",
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8468562"
   },

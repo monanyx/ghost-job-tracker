@@ -251,6 +251,10 @@
   {
    "date": "2026-12-21",
    "open": 141
+  },
+  {
+   "date": "2026-12-22",
+   "open": 151
   }
  ],
  "jobs": {
@@ -4065,7 +4069,7 @@
    "url": "https://app.careerpuck.com/job-board/lyft/job/8938558002?gh_jid=8938558002"
   },
   "8938561002": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-12T11:51:19+00:00",
@@ -4590,7 +4594,7 @@
    "url": "https://app.careerpuck.com/job-board/lyft/job/8966127002?gh_jid=8966127002"
   },
   "8967056002": {
-   "closed_at": "2026-12-17T10:34:05+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-04T04:49:01+00:00",
@@ -4600,7 +4604,7 @@
    "posted_history": [
     "2026-12-03T15:22:46+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Field Trainer, AV Repair Operations",
    "url": "https://app.careerpuck.com/job-board/lyft/job/8967056002?gh_jid=8967056002"
   },
@@ -4620,7 +4624,7 @@
    "url": "https://app.careerpuck.com/job-board/lyft/job/8967678002?gh_jid=8967678002"
   },
   "8968566002": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-03T03:08:35+00:00",
@@ -4939,14 +4943,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-11T20:08:02+00:00",
-   "fp": "analytics lead rider @ toronto, canada",
+   "fp": "analytics lead rider memberships @ toronto, canada",
    "location": "Toronto, Canada",
    "posted_at": "2026-12-11T18:16:00+00:00",
    "posted_history": [
     "2026-12-11T18:16:00+00:00"
    ],
    "reopened": 0,
-   "title": "Analytics Lead, Rider",
+   "title": "Analytics Lead, Rider Memberships",
    "url": "https://app.careerpuck.com/job-board/lyft/job/8982329002?gh_jid=8982329002"
   },
   "8982342002": {
@@ -5159,6 +5163,36 @@
    "title": "Customs Compliance Manager",
    "url": "https://app.careerpuck.com/job-board/lyft/job/8989764002?gh_jid=8989764002"
   },
+  "8993190002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "senior manager business operations @ san francisco, ca",
+   "location": "San Francisco, CA",
+   "posted_at": "2026-12-21T20:07:25+00:00",
+   "posted_history": [
+    "2026-12-21T20:07:25+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Manager, Business Operations",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8993190002?gh_jid=8993190002"
+  },
+  "8993363002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "senior program manager techops @ toronto, canada",
+   "location": "Toronto, Canada",
+   "posted_at": "2026-12-21T19:04:58+00:00",
+   "posted_history": [
+    "2026-12-21T19:04:58+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Program Manager, TechOps (M&A)",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8993363002?gh_jid=8993363002"
+  },
   "8993375002": {
    "closed_at": null,
    "department": "",
@@ -5173,6 +5207,141 @@
    "reopened": 0,
    "title": "Senior Director, Global Accounting Operations",
    "url": "https://app.careerpuck.com/job-board/lyft/job/8993375002?gh_jid=8993375002"
+  },
+  "8995065002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "account manager hospitality sales @ warsaw, poland",
+   "location": "Warsaw, Poland",
+   "posted_at": "2026-12-22T10:21:46+00:00",
+   "posted_history": [
+    "2026-12-22T10:21:46+00:00"
+   ],
+   "reopened": 0,
+   "title": "Account Manager, Hospitality Sales",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8995065002?gh_jid=8995065002"
+  },
+  "8995168002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "general manager germany austria @ hamburg, germany",
+   "location": "Hamburg, Germany",
+   "posted_at": "2026-12-22T07:42:48+00:00",
+   "posted_history": [
+    "2026-12-22T07:42:48+00:00"
+   ],
+   "reopened": 0,
+   "title": "General Manager, Germany & Austria",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8995168002?gh_jid=8995168002"
+  },
+  "8995187002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "head of operations ireland maternity cover @ dublin, ireland",
+   "location": "Dublin, Ireland",
+   "posted_at": "2026-12-22T07:43:07+00:00",
+   "posted_history": [
+    "2026-12-22T07:43:07+00:00"
+   ],
+   "reopened": 0,
+   "title": "Head of Operations - Ireland Maternity Cover",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8995187002?gh_jid=8995187002"
+  },
+  "8995229002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "command center lead autonomous vehicle @ london, united kingdom",
+   "location": "London, United Kingdom",
+   "posted_at": "2026-12-22T06:22:59+00:00",
+   "posted_history": [
+    "2026-12-22T06:22:59+00:00"
+   ],
+   "reopened": 0,
+   "title": "Command Center Lead - Autonomous Vehicle",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8995229002?gh_jid=8995229002"
+  },
+  "8995297002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "senior autonomous vehicle partnership manager @ barcelona, spain; berlin, germany; hamburg, germany; london, united kingdom",
+   "location": "Barcelona, Spain; Berlin, Germany; Hamburg, Germany; London, United Kingdom",
+   "posted_at": "2026-12-22T07:43:23+00:00",
+   "posted_history": [
+    "2026-12-22T07:43:23+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Autonomous Vehicle Partnership Manager",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8995297002?gh_jid=8995297002"
+  },
+  "8995335002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "senior program partnerships manager autonomous vehicle @ barcelona, spain; berlin, germany; hamburg, germany; london, united kingdom",
+   "location": "Barcelona, Spain; Berlin, Germany; Hamburg, Germany; London, United Kingdom",
+   "posted_at": "2026-12-22T07:42:28+00:00",
+   "posted_history": [
+    "2026-12-22T07:42:28+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Program & Partnerships Manager - Autonomous Vehicle",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8995335002?gh_jid=8995335002"
+  },
+  "8995376002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "associate customer support @ athens, greece",
+   "location": "Athens, Greece",
+   "posted_at": "2026-12-22T10:22:05+00:00",
+   "posted_history": [
+    "2026-12-22T10:22:05+00:00"
+   ],
+   "reopened": 0,
+   "title": "Associate, Customer Support  (Italian and English)",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8995376002?gh_jid=8995376002"
+  },
+  "8995392002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "associate customer support @ athens, greece",
+   "location": "Athens, Greece",
+   "posted_at": "2026-12-22T10:22:51+00:00",
+   "posted_history": [
+    "2026-12-22T10:22:51+00:00"
+   ],
+   "reopened": 0,
+   "title": "Associate, Customer Support (Polish and English)",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8995392002?gh_jid=8995392002"
+  },
+  "8996436002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "general manager germany austria @ berlin, germany",
+   "location": "Berlin, Germany",
+   "posted_at": "2026-12-22T07:42:51+00:00",
+   "posted_history": [
+    "2026-12-22T07:42:51+00:00"
+   ],
+   "reopened": 0,
+   "title": "General Manager, Germany & Austria",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8996436002?gh_jid=8996436002"
   }
  }
 }

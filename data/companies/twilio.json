@@ -251,6 +251,10 @@
   {
    "date": "2026-12-21",
    "open": 102
+  },
+  {
+   "date": "2026-12-22",
+   "open": 107
   }
  ],
  "jobs": {
@@ -2145,7 +2149,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8249615"
   },
   "8256114": {
-   "closed_at": "2026-12-15T23:50:08+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2155,7 +2159,7 @@
    "posted_history": [
     "2026-10-05T17:18:42+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Senior Financial Manager, Partnerships",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8256114"
   },
@@ -3075,7 +3079,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8327839"
   },
   "8327942": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-03T11:21:29+00:00",
@@ -3195,7 +3199,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8347887"
   },
   "8348199": {
-   "closed_at": "2026-11-18T12:16:07+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-03T11:21:29+00:00",
@@ -3205,7 +3209,7 @@
    "posted_history": [
     "2026-11-02T22:30:42+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Principal Manager, Procurement Enablement & Contingent Workforce",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8348199"
   },
@@ -3750,33 +3754,33 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8399190"
   },
   "8400397": {
-   "closed_at": "2026-12-11T20:08:02+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-10T18:56:55+00:00",
-   "fp": "senior platform engineer @ remote - us",
+   "fp": "senior platform engineer agentic engineering @ remote - us",
    "location": "Remote - US",
    "posted_at": "2026-12-10T17:12:46+00:00",
    "posted_history": [
     "2026-12-10T17:12:46+00:00"
    ],
-   "reopened": 0,
-   "title": "Senior Platform Engineer",
+   "reopened": 1,
+   "title": "Senior Platform Engineer - Agentic Engineering",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8400397"
   },
   "8400404": {
-   "closed_at": "2026-12-14T20:01:51+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-10T18:56:55+00:00",
-   "fp": "staff platform engineer @ remote - us",
+   "fp": "staff platform engineer agentic engineering @ remote - us",
    "location": "Remote - US",
    "posted_at": "2026-12-10T17:18:14+00:00",
    "posted_history": [
     "2026-12-10T17:18:14+00:00"
    ],
-   "reopened": 0,
-   "title": "Staff Platform Engineer",
+   "reopened": 1,
+   "title": "Staff Platform Engineer - Agentic Engineering",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8400404"
   },
   "8405793": {
@@ -4198,6 +4202,21 @@
    "reopened": 1,
    "title": "Senior Executive Business Partner",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8420905"
+  },
+  "8430759": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "senior director gtm enablement @ remote - us",
+   "location": "Remote - US",
+   "posted_at": "2026-12-21T21:28:01+00:00",
+   "posted_history": [
+    "2026-12-21T21:28:01+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Director, GTM Enablement",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8430759"
   },
   "8433710": {
    "closed_at": null,
@@ -4740,7 +4759,7 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8486142"
   },
   "8486557": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-15T23:50:08+00:00",
@@ -4858,6 +4877,36 @@
    "reopened": 0,
    "title": "Principal Product Manager",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8499302"
+  },
+  "8501531": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "senior strategic account executive @ remote - us",
+   "location": "Remote - US",
+   "posted_at": "2026-12-21T19:51:41+00:00",
+   "posted_history": [
+    "2026-12-21T19:51:41+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Strategic Account Executive",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8501531"
+  },
+  "8507111": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "devops engineer @ remote - united kingdom",
+   "location": "Remote - United Kingdom",
+   "posted_at": "2026-12-21T19:57:14+00:00",
+   "posted_history": [
+    "2026-12-21T19:57:14+00:00"
+   ],
+   "reopened": 0,
+   "title": "DevOps Engineer (Observability)",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8507111"
   }
  }
 }

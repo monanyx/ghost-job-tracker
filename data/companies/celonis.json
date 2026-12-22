@@ -251,6 +251,10 @@
   {
    "date": "2026-12-21",
    "open": 248
+  },
+  {
+   "date": "2026-12-22",
+   "open": 250
   }
  ],
  "jobs": {
@@ -3360,7 +3364,7 @@
    "url": "https://job-boards.greenhouse.io/celonis/jobs/8000343003?gh_jid=8000343003"
   },
   "8000413003": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4185,18 +4189,18 @@
    "url": "https://job-boards.greenhouse.io/celonis/jobs/8037503003?gh_jid=8037503003"
   },
   "8037507003": {
-   "closed_at": "2026-10-27T09:20:56+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-26T09:22:13+00:00",
-   "fp": "deployment engineer london @ london, united kingdom",
+   "fp": "lead deployment engineer sc clearance @ london, united kingdom",
    "location": "London, United Kingdom",
    "posted_at": "2026-10-26T09:18:11+00:00",
    "posted_history": [
     "2026-10-26T09:18:11+00:00"
    ],
-   "reopened": 0,
-   "title": "Deployment Engineer - London",
+   "reopened": 1,
+   "title": "Lead Deployment Engineer - SC Clearance",
    "url": "https://job-boards.greenhouse.io/celonis/jobs/8037507003?gh_jid=8037507003"
   },
   "8037511003": {
@@ -4275,7 +4279,7 @@
    "url": "https://job-boards.greenhouse.io/celonis/jobs/8037768003?gh_jid=8037768003"
   },
   "8037780003": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-30T10:28:19+00:00",
@@ -4290,7 +4294,7 @@
    "url": "https://job-boards.greenhouse.io/celonis/jobs/8037780003?gh_jid=8037780003"
   },
   "8037803003": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-27T09:20:56+00:00",
@@ -4545,7 +4549,7 @@
    "url": "https://job-boards.greenhouse.io/celonis/jobs/8068099003?gh_jid=8068099003"
   },
   "8068519003": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-11T20:08:02+00:00",
@@ -6793,6 +6797,81 @@
    "reopened": 0,
    "title": "Lead Value Engineer",
    "url": "https://job-boards.greenhouse.io/celonis/jobs/8237617003?gh_jid=8237617003"
+  },
+  "8240746003": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "senior digital transformation process optimisation consultant public sector @ remote, germany, berlin",
+   "location": "Remote, Germany, Berlin",
+   "posted_at": "2026-12-21T17:37:32+00:00",
+   "posted_history": [
+    "2026-12-21T17:37:32+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Digital Transformation & Process Optimisation Consultant - Public Sector",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8240746003?gh_jid=8240746003"
+  },
+  "8240748003": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "senior management technology consultant public sector @ remote, germany, berlin",
+   "location": "Remote, Germany, Berlin",
+   "posted_at": "2026-12-21T17:37:34+00:00",
+   "posted_history": [
+    "2026-12-21T17:37:34+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Management & Technology Consultant (AI-focus) - Public Sector",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8240748003?gh_jid=8240748003"
+  },
+  "8240749003": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "senior presales and solution consultant public sector @ remote, germany, berlin",
+   "location": "Remote, Germany, Berlin",
+   "posted_at": "2026-12-21T17:37:35+00:00",
+   "posted_history": [
+    "2026-12-21T17:37:35+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior PreSales and Solution Consultant - Public Sector",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8240749003?gh_jid=8240749003"
+  },
+  "8240750003": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "senior process intelligence ai transformation consultant public sector @ remote, germany, berlin",
+   "location": "Remote, Germany, Berlin",
+   "posted_at": "2026-12-21T17:37:37+00:00",
+   "posted_history": [
+    "2026-12-21T17:37:37+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Process Intelligence & AI Transformation Consultant - Public Sector",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8240750003?gh_jid=8240750003"
+  },
+  "8240753003": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "senior value engineer police bundeswehr @ remote, germany, berlin",
+   "location": "Remote, Germany, Berlin",
+   "posted_at": "2026-12-21T17:37:38+00:00",
+   "posted_history": [
+    "2026-12-21T17:37:38+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Value Engineer - Police / Bundeswehr",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8240753003?gh_jid=8240753003"
   }
  }
 }

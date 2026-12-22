@@ -251,6 +251,10 @@
   {
    "date": "2026-12-21",
    "open": 308
+  },
+  {
+   "date": "2026-12-22",
+   "open": 318
   }
  ],
  "jobs": {
@@ -4425,7 +4429,7 @@
    "url": "https://careers.toasttab.com/jobs?gh_jid=8227612"
   },
   "8230535": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4545,7 +4549,7 @@
    "url": "https://careers.toasttab.com/jobs?gh_jid=8232879"
   },
   "8233154": {
-   "closed_at": "2026-12-07T14:13:44+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4555,7 +4559,7 @@
    "posted_history": [
     "2026-09-29T16:07:27+00:00"
    ],
-   "reopened": 3,
+   "reopened": 4,
    "title": "Senior Software Engineer",
    "url": "https://careers.toasttab.com/jobs?gh_jid=8233154"
   },
@@ -8010,7 +8014,7 @@
    "url": "https://careers.toasttab.com/jobs?gh_jid=8338187"
   },
   "8345739": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-06T11:30:42+00:00",
@@ -8085,7 +8089,7 @@
    "url": "https://careers.toasttab.com/jobs?gh_jid=8347922"
   },
   "8348999": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-03T11:21:29+00:00",
@@ -8700,7 +8704,7 @@
    "url": "https://careers.toasttab.com/jobs?gh_jid=8357080"
   },
   "8358223": {
-   "closed_at": "2026-12-14T20:01:51+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-06T11:30:42+00:00",
@@ -8710,7 +8714,7 @@
    "posted_history": [
     "2026-11-06T08:11:11+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Manager, Customer Care - Kitchen",
    "url": "https://careers.toasttab.com/jobs?gh_jid=8358223"
   },
@@ -9015,7 +9019,7 @@
    "url": "https://careers.toasttab.com/jobs?gh_jid=8368740"
   },
   "8368751": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-13T11:35:01+00:00",
@@ -9885,7 +9889,7 @@
    "url": "https://careers.toasttab.com/jobs?gh_jid=8392140"
   },
   "8392339": {
-   "closed_at": "2026-11-26T13:10:16+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-19T12:10:18+00:00",
@@ -9895,7 +9899,7 @@
    "posted_history": [
     "2026-11-17T13:37:33+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Senior Software Engineer - Java Backend",
    "url": "https://careers.toasttab.com/jobs?gh_jid=8392339"
   },
@@ -10800,7 +10804,7 @@
    "url": "https://careers.toasttab.com/jobs?gh_jid=8406202"
   },
   "8406536": {
-   "closed_at": "2026-12-19T09:39:09+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-16T14:52:30+00:00",
@@ -10810,12 +10814,27 @@
    "posted_history": [
     "2026-12-16T14:49:58+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Senior Associate, Strategic Finance - Retail",
    "url": "https://careers.toasttab.com/jobs?gh_jid=8406536"
   },
-  "8406832": {
+  "8406780": {
    "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "payments pricing analyst ii @ remote, us",
+   "location": "Remote, US",
+   "posted_at": "2026-12-21T19:02:55+00:00",
+   "posted_history": [
+    "2026-12-21T19:02:55+00:00"
+   ],
+   "reopened": 0,
+   "title": "Payments Pricing Analyst II [Mid-Market/Enterprise]",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8406780"
+  },
+  "8406832": {
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-17T10:34:05+00:00",
@@ -11055,7 +11074,7 @@
    "url": "https://careers.toasttab.com/jobs?gh_jid=8429661"
   },
   "8429804": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
@@ -11654,6 +11673,21 @@
    "title": "Territory Account Executive, Retail- Staunton, VA",
    "url": "https://careers.toasttab.com/jobs?gh_jid=8447367"
   },
+  "8447674": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "senior director compliance @ remote, united states",
+   "location": "Remote, United States",
+   "posted_at": "2026-12-22T00:18:37+00:00",
+   "posted_history": [
+    "2026-12-22T00:18:37+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Director, Compliance (Product & Fintech)",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8447674"
+  },
   "8447679": {
    "closed_at": null,
    "department": "",
@@ -11818,6 +11852,21 @@
    "reopened": 0,
    "title": "Territory Account Executive- North Edmonton",
    "url": "https://careers.toasttab.com/jobs?gh_jid=8464148"
+  },
+  "8464490": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "senior analyst payments pricing international @ dublin, ireland",
+   "location": "Dublin, Ireland",
+   "posted_at": "2026-12-21T15:47:29+00:00",
+   "posted_history": [
+    "2026-12-21T15:47:29+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Analyst, Payments Pricing, International",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8464490"
   },
   "8464506": {
    "closed_at": null,
@@ -12195,7 +12244,7 @@
    "url": "https://careers.toasttab.com/jobs?gh_jid=8473481"
   },
   "8473546": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-16T14:52:30+00:00",
@@ -12870,7 +12919,7 @@
    "url": "https://careers.toasttab.com/jobs?gh_jid=8487479"
   },
   "8487481": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-15T23:50:08+00:00",
@@ -13125,7 +13174,7 @@
    "url": "https://careers.toasttab.com/jobs?gh_jid=8488628"
   },
   "8494490": {
-   "closed_at": "2026-12-19T09:39:09+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-16T14:52:30+00:00",
@@ -13135,12 +13184,12 @@
    "posted_history": [
     "2026-12-16T14:50:00+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Senior Associate, Strategic Finance - Retail",
    "url": "https://careers.toasttab.com/jobs?gh_jid=8494490"
   },
   "8494493": {
-   "closed_at": "2026-12-19T09:39:09+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-16T14:52:30+00:00",
@@ -13150,7 +13199,7 @@
    "posted_history": [
     "2026-12-16T14:50:03+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Senior Associate, Strategic Finance - Retail",
    "url": "https://careers.toasttab.com/jobs?gh_jid=8494493"
   },
@@ -13558,6 +13607,141 @@
    "reopened": 0,
    "title": "Territory Account Executive , SMB - Wilmington / Rehoboth, DE",
    "url": "https://careers.toasttab.com/jobs?gh_jid=8505663"
+  },
+  "8505670": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "strategic account manager phoenix az @ phoenix, az",
+   "location": "Phoenix, AZ",
+   "posted_at": "2026-12-21T15:06:41+00:00",
+   "posted_history": [
+    "2026-12-21T15:06:41+00:00"
+   ],
+   "reopened": 0,
+   "title": "Strategic Account Manager - Phoenix, AZ",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8505670"
+  },
+  "8506233": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "bilingual strategic cuisines account executive laredo tx @ laredo, tx",
+   "location": "Laredo, TX",
+   "posted_at": "2026-12-21T14:44:58+00:00",
+   "posted_history": [
+    "2026-12-21T14:44:58+00:00"
+   ],
+   "reopened": 0,
+   "title": "Bilingual Strategic Cuisines Account Executive (Spanish) - Laredo, TX",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8506233"
+  },
+  "8506261": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "strategic account manager scottsdale az @ scottsdale, az",
+   "location": "Scottsdale, AZ",
+   "posted_at": "2026-12-21T15:06:43+00:00",
+   "posted_history": [
+    "2026-12-21T15:06:43+00:00"
+   ],
+   "reopened": 0,
+   "title": "Strategic Account Manager - Scottsdale, AZ",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8506261"
+  },
+  "8506262": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "strategic account manager tucson az @ tucson, az",
+   "location": "Tucson, AZ",
+   "posted_at": "2026-12-21T15:06:46+00:00",
+   "posted_history": [
+    "2026-12-21T15:06:46+00:00"
+   ],
+   "reopened": 0,
+   "title": "Strategic Account Manager - Tucson, AZ",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8506262"
+  },
+  "8506266": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "strategic account manager albuquerque nm @ albuquerque, nm",
+   "location": "Albuquerque, NM",
+   "posted_at": "2026-12-21T15:06:38+00:00",
+   "posted_history": [
+    "2026-12-21T15:06:38+00:00"
+   ],
+   "reopened": 0,
+   "title": "Strategic Account Manager - Albuquerque, NM",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8506266"
+  },
+  "8506644": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "account manager smb @ columbus, oh",
+   "location": "Columbus, OH",
+   "posted_at": "2026-12-21T17:07:30+00:00",
+   "posted_history": [
+    "2026-12-21T17:07:30+00:00"
+   ],
+   "reopened": 0,
+   "title": "Account Manager, SMB",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8506644"
+  },
+  "8506657": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "account manager smb @ houston, tx",
+   "location": "Houston, TX",
+   "posted_at": "2026-12-21T17:12:49+00:00",
+   "posted_history": [
+    "2026-12-21T17:12:49+00:00"
+   ],
+   "reopened": 0,
+   "title": "Account Manager, SMB",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8506657"
+  },
+  "8506659": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "account manager smb @ chicago, il",
+   "location": "Chicago, IL",
+   "posted_at": "2026-12-21T17:21:02+00:00",
+   "posted_history": [
+    "2026-12-21T17:21:02+00:00"
+   ],
+   "reopened": 0,
+   "title": "Account Manager, SMB",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8506659"
+  },
+  "8506668": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "account manager smb @ evanston, il",
+   "location": "Evanston, IL",
+   "posted_at": "2026-12-21T17:26:40+00:00",
+   "posted_history": [
+    "2026-12-21T17:26:40+00:00"
+   ],
+   "reopened": 0,
+   "title": "Account Manager, SMB",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8506668"
   }
  }
 }

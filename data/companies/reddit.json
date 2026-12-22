@@ -251,6 +251,10 @@
   {
    "date": "2026-12-21",
    "open": 175
+  },
+  {
+   "date": "2026-12-22",
+   "open": 174
   }
  ],
  "jobs": {
@@ -1680,7 +1684,7 @@
    "url": "https://job-boards.greenhouse.io/reddit/jobs/8147802"
   },
   "8148055": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-13T11:35:01+00:00",
@@ -3345,7 +3349,7 @@
    "url": "https://job-boards.greenhouse.io/reddit/jobs/8360267"
   },
   "8367400": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-13T11:35:01+00:00",
@@ -4768,6 +4772,21 @@
    "reopened": 0,
    "title": "Senior Business Engineer - Ads",
    "url": "https://job-boards.greenhouse.io/reddit/jobs/8501777"
+  },
+  "8506000": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "senior client partner large customer sales uk @ london, united kingdom",
+   "location": "London, United Kingdom",
+   "posted_at": "2026-12-21T11:33:20+00:00",
+   "posted_history": [
+    "2026-12-21T11:33:20+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Client Partner, Large Customer Sales - UK",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8506000"
   }
  }
 }

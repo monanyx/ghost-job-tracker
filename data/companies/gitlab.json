@@ -251,6 +251,10 @@
   {
    "date": "2026-12-21",
    "open": 229
+  },
+  {
+   "date": "2026-12-22",
+   "open": 230
   }
  ],
  "jobs": {
@@ -780,7 +784,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8636539002"
   },
   "8636648002": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2565,7 +2569,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8842584002"
   },
   "8842630002": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4260,7 +4264,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8895451002"
   },
   "8895468002": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4860,7 +4864,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8922013002"
   },
   "8922062002": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-31T09:57:28+00:00",
@@ -5865,7 +5869,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8940804002"
   },
   "8940898002": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-18T12:16:07+00:00",
@@ -7125,7 +7129,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8976511002"
   },
   "8976546002": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
@@ -7183,6 +7187,51 @@
    "reopened": 0,
    "title": "Regional Sales Director - California",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8977003002"
+  },
+  "8977328002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "staff software engineer security platform secrets manager @ remote, poland",
+   "location": "Remote, Poland",
+   "posted_at": "2026-12-21T14:17:33+00:00",
+   "posted_history": [
+    "2026-12-21T14:17:33+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Software Engineer (Go), Security Platform: Secrets Manager",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8977328002"
+  },
+  "8977372002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "senior software engineer security platform secrets manager @ remote, poland",
+   "location": "Remote, Poland",
+   "posted_at": "2026-12-21T14:29:48+00:00",
+   "posted_history": [
+    "2026-12-21T14:29:48+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Software Engineer (Go), Security Platform: Secrets Manager",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8977372002"
+  },
+  "8977395002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "staff software engineer security platform dependency firewall and build security @ remote, poland",
+   "location": "Remote, Poland",
+   "posted_at": "2026-12-21T15:01:46+00:00",
+   "posted_history": [
+    "2026-12-21T15:01:46+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Software Engineer, Security Platform: Dependency Firewall and Build Security",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8977395002"
   },
   "8977490002": {
    "closed_at": null,
@@ -7469,6 +7518,21 @@
    "title": "Strategic Account Executive - Spain",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8986627002"
   },
+  "8987314002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "principal product manager ai software factory @ remote ireland; remote, united kingdom",
+   "location": "Remote Ireland; Remote, United Kingdom",
+   "posted_at": "2026-12-21T22:44:10+00:00",
+   "posted_history": [
+    "2026-12-21T22:44:10+00:00"
+   ],
+   "reopened": 0,
+   "title": "Principal Product Manager, AI Software Factory",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8987314002"
+  },
   "8987324002": {
    "closed_at": null,
    "department": "",
@@ -7498,6 +7562,36 @@
    "reopened": 0,
    "title": "Senior UX Designer, Marketing",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8987667002"
+  },
+  "8987961002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "senior software engineer ai engineering agent foundations @ bangalore, india",
+   "location": "Bangalore, India",
+   "posted_at": "2026-12-21T11:16:11+00:00",
+   "posted_history": [
+    "2026-12-21T11:16:11+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Software Engineer - AI Engineering: Agent Foundations",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8987961002"
+  },
+  "8988161002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "staff software engineer ai engineering agent foundations @ bangalore, india",
+   "location": "Bangalore, India",
+   "posted_at": "2026-12-21T12:18:37+00:00",
+   "posted_history": [
+    "2026-12-21T12:18:37+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Software Engineer, AI Engineering: Agent Foundations",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8988161002"
   },
   "8988355002": {
    "closed_at": null,
@@ -7648,6 +7742,21 @@
    "reopened": 0,
    "title": "Commercial Account Executive, Benelux",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8992693002"
+  },
+  "8993229002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "staff product manager secrets manager @ remote, united states",
+   "location": "Remote, United States",
+   "posted_at": "2026-12-21T15:26:33+00:00",
+   "posted_history": [
+    "2026-12-21T15:26:33+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Product Manager, Secrets Manager",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8993229002"
   }
  }
 }

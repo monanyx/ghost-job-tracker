@@ -251,6 +251,10 @@
   {
    "date": "2026-12-21",
    "open": 561
+  },
+  {
+   "date": "2026-12-22",
+   "open": 557
   }
  ],
  "jobs": {
@@ -1545,7 +1549,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/7954702?gh_jid=7954702"
   },
   "7956845": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2085,7 +2089,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8045292?gh_jid=8045292"
   },
   "8045309": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4830,7 +4834,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8188468?gh_jid=8188468"
   },
   "8188498": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6225,7 +6229,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8241905?gh_jid=8241905"
   },
   "8242481": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -7005,7 +7009,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8268432?gh_jid=8268432"
   },
   "8268965": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -7275,7 +7279,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8278262?gh_jid=8278262"
   },
   "8278383": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -10065,7 +10069,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8395705?gh_jid=8395705"
   },
   "8395882": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-25T13:30:19+00:00",
@@ -11880,7 +11884,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8444213?gh_jid=8444213"
   },
   "8444236": {
-   "closed_at": null,
+   "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-08T14:54:53+00:00",
@@ -12028,6 +12032,21 @@
    "reopened": 0,
    "title": "Business Development Representative - Polish Speaking",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8456718?gh_jid=8456718"
+  },
+  "8456893": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "principal software engineer @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-21T23:36:47+00:00",
+   "posted_history": [
+    "2026-12-21T23:36:47+00:00"
+   ],
+   "reopened": 0,
+   "title": "Principal Software Engineer",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8456893?gh_jid=8456893"
   },
   "8456958": {
    "closed_at": null,
@@ -12449,6 +12468,21 @@
    "title": "Senior Systems Engineer, AI Search",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8476086?gh_jid=8476086"
   },
+  "8476153": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "senior software engineer @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-21T23:38:31+00:00",
+   "posted_history": [
+    "2026-12-21T23:38:31+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Software Engineer",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8476153?gh_jid=8476153"
+  },
   "8476762": {
    "closed_at": null,
    "department": "",
@@ -12719,6 +12753,21 @@
    "title": "Senior Product Manager, Containers",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8493747?gh_jid=8493747"
   },
+  "8494821": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "systems reliability engineer edge @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-21T15:46:38+00:00",
+   "posted_history": [
+    "2026-12-21T15:46:38+00:00"
+   ],
+   "reopened": 0,
+   "title": "Systems Reliability Engineer (SRE), Edge",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8494821?gh_jid=8494821"
+  },
   "8495039": {
    "closed_at": null,
    "department": "",
@@ -12748,6 +12797,21 @@
    "reopened": 0,
    "title": "Senior Systems Engineer - Revenue Engineering",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8495232?gh_jid=8495232"
+  },
+  "8495252": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-22T10:48:15+00:00",
+   "fp": "strategic partnerships manager @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-21T15:51:30+00:00",
+   "posted_history": [
+    "2026-12-21T15:51:30+00:00"
+   ],
+   "reopened": 0,
+   "title": "Strategic Partnerships Manager",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8495252?gh_jid=8495252"
   },
   "8495452": {
    "closed_at": null,
