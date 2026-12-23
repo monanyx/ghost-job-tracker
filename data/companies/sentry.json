@@ -255,6 +255,10 @@
   {
    "date": "2026-12-22",
    "open": 36
+  },
+  {
+   "date": "2026-12-23",
+   "open": 32
   }
  ],
  "jobs": {
@@ -319,7 +323,7 @@
    "url": "https://jobs.ashbyhq.com/sentry/26c3535f-fcaa-4419-8272-43faa00582f1"
   },
   "26d9789b-7546-4091-83de-c7f3410f616a": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "Sales ",
    "evergreen": false,
    "first_seen": "2026-11-19T12:10:18+00:00",
@@ -605,7 +609,7 @@
    "url": "https://jobs.ashbyhq.com/sentry/81f09568-da7d-4ed1-8283-614f846c9b00"
   },
   "889f98a2-07dd-4e7c-9682-3f137c57dc88": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "Support",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -710,7 +714,7 @@
    "url": "https://jobs.ashbyhq.com/sentry/9889cf59-cd32-4aff-bff7-645bb1be4e14"
   },
   "9b759583-60d2-4673-9da6-026731956300": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "Sales ",
    "evergreen": false,
    "first_seen": "2026-11-10T11:47:05+00:00",
@@ -830,7 +834,7 @@
    "url": "https://jobs.ashbyhq.com/sentry/bb3d05fe-ccc5-418b-b242-3bf0f1335da2"
   },
   "bc431cdf-7f32-4b9f-ac3e-9b0f660e6eb2": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "Support",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",

@@ -255,6 +255,10 @@
   {
    "date": "2026-12-22",
    "open": 184
+  },
+  {
+   "date": "2026-12-23",
+   "open": 186
   }
  ],
  "jobs": {
@@ -2910,7 +2914,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8188093"
   },
   "8188371": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6180,7 +6184,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8430323"
   },
   "8431104": {
-   "closed_at": "2026-12-07T14:13:44+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
@@ -6190,7 +6194,7 @@
    "posted_history": [
     "2026-12-01T18:29:21+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Area Representative",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8431104"
   },
@@ -6255,7 +6259,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8434473"
   },
   "8437638": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-15T23:50:08+00:00",
@@ -6315,7 +6319,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8441755"
   },
   "8443137": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-08T14:54:53+00:00",
@@ -6974,6 +6978,21 @@
    "title": "Store Manager (WM)",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8500783"
   },
+  "8506693": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "retail development specialist @ ramat gan, israel",
+   "location": "Ramat Gan, Israel",
+   "posted_at": "2026-12-23T08:21:08+00:00",
+   "posted_history": [
+    "2026-12-23T08:21:08+00:00"
+   ],
+   "reopened": 0,
+   "title": "Retail Development Specialist",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/8506693"
+  },
   "8506728": {
    "closed_at": null,
    "department": "",
@@ -6989,6 +7008,21 @@
    "title": "Ad Sales Manager - CPG Partnerships",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8506728"
   },
+  "8507006": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "enterprise ad sales manager @ zagreb, croatia",
+   "location": "Zagreb, Croatia",
+   "posted_at": "2026-12-22T19:56:10+00:00",
+   "posted_history": [
+    "2026-12-22T19:56:10+00:00"
+   ],
+   "reopened": 0,
+   "title": "Enterprise Ad Sales Manager",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/8507006"
+  },
   "8507308": {
    "closed_at": null,
    "department": "",
@@ -7003,6 +7037,36 @@
    "reopened": 0,
    "title": "Platform Hiring Lead",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8507308"
+  },
+  "8508733": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "country lead non grocery @ ramat gan, israel",
+   "location": "Ramat Gan, Israel",
+   "posted_at": "2026-12-22T12:40:50+00:00",
+   "posted_history": [
+    "2026-12-22T12:40:50+00:00"
+   ],
+   "reopened": 0,
+   "title": "Country Lead, Non Grocery",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/8508733"
+  },
+  "8511111": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "marketing manager new customer early life promo lifecycle @ helsinki, finland; london, united kingdom",
+   "location": "Helsinki, Finland; London, United Kingdom",
+   "posted_at": "2026-12-23T09:31:05+00:00",
+   "posted_history": [
+    "2026-12-23T09:31:05+00:00"
+   ],
+   "reopened": 0,
+   "title": "Marketing Manager, New Customer & Early Life Promo & Lifecycle",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/8511111"
   }
  }
 }

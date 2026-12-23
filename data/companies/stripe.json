@@ -255,6 +255,10 @@
   {
    "date": "2026-12-22",
    "open": 731
+  },
+  {
+   "date": "2026-12-23",
+   "open": 727
   }
  ],
  "jobs": {
@@ -2044,7 +2048,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=7893199"
   },
   "7895284": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-24T08:24:32+00:00",
@@ -2059,7 +2063,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=7895284"
   },
   "7895287": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-24T08:24:32+00:00",
@@ -4144,7 +4148,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8079858"
   },
   "8079918": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4159,7 +4163,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8079918"
   },
   "8080454": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4189,7 +4193,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8081423"
   },
   "8081754": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5828,14 +5832,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "platforms solutions architect @ singapore",
+   "fp": "solutions architect platforms @ singapore",
    "location": "Singapore",
    "posted_at": "2026-08-21T05:13:27+00:00",
    "posted_history": [
     "2026-08-21T05:13:27+00:00"
    ],
    "reopened": 0,
-   "title": "Platforms Solutions Architect (China Market)",
+   "title": "Solutions Architect - Platforms (China Market)",
    "url": "https://stripe.com/jobs/search?gh_jid=8144223"
   },
   "8144233": {
@@ -6484,7 +6488,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8163187"
   },
   "8163193": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -8269,7 +8273,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8189909"
   },
   "8190030": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -9589,7 +9593,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8209996"
   },
   "8210218": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-04T11:35:04+00:00",
@@ -11539,7 +11543,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8248499"
   },
   "8248507": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -13398,6 +13402,21 @@
    "title": "Backend / API Engineer, Radar",
    "url": "https://stripe.com/jobs/search?gh_jid=8301253"
   },
+  "8301256": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "chief risk officer stripe technology europe limited @ dublin",
+   "location": "Dublin",
+   "posted_at": "2026-11-13T17:21:31+00:00",
+   "posted_history": [
+    "2026-11-13T17:21:31+00:00"
+   ],
+   "reopened": 0,
+   "title": "Chief Risk Officer, Stripe Technology Europe Limited",
+   "url": "https://stripe.com/jobs/search?gh_jid=8301256"
+  },
   "8301260": {
    "closed_at": "2026-11-07T10:41:11+00:00",
    "department": "",
@@ -15064,7 +15083,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8335426"
   },
   "8335758": {
-   "closed_at": "2026-12-17T10:34:05+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-31T09:57:28+00:00",
@@ -15074,7 +15093,7 @@
    "posted_history": [
     "2026-10-30T16:53:11+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Commercial Counsel, Bridge",
    "url": "https://stripe.com/jobs/search?gh_jid=8335758"
   },
@@ -15483,6 +15502,21 @@
    "title": "Crypto S&O",
    "url": "https://stripe.com/jobs/search?gh_jid=8348469"
   },
+  "8348606": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "sales manager velocity platforms hunter @ chicago, il",
+   "location": "Chicago, IL",
+   "posted_at": "2026-12-23T04:51:41+00:00",
+   "posted_history": [
+    "2026-12-23T04:51:41+00:00"
+   ],
+   "reopened": 0,
+   "title": "Sales Manager, Velocity Platforms, Hunter",
+   "url": "https://stripe.com/jobs/search?gh_jid=8348606"
+  },
   "8348731": {
    "closed_at": null,
    "department": "",
@@ -15634,7 +15668,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8350917"
   },
   "8350920": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-06T11:30:42+00:00",
@@ -18923,14 +18957,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-16T14:52:30+00:00",
-   "fp": "business systems engineer proserv operations @ dublin",
+   "fp": "business systems engineer @ dublin",
    "location": "Dublin",
    "posted_at": "2026-12-16T11:53:19+00:00",
    "posted_history": [
     "2026-12-16T11:53:19+00:00"
    ],
    "reopened": 1,
-   "title": "Business Systems Engineer, ProServ Operations",
+   "title": "Business Systems Engineer",
    "url": "https://stripe.com/jobs/search?gh_jid=8468513"
   },
   "8469387": {
@@ -19293,6 +19327,21 @@
    "title": "Security GRC, Staff Program Manager",
    "url": "https://stripe.com/jobs/search?gh_jid=8486684"
   },
+  "8486944": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "solutions architect @ singapore",
+   "location": "Singapore",
+   "posted_at": "2026-12-22T11:33:07+00:00",
+   "posted_history": [
+    "2026-12-22T11:33:07+00:00"
+   ],
+   "reopened": 0,
+   "title": "Solutions Architect  (China Market)",
+   "url": "https://stripe.com/jobs/search?gh_jid=8486944"
+  },
   "8486948": {
    "closed_at": null,
    "department": "",
@@ -19428,6 +19477,21 @@
    "title": "Account Executive, Product - Buy Now Pay Later",
    "url": "https://stripe.com/jobs/search?gh_jid=8498670"
   },
+  "8498676": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "contracts manager commercial legal @ chicago, il",
+   "location": "Chicago, IL ",
+   "posted_at": "2026-12-22T18:34:04+00:00",
+   "posted_history": [
+    "2026-12-22T18:34:04+00:00"
+   ],
+   "reopened": 0,
+   "title": "Contracts Manager, Commercial Legal",
+   "url": "https://stripe.com/jobs/search?gh_jid=8498676"
+  },
   "8499408": {
    "closed_at": null,
    "department": "",
@@ -19517,6 +19581,21 @@
    "reopened": 0,
    "title": "Solutions Architect (Southeast Asia)",
    "url": "https://stripe.com/jobs/search?gh_jid=8505825"
+  },
+  "8506653": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "forward deployed ai accelerator @ seattle, san francisco, remote",
+   "location": "Seattle, San Francisco, Remote",
+   "posted_at": "2026-12-22T22:46:23+00:00",
+   "posted_history": [
+    "2026-12-22T22:46:23+00:00"
+   ],
+   "reopened": 0,
+   "title": "Forward-Deployed AI Accelerator (FDA)",
+   "url": "https://stripe.com/jobs/search?gh_jid=8506653"
   }
  }
 }

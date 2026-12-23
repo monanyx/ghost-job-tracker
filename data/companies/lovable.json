@@ -255,6 +255,10 @@
   {
    "date": "2026-12-22",
    "open": 77
+  },
+  {
+   "date": "2026-12-23",
+   "open": 76
   }
  ],
  "jobs": {
@@ -1409,18 +1413,19 @@
    "url": "https://jobs.ashbyhq.com/lovable/a719893a-f960-402f-9930-09ba580bb732"
   },
   "ac61dda2-bff0-4f22-adca-a48b0b2f560c": {
-   "closed_at": "2026-10-31T09:57:28+00:00",
+   "closed_at": null,
    "department": "GTM",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "solutions architect san francisco @ san francisco",
+   "fp": "solutions architect @ san francisco",
    "location": "San Francisco ",
-   "posted_at": "2026-10-13T13:45:35+00:00",
+   "posted_at": "2026-12-22T17:05:42+00:00",
    "posted_history": [
-    "2026-10-13T13:45:35+00:00"
+    "2026-10-13T13:45:35+00:00",
+    "2026-12-22T17:05:42+00:00"
    ],
-   "reopened": 0,
-   "title": "Solutions Architect, San Francisco",
+   "reopened": 1,
+   "title": "Solutions Architect",
    "url": "https://jobs.ashbyhq.com/lovable/ac61dda2-bff0-4f22-adca-a48b0b2f560c"
   },
   "ac86ab57-ff2e-4a49-83f8-51dd6bbc2cbf": {
@@ -1485,7 +1490,7 @@
    "url": "https://jobs.ashbyhq.com/lovable/bd6cb2a8-85c4-4650-94a6-94bf780713e8"
   },
   "bd7b3e44-1bda-42dd-9610-b89d070d7277": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "GTM",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1511,7 +1516,7 @@
     "2026-12-21T14:47:08+00:00"
    ],
    "reopened": 0,
-   "title": "Technical Support Engineer (Full-time)",
+   "title": "Technical Support Engineer",
    "url": "https://jobs.ashbyhq.com/lovable/bfae376c-aafd-4ecd-9699-a787db5b8ef4"
   },
   "c02c4ac0-77e4-4f7e-aad1-506c8a910170": {
@@ -1820,7 +1825,7 @@
    "url": "https://jobs.ashbyhq.com/lovable/e5fa14ab-eec2-4303-a57e-38c1c79bdf69"
   },
   "e8085310-ce77-4412-931c-2cf7297c37ed": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "GTM",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",

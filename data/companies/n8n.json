@@ -255,6 +255,10 @@
   {
    "date": "2026-12-22",
    "open": 75
+  },
+  {
+   "date": "2026-12-23",
+   "open": 76
   }
  ],
  "jobs": {
@@ -808,7 +812,7 @@
    "url": "https://jobs.ashbyhq.com/n8n/3d7b16dc-f9c2-4d3e-bac5-83abc21d8b48"
   },
   "40093b9a-979c-478a-b5b2-dda3860f4b9a": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "Sales",
    "evergreen": false,
    "first_seen": "2026-12-05T12:38:14+00:00",
@@ -913,19 +917,20 @@
    "url": "https://jobs.ashbyhq.com/n8n/4a2762be-bc45-4b62-93da-3636df429557"
   },
   "4b44cb99-be47-425c-bba6-8f9976c71ca8": {
-   "closed_at": "2026-11-25T13:30:19+00:00",
+   "closed_at": null,
    "department": "Sales",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "customer success manager guided west coast @ washington, united states",
-   "location": "Washington, United States",
-   "posted_at": "2026-11-19T09:15:01+00:00",
+   "fp": "low touch customer success manager remote @ texas, united states",
+   "location": "Texas, United States",
+   "posted_at": "2026-12-22T18:09:24+00:00",
    "posted_history": [
     "2026-10-06T08:18:06+00:00",
-    "2026-11-19T09:15:01+00:00"
+    "2026-11-19T09:15:01+00:00",
+    "2026-12-22T18:09:24+00:00"
    ],
-   "reopened": 1,
-   "title": "Customer Success Manager - Guided - West Coast",
+   "reopened": 2,
+   "title": "Low-touch Customer Success Manager - Remote (US Central)",
    "url": "https://jobs.ashbyhq.com/n8n/4b44cb99-be47-425c-bba6-8f9976c71ca8"
   },
   "4b79d2f5-2cac-4cd2-a4b2-830b6cb4d57d": {
@@ -1519,6 +1524,21 @@
    "reopened": 0,
    "title": "Head of Pricing and Monetization",
    "url": "https://jobs.ashbyhq.com/n8n/b0fe5136-97b9-4f90-b8e9-00cf4e2fd69e"
+  },
+  "b220e418-7989-456b-a900-01bb9655992d": {
+   "closed_at": null,
+   "department": "People",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "talent operations enablement partner @ germany",
+   "location": "Germany",
+   "posted_at": "2026-12-23T08:15:01+00:00",
+   "posted_history": [
+    "2026-12-23T08:15:01+00:00"
+   ],
+   "reopened": 0,
+   "title": "Talent Operations & Enablement Partner",
+   "url": "https://jobs.ashbyhq.com/n8n/b220e418-7989-456b-a900-01bb9655992d"
   },
   "b2a33331-6fa0-4e79-8ce2-7979be7702df": {
    "closed_at": "2026-12-04T04:49:01+00:00",

@@ -255,6 +255,10 @@
   {
    "date": "2026-12-22",
    "open": 230
+  },
+  {
+   "date": "2026-12-23",
+   "open": 233
   }
  ],
  "jobs": {
@@ -1699,7 +1703,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8749951002"
   },
   "8750842002": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3604,7 +3608,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8875518002"
   },
   "8876823002": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4684,7 +4688,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8913412002"
   },
   "8916232002": {
-   "closed_at": "2026-12-16T14:52:30+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-28T10:01:46+00:00",
@@ -4694,7 +4698,7 @@
    "posted_history": [
     "2026-10-28T04:26:37+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Software Engineer, Delivery : Release",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8916232002"
   },
@@ -4879,7 +4883,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8922062002"
   },
   "8922249002": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-04T11:35:04+00:00",
@@ -5042,6 +5046,21 @@
    "reopened": 0,
    "title": "Intermediate Data Engineer",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8924923002"
+  },
+  "8924952002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "associate data engineer @ bangalore, india",
+   "location": "Bangalore, India",
+   "posted_at": "2026-12-23T10:41:35+00:00",
+   "posted_history": [
+    "2026-12-23T10:41:35+00:00"
+   ],
+   "reopened": 0,
+   "title": "Associate Data Engineer",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8924952002"
   },
   "8926105002": {
    "closed_at": null,
@@ -5209,7 +5228,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8928325002"
   },
   "8928552002": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-07T10:41:11+00:00",
@@ -5959,7 +5978,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8943456002"
   },
   "8943636002": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-17T12:29:08+00:00",
@@ -5974,7 +5993,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8943636002"
   },
   "8944779002": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-18T12:16:07+00:00",
@@ -5989,7 +6008,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8944779002"
   },
   "8945026002": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-18T12:16:07+00:00",
@@ -6169,7 +6188,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8950024002"
   },
   "8950027002": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-24T14:17:17+00:00",
@@ -7068,6 +7087,21 @@
    "title": "Community & Belonging Partner",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974434002"
   },
+  "8974523002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "senior automation engineer it @ remote, united states",
+   "location": "Remote, United States",
+   "posted_at": "2026-12-22T18:13:00+00:00",
+   "posted_history": [
+    "2026-12-22T18:13:00+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Automation Engineer, IT",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974523002"
+  },
   "8974592002": {
    "closed_at": null,
    "department": "",
@@ -7373,8 +7407,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-15T23:50:08+00:00",
-   "fp": "counsel senior compliance specialist @ remote, netherlands",
-   "location": "Remote, Netherlands",
+   "fp": "counsel senior compliance specialist @ remote, netherlands; remote, united kingdom",
+   "location": "Remote, Netherlands; Remote, United Kingdom",
    "posted_at": "2026-12-15T17:01:11+00:00",
    "posted_history": [
     "2026-12-15T17:01:11+00:00"
@@ -7608,6 +7642,21 @@
    "title": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8988355002"
   },
+  "8988380002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "senior people operations specialist @ bangalore, india",
+   "location": "Bangalore, India",
+   "posted_at": "2026-12-22T17:53:57+00:00",
+   "posted_history": [
+    "2026-12-22T17:53:57+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior People Operations Specialist",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8988380002"
+  },
   "8988862002": {
    "closed_at": null,
    "department": "",
@@ -7743,6 +7792,21 @@
    "title": "Commercial Account Executive, Benelux",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8992693002"
   },
+  "8993011002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "strategic account executive texas @ remote, united states",
+   "location": "Remote, United States",
+   "posted_at": "2026-12-22T14:36:09+00:00",
+   "posted_history": [
+    "2026-12-22T14:36:09+00:00"
+   ],
+   "reopened": 0,
+   "title": "Strategic Account Executive - Texas",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8993011002"
+  },
   "8993229002": {
    "closed_at": null,
    "department": "",
@@ -7757,6 +7821,96 @@
    "reopened": 0,
    "title": "Staff Product Manager, Secrets Manager",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8993229002"
+  },
+  "8994161002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "new business account executive west @ remote, united states",
+   "location": "Remote, United States",
+   "posted_at": "2026-12-22T16:50:13+00:00",
+   "posted_history": [
+    "2026-12-22T16:50:13+00:00"
+   ],
+   "reopened": 0,
+   "title": "New Business Account Executive - West",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8994161002"
+  },
+  "8994171002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "new business account executive east @ remote, united states",
+   "location": "Remote, United States",
+   "posted_at": "2026-12-22T16:50:05+00:00",
+   "posted_history": [
+    "2026-12-22T16:50:05+00:00"
+   ],
+   "reopened": 0,
+   "title": "New Business Account Executive - East",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8994171002"
+  },
+  "8995056002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "strategic pursuits account executive uki @ remote, united kingdom",
+   "location": "Remote, United Kingdom",
+   "posted_at": "2026-12-22T11:42:51+00:00",
+   "posted_history": [
+    "2026-12-22T11:42:51+00:00"
+   ],
+   "reopened": 0,
+   "title": "Strategic Pursuits  Account Executive, UKI",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8995056002"
+  },
+  "8995165002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "regional sales director federal civilian @ remote, united states",
+   "location": "Remote, United States",
+   "posted_at": "2026-12-22T20:01:25+00:00",
+   "posted_history": [
+    "2026-12-22T20:01:25+00:00"
+   ],
+   "reopened": 0,
+   "title": "Regional Sales Director, Federal Civilian",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8995165002"
+  },
+  "8995507002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "staff product designer ai models @ remote, israel; remote, poland; remote, united kingdom",
+   "location": "Remote, Israel; Remote, Poland; Remote, United Kingdom",
+   "posted_at": "2026-12-22T15:01:50+00:00",
+   "posted_history": [
+    "2026-12-22T15:01:50+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Product Designer, AI Models",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8995507002"
+  },
+  "8995512002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "staff product designer ai automations and events @ remote, israel; remote, poland; remote, united kingdom",
+   "location": "Remote, Israel; Remote, Poland; Remote, United Kingdom",
+   "posted_at": "2026-12-22T14:56:06+00:00",
+   "posted_history": [
+    "2026-12-22T14:56:06+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Product Designer, AI Automations and Events",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8995512002"
   }
  }
 }

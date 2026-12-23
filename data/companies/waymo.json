@@ -255,6 +255,10 @@
   {
    "date": "2026-12-22",
    "open": 311
+  },
+  {
+   "date": "2026-12-23",
+   "open": 309
   }
  ],
  "jobs": {
@@ -2689,7 +2693,7 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8047210"
   },
   "8047527": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2974,7 +2978,7 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8068962"
   },
   "8070184": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5194,7 +5198,7 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8237997"
   },
   "8238044": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -8342,6 +8346,21 @@
    "reopened": 0,
    "title": "Software Engineer, Motion Control",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8504748"
+  },
+  "8508232": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "2027 summer intern ms phd machine learning intern @ mountain view, california",
+   "location": "Mountain View, California",
+   "posted_at": "2026-12-22T19:26:38+00:00",
+   "posted_history": [
+    "2026-12-22T19:26:38+00:00"
+   ],
+   "reopened": 0,
+   "title": "2027 Summer Intern,  MS/PhD, Machine Learning Intern",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8508232"
   }
  }
 }

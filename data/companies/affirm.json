@@ -255,6 +255,10 @@
   {
    "date": "2026-12-22",
    "open": 210
+  },
+  {
+   "date": "2026-12-23",
+   "open": 208
   }
  ],
  "jobs": {
@@ -1069,7 +1073,7 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/7808386003"
   },
   "7808667003": {
-   "closed_at": "2026-10-23T08:50:35+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1079,7 +1083,7 @@
    "posted_history": [
     "2026-07-23T20:58:02+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Analyst",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/7808667003"
   },
@@ -3379,7 +3383,7 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8013440003"
   },
   "8013442003": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3394,7 +3398,7 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8013442003"
   },
   "8013444003": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4384,7 +4388,7 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8042128003"
   },
   "8042371003": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-10T11:47:05+00:00",
@@ -4819,7 +4823,7 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8181193003"
   },
   "8182228003": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-11T11:27:30+00:00",
@@ -6347,6 +6351,21 @@
    "reopened": 0,
    "title": "Affirm Bank Enterprise Risk Management Manager",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8234753003"
+  },
+  "8234910003": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "software engineer i @ remote canada",
+   "location": "Remote Canada",
+   "posted_at": "2026-12-22T10:52:55+00:00",
+   "posted_history": [
+    "2026-12-22T10:52:55+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Engineer I",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8234910003"
   },
   "8235893003": {
    "closed_at": null,

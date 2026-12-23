@@ -255,6 +255,10 @@
   {
    "date": "2026-12-22",
    "open": 329
+  },
+  {
+   "date": "2026-12-23",
+   "open": 318
   }
  ],
  "jobs": {
@@ -1834,7 +1838,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8082602&gh_jid=8082602"
   },
   "8082612": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1849,7 +1853,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8082612&gh_jid=8082612"
   },
   "8082617": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3049,7 +3053,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8153274&gh_jid=8153274"
   },
   "8153277": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-28T10:01:46+00:00",
@@ -5539,7 +5543,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8239273&gh_jid=8239273"
   },
   "8239296": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-03T11:21:29+00:00",
@@ -6289,7 +6293,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8260767&gh_jid=8260767"
   },
   "8260870": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -7984,7 +7988,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8332655&gh_jid=8332655"
   },
   "8336443": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-04T11:35:04+00:00",
@@ -8284,7 +8288,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8346463&gh_jid=8346463"
   },
   "8346541": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-03T11:21:29+00:00",
@@ -8869,7 +8873,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8377579&gh_jid=8377579"
   },
   "8377597": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-18T12:16:07+00:00",
@@ -10144,18 +10148,18 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8412060&gh_jid=8412060"
   },
   "8412096": {
-   "closed_at": "2026-12-09T17:22:39+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
-   "fp": "site reliability engineer platform infrastructure @ united states",
+   "fp": "senior site reliability engineer platform infrastructure @ united states",
    "location": "United States",
    "posted_at": "2026-11-30T16:50:58+00:00",
    "posted_history": [
     "2026-11-30T16:50:58+00:00"
    ],
-   "reopened": 0,
-   "title": "Site Reliability Engineer - Platform Infrastructure",
+   "reopened": 1,
+   "title": "Senior Site Reliability Engineer - Platform Infrastructure (Networking)",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8412096&gh_jid=8412096"
   },
   "8412102": {
@@ -10358,14 +10362,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-25T13:30:19+00:00",
-   "fp": "sr solutions architect enterprise west @ united states",
+   "fp": "sr solutions architect enterprise @ united states",
    "location": "United States",
    "posted_at": "2026-11-24T22:15:31+00:00",
    "posted_history": [
     "2026-11-24T22:15:31+00:00"
    ],
    "reopened": 0,
-   "title": "Sr. Solutions Architect, Enterprise West (Presales)",
+   "title": "Sr. Solutions Architect, Enterprise (Presales)",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8414777&gh_jid=8414777"
   },
   "8414808": {
@@ -10384,7 +10388,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8414808&gh_jid=8414808"
   },
   "8414873": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-25T13:30:19+00:00",
@@ -10909,7 +10913,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8438073&gh_jid=8438073"
   },
   "8438482": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-03T03:08:35+00:00",
@@ -10924,7 +10928,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8438482&gh_jid=8438482"
   },
   "8438485": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-03T03:08:35+00:00",
@@ -10939,7 +10943,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8438485&gh_jid=8438485"
   },
   "8438486": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-03T03:08:35+00:00",
@@ -10954,7 +10958,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8438486&gh_jid=8438486"
   },
   "8438487": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-03T03:08:35+00:00",
@@ -12392,6 +12396,21 @@
    "reopened": 0,
    "title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8507448&gh_jid=8507448"
+  },
+  "8510272": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "senior manager external communications @ united kingdom",
+   "location": "United Kingdom",
+   "posted_at": "2026-12-22T23:53:05+00:00",
+   "posted_history": [
+    "2026-12-22T23:53:05+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Manager, External Communications",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8510272&gh_jid=8510272"
   }
  }
 }

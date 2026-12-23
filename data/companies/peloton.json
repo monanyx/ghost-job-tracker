@@ -255,6 +255,10 @@
   {
    "date": "2026-12-22",
    "open": 54
+  },
+  {
+   "date": "2026-12-23",
+   "open": 54
   }
  ],
  "jobs": {
@@ -1684,7 +1688,7 @@
    "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8399975"
   },
   "8399977": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-24T14:17:17+00:00",
@@ -2222,6 +2226,21 @@
    "reopened": 0,
    "title": "Production Assistant - UK Studio (German)",
    "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8499705"
+  },
+  "8509026": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "peloton expert minneapolis ridgedale @ minneapolis, minnesota",
+   "location": "Minneapolis, Minnesota",
+   "posted_at": "2026-12-22T20:54:52+00:00",
+   "posted_history": [
+    "2026-12-22T20:54:52+00:00"
+   ],
+   "reopened": 0,
+   "title": "Peloton Expert (Part-Time) - Minneapolis Ridgedale",
+   "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8509026"
   }
  }
 }

@@ -255,6 +255,10 @@
   {
    "date": "2026-12-22",
    "open": 250
+  },
+  {
+   "date": "2026-12-23",
+   "open": 250
   }
  ],
  "jobs": {
@@ -668,14 +672,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-14T20:01:51+00:00",
-   "fp": "lead applied value engineer @ bangalore, india",
+   "fp": "senior applied value engineer @ bangalore, india",
    "location": "Bangalore, India",
    "posted_at": "2026-03-26T07:46:24+00:00",
    "posted_history": [
     "2026-03-26T07:46:24+00:00"
    ],
    "reopened": 0,
-   "title": "Lead Applied Value Engineer",
+   "title": "Senior Applied Value Engineer",
    "url": "https://job-boards.greenhouse.io/celonis/jobs/7635142003?gh_jid=7635142003"
   },
   "7635158003": {
@@ -1973,8 +1977,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "senior value engineer @ redwood city, us, california",
-   "location": "Redwood City, US, California",
+   "fp": "senior value engineer @ new york, us, new york",
+   "location": "New York, US, New York",
    "posted_at": "2026-08-05T18:45:02+00:00",
    "posted_history": [
     "2026-08-05T18:45:02+00:00"
@@ -2299,7 +2303,7 @@
    "url": "https://job-boards.greenhouse.io/celonis/jobs/7852902003?gh_jid=7852902003"
   },
   "7852906003": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-05T11:30:12+00:00",
@@ -4548,6 +4552,21 @@
    "title": "Lead Applied Value Engineer - AI & Process Intelligence Consultant",
    "url": "https://job-boards.greenhouse.io/celonis/jobs/8068099003?gh_jid=8068099003"
   },
+  "8068499003": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "working student query engine database systems @ munich, germany",
+   "location": "Munich, Germany",
+   "posted_at": "2026-12-22T16:51:08+00:00",
+   "posted_history": [
+    "2026-12-22T16:51:08+00:00"
+   ],
+   "reopened": 0,
+   "title": "Working Student - Query Engine / Database Systems",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8068499003?gh_jid=8068499003"
+  },
   "8068519003": {
    "closed_at": "2026-12-22T10:48:15+00:00",
    "department": "",
@@ -5794,7 +5813,7 @@
    "url": "https://job-boards.greenhouse.io/celonis/jobs/8202459003?gh_jid=8202459003"
   },
   "8203121003": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-13T11:35:01+00:00",
@@ -6677,6 +6696,21 @@
    "reopened": 0,
    "title": "Associate Applied (AI) Value Engineer (Iberia/LatAm) - Orbit Program",
    "url": "https://job-boards.greenhouse.io/celonis/jobs/8234549003?gh_jid=8234549003"
+  },
+  "8235653003": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "people operations partner @ raleigh, us, north carolina",
+   "location": "Raleigh, US, North Carolina",
+   "posted_at": "2026-12-22T19:32:47+00:00",
+   "posted_history": [
+    "2026-12-22T19:32:47+00:00"
+   ],
+   "reopened": 0,
+   "title": "People Operations Partner",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8235653003?gh_jid=8235653003"
   },
   "8235666003": {
    "closed_at": null,

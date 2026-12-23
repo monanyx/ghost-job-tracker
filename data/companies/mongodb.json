@@ -255,6 +255,10 @@
   {
    "date": "2026-12-22",
    "open": 449
+  },
+  {
+   "date": "2026-12-23",
+   "open": 446
   }
  ],
  "jobs": {
@@ -4054,7 +4058,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8153125"
   },
   "8153131": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4069,7 +4073,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8153131"
   },
   "8153134": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4609,7 +4613,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8173801"
   },
   "8174052": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4714,7 +4718,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8177034"
   },
   "8177496": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5228,14 +5232,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "software engineer 3 @ gurugram",
+   "fp": "software engineer 3 enterprise advanced @ gurugram",
    "location": "Gurugram",
    "posted_at": "2026-09-24T14:05:23+00:00",
    "posted_history": [
     "2026-09-24T14:05:23+00:00"
    ],
    "reopened": 0,
-   "title": "Software Engineer 3",
+   "title": "Software Engineer 3, Enterprise Advanced",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8208074"
   },
   "8208113": {
@@ -7233,6 +7237,21 @@
    "title": "Senior Software Engineer",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8306655"
   },
+  "8306658": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "software engineer 3 search developer and agentic experience @ dublin, ireland",
+   "location": "Dublin, Ireland",
+   "posted_at": "2026-12-22T10:52:21+00:00",
+   "posted_history": [
+    "2026-12-22T10:52:21+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Engineer 3, Search Developer and Agentic Experience",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8306658"
+  },
   "8309811": {
    "closed_at": "2026-11-21T11:47:59+00:00",
    "department": "",
@@ -7504,7 +7523,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8326871"
   },
   "8327081": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-29T10:25:29+00:00",
@@ -8569,7 +8588,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8367902"
   },
   "8368141": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-11T11:27:30+00:00",
@@ -9199,7 +9218,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8395479"
   },
   "8395592": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-18T12:16:07+00:00",
@@ -9289,7 +9308,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8396867"
   },
   "8397111": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
@@ -10028,14 +10047,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
-   "fp": "software engineer 3 @ gurugram",
+   "fp": "software engineer 3 atlas clusters @ gurugram",
    "location": "Gurugram",
    "posted_at": "2026-12-09T14:44:14+00:00",
    "posted_history": [
     "2026-12-09T14:44:14+00:00"
    ],
    "reopened": 0,
-   "title": "Software Engineer 3",
+   "title": "Software Engineer 3- Atlas Clusters",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8415284"
   },
   "8415811": {
@@ -10328,14 +10347,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-22T10:48:15+00:00",
-   "fp": "director site reliability engineering @ new york",
-   "location": "New York",
+   "fp": "director platform infrastructure @ united states",
+   "location": "United States",
    "posted_at": "2026-12-22T01:39:57+00:00",
    "posted_history": [
     "2026-12-22T01:39:57+00:00"
    ],
    "reopened": 0,
-   "title": "Director, Site Reliability Engineering",
+   "title": "Director, Platform Infrastructure (Foundations)",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8431398"
   },
   "8431899": {
@@ -10382,6 +10401,21 @@
    "reopened": 0,
    "title": "Senior Manager, India local Accounting and Compliance",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8431995"
+  },
+  "8432479": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "technical account manager @ melbourne; sydney",
+   "location": "Melbourne; Sydney",
+   "posted_at": "2026-12-23T02:55:30+00:00",
+   "posted_history": [
+    "2026-12-23T02:55:30+00:00"
+   ],
+   "reopened": 0,
+   "title": "Technical Account Manager",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8432479"
   },
   "8432647": {
    "closed_at": null,
@@ -10697,6 +10731,36 @@
    "reopened": 0,
    "title": "Technical Services Engineer",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8445058"
+  },
+  "8446166": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "2027 sales intern us @ austin; new york city",
+   "location": "Austin; New York City",
+   "posted_at": "2026-12-22T21:33:43+00:00",
+   "posted_history": [
+    "2026-12-22T21:33:43+00:00"
+   ],
+   "reopened": 0,
+   "title": "2027 - Sales Intern, US",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8446166"
+  },
+  "8446170": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "sales intern @ toronto",
+   "location": "Toronto",
+   "posted_at": "2026-12-22T21:33:46+00:00",
+   "posted_history": [
+    "2026-12-22T21:33:46+00:00"
+   ],
+   "reopened": 0,
+   "title": "Sales Intern",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8446170"
   },
   "8446335": {
    "closed_at": null,
@@ -12002,6 +12066,21 @@
    "reopened": 0,
    "title": "Senior Manager, Solutions Architecture",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8500534"
+  },
+  "8500971": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "senior solutions architect @ singapore",
+   "location": "Singapore",
+   "posted_at": "2026-12-23T04:25:00+00:00",
+   "posted_history": [
+    "2026-12-23T04:25:00+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Solutions Architect (Modernization Specialist)",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8500971"
   }
  }
 }

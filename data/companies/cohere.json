@@ -255,6 +255,10 @@
   {
    "date": "2026-12-22",
    "open": 139
+  },
+  {
+   "date": "2026-12-23",
+   "open": 137
   }
  ],
  "jobs": {
@@ -274,17 +278,18 @@
    "url": "https://jobs.ashbyhq.com/cohere/0067eb76-92af-497e-a5f8-7521716552f9"
   },
   "01a34bc3-6421-4af2-bf5b-f42e98155dda": {
-   "closed_at": "2026-12-15T23:50:08+00:00",
+   "closed_at": null,
    "department": "Product Management & Program Management",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
    "fp": "technical program manager ai delivery for public sector defence canada @ ottawa",
    "location": "Ottawa",
-   "posted_at": "2026-09-03T21:06:53+00:00",
+   "posted_at": "2026-12-22T19:27:07+00:00",
    "posted_history": [
-    "2026-09-03T21:06:53+00:00"
+    "2026-09-03T21:06:53+00:00",
+    "2026-12-22T19:27:07+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Technical Program Manager, AI Delivery for Public Sector & Defence, Canada",
    "url": "https://jobs.ashbyhq.com/cohere/01a34bc3-6421-4af2-bf5b-f42e98155dda"
   },
@@ -560,7 +565,7 @@
    "url": "https://jobs.ashbyhq.com/cohere/192ca4e9-bab0-4dc3-bee0-672797ba78d4"
   },
   "1a31d80f-0d8b-475a-a60a-b13393ba8687": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "Revenue",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3175,7 +3180,7 @@
    "url": "https://jobs.ashbyhq.com/cohere/dfbbab9a-cf3e-4907-b566-f8c200fac816"
   },
   "e0c52579-05a3-4a54-b960-258cf67eb81e": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "Business Operations",
    "evergreen": false,
    "first_seen": "2026-11-26T13:10:16+00:00",
@@ -3480,7 +3485,7 @@
    "url": "https://jobs.ashbyhq.com/cohere/f9316921-8507-45c8-bdb4-c46bf8833154"
   },
   "fbf800f5-d74f-4685-8b74-84627162f95a": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "Marketing",
    "evergreen": false,
    "first_seen": "2026-12-15T23:50:08+00:00",

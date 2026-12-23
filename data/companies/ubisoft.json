@@ -255,6 +255,10 @@
   {
    "date": "2026-12-22",
    "open": 240
+  },
+  {
+   "date": "2026-12-23",
+   "open": 234
   }
  ],
  "jobs": {
@@ -2119,7 +2123,7 @@
    "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000150951389"
   },
   "744000151049982": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "Ubisoft",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6079,7 +6083,7 @@
    "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000157995699"
   },
   "744000158039080": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "Ubisoft",
    "evergreen": false,
    "first_seen": "2026-10-28T10:01:46+00:00",
@@ -7609,7 +7613,7 @@
    "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000158726174"
   },
   "744000158745167": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "Ubisoft",
    "evergreen": false,
    "first_seen": "2026-10-31T09:57:28+00:00",
@@ -9814,7 +9818,7 @@
    "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000161854529"
   },
   "744000161854669": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "Ubisoft",
    "evergreen": false,
    "first_seen": "2026-11-17T12:29:08+00:00",
@@ -10144,7 +10148,7 @@
    "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000162310612"
   },
   "744000162340316": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "Ubisoft",
    "evergreen": false,
    "first_seen": "2026-11-19T12:10:18+00:00",
@@ -13444,7 +13448,7 @@
    "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000167944459"
   },
   "744000167950136": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "Ubisoft",
    "evergreen": false,
    "first_seen": "2026-12-19T09:39:09+00:00",
@@ -13459,7 +13463,7 @@
    "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000167950136"
   },
   "744000167950420": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "Ubisoft",
    "evergreen": false,
    "first_seen": "2026-12-19T09:39:09+00:00",
@@ -13637,6 +13641,21 @@
    "reopened": 0,
    "title": "Game Security Programmer [Ubisoft Anti-Cheat] (f/m/d)",
    "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000168473045"
+  },
+  "744000168616390": {
+   "closed_at": null,
+   "department": "Ubisoft",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "chef fe technique donn es @ montreal, qc, canada",
+   "location": "Montreal, QC, Canada",
+   "posted_at": "2026-12-22T21:18:08+00:00",
+   "posted_history": [
+    "2026-12-22T21:18:08+00:00"
+   ],
+   "reopened": 0,
+   "title": "Chef.fe Technique Données  (TGQF)",
+   "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000168616390"
   }
  }
 }

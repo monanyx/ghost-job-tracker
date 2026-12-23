@@ -255,11 +255,15 @@
   {
    "date": "2026-12-22",
    "open": 127
+  },
+  {
+   "date": "2026-12-23",
+   "open": 124
   }
  ],
  "jobs": {
   "5132899": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-18T10:03:11+00:00",
@@ -1054,7 +1058,7 @@
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7985302"
   },
   "7986197": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1894,7 +1898,7 @@
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8131793"
   },
   "8132504": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2179,7 +2183,7 @@
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8162046"
   },
   "8162539": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2209,7 +2213,7 @@
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8171331"
   },
   "8201668": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-14T10:56:25+00:00",
@@ -2419,7 +2423,7 @@
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8211440"
   },
   "8213988": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4803,6 +4807,21 @@
    "title": "Sr. Systems Engineer, Procurement Team",
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8470928"
   },
+  "8473816": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "sr counsel securities governance @ los angeles, ca, us; remote, us",
+   "location": "Los Angeles, CA, US; Remote, US",
+   "posted_at": "2026-12-23T00:34:30+00:00",
+   "posted_history": [
+    "2026-12-23T00:34:30+00:00"
+   ],
+   "reopened": 0,
+   "title": "Sr. Counsel, Securities & Governance",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8473816"
+  },
   "8474066": {
    "closed_at": null,
    "department": "",
@@ -4892,6 +4911,36 @@
    "reopened": 0,
    "title": "IT Helpdesk Specialist II",
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8495523"
+  },
+  "8499452": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "sr staff technical program manager monetization @ san francisco, ca, us; remote, us",
+   "location": "San Francisco, CA, US; Remote, US",
+   "posted_at": "2026-12-23T00:15:42+00:00",
+   "posted_history": [
+    "2026-12-23T00:15:42+00:00"
+   ],
+   "reopened": 0,
+   "title": "Sr. Staff Technical Program Manager, Monetization",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8499452"
+  },
+  "8505947": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "sr client account manager @ sydney, au",
+   "location": "Sydney, AU",
+   "posted_at": "2026-12-23T05:43:20+00:00",
+   "posted_history": [
+    "2026-12-23T05:43:20+00:00"
+   ],
+   "reopened": 0,
+   "title": "Sr. Client Account Manager (12 Months Fixed Term)",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8505947"
   }
  }
 }

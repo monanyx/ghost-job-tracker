@@ -255,6 +255,10 @@
   {
    "date": "2026-12-22",
    "open": 181
+  },
+  {
+   "date": "2026-12-23",
+   "open": 180
   }
  ],
  "jobs": {
@@ -1077,8 +1081,8 @@
    "department": "Marketing",
    "evergreen": false,
    "first_seen": "2026-12-19T09:39:09+00:00",
-   "fp": "field and events marketing manager canada @ remote (canada)",
-   "location": "Remote (Canada)",
+   "fp": "field and events marketing manager canada @ toronto, on",
+   "location": "Toronto, ON",
    "posted_at": "2026-12-19T07:04:30+00:00",
    "posted_history": [
     "2026-12-19T07:04:30+00:00"
@@ -3238,6 +3242,21 @@
    "title": "Senior Channel Partner Manager, Global Advisory / GSI",
    "url": "https://jobs.ashbyhq.com/ramp/b4908db8-ac21-4c7f-b544-a66fffbfb97e"
   },
+  "b4cbb19e-8249-4339-8eac-20e3806d7999": {
+   "closed_at": null,
+   "department": "Sales",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "enterprise account executive juno @ new york, ny (hq)",
+   "location": "New York, NY (HQ)",
+   "posted_at": "2026-12-23T01:13:07+00:00",
+   "posted_history": [
+    "2026-12-23T01:13:07+00:00"
+   ],
+   "reopened": 0,
+   "title": "Enterprise Account Executive | Juno",
+   "url": "https://jobs.ashbyhq.com/ramp/b4cbb19e-8249-4339-8eac-20e3806d7999"
+  },
   "b55447c0-4adc-42eb-9ca2-f88fd44e0e5b": {
    "closed_at": null,
    "department": "Sales",
@@ -3360,7 +3379,7 @@
    "url": "https://jobs.ashbyhq.com/ramp/b7514711-8a29-4bd2-a97a-967be14e336f"
   },
   "b7fd55f4-6c5a-42f5-be04-aa09a4d5b7a9": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "Engineering",
    "evergreen": false,
    "first_seen": "2026-11-13T11:35:01+00:00",
@@ -3785,7 +3804,7 @@
    "url": "https://jobs.ashbyhq.com/ramp/d8925f84-562f-470c-a5bd-4f6c20009361"
   },
   "da40ed6e-1c32-4284-89f5-2ad0813b8d49": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "Engineering",
    "evergreen": false,
    "first_seen": "2026-11-20T12:11:54+00:00",

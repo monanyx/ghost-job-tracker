@@ -255,6 +255,10 @@
   {
    "date": "2026-12-22",
    "open": 119
+  },
+  {
+   "date": "2026-12-23",
+   "open": 117
   }
  ],
  "jobs": {
@@ -1534,7 +1538,7 @@
    "url": "https://jobs.lever.co/pigment/7ae5d842-cc10-456a-a6b8-441ccc33777b"
   },
   "7ba2a885-458f-42b0-a23f-f2e1507fab58": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "Operations",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2794,7 +2798,7 @@
    "url": "https://jobs.lever.co/pigment/dd32d833-efbb-4072-815a-47c60d993cbf"
   },
   "de418e8f-67f8-46fe-81ff-8c51b6d8ded9": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "Professional Services",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",

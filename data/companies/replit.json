@@ -255,6 +255,10 @@
   {
    "date": "2026-12-22",
    "open": 33
+  },
+  {
+   "date": "2026-12-23",
+   "open": 31
   }
  ],
  "jobs": {
@@ -880,7 +884,7 @@
    "url": "https://jobs.ashbyhq.com/replit/7e48291b-6188-46d7-bc21-1d66a512ffcb"
   },
   "7fa1826e-d7fd-4837-8485-97de895ba7fc": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "Engineering",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1530,7 +1534,7 @@
    "url": "https://jobs.ashbyhq.com/replit/f4254bd9-e155-4294-8239-6c2033e37136"
   },
   "f98605a1-36d2-4b2f-b9be-f66064a02645": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "Engineering",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",

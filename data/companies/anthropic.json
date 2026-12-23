@@ -255,6 +255,10 @@
   {
    "date": "2026-12-22",
    "open": 732
+  },
+  {
+   "date": "2026-12-23",
+   "open": 737
   }
  ],
  "jobs": {
@@ -3304,7 +3308,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5267707008"
   },
   "5274117008": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3773,14 +3777,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "safeguards enforcement analyst cyber harm @ boston, ma; san francisco, ca | seattle, wa | new york city, ny | washington, dc",
+   "fp": "technical safeguards enforcement analyst cyber harm @ boston, ma; san francisco, ca | seattle, wa | new york city, ny | washington, dc",
    "location": "Boston, MA; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC",
    "posted_at": "2026-07-10T23:43:23+00:00",
    "posted_history": [
     "2026-07-10T23:43:23+00:00"
    ],
    "reopened": 1,
-   "title": "Safeguards Enforcement Analyst, Cyber Harm",
+   "title": "Technical Safeguards Enforcement Analyst, Cyber Harm",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5311159008"
   },
   "5311234008": {
@@ -4549,7 +4553,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5363469008"
   },
   "5364804008": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -8738,8 +8742,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "privacy counsel @ san francisco, ca | new york city, ny",
-   "location": "San Francisco, CA | New York City, NY",
+   "fp": "privacy counsel @ san francisco, ca",
+   "location": "San Francisco, CA",
    "posted_at": "2026-09-22T00:38:22+00:00",
    "posted_history": [
     "2026-09-22T00:38:22+00:00"
@@ -8854,7 +8858,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5432020008"
   },
   "5432425008": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -10309,7 +10313,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5446052008"
   },
   "5446069008": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -10673,8 +10677,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "customer program manager executive briefings @ san francisco, ca | new york city, ny",
-   "location": "San Francisco, CA | New York City, NY",
+   "fp": "customer program manager executive briefings @ san francisco, ca",
+   "location": "San Francisco, CA",
    "posted_at": "2026-10-16T20:21:34+00:00",
    "posted_history": [
     "2026-10-16T20:21:34+00:00"
@@ -11224,7 +11228,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5454650008"
   },
   "5454673008": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -12173,14 +12177,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-25T08:43:53+00:00",
-   "fp": "enforcement analyst agentic alignment @ boston, ma; san francisco, ca | seattle, wa | new york city, ny | washington, dc",
+   "fp": "technical safeguards enforcement analyst agentic alignment @ boston, ma; san francisco, ca | seattle, wa | new york city, ny | washington, dc",
    "location": "Boston, MA; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC",
    "posted_at": "2026-10-25T02:29:23+00:00",
    "posted_history": [
     "2026-10-25T02:29:23+00:00"
    ],
    "reopened": 0,
-   "title": "Enforcement Analyst, Agentic Alignment",
+   "title": "Technical Safeguards Enforcement Analyst, Agentic Alignment",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5462893008"
   },
   "5462966008": {
@@ -13098,6 +13102,21 @@
    "title": "Recruiter, Communications",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5471962008"
   },
+  "5472099008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "applied ai architect financial institutions @ boston, ma; new york city, ny; san francisco, ca; washington, dc",
+   "location": "Boston, MA; New York City, NY; San Francisco, CA; Washington, DC",
+   "posted_at": "2026-12-22T18:45:32+00:00",
+   "posted_history": [
+    "2026-12-22T18:45:32+00:00"
+   ],
+   "reopened": 0,
+   "title": "Applied AI Architect, Financial Institutions (FSI)",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5472099008"
+  },
   "5472201008": {
    "closed_at": null,
    "department": "",
@@ -13219,7 +13238,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5473216008"
   },
   "5473344008": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-14T10:56:25+00:00",
@@ -15683,8 +15702,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-05T12:38:14+00:00",
-   "fp": "manager strategic account executive industrials @ san francisco, ca | new york city, ny",
-   "location": "San Francisco, CA | New York City, NY",
+   "fp": "manager strategic account executive industrials @ austin, tx; chicago, il; new york city, ny; san francisco, ca; seattle, wa",
+   "location": "Austin, TX; Chicago, IL; New York City, NY; San Francisco, CA; Seattle, WA",
    "posted_at": "2026-12-04T22:22:38+00:00",
    "posted_history": [
     "2026-12-04T22:22:38+00:00"
@@ -15698,8 +15717,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-05T12:38:14+00:00",
-   "fp": "manager strategic account executive semiconductors high tech @ san francisco, ca | new york city, ny",
-   "location": "San Francisco, CA | New York City, NY",
+   "fp": "manager strategic account executive semiconductors high tech @ austin, tx; chicago, il; new york city, ny; san francisco, ca; seattle, wa",
+   "location": "Austin, TX; Chicago, IL; New York City, NY; San Francisco, CA; Seattle, WA",
    "posted_at": "2026-12-04T22:23:07+00:00",
    "posted_history": [
     "2026-12-04T22:23:07+00:00"
@@ -15713,8 +15732,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-05T12:38:14+00:00",
-   "fp": "manager strategic account executive manufacturing @ san francisco, ca | new york city, ny",
-   "location": "San Francisco, CA | New York City, NY",
+   "fp": "manager strategic account executive manufacturing @ austin, tx; chicago, il; new york city, ny; san francisco, ca; seattle, wa",
+   "location": "Austin, TX; Chicago, IL; New York City, NY; San Francisco, CA; Seattle, WA",
    "posted_at": "2026-12-04T22:23:01+00:00",
    "posted_history": [
     "2026-12-04T22:23:01+00:00"
@@ -15728,8 +15747,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-05T12:38:14+00:00",
-   "fp": "manager strategic account executive energy resources @ san francisco, ca | new york city, ny",
-   "location": "San Francisco, CA | New York City, NY",
+   "fp": "manager strategic account executive energy resources @ austin, tx; chicago, il; new york city, ny; san francisco, ca; seattle, wa",
+   "location": "Austin, TX; Chicago, IL; New York City, NY; San Francisco, CA; Seattle, WA",
    "posted_at": "2026-12-04T22:22:55+00:00",
    "posted_history": [
     "2026-12-04T22:22:55+00:00"
@@ -16983,6 +17002,21 @@
    "title": "Program Manager, Corporate Accounting",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508322008"
   },
+  "5508454008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "worker operations manager human data @ san francisco, ca | new york city, ny",
+   "location": "San Francisco, CA | New York City, NY",
+   "posted_at": "2026-12-22T18:56:50+00:00",
+   "posted_history": [
+    "2026-12-22T18:56:50+00:00"
+   ],
+   "reopened": 0,
+   "title": "Worker Operations Manager, Human Data",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508454008"
+  },
   "5508491008": {
    "closed_at": null,
    "department": "",
@@ -17633,8 +17667,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-22T10:48:15+00:00",
-   "fp": "product operations manager safeguards @ san francisco, ca | new york city, ny",
-   "location": "San Francisco, CA | New York City, NY",
+   "fp": "product operations manager safeguards @ san francisco, ca | new york city, ny; seattle, wa",
+   "location": "San Francisco, CA | New York City, NY; Seattle, WA",
    "posted_at": "2026-12-21T23:29:22+00:00",
    "posted_history": [
     "2026-12-21T23:29:22+00:00"
@@ -17768,14 +17802,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-22T10:48:15+00:00",
-   "fp": "enforcement lead agentic alignment and frontier technical harms @ boston, ma; new york city, ny; san francisco, ca; seattle, wa; washington, dc",
+   "fp": "technical enforcement lead agentic alignment frontier technical harms @ boston, ma; new york city, ny; san francisco, ca; seattle, wa; washington, dc",
    "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
    "posted_at": "2026-12-22T05:15:37+00:00",
    "posted_history": [
     "2026-12-22T05:15:37+00:00"
    ],
    "reopened": 0,
-   "title": "Enforcement Lead, Agentic Alignment and Frontier Technical Harms",
+   "title": "Technical Enforcement Lead, Agentic Alignment & Frontier Technical Harms",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514581008"
   },
   "5515203008": {
@@ -17858,8 +17892,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-22T10:48:15+00:00",
-   "fp": "product support specialist @ san francisco, ca | new york city, ny",
-   "location": "San Francisco, CA | New York City, NY",
+   "fp": "product support specialist @ san francisco, ca | new york city, ny; seattle, wa; washington, dc",
+   "location": "San Francisco, CA | New York City, NY; Seattle, WA; Washington, DC",
    "posted_at": "2026-12-21T23:28:09+00:00",
    "posted_history": [
     "2026-12-21T23:28:09+00:00"
@@ -17948,8 +17982,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-22T10:48:15+00:00",
-   "fp": "lead privacy counsel @ new york city, ny; san francisco, ca",
-   "location": "New York City, NY; San Francisco, CA",
+   "fp": "lead privacy counsel @ san francisco, ca",
+   "location": "San Francisco, CA",
    "posted_at": "2026-12-22T00:03:29+00:00",
    "posted_history": [
     "2026-12-22T00:03:29+00:00"
@@ -17972,6 +18006,36 @@
    "reopened": 0,
    "title": "Senior Privacy Counsel, EMEA",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515865008"
+  },
+  "5516268008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "it general controls lead finance technology @ san francisco, ca; seattle, wa",
+   "location": "San Francisco, CA; Seattle, WA",
+   "posted_at": "2026-12-22T17:57:32+00:00",
+   "posted_history": [
+    "2026-12-22T17:57:32+00:00"
+   ],
+   "reopened": 0,
+   "title": "IT General Controls Lead, Finance Technology",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5516268008"
+  },
+  "5517542008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "us public sector compliance security grc @ san francisco, ca | new york city, ny",
+   "location": "San Francisco, CA | New York City, NY",
+   "posted_at": "2026-12-22T20:17:51+00:00",
+   "posted_history": [
+    "2026-12-22T20:17:51+00:00"
+   ],
+   "reopened": 0,
+   "title": "US Public Sector Compliance, Security GRC",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5517542008"
   },
   "5517700008": {
    "closed_at": null,
@@ -18002,6 +18066,111 @@
    "reopened": 0,
    "title": "Biosecurity Policy Lead",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5517744008"
+  },
+  "5517985008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "commercial counsel forward deployed engineering @ new york city, ny; san francisco, ca; seattle, wa",
+   "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+   "posted_at": "2026-12-22T21:29:53+00:00",
+   "posted_history": [
+    "2026-12-22T21:29:53+00:00"
+   ],
+   "reopened": 0,
+   "title": "Commercial Counsel, Forward Deployed Engineering (FDE)",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5517985008"
+  },
+  "5518005008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "technical incident manager safeguards @ boston, ma; new york city, ny; san francisco, ca; seattle, wa; washington, dc",
+   "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+   "posted_at": "2026-12-22T23:44:20+00:00",
+   "posted_history": [
+    "2026-12-22T23:44:20+00:00"
+   ],
+   "reopened": 0,
+   "title": "Technical Incident Manager, Safeguards",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5518005008"
+  },
+  "5518008008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "safeguards enforcement analyst cryptography @ boston, ma; new york city, ny; san francisco, ca; seattle, wa; washington, dc",
+   "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+   "posted_at": "2026-12-22T23:57:26+00:00",
+   "posted_history": [
+    "2026-12-22T23:57:26+00:00"
+   ],
+   "reopened": 0,
+   "title": "Safeguards Enforcement Analyst, Cryptography",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5518008008"
+  },
+  "5518016008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "safeguards enforcement analyst health @ boston, ma; new york city, ny; san francisco, ca; seattle, wa; washington, dc",
+   "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+   "posted_at": "2026-12-23T00:01:55+00:00",
+   "posted_history": [
+    "2026-12-23T00:01:55+00:00"
+   ],
+   "reopened": 0,
+   "title": "Safeguards Enforcement Analyst, Health",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5518016008"
+  },
+  "5518018008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "safeguards enforcement analyst child safety @ boston, ma; new york city, ny; san francisco, ca; seattle, wa; washington, dc",
+   "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+   "posted_at": "2026-12-23T00:04:14+00:00",
+   "posted_history": [
+    "2026-12-23T00:04:14+00:00"
+   ],
+   "reopened": 0,
+   "title": "Safeguards Enforcement Analyst, Child Safety",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5518018008"
+  },
+  "5518026008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "safeguards enforcement analyst account abuse @ boston, ma; new york city, ny; san francisco, ca; seattle, wa; washington, dc",
+   "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+   "posted_at": "2026-12-23T00:08:34+00:00",
+   "posted_history": [
+    "2026-12-23T00:08:34+00:00"
+   ],
+   "reopened": 0,
+   "title": "Safeguards Enforcement Analyst, Account Abuse",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5518026008"
+  },
+  "5518785008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "head of strategy operations hiring programs @ new york city, ny; san francisco, ca | new york city, ny; seattle, wa",
+   "location": "New York City, NY; San Francisco, CA | New York City, NY; Seattle, WA",
+   "posted_at": "2026-12-23T03:31:03+00:00",
+   "posted_history": [
+    "2026-12-23T03:31:03+00:00"
+   ],
+   "reopened": 0,
+   "title": "Head of Strategy & Operations, Hiring Programs",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5518785008"
   }
  }
 }

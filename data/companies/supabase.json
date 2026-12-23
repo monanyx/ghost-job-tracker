@@ -255,6 +255,10 @@
   {
    "date": "2026-12-22",
    "open": 84
+  },
+  {
+   "date": "2026-12-23",
+   "open": 80
   }
  ],
  "jobs": {
@@ -394,7 +398,7 @@
    "url": "https://jobs.ashbyhq.com/supabase/14a394e1-2325-4a8d-9506-e109ed8d0902"
   },
   "161645ae-4043-4af1-92c5-2bd0183dd4d6": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "Operations",
    "evergreen": false,
    "first_seen": "2026-12-04T04:49:01+00:00",
@@ -694,7 +698,7 @@
    "url": "https://jobs.ashbyhq.com/supabase/48950725-e0d9-4025-92d9-f75e1b60ce45"
   },
   "4eb14408-51e6-4c58-812a-3782d5c0b045": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "Engineering",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1009,7 +1013,7 @@
    "url": "https://jobs.ashbyhq.com/supabase/6f7656fc-9983-48be-bbd3-8b40e0e3027a"
   },
   "715ba1ea-bd0b-4960-9d5a-defca99f2e24": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "Marketing",
    "evergreen": false,
    "first_seen": "2026-11-11T11:27:30+00:00",
@@ -1400,7 +1404,7 @@
    "url": "https://jobs.ashbyhq.com/supabase/b4a2f5e5-5c51-4c1a-abde-a89de27451c7"
   },
   "b566fbf8-2894-4314-9533-8fa920e80c19": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "Operations",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",

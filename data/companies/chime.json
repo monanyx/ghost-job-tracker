@@ -255,6 +255,10 @@
   {
    "date": "2026-12-22",
    "open": 77
+  },
+  {
+   "date": "2026-12-23",
+   "open": 74
   }
  ],
  "jobs": {
@@ -619,7 +623,7 @@
    "url": "https://boards.greenhouse.io/chime/jobs/8616359002?gh_jid=8616359002"
   },
   "8625622002": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -677,6 +681,21 @@
    "reopened": 0,
    "title": "Software Engineer, Lending",
    "url": "https://boards.greenhouse.io/chime/jobs/8657011002?gh_jid=8657011002"
+  },
+  "8662237002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "software engineer membership experience @ san francisco, ca, usa",
+   "location": "San Francisco, CA, USA",
+   "posted_at": "2026-12-23T03:25:53+00:00",
+   "posted_history": [
+    "2026-12-23T03:25:53+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Engineer, Membership Experience",
+   "url": "https://boards.greenhouse.io/chime/jobs/8662237002?gh_jid=8662237002"
   },
   "8681193002": {
    "closed_at": "2026-11-04T11:35:04+00:00",
@@ -1039,7 +1058,7 @@
    "url": "https://boards.greenhouse.io/chime/jobs/8801438002?gh_jid=8801438002"
   },
   "8802615002": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1069,7 +1088,7 @@
    "url": "https://boards.greenhouse.io/chime/jobs/8817972002?gh_jid=8817972002"
   },
   "8831472002": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1174,7 +1193,7 @@
    "url": "https://boards.greenhouse.io/chime/jobs/8853166002?gh_jid=8853166002"
   },
   "8859182002": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1384,7 +1403,7 @@
    "url": "https://boards.greenhouse.io/chime/jobs/8879659002?gh_jid=8879659002"
   },
   "8879740002": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-22T08:55:54+00:00",
@@ -2312,6 +2331,21 @@
    "reopened": 0,
    "title": "Lead Product Counsel",
    "url": "https://boards.greenhouse.io/chime/jobs/8996382002?gh_jid=8996382002"
+  },
+  "8997410002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "sr crm operations manager @ san francisco, ca, usa",
+   "location": "San Francisco, CA, USA",
+   "posted_at": "2026-12-22T17:13:17+00:00",
+   "posted_history": [
+    "2026-12-22T17:13:17+00:00"
+   ],
+   "reopened": 0,
+   "title": "Sr. CRM Operations Manager",
+   "url": "https://boards.greenhouse.io/chime/jobs/8997410002?gh_jid=8997410002"
   }
  }
 }

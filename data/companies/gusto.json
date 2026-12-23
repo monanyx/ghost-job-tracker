@@ -255,6 +255,10 @@
   {
    "date": "2026-12-22",
    "open": 82
+  },
+  {
+   "date": "2026-12-23",
+   "open": 83
   }
  ],
  "jobs": {
@@ -724,7 +728,7 @@
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8001872"
   },
   "8001931": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": true,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -754,7 +758,7 @@
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8002008"
   },
   "8008696": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1088,8 +1092,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-19T09:39:09+00:00",
-   "fp": "senior staff designer product experiences @ denver, co - hybrid; new york, ny - hybrid; san francisco, ca - hybrid",
-   "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
+   "fp": "senior staff designer product experiences @ atlanta, ga - hybrid; denver, co - hybrid; new york, ny - hybrid; san francisco, ca - hybrid; toronto, on - hybrid",
+   "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Toronto, ON - Hybrid",
    "posted_at": "2026-08-14T19:27:51+00:00",
    "posted_history": [
     "2026-08-14T19:27:51+00:00"
@@ -1788,6 +1792,21 @@
    "title": "Staff Software Engineer, Onboarding Platform",
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8244949"
   },
+  "8244953": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "ai quality and evals analyst @ atlanta, ga - hybrid; denver, co - hybrid; new york, ny - hybrid; san francisco, ca - hybrid; scottsdale, az - hybrid; toronto, on - hybrid",
+   "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Scottsdale, AZ - Hybrid; Toronto, ON - Hybrid",
+   "posted_at": "2026-12-22T18:32:42+00:00",
+   "posted_history": [
+    "2026-12-22T18:32:42+00:00"
+   ],
+   "reopened": 0,
+   "title": "AI Quality and Evals Analyst",
+   "url": "https://job-boards.greenhouse.io/gusto/jobs/8244953"
+  },
   "8244957": {
    "closed_at": null,
    "department": "",
@@ -2298,6 +2317,21 @@
    "title": "People Services Specialist",
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8329666"
   },
+  "8337302": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "senior manager customer onboarding @ denver, co - hybrid",
+   "location": "Denver, CO - Hybrid",
+   "posted_at": "2026-12-22T19:08:57+00:00",
+   "posted_history": [
+    "2026-12-22T19:08:57+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Manager, Customer Onboarding",
+   "url": "https://job-boards.greenhouse.io/gusto/jobs/8337302"
+  },
   "8346795": {
    "closed_at": null,
    "department": "",
@@ -2449,7 +2483,7 @@
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8353794"
   },
   "8356810": {
-   "closed_at": null,
+   "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-06T11:30:42+00:00",
@@ -2988,6 +3022,21 @@
    "title": "I&O Partner, GTM Central",
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8477588"
   },
+  "8485433": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "principal software engineer benefits @ denver, co - hybrid; new york, ny - hybrid; san francisco, ca - hybrid",
+   "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
+   "posted_at": "2026-12-22T21:08:26+00:00",
+   "posted_history": [
+    "2026-12-22T21:08:26+00:00"
+   ],
+   "reopened": 0,
+   "title": "Principal Software Engineer, Benefits",
+   "url": "https://job-boards.greenhouse.io/gusto/jobs/8485433"
+  },
   "8496081": {
    "closed_at": null,
    "department": "",
@@ -3062,6 +3111,21 @@
    "reopened": 0,
    "title": "Social Community Manager",
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8499063"
+  },
+  "8499067": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-23T10:55:15+00:00",
+   "fp": "brand experimentation director @ new york, ny - hybrid; san francisco, ca - hybrid",
+   "location": "New York, NY - Hybrid; San Francisco, CA - Hybrid",
+   "posted_at": "2026-12-22T18:15:32+00:00",
+   "posted_history": [
+    "2026-12-22T18:15:32+00:00"
+   ],
+   "reopened": 0,
+   "title": "Brand Experimentation Director",
+   "url": "https://job-boards.greenhouse.io/gusto/jobs/8499067"
   }
  }
 }
