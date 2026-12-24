@@ -259,6 +259,10 @@
   {
    "date": "2026-12-23",
    "open": 727
+  },
+  {
+   "date": "2026-12-24",
+   "open": 725
   }
  ],
  "jobs": {
@@ -1313,7 +1317,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=7612192"
   },
   "7618977": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1793,7 +1797,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=7812856"
   },
   "7813411": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6743,7 +6747,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8165853"
   },
   "8165855": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -8228,7 +8232,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8189018"
   },
   "8189020": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -9563,7 +9567,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8209967"
   },
   "8209970": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -13028,7 +13032,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8286680"
   },
   "8286685": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-30T10:28:19+00:00",
@@ -17392,6 +17396,21 @@
    "title": "Technical Recruiter, OpenRouter (Fixed Term)",
    "url": "https://stripe.com/jobs/search?gh_jid=8404144"
   },
+  "8404665": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "account executive ai startups grower @ san francisco",
+   "location": "San Francisco",
+   "posted_at": "2026-12-23T17:30:18+00:00",
+   "posted_history": [
+    "2026-12-23T17:30:18+00:00"
+   ],
+   "reopened": 0,
+   "title": "Account Executive, AI Startups - Grower",
+   "url": "https://stripe.com/jobs/search?gh_jid=8404665"
+  },
   "8404667": {
    "closed_at": null,
    "department": "",
@@ -18312,8 +18331,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-16T14:52:30+00:00",
-   "fp": "people operations specialist offboarding @ remote california, usa",
-   "location": "Remote California, USA",
+   "fp": "people operations specialist offboarding @ remote - california, us",
+   "location": "Remote - California, US",
    "posted_at": "2026-12-14T20:55:25+00:00",
    "posted_history": [
     "2026-12-14T20:55:25+00:00"
@@ -18668,7 +18687,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8456595"
   },
   "8458010": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-10T18:56:55+00:00",
@@ -19012,6 +19031,21 @@
    "title": "People Systems Recruiting Administrator",
    "url": "https://stripe.com/jobs/search?gh_jid=8469541"
   },
+  "8470904": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "staff software engineer network primitives @ new york, ny",
+   "location": "New York, NY",
+   "posted_at": "2026-12-23T16:44:32+00:00",
+   "posted_history": [
+    "2026-12-23T16:44:32+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Software Engineer, Network Primitives",
+   "url": "https://stripe.com/jobs/search?gh_jid=8470904"
+  },
   "8470912": {
    "closed_at": null,
    "department": "",
@@ -19266,6 +19300,21 @@
    "reopened": 0,
    "title": "International People Risk & Compliance Lead",
    "url": "https://stripe.com/jobs/search?gh_jid=8485426"
+  },
+  "8485428": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "enterprise account executive platforms french speaking @ paris",
+   "location": "Paris",
+   "posted_at": "2026-12-23T18:24:54+00:00",
+   "posted_history": [
+    "2026-12-23T18:24:54+00:00"
+   ],
+   "reopened": 0,
+   "title": "Enterprise Account Executive: Platforms (Hunter) - French Speaking",
+   "url": "https://stripe.com/jobs/search?gh_jid=8485428"
   },
   "8485545": {
    "closed_at": null,
@@ -19537,6 +19586,21 @@
    "title": "Staff Software Engineer, Transactional Databases",
    "url": "https://stripe.com/jobs/search?gh_jid=8501360"
   },
+  "8501492": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "marketing operations events program manager @ san francisco, new york, seattle, chicago, atlanta, remote in the us",
+   "location": "San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US",
+   "posted_at": "2026-12-23T15:26:35+00:00",
+   "posted_history": [
+    "2026-12-23T15:26:35+00:00"
+   ],
+   "reopened": 0,
+   "title": "Marketing Operations, Events Program Manager",
+   "url": "https://stripe.com/jobs/search?gh_jid=8501492"
+  },
   "8501550": {
    "closed_at": null,
    "department": "",
@@ -19596,6 +19660,21 @@
    "reopened": 0,
    "title": "Forward-Deployed AI Accelerator (FDA)",
    "url": "https://stripe.com/jobs/search?gh_jid=8506653"
+  },
+  "8509491": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "legal ai technology partner @ chicago, il",
+   "location": "Chicago, IL",
+   "posted_at": "2026-12-23T18:48:34+00:00",
+   "posted_history": [
+    "2026-12-23T18:48:34+00:00"
+   ],
+   "reopened": 0,
+   "title": "Legal AI & Technology Partner",
+   "url": "https://stripe.com/jobs/search?gh_jid=8509491"
   }
  }
 }

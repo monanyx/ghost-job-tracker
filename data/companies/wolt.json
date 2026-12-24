@@ -259,6 +259,10 @@
   {
    "date": "2026-12-23",
    "open": 186
+  },
+  {
+   "date": "2026-12-24",
+   "open": 190
   }
  ],
  "jobs": {
@@ -767,6 +771,21 @@
    "reopened": 0,
    "title": "Retail Grocery Assistant",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/6694528"
+  },
+  "6694558": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "grocery associate @ stockholm, sweden",
+   "location": "Stockholm, Sweden",
+   "posted_at": "2025-03-20T13:21:01+00:00",
+   "posted_history": [
+    "2025-03-20T13:21:01+00:00"
+   ],
+   "reopened": 0,
+   "title": "Grocery Associate",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/6694558"
   },
   "6694589": {
    "closed_at": null,
@@ -1309,7 +1328,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/7547321"
   },
   "7559951": {
-   "closed_at": "2026-12-11T20:08:02+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-21T08:53:29+00:00",
@@ -1319,7 +1338,7 @@
    "posted_history": [
     "2026-01-28T15:55:07+00:00"
    ],
-   "reopened": 1,
+   "reopened": 2,
    "title": "Grocery Shift Lead",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/7559951"
   },
@@ -3409,7 +3428,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8232982"
   },
   "8233003": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3604,7 +3623,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8245858"
   },
   "8249071": {
-   "closed_at": "2026-12-14T20:01:51+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-22T08:55:54+00:00",
@@ -3614,8 +3633,8 @@
    "posted_history": [
     "2026-10-21T09:47:46+00:00"
    ],
-   "reopened": 0,
-   "title": "Regional HR Operations Specialist",
+   "reopened": 1,
+   "title": "Regional HR Operations Specialist (Fixed-term Contract)",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8249071"
   },
   "8255970": {
@@ -5704,7 +5723,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8417299"
   },
   "8417584": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
@@ -7053,6 +7072,36 @@
    "title": "Country Lead, Non Grocery",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8508733"
   },
+  "8508987": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "customer success growth manager dashos @ copenhagen, denmark",
+   "location": "Copenhagen, Denmark",
+   "posted_at": "2026-12-23T12:28:37+00:00",
+   "posted_history": [
+    "2026-12-23T12:28:37+00:00"
+   ],
+   "reopened": 0,
+   "title": "Customer Success & Growth Manager, DashOS",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/8508987"
+  },
+  "8510036": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "identity and account integrity team lead @ tbilisi, georgia",
+   "location": "Tbilisi, Georgia",
+   "posted_at": "2026-12-24T05:18:10+00:00",
+   "posted_history": [
+    "2026-12-24T05:18:10+00:00"
+   ],
+   "reopened": 0,
+   "title": "Identity and Account Integrity Team Lead",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/8510036"
+  },
   "8511111": {
    "closed_at": null,
    "department": "",
@@ -7067,6 +7116,21 @@
    "reopened": 0,
    "title": "Marketing Manager, New Customer & Early Life Promo & Lifecycle",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8511111"
+  },
+  "8511270": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "enterprise ad sales manager wolt ads @ helsinki, finland",
+   "location": "Helsinki, Finland",
+   "posted_at": "2026-12-23T17:32:54+00:00",
+   "posted_history": [
+    "2026-12-23T17:32:54+00:00"
+   ],
+   "reopened": 0,
+   "title": "Enterprise Ad Sales Manager  - Wolt Ads",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/8511270"
   }
  }
 }

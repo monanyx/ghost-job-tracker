@@ -259,6 +259,10 @@
   {
    "date": "2026-12-23",
    "open": 154
+  },
+  {
+   "date": "2026-12-24",
+   "open": 154
   }
  ],
  "jobs": {
@@ -2408,7 +2412,7 @@
    "url": "https://app.careerpuck.com/job-board/lyft/job/8845937002?gh_jid=8845937002"
   },
   "8852959002": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3773,7 +3777,7 @@
    "url": "https://app.careerpuck.com/job-board/lyft/job/8927146002?gh_jid=8927146002"
   },
   "8927242002": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-06T11:30:42+00:00",
@@ -3983,7 +3987,7 @@
    "url": "https://app.careerpuck.com/job-board/lyft/job/8930438002?gh_jid=8930438002"
   },
   "8931413002": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-11T11:27:30+00:00",
@@ -5002,6 +5006,21 @@
    "title": "Senior Software Engineer, iOS",
    "url": "https://app.careerpuck.com/job-board/lyft/job/8982342002?gh_jid=8982342002"
   },
+  "8982345002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "senior manager finance m a integration @ new york, ny; san francisco, ca",
+   "location": "New York, NY; San Francisco, CA",
+   "posted_at": "2026-12-23T19:04:45+00:00",
+   "posted_history": [
+    "2026-12-23T19:04:45+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Manager, Finance M&A Integration",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8982345002?gh_jid=8982345002"
+  },
   "8982346002": {
    "closed_at": null,
    "department": "",
@@ -5361,6 +5380,36 @@
    "reopened": 0,
    "title": "Associate, Customer Support (Polish and English)",
    "url": "https://app.careerpuck.com/job-board/lyft/job/8995392002?gh_jid=8995392002"
+  },
+  "8995781002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "data scientist causal inference lyft go @ san francisco, ca",
+   "location": "San Francisco, CA",
+   "posted_at": "2026-12-23T15:36:33+00:00",
+   "posted_history": [
+    "2026-12-23T15:36:33+00:00"
+   ],
+   "reopened": 0,
+   "title": "Data Scientist, Causal Inference - Lyft Go",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8995781002?gh_jid=8995781002"
+  },
+  "8995808002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "data scientist causal inference lyft go @ new york, ny",
+   "location": "New York, NY",
+   "posted_at": "2026-12-23T15:36:35+00:00",
+   "posted_history": [
+    "2026-12-23T15:36:35+00:00"
+   ],
+   "reopened": 0,
+   "title": "Data Scientist, Causal Inference - Lyft Go",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8995808002?gh_jid=8995808002"
   },
   "8996436002": {
    "closed_at": "2026-12-23T10:55:15+00:00",

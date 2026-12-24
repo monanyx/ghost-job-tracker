@@ -259,6 +259,10 @@
   {
    "date": "2026-12-23",
    "open": 233
+  },
+  {
+   "date": "2026-12-24",
+   "open": 244
   }
  ],
  "jobs": {
@@ -2288,18 +2292,18 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8809512002"
   },
   "8811842002": {
-   "closed_at": "2026-12-05T12:38:14+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "senior contracts manager commercial @ remote ireland; remote, united kingdom",
+   "fp": "legal counsel commercial @ remote ireland; remote, united kingdom",
    "location": "Remote Ireland; Remote, United Kingdom",
    "posted_at": "2026-09-23T16:27:56+00:00",
    "posted_history": [
     "2026-09-23T16:27:56+00:00"
    ],
-   "reopened": 0,
-   "title": "Senior Contracts Manager, Commercial (EMEA)",
+   "reopened": 1,
+   "title": "Legal Counsel, Commercial",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8811842002"
   },
   "8814596002": {
@@ -5048,7 +5052,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8924923002"
   },
   "8924952002": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-23T10:55:15+00:00",
@@ -7132,6 +7136,21 @@
    "title": "Senior Manager, Global Events",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974924002"
   },
+  "8976312002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "engineering manager trigger and catalogue @ remote, united kingdom",
+   "location": "Remote, United Kingdom",
+   "posted_at": "2026-12-23T16:00:20+00:00",
+   "posted_history": [
+    "2026-12-23T16:00:20+00:00"
+   ],
+   "reopened": 0,
+   "title": "Engineering Manager, Trigger and Catalogue",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8976312002"
+  },
   "8976375002": {
    "closed_at": null,
    "department": "",
@@ -7163,7 +7182,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8976511002"
   },
   "8976546002": {
-   "closed_at": "2026-12-22T10:48:15+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
@@ -7173,7 +7192,7 @@
    "posted_history": [
     "2026-12-08T17:11:30+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Director, Ecosystem Operations",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8976546002"
   },
@@ -7296,6 +7315,21 @@
    "reopened": 0,
    "title": "Solutions Architect (Singapore)",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8977518002"
+  },
+  "8978037002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "staff backend engineer async @ remote, united kingdom",
+   "location": "Remote, United Kingdom",
+   "posted_at": "2026-12-23T16:00:49+00:00",
+   "posted_history": [
+    "2026-12-23T16:00:49+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Backend Engineer (Go), Async",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8978037002"
   },
   "8978340002": {
    "closed_at": null,
@@ -7552,6 +7586,36 @@
    "title": "Strategic Account Executive - Spain",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8986627002"
   },
+  "8986983002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "public sector strategic account executive fsi @ remote, united states",
+   "location": "Remote, United States",
+   "posted_at": "2026-12-24T03:19:47+00:00",
+   "posted_history": [
+    "2026-12-24T03:19:47+00:00"
+   ],
+   "reopened": 0,
+   "title": "Public Sector Strategic Account Executive, FSI",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8986983002"
+  },
+  "8987043002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "public sector strategic account executive federal civilian @ remote, united states",
+   "location": "Remote, United States",
+   "posted_at": "2026-12-24T03:53:10+00:00",
+   "posted_history": [
+    "2026-12-24T03:53:10+00:00"
+   ],
+   "reopened": 0,
+   "title": "Public Sector Strategic Account Executive, Federal Civilian",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8987043002"
+  },
   "8987314002": {
    "closed_at": null,
    "department": "",
@@ -7807,6 +7871,36 @@
    "title": "Strategic Account Executive - Texas",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8993011002"
   },
+  "8993033002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "enterprise account executive canada @ remote, canada",
+   "location": "Remote, Canada",
+   "posted_at": "2026-12-23T19:05:21+00:00",
+   "posted_history": [
+    "2026-12-23T19:05:21+00:00"
+   ],
+   "reopened": 0,
+   "title": "Enterprise Account Executive, Canada",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8993033002"
+  },
+  "8993055002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "strategic account executive mid atlantic @ remote, united states",
+   "location": "Remote, United States",
+   "posted_at": "2026-12-23T19:20:16+00:00",
+   "posted_history": [
+    "2026-12-23T19:20:16+00:00"
+   ],
+   "reopened": 0,
+   "title": "Strategic Account Executive - Mid Atlantic",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8993055002"
+  },
   "8993229002": {
    "closed_at": null,
    "department": "",
@@ -7821,6 +7915,21 @@
    "reopened": 0,
    "title": "Staff Product Manager, Secrets Manager",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8993229002"
+  },
+  "8993714002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "strategic pursuits account executive dach @ remote, germany",
+   "location": "Remote, Germany",
+   "posted_at": "2026-12-24T09:27:47+00:00",
+   "posted_history": [
+    "2026-12-24T09:27:47+00:00"
+   ],
+   "reopened": 0,
+   "title": "Strategic Pursuits Account Executive, DACH",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8993714002"
   },
   "8994161002": {
    "closed_at": null,
@@ -7851,6 +7960,21 @@
    "reopened": 0,
    "title": "New Business Account Executive - East",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8994171002"
+  },
+  "8995010002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "senior regional marketing manager @ remote, south korea",
+   "location": "Remote, South Korea",
+   "posted_at": "2026-12-23T22:39:22+00:00",
+   "posted_history": [
+    "2026-12-23T22:39:22+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Regional Marketing Manager",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8995010002"
   },
   "8995056002": {
    "closed_at": null,
@@ -7911,6 +8035,36 @@
    "reopened": 0,
    "title": "Staff Product Designer, AI Automations and Events",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8995512002"
+  },
+  "8995871002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "manager support engineering @ remote, united kingdom",
+   "location": "Remote, United Kingdom",
+   "posted_at": "2026-12-23T20:03:20+00:00",
+   "posted_history": [
+    "2026-12-23T20:03:20+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manager, Support Engineering (EMEA)",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8995871002"
+  },
+  "8998998002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "engineering product enablement partner @ remote",
+   "location": "Remote",
+   "posted_at": "2026-12-23T20:23:57+00:00",
+   "posted_history": [
+    "2026-12-23T20:23:57+00:00"
+   ],
+   "reopened": 0,
+   "title": "Engineering & Product Enablement Partner",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8998998002"
   }
  }
 }

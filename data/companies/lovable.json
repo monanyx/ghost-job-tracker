@@ -259,6 +259,10 @@
   {
    "date": "2026-12-23",
    "open": 76
+  },
+  {
+   "date": "2026-12-24",
+   "open": 71
   }
  ],
  "jobs": {
@@ -444,7 +448,7 @@
    "url": "https://jobs.ashbyhq.com/lovable/282cea94-a525-43a6-a18e-8b92900d03f8"
   },
   "2bad82d6-3fd0-42a2-afbf-f1e9511057d4": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "EPD",
    "evergreen": false,
    "first_seen": "2026-10-24T08:24:32+00:00",
@@ -1320,6 +1324,21 @@
    "title": "Software Engineer, Platform (Developer Experience)",
    "url": "https://jobs.ashbyhq.com/lovable/99f2854e-4937-4227-b96a-81269b5f871d"
   },
+  "9effcee2-fa5f-4e15-b1c4-df61459f4cf0": {
+   "closed_at": null,
+   "department": "GTM",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "manager mid market customer success @ new york city",
+   "location": "New York City",
+   "posted_at": "2026-12-23T15:36:02+00:00",
+   "posted_history": [
+    "2026-12-23T15:36:02+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manager, Mid-Market Customer Success",
+   "url": "https://jobs.ashbyhq.com/lovable/9effcee2-fa5f-4e15-b1c4-df61459f4cf0"
+  },
   "a0ff5040-7acb-4c3e-b32a-191dee540617": {
    "closed_at": null,
    "department": "GTM",
@@ -1353,7 +1372,7 @@
    "url": "https://jobs.ashbyhq.com/lovable/a1e49a18-7533-450f-b760-cef337f2f9e3"
   },
   "a3984ab8-067f-45c4-a644-a2f60c9ed697": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "EPD",
    "evergreen": false,
    "first_seen": "2026-11-18T12:16:07+00:00",
@@ -1444,7 +1463,7 @@
    "url": "https://jobs.ashbyhq.com/lovable/ac86ab57-ff2e-4a49-83f8-51dd6bbc2cbf"
   },
   "b346e4d6-f082-4428-bb60-ce4961108dfd": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "GTM",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1611,7 +1630,7 @@
    "url": "https://jobs.ashbyhq.com/lovable/cfef6fe1-e0c9-4139-8618-b51bfb1dc683"
   },
   "d06e485f-237e-4495-8675-79b7ad420051": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "EPD",
    "evergreen": false,
    "first_seen": "2026-10-28T10:01:46+00:00",
@@ -1886,7 +1905,7 @@
    "url": "https://jobs.ashbyhq.com/lovable/ef383f78-4d6b-4226-8902-8d4dab2f6a47"
   },
   "f16a20b6-d3a2-4507-944c-86becd975766": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "EPD",
    "evergreen": false,
    "first_seen": "2026-10-28T10:01:46+00:00",
@@ -1931,7 +1950,7 @@
    "url": "https://jobs.ashbyhq.com/lovable/f7ffd722-a5bc-4229-9a9f-1d2c952dd7ba"
   },
   "f8590c0f-5374-4753-839b-e5c7315a71c2": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "EPD",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",

@@ -259,6 +259,10 @@
   {
    "date": "2026-12-23",
    "open": 391
+  },
+  {
+   "date": "2026-12-24",
+   "open": 393
   }
  ],
  "jobs": {
@@ -4973,7 +4977,7 @@
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8157450"
   },
   "8160170": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5198,7 +5202,7 @@
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8167999"
   },
   "8168866": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-26T13:10:16+00:00",
@@ -7253,7 +7257,7 @@
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8261844"
   },
   "8262183": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -7362,8 +7366,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "software engineer intern labs @ san francisco, ca; sunnyvale, ca",
-   "location": " San Francisco, CA; Sunnyvale, CA",
+   "fp": "software engineer intern labs @ san francisco, ca",
+   "location": "San Francisco, CA",
    "posted_at": "2026-10-08T06:50:12+00:00",
    "posted_history": [
     "2026-10-08T06:50:12+00:00"
@@ -7628,7 +7632,7 @@
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8275512"
   },
   "8278668": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -11907,14 +11911,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-23T10:55:15+00:00",
-   "fp": "associate dashmart growth retention s o @ chicago, il; los angeles, ca; new york city, ny; san francisco, ca; seattle, wa; tempe, az; washington d.c.",
+   "fp": "manager dashmart growth retention strategy operations @ chicago, il; los angeles, ca; new york city, ny; san francisco, ca; seattle, wa; tempe, az; washington d.c.",
    "location": "Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA; Seattle, WA; Tempe, AZ; Washington D.C.",
    "posted_at": "2026-12-22T16:20:13+00:00",
    "posted_history": [
     "2026-12-22T16:20:13+00:00"
    ],
    "reopened": 0,
-   "title": "Associate,  DashMart - Growth & Retention S&O",
+   "title": "Manager, DashMart – Growth & Retention Strategy & Operations",
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8507322"
   },
   "8507473": {
@@ -12027,8 +12031,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-23T10:55:15+00:00",
-   "fp": "regional merchant lead @ dallas, tx",
-   "location": "Dallas, TX",
+   "fp": "regional merchant lead @ dallas, tx; new orleans, la",
+   "location": "Dallas, TX; New Orleans, LA",
    "posted_at": "2026-12-22T20:33:19+00:00",
    "posted_history": [
     "2026-12-22T20:33:19+00:00"
@@ -12066,6 +12070,96 @@
    "reopened": 0,
    "title": "GTM Engineer, B2B Marketing Technology (Associate Manager, Growth Marketing)",
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8510190"
+  },
+  "8511303": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "associate manager dashmart people operations @ chicago, il; los angeles, ca; new york city, ny; phoenix, az; san francisco, ca; seattle, wa; washington d.c.",
+   "location": "Chicago, IL; Los Angeles, CA; New York City, NY; Phoenix, AZ; San Francisco, CA; Seattle, WA; Washington D.C.",
+   "posted_at": "2026-12-23T13:43:30+00:00",
+   "posted_history": [
+    "2026-12-23T13:43:30+00:00"
+   ],
+   "reopened": 0,
+   "title": "Associate Manager - Dashmart, People Operations",
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8511303"
+  },
+  "8511307": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "senior associate new verticals @ chicago, il; los angeles, ca; new york city, ny; phoenix, az; san francisco, ca; seattle, wa; washington d.c.",
+   "location": "Chicago, IL; Los Angeles, CA; New York City, NY; Phoenix, AZ; San Francisco, CA; Seattle, WA; Washington D.C.",
+   "posted_at": "2026-12-23T13:59:49+00:00",
+   "posted_history": [
+    "2026-12-23T13:59:49+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Associate, New Verticals",
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8511307"
+  },
+  "8511311": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "senior associate dashmart learning development strategy operations @ chicago, il; los angeles, ca; new york city, ny; phoenix, az; san francisco, ca; seattle, wa; washington d.c.",
+   "location": "Chicago, IL; Los Angeles, CA; New York City, NY; Phoenix, AZ; San Francisco, CA; Seattle, WA; Washington D.C.",
+   "posted_at": "2026-12-23T13:52:30+00:00",
+   "posted_history": [
+    "2026-12-23T13:52:30+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Associate, DashMart - Learning & Development Strategy & Operations",
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8511311"
+  },
+  "8511867": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "site manager dashmart @ tacoma, wa",
+   "location": "Tacoma, WA",
+   "posted_at": "2026-12-23T18:01:16+00:00",
+   "posted_history": [
+    "2026-12-23T18:01:16+00:00"
+   ],
+   "reopened": 0,
+   "title": "Site Manager, DashMart",
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8511867"
+  },
+  "8511923": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "assistant site manager wyoming mi @ wyoming, mi",
+   "location": "Wyoming, MI",
+   "posted_at": "2026-12-23T18:45:59+00:00",
+   "posted_history": [
+    "2026-12-23T18:45:59+00:00"
+   ],
+   "reopened": 0,
+   "title": "Assistant Site Manager, Wyoming, MI",
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8511923"
+  },
+  "8512050": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "premium resolution partner @ phoenix, az; tempe, az",
+   "location": "Phoenix, AZ; Tempe, AZ",
+   "posted_at": "2026-12-23T19:53:38+00:00",
+   "posted_history": [
+    "2026-12-23T19:53:38+00:00"
+   ],
+   "reopened": 0,
+   "title": "Premium Resolution Partner (PRP)",
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8512050"
   }
  }
 }

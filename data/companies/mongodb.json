@@ -259,6 +259,10 @@
   {
    "date": "2026-12-23",
    "open": 446
+  },
+  {
+   "date": "2026-12-24",
+   "open": 444
   }
  ],
  "jobs": {
@@ -4268,7 +4272,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8160600"
   },
   "8163000": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4283,7 +4287,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8163000"
   },
   "8163002": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4328,7 +4332,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8167173"
   },
   "8168865": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-07T14:13:44+00:00",
@@ -4448,7 +4452,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8172166"
   },
   "8172986": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -7493,7 +7497,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8325357"
   },
   "8325493": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-30T10:28:19+00:00",
@@ -8483,7 +8487,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8366823"
   },
   "8367100": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-13T11:35:01+00:00",
@@ -8828,7 +8832,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8381898"
   },
   "8381910": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-16T12:03:27+00:00",
@@ -10223,7 +10227,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8419307"
   },
   "8419310": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-27T13:07:58+00:00",
@@ -10752,14 +10756,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-23T10:55:15+00:00",
-   "fp": "sales intern @ toronto",
+   "fp": "2027 sales intern toronto @ toronto",
    "location": "Toronto",
    "posted_at": "2026-12-22T21:33:46+00:00",
    "posted_history": [
     "2026-12-22T21:33:46+00:00"
    ],
    "reopened": 0,
-   "title": "Sales Intern",
+   "title": "2027 - Sales Intern, Toronto",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8446170"
   },
   "8446335": {
@@ -10898,7 +10902,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8447621"
   },
   "8455619": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-08T14:54:53+00:00",
@@ -11722,6 +11726,21 @@
    "title": "Executive Assistant",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8474102"
   },
+  "8474124": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "associate technical services engineer @ vancouver",
+   "location": "Vancouver",
+   "posted_at": "2026-12-23T19:15:02+00:00",
+   "posted_history": [
+    "2026-12-23T19:15:02+00:00"
+   ],
+   "reopened": 0,
+   "title": "Associate Technical Services Engineer",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8474124"
+  },
   "8474780": {
    "closed_at": null,
    "department": "",
@@ -11932,6 +11951,21 @@
    "title": "Renewals Specialist (Italian Speaker)",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8487283"
   },
+  "8487669": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "software engineer 3 atlas growth @ dublin, ireland",
+   "location": "Dublin, Ireland",
+   "posted_at": "2026-12-23T11:12:10+00:00",
+   "posted_history": [
+    "2026-12-23T11:12:10+00:00"
+   ],
+   "reopened": 0,
+   "title": "Software Engineer 3, Atlas Growth",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8487669"
+  },
   "8487846": {
    "closed_at": null,
    "department": "",
@@ -12081,6 +12115,81 @@
    "reopened": 0,
    "title": "Senior Solutions Architect (Modernization Specialist)",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8500971"
+  },
+  "8501248": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "executive recruiter @ london",
+   "location": "London",
+   "posted_at": "2026-12-23T12:19:15+00:00",
+   "posted_history": [
+    "2026-12-23T12:19:15+00:00"
+   ],
+   "reopened": 0,
+   "title": "Executive Recruiter",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8501248"
+  },
+  "8507403": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "field marketing manager @ gurugram",
+   "location": "Gurugram",
+   "posted_at": "2026-12-24T05:37:53+00:00",
+   "posted_history": [
+    "2026-12-24T05:37:53+00:00"
+   ],
+   "reopened": 0,
+   "title": "Field Marketing Manager",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8507403"
+  },
+  "8507425": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "senior deal strategy manager @ dublin",
+   "location": "Dublin",
+   "posted_at": "2026-12-23T13:25:10+00:00",
+   "posted_history": [
+    "2026-12-23T13:25:10+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Deal Strategy Manager",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8507425"
+  },
+  "8511228": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "associate technical services engineer cloud @ gurugram",
+   "location": "Gurugram",
+   "posted_at": "2026-12-23T12:39:22+00:00",
+   "posted_history": [
+    "2026-12-23T12:39:22+00:00"
+   ],
+   "reopened": 0,
+   "title": "Associate Technical Services Engineer, Cloud",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8511228"
+  },
+  "8511249": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "associate technical services engineer cloud @ bengaluru",
+   "location": "Bengaluru",
+   "posted_at": "2026-12-23T12:54:36+00:00",
+   "posted_history": [
+    "2026-12-23T12:54:36+00:00"
+   ],
+   "reopened": 0,
+   "title": "Associate Technical Services Engineer, Cloud",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8511249"
   }
  }
 }

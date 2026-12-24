@@ -259,6 +259,10 @@
   {
    "date": "2026-12-23",
    "open": 3628
+  },
+  {
+   "date": "2026-12-24",
+   "open": 3638
   }
  ],
  "jobs": {
@@ -25729,7 +25733,7 @@
     "2026-08-20T19:51:20+00:00"
    ],
    "reopened": 0,
-   "title": "EMC/EMI Test Technician (2nd Shift)",
+   "title": "EMC/EMI Test Technician",
    "url": "https://boards.greenhouse.io/spacex/jobs/8726284002?gh_jid=8726284002"
   },
   "8726332002": {
@@ -41618,7 +41622,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8888740002?gh_jid=8888740002"
   },
   "8888839002": {
-   "closed_at": "2026-12-11T20:08:02+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -41628,7 +41632,7 @@
    "posted_history": [
     "2026-10-16T00:47:42+00:00"
    ],
-   "reopened": 1,
+   "reopened": 2,
    "title": "Sr. Financial Analyst",
    "url": "https://boards.greenhouse.io/spacex/jobs/8888839002?gh_jid=8888839002"
   },
@@ -45128,7 +45132,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8917154002?gh_jid=8917154002"
   },
   "8917480002": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-27T09:20:56+00:00",
@@ -51383,7 +51387,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8935081002?gh_jid=8935081002"
   },
   "8935091002": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-10T11:47:05+00:00",
@@ -54942,14 +54946,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-17T12:29:08+00:00",
-   "fp": "manager supercompute operations @ starbase, tx",
+   "fp": "manager site operations @ starbase, tx",
    "location": "Starbase, TX",
    "posted_at": "2026-11-16T20:49:26+00:00",
    "posted_history": [
     "2026-11-16T20:49:26+00:00"
    ],
    "reopened": 0,
-   "title": "Manager, Supercompute Operations",
+   "title": "Manager, Site Operations",
    "url": "https://boards.greenhouse.io/spacex/jobs/8945284002?gh_jid=8945284002"
   },
   "8945292002": {
@@ -59408,7 +59412,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8952228002?gh_jid=8952228002"
   },
   "8952241002": {
-   "closed_at": "2026-12-08T14:54:53+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-21T11:47:59+00:00",
@@ -59418,7 +59422,7 @@
    "posted_history": [
     "2026-11-20T23:28:16+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Production Supervisor (Starlink Aviation)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8952241002?gh_jid=8952241002"
   },
@@ -63233,7 +63237,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8962536002?gh_jid=8962536002"
   },
   "8962538002": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
@@ -63863,7 +63867,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8962631002?gh_jid=8962631002"
   },
   "8962634002": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
@@ -67568,7 +67572,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8969185002?gh_jid=8969185002"
   },
   "8969242002": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-04T04:49:01+00:00",
@@ -67913,7 +67917,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8969912002?gh_jid=8969912002"
   },
   "8969938002": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-08T14:54:53+00:00",
@@ -70088,7 +70092,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8971654002?gh_jid=8971654002"
   },
   "8971673002": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
@@ -79252,6 +79256,21 @@
    "title": "Counsel, Litigation",
    "url": "https://boards.greenhouse.io/spacex/jobs/8993357002?gh_jid=8993357002"
   },
+  "8993405002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "supplier development engineer materials and special processes @ redmond, wa",
+   "location": "Redmond, WA",
+   "posted_at": "2026-12-24T01:56:15+00:00",
+   "posted_history": [
+    "2026-12-24T01:56:15+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supplier Development Engineer, Materials and Special Processes (Satellites)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8993405002?gh_jid=8993405002"
+  },
   "8993568002": {
    "closed_at": null,
    "department": "",
@@ -79431,6 +79450,21 @@
    "reopened": 0,
    "title": "Security Engineer (Identity and Access Management)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8994281002?gh_jid=8994281002"
+  },
+  "8994285002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "supplier development engineer pcb @ redmond, wa",
+   "location": "Redmond, WA",
+   "posted_at": "2026-12-24T01:54:42+00:00",
+   "posted_history": [
+    "2026-12-24T01:54:42+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supplier Development Engineer, PCB (Starlink)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8994285002?gh_jid=8994285002"
   },
   "8994295002": {
    "closed_at": null,
@@ -79776,6 +79810,36 @@
    "reopened": 0,
    "title": "Starlink Production Technician   - Entry Level",
    "url": "https://boards.greenhouse.io/spacex/jobs/8995844002?gh_jid=8995844002"
+  },
+  "8996077002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "supplier development engineer photonics @ redmond, wa",
+   "location": "Redmond, WA",
+   "posted_at": "2026-12-24T01:55:43+00:00",
+   "posted_history": [
+    "2026-12-24T01:55:43+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supplier Development Engineer, Photonics (Starlink)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8996077002?gh_jid=8996077002"
+  },
+  "8996097002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "strategic account executive retail hospitality and entertainment @ remote, united states",
+   "location": "Remote, United States",
+   "posted_at": "2026-12-23T17:19:21+00:00",
+   "posted_history": [
+    "2026-12-23T17:19:21+00:00"
+   ],
+   "reopened": 0,
+   "title": "Strategic Account Executive, Retail, Hospitality and Entertainment",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8996097002?gh_jid=8996097002"
   },
   "8996123002": {
    "closed_at": null,
@@ -80392,6 +80456,51 @@
    "title": "Supervisor, Field Sales (Starlink) - Midwest",
    "url": "https://boards.greenhouse.io/spacex/jobs/8997981002?gh_jid=8997981002"
   },
+  "8998114002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "billing manager si enterprise @ palo alto, ca",
+   "location": "Palo Alto, CA",
+   "posted_at": "2026-12-23T19:33:50+00:00",
+   "posted_history": [
+    "2026-12-23T19:33:50+00:00"
+   ],
+   "reopened": 0,
+   "title": "Billing Manager, SI Enterprise",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8998114002?gh_jid=8998114002"
+  },
+  "8998118002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "billing manager si enterprise @ san francisco, ca",
+   "location": "San Francisco, CA",
+   "posted_at": "2026-12-23T19:33:52+00:00",
+   "posted_history": [
+    "2026-12-23T19:33:52+00:00"
+   ],
+   "reopened": 0,
+   "title": "Billing Manager, SI Enterprise",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8998118002?gh_jid=8998118002"
+  },
+  "8998120002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "credit and collections manager si enterprise @ palo alto, ca",
+   "location": "Palo Alto, CA",
+   "posted_at": "2026-12-23T19:41:15+00:00",
+   "posted_history": [
+    "2026-12-23T19:41:15+00:00"
+   ],
+   "reopened": 0,
+   "title": "Credit and Collections Manager, SI Enterprise",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8998120002?gh_jid=8998120002"
+  },
   "8998126002": {
    "closed_at": null,
    "department": "",
@@ -80406,6 +80515,21 @@
    "reopened": 0,
    "title": "Dimensional Inspector -CMM",
    "url": "https://boards.greenhouse.io/spacex/jobs/8998126002?gh_jid=8998126002"
+  },
+  "8998129002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "credit and collections manager si enterprise @ san francisco, ca",
+   "location": "San Francisco, CA",
+   "posted_at": "2026-12-23T19:41:16+00:00",
+   "posted_history": [
+    "2026-12-23T19:41:16+00:00"
+   ],
+   "reopened": 0,
+   "title": "Credit and Collections Manager, SI Enterprise",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8998129002?gh_jid=8998129002"
   },
   "8998133002": {
    "closed_at": null,
@@ -80451,6 +80575,111 @@
    "reopened": 0,
    "title": "Dimensional Inspector - Manual",
    "url": "https://boards.greenhouse.io/spacex/jobs/8998150002?gh_jid=8998150002"
+  },
+  "8998152002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "business immigration specialist @ austin, tx",
+   "location": "Austin, TX",
+   "posted_at": "2026-12-23T23:50:38+00:00",
+   "posted_history": [
+    "2026-12-23T23:50:38+00:00"
+   ],
+   "reopened": 0,
+   "title": "Business Immigration Specialist",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8998152002?gh_jid=8998152002"
+  },
+  "8998987002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "sr telecommunications engineer data centers @ starbase, tx",
+   "location": "Starbase, TX",
+   "posted_at": "2026-12-23T18:31:17+00:00",
+   "posted_history": [
+    "2026-12-23T18:31:17+00:00"
+   ],
+   "reopened": 0,
+   "title": "Sr. Telecommunications Engineer, Data Centers",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8998987002?gh_jid=8998987002"
+  },
+  "8999001002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "supply chain planning manager @ hawthorne, ca",
+   "location": "Hawthorne, CA",
+   "posted_at": "2026-12-23T20:12:46+00:00",
+   "posted_history": [
+    "2026-12-23T20:12:46+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supply Chain Planning Manager (Starshield)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8999001002?gh_jid=8999001002"
+  },
+  "8999009002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "sr fiber engineer data centers @ starbase, tx",
+   "location": "Starbase, TX",
+   "posted_at": "2026-12-23T18:31:16+00:00",
+   "posted_history": [
+    "2026-12-23T18:31:16+00:00"
+   ],
+   "reopened": 0,
+   "title": "Sr. Fiber Engineer, Data Centers",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8999009002?gh_jid=8999009002"
+  },
+  "8999364002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "nde level ii inspector @ vandenberg, ca",
+   "location": "Vandenberg, CA",
+   "posted_at": "2026-12-23T22:20:25+00:00",
+   "posted_history": [
+    "2026-12-23T22:20:25+00:00"
+   ],
+   "reopened": 0,
+   "title": "NDE Level II Inspector",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8999364002?gh_jid=8999364002"
+  },
+  "8999374002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "certified welding inspector nde @ vandenberg, ca",
+   "location": "Vandenberg, CA",
+   "posted_at": "2026-12-23T22:20:23+00:00",
+   "posted_history": [
+    "2026-12-23T22:20:23+00:00"
+   ],
+   "reopened": 0,
+   "title": "Certified Welding Inspector, NDE (Launch)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8999374002?gh_jid=8999374002"
+  },
+  "8999433002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "technical recruiter infosec @ hawthorne, ca",
+   "location": "Hawthorne, CA",
+   "posted_at": "2026-12-24T01:08:09+00:00",
+   "posted_history": [
+    "2026-12-24T01:08:09+00:00"
+   ],
+   "reopened": 0,
+   "title": "Technical Recruiter, Infosec",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8999433002?gh_jid=8999433002"
   }
  }
 }

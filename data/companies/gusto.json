@@ -259,6 +259,10 @@
   {
    "date": "2026-12-23",
    "open": 83
+  },
+  {
+   "date": "2026-12-24",
+   "open": 87
   }
  ],
  "jobs": {
@@ -653,7 +657,7 @@
    "url": "https://job-boards.greenhouse.io/gusto/jobs/7983701"
   },
   "7984008": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": true,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1733,7 +1737,7 @@
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8231833"
   },
   "8232302": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-17T12:29:08+00:00",
@@ -1977,8 +1981,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "senior commercial lines account manager @ atlanta, ga - remote; denver, co - hybrid",
-   "location": "Atlanta, GA - Remote; Denver, CO - Hybrid",
+   "fp": "senior commercial lines account manager @ atlanta, ga - hybrid; denver, co - hybrid",
+   "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid",
    "posted_at": "2026-10-14T03:05:19+00:00",
    "posted_history": [
     "2026-10-14T03:05:19+00:00"
@@ -2872,6 +2876,21 @@
    "title": "Senior Payroll Specialist",
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8457594"
   },
+  "8464195": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "senior executive assistant r d @ denver, co - hybrid; san francisco, ca - hybrid",
+   "location": "Denver, CO - Hybrid; San Francisco, CA - Hybrid",
+   "posted_at": "2026-12-23T18:06:24+00:00",
+   "posted_history": [
+    "2026-12-23T18:06:24+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Executive Assistant - R&D",
+   "url": "https://job-boards.greenhouse.io/gusto/jobs/8464195"
+  },
   "8473715": {
    "closed_at": null,
    "department": "",
@@ -3126,6 +3145,81 @@
    "reopened": 0,
    "title": "Brand Experimentation Director",
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8499067"
+  },
+  "8509558": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "benefits care manager @ atlanta, ga - hybrid; denver, co - hybrid; scottsdale, az - hybrid",
+   "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid; Scottsdale, AZ - Hybrid",
+   "posted_at": "2026-12-24T00:16:08+00:00",
+   "posted_history": [
+    "2026-12-24T00:16:08+00:00"
+   ],
+   "reopened": 0,
+   "title": "Benefits Care Manager",
+   "url": "https://job-boards.greenhouse.io/gusto/jobs/8509558"
+  },
+  "8512289": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": true,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "tax resolution advocate future opportunities @ atlanta, ga - hybrid; denver, co - hybrid",
+   "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid",
+   "posted_at": "2026-12-23T21:25:09+00:00",
+   "posted_history": [
+    "2026-12-23T21:25:09+00:00"
+   ],
+   "reopened": 0,
+   "title": "Tax Resolution Advocate - Future Opportunities",
+   "url": "https://job-boards.greenhouse.io/gusto/jobs/8512289"
+  },
+  "8512366": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": true,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "embedded payroll partner support specialist future opportunities @ atlanta, ga - hybrid; denver, co - hybrid",
+   "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid",
+   "posted_at": "2026-12-23T21:42:29+00:00",
+   "posted_history": [
+    "2026-12-23T21:42:29+00:00"
+   ],
+   "reopened": 0,
+   "title": "Embedded Payroll Partner Support Specialist - Future Opportunities",
+   "url": "https://job-boards.greenhouse.io/gusto/jobs/8512366"
+  },
+  "8512421": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": true,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "licensed benefits advisor future opportunities @ denver, co - hybrid; scottsdale, az - hybrid",
+   "location": "Denver, CO - Hybrid; Scottsdale, AZ - Hybrid",
+   "posted_at": "2026-12-23T22:24:26+00:00",
+   "posted_history": [
+    "2026-12-23T22:24:26+00:00"
+   ],
+   "reopened": 0,
+   "title": "Licensed Benefits Advisor - Future Opportunities",
+   "url": "https://job-boards.greenhouse.io/gusto/jobs/8512421"
+  },
+  "8512441": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": true,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "benefits support advocate future opportunities @ denver, co - hybrid; scottsdale, az - hybrid",
+   "location": "Denver, CO - Hybrid; Scottsdale, AZ - Hybrid",
+   "posted_at": "2026-12-23T23:01:17+00:00",
+   "posted_history": [
+    "2026-12-23T23:01:17+00:00"
+   ],
+   "reopened": 0,
+   "title": "Benefits Support Advocate - Future Opportunities",
+   "url": "https://job-boards.greenhouse.io/gusto/jobs/8512441"
   }
  }
 }

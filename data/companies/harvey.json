@@ -259,6 +259,10 @@
   {
    "date": "2026-12-23",
    "open": 324
+  },
+  {
+   "date": "2026-12-24",
+   "open": 329
   }
  ],
  "jobs": {
@@ -1146,9 +1150,10 @@
    "first_seen": "2026-12-23T10:55:15+00:00",
    "fp": "legal operations engineer @ new york",
    "location": "New York",
-   "posted_at": "2026-12-23T08:21:01+00:00",
+   "posted_at": "2026-12-23T21:21:56+00:00",
    "posted_history": [
-    "2026-12-23T08:21:01+00:00"
+    "2026-12-23T08:21:01+00:00",
+    "2026-12-23T21:21:56+00:00"
    ],
    "reopened": 0,
    "title": "Legal Operations Engineer",
@@ -1491,6 +1496,21 @@
    "reopened": 0,
    "title": "Technical CX Specialist, EMEA",
    "url": "https://jobs.ashbyhq.com/harvey/21031616-e7b7-420a-a5b6-6c7006e55989"
+  },
+  "2134460e-a809-436d-bb53-d7ed8f58b324": {
+   "closed_at": null,
+   "department": "Customer Success",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "customer success manager mid market @ são paulo",
+   "location": "São Paulo",
+   "posted_at": "2026-12-23T21:26:24+00:00",
+   "posted_history": [
+    "2026-12-23T21:26:24+00:00"
+   ],
+   "reopened": 0,
+   "title": "Customer Success Manager, Mid-Market (Portugese Speaking)",
+   "url": "https://jobs.ashbyhq.com/harvey/2134460e-a809-436d-bb53-d7ed8f58b324"
   },
   "214e8a77-88c5-42da-b142-74bb7a890063": {
    "closed_at": "2026-11-25T13:30:19+00:00",
@@ -2691,6 +2711,21 @@
    "title": "Legal Engineer, Sydney",
    "url": "https://jobs.ashbyhq.com/harvey/42e57a87-9dcb-4858-b840-ed607003d8fc"
   },
+  "43c53e4d-2808-4f2a-a542-dc9501daf1a0": {
+   "closed_at": null,
+   "department": "IT",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "data operations engineer @ new york",
+   "location": "New York",
+   "posted_at": "2026-12-23T19:00:21+00:00",
+   "posted_history": [
+    "2026-12-23T19:00:21+00:00"
+   ],
+   "reopened": 0,
+   "title": "Data Operations Engineer",
+   "url": "https://jobs.ashbyhq.com/harvey/43c53e4d-2808-4f2a-a542-dc9501daf1a0"
+  },
   "43c6e218-ea85-4519-b2fe-dd188ff3234f": {
    "closed_at": "2026-12-09T17:22:39+00:00",
    "department": "Go to Market",
@@ -2932,6 +2967,21 @@
    "title": "Engineering Manager, Agents - SF",
    "url": "https://jobs.ashbyhq.com/harvey/491934a4-50ce-4df0-971c-a9aa7b2c2deb"
   },
+  "49d9215e-68e8-4391-a517-1790530e6ad4": {
+   "closed_at": null,
+   "department": "IT",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "data operations engineer @ remote",
+   "location": "Remote",
+   "posted_at": "2026-12-23T19:00:27+00:00",
+   "posted_history": [
+    "2026-12-23T19:00:27+00:00"
+   ],
+   "reopened": 0,
+   "title": "Data Operations Engineer",
+   "url": "https://jobs.ashbyhq.com/harvey/49d9215e-68e8-4391-a517-1790530e6ad4"
+  },
   "4a22c1e2-5550-415f-898d-da8d8914d1ee": {
    "closed_at": "2026-12-18T10:03:11+00:00",
    "department": "Go to Market",
@@ -3159,6 +3209,21 @@
    "title": "Head of SMB Sales, EMEA",
    "url": "https://jobs.ashbyhq.com/harvey/4ef44ab1-e402-4799-8d7c-e83f011b591b"
   },
+  "4f5c1ab8-e90e-4090-ad34-746a7a49387d": {
+   "closed_at": null,
+   "department": "IT",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "data operations engineer @ dallas",
+   "location": "Dallas",
+   "posted_at": "2026-12-23T19:00:36+00:00",
+   "posted_history": [
+    "2026-12-23T19:00:36+00:00"
+   ],
+   "reopened": 0,
+   "title": "Data Operations Engineer",
+   "url": "https://jobs.ashbyhq.com/harvey/4f5c1ab8-e90e-4090-ad34-746a7a49387d"
+  },
   "4fc070c5-99be-459c-b5ef-63e5f4d68f8b": {
    "closed_at": null,
    "department": "Engineering",
@@ -3222,7 +3287,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/514b90b4-5b4c-4e64-bc9a-2ab2ca6cf456"
   },
   "518ab7a6-2173-4933-8e2c-9d8e0e5432cc": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "Security",
    "evergreen": false,
    "first_seen": "2026-12-23T10:55:15+00:00",
@@ -3810,6 +3875,21 @@
    "title": "Incident Handler",
    "url": "https://jobs.ashbyhq.com/harvey/5fc18ede-0043-496c-a928-41acf9fedb51"
   },
+  "5ff0f7ba-fb2c-4a8d-9ffc-8fd6b4d18cde": {
+   "closed_at": null,
+   "department": "Legal",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "contracts manager @ dallas",
+   "location": "Dallas",
+   "posted_at": "2026-12-23T22:38:43+00:00",
+   "posted_history": [
+    "2026-12-23T22:38:43+00:00"
+   ],
+   "reopened": 0,
+   "title": "Contracts Manager",
+   "url": "https://jobs.ashbyhq.com/harvey/5ff0f7ba-fb2c-4a8d-9ffc-8fd6b4d18cde"
+  },
   "60701fe8-5640-40fc-b2ce-161eb6a8542b": {
    "closed_at": "2026-10-30T10:28:19+00:00",
    "department": "Go to Market",
@@ -3917,7 +3997,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/633df5f6-fd69-4066-96c8-7c5c06d9ba33"
   },
   "63439ab1-eceb-40fc-9326-476335db26fb": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "Marketing",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4445,6 +4525,21 @@
    "reopened": 0,
    "title": "Partner Manager",
    "url": "https://jobs.ashbyhq.com/harvey/6ef4e19f-b414-4547-be73-a573c1de4949"
+  },
+  "6fb67b02-45ad-4645-9eeb-0b5894289654": {
+   "closed_at": null,
+   "department": "Legal",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "contracts manager @ new york",
+   "location": "New York",
+   "posted_at": "2026-12-23T22:38:34+00:00",
+   "posted_history": [
+    "2026-12-23T22:38:34+00:00"
+   ],
+   "reopened": 0,
+   "title": "Contracts Manager",
+   "url": "https://jobs.ashbyhq.com/harvey/6fb67b02-45ad-4645-9eeb-0b5894289654"
   },
   "6fcd8281-797e-4ce0-bbc1-72d89759bf24": {
    "closed_at": "2026-12-04T04:49:01+00:00",
@@ -5068,7 +5163,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/817fb895-ce20-4711-afd5-aec1ed1edc6d"
   },
   "824ef487-4f82-4ff1-a0b3-34d50d906100": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "Marketing",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5639,7 +5734,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/8eb10df5-5af8-4538-921a-da5299df21db"
   },
   "904174ee-44e8-4ea1-acdb-d9628b2c5374": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "Security",
    "evergreen": false,
    "first_seen": "2026-12-23T10:55:15+00:00",
@@ -5807,7 +5902,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/94495873-2f90-4c42-a45d-b10b2b0756a7"
   },
   "94bcfafb-4059-42f6-ae9c-3c9cd4f0d629": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "Business Development",
    "evergreen": false,
    "first_seen": "2026-11-10T11:47:05+00:00",
@@ -5989,6 +6084,21 @@
    "title": "Head of Legal Engineering, Northern Europe",
    "url": "https://jobs.ashbyhq.com/harvey/9866d1ef-094a-4e98-84e0-036353e45159"
   },
+  "98fe98e0-3a60-4ae7-85b6-bb0f97f726ec": {
+   "closed_at": null,
+   "department": "Product",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "senior group product manager @ san francisco",
+   "location": "San Francisco",
+   "posted_at": "2026-12-23T23:44:15+00:00",
+   "posted_history": [
+    "2026-12-23T23:44:15+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Group Product Manager",
+   "url": "https://jobs.ashbyhq.com/harvey/98fe98e0-3a60-4ae7-85b6-bb0f97f726ec"
+  },
   "992183a0-4526-4ea6-be3d-799a2401da4f": {
    "closed_at": "2026-11-30T14:28:40+00:00",
    "department": "Engineering",
@@ -6093,6 +6203,21 @@
    "reopened": 0,
    "title": "Director, Product Design",
    "url": "https://jobs.ashbyhq.com/harvey/9a1e4202-5a40-4e92-8689-d4bfd92483c8"
+  },
+  "9a3eefb5-fe39-40a3-a70c-62de8e7493f3": {
+   "closed_at": null,
+   "department": "IT",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "data operations engineer @ san francisco",
+   "location": "San Francisco",
+   "posted_at": "2026-12-23T19:00:30+00:00",
+   "posted_history": [
+    "2026-12-23T19:00:30+00:00"
+   ],
+   "reopened": 0,
+   "title": "Data Operations Engineer",
+   "url": "https://jobs.ashbyhq.com/harvey/9a3eefb5-fe39-40a3-a70c-62de8e7493f3"
   },
   "9a60e453-783b-4b3c-9988-b33b2e3323e0": {
    "closed_at": "2026-11-25T13:30:19+00:00",
@@ -6946,9 +7071,10 @@
    "first_seen": "2026-12-23T10:55:15+00:00",
    "fp": "legal operations engineer @ san francisco",
    "location": "San Francisco",
-   "posted_at": "2026-12-23T08:20:55+00:00",
+   "posted_at": "2026-12-23T21:22:16+00:00",
    "posted_history": [
-    "2026-12-23T08:20:55+00:00"
+    "2026-12-23T08:20:55+00:00",
+    "2026-12-23T21:22:16+00:00"
    ],
    "reopened": 0,
    "title": "Legal Operations Engineer",
@@ -7670,7 +7796,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/c440afde-e272-4580-99c5-d11cc4b720cc"
   },
   "c57d8ea8-5b8c-41be-87ec-911d4173bdfb": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "Security",
    "evergreen": false,
    "first_seen": "2026-12-23T10:55:15+00:00",
@@ -7933,6 +8059,21 @@
    "title": "GTM Enablement Program Manager, Legal Engineering",
    "url": "https://jobs.ashbyhq.com/harvey/cc1fb7e1-f950-4117-951a-e2631b63e07b"
   },
+  "cc8f74a2-19aa-4a30-b117-122c8404bc60": {
+   "closed_at": null,
+   "department": "Legal",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "contracts manager @ san francisco",
+   "location": "San Francisco",
+   "posted_at": "2026-12-23T22:38:41+00:00",
+   "posted_history": [
+    "2026-12-23T22:38:41+00:00"
+   ],
+   "reopened": 0,
+   "title": "Contracts Manager",
+   "url": "https://jobs.ashbyhq.com/harvey/cc8f74a2-19aa-4a30-b117-122c8404bc60"
+  },
   "cd4f3be2-97e1-4968-9b75-f342006be5a5": {
    "closed_at": null,
    "department": "Legal",
@@ -8024,18 +8165,19 @@
    "url": "https://jobs.ashbyhq.com/harvey/d03dcaae-05de-4344-aebc-803993827922"
   },
   "d0df031e-23f4-439e-9255-b72e01c04563": {
-   "closed_at": "2026-12-08T14:54:53+00:00",
+   "closed_at": null,
    "department": "Go to Market",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "head of smb sales amer @ new york",
-   "location": "New York",
-   "posted_at": "2026-10-07T17:23:21+00:00",
+   "fp": "head of smb sales west @ san francisco",
+   "location": "San Francisco",
+   "posted_at": "2026-12-23T18:28:14+00:00",
    "posted_history": [
-    "2026-10-07T17:23:21+00:00"
+    "2026-10-07T17:23:21+00:00",
+    "2026-12-23T18:28:14+00:00"
    ],
-   "reopened": 0,
-   "title": "Head of SMB Sales, AMER",
+   "reopened": 1,
+   "title": "Head of SMB Sales, West",
    "url": "https://jobs.ashbyhq.com/harvey/d0df031e-23f4-439e-9255-b72e01c04563"
   },
   "d1132fc6-8da7-48df-93f9-fef31c68dc7f": {
@@ -8175,6 +8317,21 @@
    "title": "Sales Manager, Mid-Market",
    "url": "https://jobs.ashbyhq.com/harvey/d2e38589-72f0-46b4-8258-539683eb7fbc"
   },
+  "d2f08b9c-8610-4f4d-91b3-bf464dcc0571": {
+   "closed_at": null,
+   "department": "Legal",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "contracts manager @ chicago",
+   "location": "Chicago",
+   "posted_at": "2026-12-23T22:38:46+00:00",
+   "posted_history": [
+    "2026-12-23T22:38:46+00:00"
+   ],
+   "reopened": 0,
+   "title": "Contracts Manager",
+   "url": "https://jobs.ashbyhq.com/harvey/d2f08b9c-8610-4f4d-91b3-bf464dcc0571"
+  },
   "d417b205-a4f2-40f7-bbb4-9e032ea912fd": {
    "closed_at": null,
    "department": "Customer Success",
@@ -8189,6 +8346,21 @@
    "reopened": 0,
    "title": "Enterprise Customer Success Manager",
    "url": "https://jobs.ashbyhq.com/harvey/d417b205-a4f2-40f7-bbb4-9e032ea912fd"
+  },
+  "d41d17e9-729f-4c85-9b8f-75179f88c6b7": {
+   "closed_at": null,
+   "department": "Legal",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "contracts manager @ remote",
+   "location": "Remote",
+   "posted_at": "2026-12-23T22:38:37+00:00",
+   "posted_history": [
+    "2026-12-23T22:38:37+00:00"
+   ],
+   "reopened": 0,
+   "title": "Contracts Manager",
+   "url": "https://jobs.ashbyhq.com/harvey/d41d17e9-729f-4c85-9b8f-75179f88c6b7"
   },
   "d527a336-24e3-46ef-8d05-1da557c7bff4": {
    "closed_at": null,
@@ -8281,7 +8453,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/d6ba6f18-42c8-4bcd-88a7-f6145c472c78"
   },
   "d6bdff47-06fb-4f44-a9ee-92de73f5212d": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "Security",
    "evergreen": false,
    "first_seen": "2026-12-23T10:55:15+00:00",
@@ -9151,6 +9323,21 @@
    "title": "GTM Product Enablement Manager",
    "url": "https://jobs.ashbyhq.com/harvey/ec3d3b54-226c-450f-ac0a-842126d91309"
   },
+  "ec87ff51-18b7-4c47-8e17-056e214b3bf3": {
+   "closed_at": null,
+   "department": "IT",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "data operations engineer @ chicago",
+   "location": "Chicago",
+   "posted_at": "2026-12-23T19:00:34+00:00",
+   "posted_history": [
+    "2026-12-23T19:00:34+00:00"
+   ],
+   "reopened": 0,
+   "title": "Data Operations Engineer",
+   "url": "https://jobs.ashbyhq.com/harvey/ec87ff51-18b7-4c47-8e17-056e214b3bf3"
+  },
   "ec9e2cd5-af31-4f9c-8b12-d2088a83753a": {
    "closed_at": null,
    "department": "Go to Market",
@@ -9245,7 +9432,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/ef285771-5770-42b9-8edd-542447793924"
   },
   "f04d084f-b64b-48c2-9d33-6909814fce5e": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "Security",
    "evergreen": false,
    "first_seen": "2026-12-23T10:55:15+00:00",

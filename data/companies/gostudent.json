@@ -259,6 +259,10 @@
   {
    "date": "2026-12-23",
    "open": 22
+  },
+  {
+   "date": "2026-12-24",
+   "open": 22
   }
  ],
  "jobs": {
@@ -1028,7 +1032,7 @@
    "url": "https://www.gostudent.org/en-gb/job-position/?gh_jid=5031831101"
   },
   "5036733101": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-16T12:03:27+00:00",
@@ -1116,6 +1120,21 @@
    "reopened": 0,
    "title": "Centre Sales & Operations Coordinator – Milano Nord (Cusano Milanino, Busto Arsizio, Varese) (Tempo determinato – 30h/settimana)",
    "url": "https://www.gostudent.org/en-gb/job-position/?gh_jid=5057055101"
+  },
+  "5088564101": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "account manager @ madrid, spain",
+   "location": "Madrid, Spain",
+   "posted_at": "2026-12-24T09:13:21+00:00",
+   "posted_history": [
+    "2026-12-24T09:13:21+00:00"
+   ],
+   "reopened": 0,
+   "title": "Account Manager  (Madrid)",
+   "url": "https://www.gostudent.org/en-gb/job-position/?gh_jid=5088564101"
   }
  }
 }

@@ -259,6 +259,10 @@
   {
    "date": "2026-12-23",
    "open": 180
+  },
+  {
+   "date": "2026-12-24",
+   "open": 178
   }
  ],
  "jobs": {
@@ -971,7 +975,7 @@
    "url": "https://jobs.ashbyhq.com/ramp/34413f8d-26bf-4bbc-8ade-eb309a0e2245"
   },
   "390f4cd0-e0e4-451c-ae28-e6b19861dda9": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "Sales",
    "evergreen": false,
    "first_seen": "2026-11-04T11:35:04+00:00",
@@ -3273,7 +3277,7 @@
    "url": "https://jobs.ashbyhq.com/ramp/b55447c0-4adc-42eb-9ca2-f88fd44e0e5b"
   },
   "b599c5a9-9c9d-4826-b67a-ca5e012faaad": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "Sales",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",

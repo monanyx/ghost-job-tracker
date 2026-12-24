@@ -259,6 +259,10 @@
   {
    "date": "2026-12-23",
    "open": 737
+  },
+  {
+   "date": "2026-12-24",
+   "open": 736
   }
  ],
  "jobs": {
@@ -6788,7 +6792,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5398328008"
   },
   "5398360008": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -12143,7 +12147,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5462718008"
   },
   "5462761008": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-24T08:24:32+00:00",
@@ -14528,7 +14532,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5491575008"
   },
   "5491578008": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-23T13:40:09+00:00",
@@ -18171,6 +18175,36 @@
    "reopened": 0,
    "title": "Head of Strategy & Operations, Hiring Programs",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5518785008"
+  },
+  "5519123008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "procurement operations business partner life sciences @ san francisco, ca; seattle, wa",
+   "location": "San Francisco, CA; Seattle, WA",
+   "posted_at": "2026-12-23T21:32:48+00:00",
+   "posted_history": [
+    "2026-12-23T21:32:48+00:00"
+   ],
+   "reopened": 0,
+   "title": "Procurement Operations Business Partner, Life Sciences",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5519123008"
+  },
+  "5519125008": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "procurement operations business partner r d hardware @ san francisco, ca; seattle, wa",
+   "location": "San Francisco, CA; Seattle, WA",
+   "posted_at": "2026-12-23T21:33:44+00:00",
+   "posted_history": [
+    "2026-12-23T21:33:44+00:00"
+   ],
+   "reopened": 0,
+   "title": "Procurement Operations Business Partner, R&D Hardware",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5519125008"
   }
  }
 }

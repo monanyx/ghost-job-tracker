@@ -259,6 +259,10 @@
   {
    "date": "2026-12-23",
    "open": 219
+  },
+  {
+   "date": "2026-12-24",
+   "open": 218
   }
  ],
  "jobs": {
@@ -1988,7 +1992,7 @@
    "url": "https://boards.greenhouse.io/robinhood/jobs/8202183?t=gh_src=&gh_jid=8202183"
   },
   "8202858": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2393,7 +2397,7 @@
    "url": "https://boards.greenhouse.io/robinhood/jobs/8226687?t=gh_src=&gh_jid=8226687"
   },
   "8226689": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2738,7 +2742,7 @@
    "url": "https://boards.greenhouse.io/robinhood/jobs/8255842?t=gh_src=&gh_jid=8255842"
   },
   "8257636": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-27T09:20:56+00:00",
@@ -3173,7 +3177,7 @@
    "url": "https://boards.greenhouse.io/robinhood/jobs/8302220?t=gh_src=&gh_jid=8302220"
   },
   "8302244": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-23T08:50:35+00:00",
@@ -3188,7 +3192,7 @@
    "url": "https://boards.greenhouse.io/robinhood/jobs/8302244?t=gh_src=&gh_jid=8302244"
   },
   "8302246": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-14T20:01:51+00:00",
@@ -4718,7 +4722,7 @@
    "url": "https://boards.greenhouse.io/robinhood/jobs/8435401?t=gh_src=&gh_jid=8435401"
   },
   "8435532": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T10:55:55+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-03T03:08:35+00:00",
@@ -4777,6 +4781,21 @@
    "title": "Senior Full Stack Engineer, Credit Cards",
    "url": "https://boards.greenhouse.io/robinhood/jobs/8438502?t=gh_src=&gh_jid=8438502"
   },
+  "8442877": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "market risk senior analyst @ chicago, il; denver, co; lake mary, fl; new york, ny; westlake, tx",
+   "location": "Chicago, IL; Denver, CO; Lake Mary, FL; New York, NY; Westlake, TX",
+   "posted_at": "2026-12-23T22:51:34+00:00",
+   "posted_history": [
+    "2026-12-23T22:51:34+00:00"
+   ],
+   "reopened": 0,
+   "title": "Market Risk Senior Analyst",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8442877?t=gh_src=&gh_jid=8442877"
+  },
   "8447266": {
    "closed_at": null,
    "department": "",
@@ -4812,14 +4831,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-12T18:56:33+00:00",
-   "fp": "finance strategy manager @ chicago, il; menlo park, ca; new york, ny; washington, dc",
+   "fp": "finance strategy manager government programs @ chicago, il; menlo park, ca; new york, ny; washington, dc",
    "location": "Chicago, IL; Menlo Park, CA; New York, NY; Washington, DC",
    "posted_at": "2026-12-11T21:13:14+00:00",
    "posted_history": [
     "2026-12-11T21:13:14+00:00"
    ],
    "reopened": 0,
-   "title": "Finance & Strategy Manager",
+   "title": "Finance & Strategy Manager - Government Programs",
    "url": "https://boards.greenhouse.io/robinhood/jobs/8448776?t=gh_src=&gh_jid=8448776"
   },
   "8457021": {
@@ -4866,6 +4885,21 @@
    "reopened": 0,
    "title": "Manager of Quality & Supervision",
    "url": "https://boards.greenhouse.io/robinhood/jobs/8457759?t=gh_src=&gh_jid=8457759"
+  },
+  "8458051": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "finance strategy senior analyst @ chicago, il; menlo park, ca; new york, ny; washington, dc",
+   "location": "Chicago, IL; Menlo Park, CA; New York, NY; Washington, DC",
+   "posted_at": "2026-12-23T23:43:41+00:00",
+   "posted_history": [
+    "2026-12-23T23:43:41+00:00"
+   ],
+   "reopened": 0,
+   "title": "Finance & Strategy Senior Analyst",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8458051?t=gh_src=&gh_jid=8458051"
   },
   "8458185": {
    "closed_at": "2026-12-11T20:08:02+00:00",
@@ -5407,6 +5441,21 @@
    "title": "Senior Software Engineer",
    "url": "https://boards.greenhouse.io/robinhood/jobs/8477118?t=gh_src=&gh_jid=8477118"
   },
+  "8477123": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "senior engineering manager @ menlo park, ca",
+   "location": "Menlo Park, CA",
+   "posted_at": "2026-12-14T20:11:20+00:00",
+   "posted_history": [
+    "2026-12-14T20:11:20+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Engineering Manager",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8477123?t=gh_src=&gh_jid=8477123"
+  },
   "8477126": {
    "closed_at": null,
    "department": "",
@@ -5812,6 +5861,21 @@
    "title": "Senior Manager of Design, Brokerage",
    "url": "https://boards.greenhouse.io/robinhood/jobs/8506828?t=gh_src=&gh_jid=8506828"
   },
+  "8507819": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "senior software engineer agentic apps @ menlo park, ca; new york, ny",
+   "location": "Menlo Park, CA; New York, NY",
+   "posted_at": "2026-12-23T20:31:16+00:00",
+   "posted_history": [
+    "2026-12-23T20:31:16+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Software Engineer, Agentic Apps",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8507819?t=gh_src=&gh_jid=8507819"
+  },
   "8508139": {
    "closed_at": null,
    "department": "",
@@ -5841,6 +5905,21 @@
    "reopened": 0,
    "title": "Crypto Compliance Lead, Marketing Communications",
    "url": "https://boards.greenhouse.io/robinhood/jobs/8508235?t=gh_src=&gh_jid=8508235"
+  },
+  "8512420": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-24T10:55:55+00:00",
+   "fp": "markets risk operations specialist @ singapore",
+   "location": "Singapore",
+   "posted_at": "2026-12-23T22:49:54+00:00",
+   "posted_history": [
+    "2026-12-23T22:49:54+00:00"
+   ],
+   "reopened": 0,
+   "title": "Markets & Risk Operations Specialist",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8512420?t=gh_src=&gh_jid=8512420"
   }
  }
 }
