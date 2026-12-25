@@ -263,6 +263,10 @@
   {
    "date": "2026-12-24",
    "open": 238
+  },
+  {
+   "date": "2026-12-25",
+   "open": 235
   }
  ],
  "jobs": {
@@ -7317,7 +7321,7 @@
    "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000158582359"
   },
   "744000158665998": {
-   "closed_at": null,
+   "closed_at": "2026-12-25T11:06:29+00:00",
    "department": "Ubisoft",
    "evergreen": false,
    "first_seen": "2026-10-30T10:28:19+00:00",
@@ -8367,7 +8371,7 @@
    "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000158789309"
   },
   "744000158789335": {
-   "closed_at": null,
+   "closed_at": "2026-12-25T11:06:29+00:00",
    "department": "Ubisoft",
    "evergreen": false,
    "first_seen": "2026-10-31T09:57:28+00:00",
@@ -11682,7 +11686,7 @@
    "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000164750449"
   },
   "744000164759442": {
-   "closed_at": null,
+   "closed_at": "2026-12-25T11:06:29+00:00",
    "department": "Ubisoft",
    "evergreen": false,
    "first_seen": "2026-12-03T03:08:35+00:00",
@@ -12957,7 +12961,7 @@
    "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000167113490"
   },
   "744000167141563": {
-   "closed_at": null,
+   "closed_at": "2026-12-25T11:06:29+00:00",
    "department": "Ubisoft",
    "evergreen": false,
    "first_seen": "2026-12-15T23:50:08+00:00",
@@ -13765,6 +13769,21 @@
    "reopened": 0,
    "title": "Senior Data Scientist",
    "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000168866277"
+  },
+  "744000168968638": {
+   "closed_at": null,
+   "department": "Ubisoft",
+   "evergreen": false,
+   "first_seen": "2026-12-25T11:06:29+00:00",
+   "fp": "associate director quality @ pune, mh, india",
+   "location": "Pune, MH, India",
+   "posted_at": "2026-12-25T07:04:34+00:00",
+   "posted_history": [
+    "2026-12-25T07:04:34+00:00"
+   ],
+   "reopened": 0,
+   "title": "Associate Director Quality",
+   "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000168968638"
   }
  }
 }

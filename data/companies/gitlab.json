@@ -263,6 +263,10 @@
   {
    "date": "2026-12-24",
    "open": 244
+  },
+  {
+   "date": "2026-12-25",
+   "open": 246
   }
  ],
  "jobs": {
@@ -2847,7 +2851,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8858174002"
   },
   "8858197002": {
-   "closed_at": null,
+   "closed_at": "2026-12-25T11:06:29+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4857,7 +4861,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8921443002"
   },
   "8922013002": {
-   "closed_at": null,
+   "closed_at": "2026-12-25T11:06:29+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-31T09:57:28+00:00",
@@ -6927,7 +6931,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8971680002"
   },
   "8972130002": {
-   "closed_at": null,
+   "closed_at": "2026-12-25T11:06:29+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-17T10:34:05+00:00",
@@ -8006,6 +8010,21 @@
    "title": "Regional Sales Director, Federal Civilian",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8995165002"
   },
+  "8995480002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-25T11:06:29+00:00",
+   "fp": "solutions architect financial services @ remote, united states",
+   "location": "Remote, United States",
+   "posted_at": "2026-12-24T17:17:07+00:00",
+   "posted_history": [
+    "2026-12-24T17:17:07+00:00"
+   ],
+   "reopened": 0,
+   "title": "Solutions Architect - Financial Services",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8995480002"
+  },
   "8995507002": {
    "closed_at": null,
    "department": "",
@@ -8051,6 +8070,51 @@
    "title": "Manager, Support Engineering (EMEA)",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8995871002"
   },
+  "8997893002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-25T11:06:29+00:00",
+   "fp": "senior solutions architect @ remote, united states",
+   "location": "Remote, United States",
+   "posted_at": "2026-12-24T18:08:09+00:00",
+   "posted_history": [
+    "2026-12-24T18:08:09+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Solutions Architect (West)",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8997893002"
+  },
+  "8997945002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-25T11:06:29+00:00",
+   "fp": "solutions architect @ remote, united states",
+   "location": "Remote, United States",
+   "posted_at": "2026-12-24T18:29:25+00:00",
+   "posted_history": [
+    "2026-12-24T18:29:25+00:00"
+   ],
+   "reopened": 0,
+   "title": "Solutions Architect (SMB)",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8997945002"
+  },
+  "8998729002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-25T11:06:29+00:00",
+   "fp": "new business account executive dach @ remote, germany",
+   "location": "Remote, Germany",
+   "posted_at": "2026-12-24T11:03:43+00:00",
+   "posted_history": [
+    "2026-12-24T11:03:43+00:00"
+   ],
+   "reopened": 0,
+   "title": "New Business Account Executive - DACH",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8998729002"
+  },
   "8998998002": {
    "closed_at": null,
    "department": "",
@@ -8065,6 +8129,21 @@
    "reopened": 0,
    "title": "Engineering & Product Enablement Partner",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8998998002"
+  },
+  "8999384002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-25T11:06:29+00:00",
+   "fp": "senior revenue analytics analyst @ remote, united states",
+   "location": "Remote, United States",
+   "posted_at": "2026-12-24T14:48:59+00:00",
+   "posted_history": [
+    "2026-12-24T14:48:59+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Revenue Analytics Analyst",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8999384002"
   }
  }
 }
