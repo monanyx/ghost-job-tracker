@@ -271,6 +271,10 @@
   {
    "date": "2026-12-26",
    "open": 542
+  },
+  {
+   "date": "2026-12-27",
+   "open": 541
   }
  ],
  "jobs": {
@@ -485,7 +489,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/7241874?gh_jid=7241874"
   },
   "7272028": {
-   "closed_at": null,
+   "closed_at": "2026-12-27T10:43:35+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",

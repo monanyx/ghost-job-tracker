@@ -271,6 +271,10 @@
   {
    "date": "2026-12-26",
    "open": 217
+  },
+  {
+   "date": "2026-12-27",
+   "open": 218
   }
  ],
  "jobs": {
@@ -3065,7 +3069,7 @@
    "url": "https://boards.greenhouse.io/robinhood/jobs/8274810?t=gh_src=&gh_jid=8274810"
   },
   "8278312": {
-   "closed_at": "2026-12-26T10:37:47+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-22T08:55:54+00:00",
@@ -3075,7 +3079,7 @@
    "posted_history": [
     "2026-10-22T07:41:43+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Staff Software Engineer, Exchange Platform",
    "url": "https://boards.greenhouse.io/robinhood/jobs/8278312?t=gh_src=&gh_jid=8278312"
   },
