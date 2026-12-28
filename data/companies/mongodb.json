@@ -275,6 +275,10 @@
   {
    "date": "2026-12-27",
    "open": 441
+  },
+  {
+   "date": "2026-12-28",
+   "open": 440
   }
  ],
  "jobs": {
@@ -5064,7 +5068,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8201245"
   },
   "8201518": {
-   "closed_at": null,
+   "closed_at": "2026-12-28T12:28:33+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5244,7 +5248,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8207806"
   },
   "8208074": {
-   "closed_at": null,
+   "closed_at": "2026-12-28T12:28:33+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -12097,6 +12101,21 @@
    "reopened": 0,
    "title": "Regional Director, Enterprise",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8500222"
+  },
+  "8500341": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-28T12:28:33+00:00",
+   "fp": "manager workplace @ gurugram",
+   "location": "Gurugram",
+   "posted_at": "2026-12-28T11:30:26+00:00",
+   "posted_history": [
+    "2026-12-28T11:30:26+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manager, Workplace",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8500341"
   },
   "8500534": {
    "closed_at": null,

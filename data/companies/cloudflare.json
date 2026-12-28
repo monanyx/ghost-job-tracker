@@ -275,6 +275,10 @@
   {
    "date": "2026-12-27",
    "open": 541
+  },
+  {
+   "date": "2026-12-28",
+   "open": 540
   }
  ],
  "jobs": {
@@ -6669,7 +6673,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8256449?gh_jid=8256449"
   },
   "8256872": {
-   "closed_at": null,
+   "closed_at": "2026-12-28T12:28:33+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-22T08:55:54+00:00",
@@ -8949,7 +8953,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8350836?gh_jid=8350836"
   },
   "8352969": {
-   "closed_at": null,
+   "closed_at": "2026-12-28T12:28:33+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-11T11:27:30+00:00",
@@ -13237,6 +13241,21 @@
    "reopened": 0,
    "title": "Senior Public Policy Manager, North Asia",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8510984?gh_jid=8510984"
+  },
+  "8511152": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-28T12:28:33+00:00",
+   "fp": "senior people team business partner @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-28T01:42:21+00:00",
+   "posted_history": [
+    "2026-12-28T01:42:21+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior People Team Business Partner",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8511152?gh_jid=8511152"
   }
  }
 }

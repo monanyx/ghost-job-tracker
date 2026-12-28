@@ -275,6 +275,10 @@
   {
    "date": "2026-12-27",
    "open": 75
+  },
+  {
+   "date": "2026-12-28",
+   "open": 77
   }
  ],
  "jobs": {
@@ -325,7 +329,7 @@
    "url": "https://jobs.ashbyhq.com/n8n/01d9f6ac-4bc2-410d-aa2e-0bc7d471c210"
   },
   "01e97911-afbc-4d4b-bdc7-ea6cd5e51662": {
-   "closed_at": null,
+   "closed_at": "2026-12-28T12:28:33+00:00",
    "department": "Sales",
    "evergreen": false,
    "first_seen": "2026-10-22T08:55:54+00:00",
@@ -1436,6 +1440,21 @@
    "title": "Forward Deployed Engineer - US East Coast",
    "url": "https://jobs.ashbyhq.com/n8n/98dc8c86-b135-4803-8044-1d6f6a631aa8"
   },
+  "9f0b9aa8-d6d2-4284-b09a-440300db797b": {
+   "closed_at": null,
+   "department": "Operations",
+   "evergreen": false,
+   "first_seen": "2026-12-28T12:28:33+00:00",
+   "fp": "gtm strategy operations manager post sales @ berlin, germany",
+   "location": "Berlin, Germany",
+   "posted_at": "2026-12-28T11:46:12+00:00",
+   "posted_history": [
+    "2026-12-28T11:46:12+00:00"
+   ],
+   "reopened": 0,
+   "title": "GTM Strategy & Operations Manager, Post-Sales",
+   "url": "https://jobs.ashbyhq.com/n8n/9f0b9aa8-d6d2-4284-b09a-440300db797b"
+  },
   "a259b31d-3df5-4bc0-9feb-865e85016fba": {
    "closed_at": null,
    "department": "Sales",
@@ -1465,6 +1484,36 @@
    "reopened": 0,
    "title": "Strategic Account Executive US East",
    "url": "https://jobs.ashbyhq.com/n8n/a2866907-f32a-4100-a183-d8d0f43e16aa"
+  },
+  "a443f3d2-a2e6-4cb6-a443-3e8bcf447776": {
+   "closed_at": null,
+   "department": "Sales",
+   "evergreen": false,
+   "first_seen": "2026-12-28T12:28:33+00:00",
+   "fp": "senior customer success manager french speaking @ germany",
+   "location": "Germany",
+   "posted_at": "2026-12-28T09:10:10+00:00",
+   "posted_history": [
+    "2026-12-28T09:10:10+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Customer Success Manager - French speaking (Remote)",
+   "url": "https://jobs.ashbyhq.com/n8n/a443f3d2-a2e6-4cb6-a443-3e8bcf447776"
+  },
+  "a507eaef-98fd-4798-b233-5260eadd57e9": {
+   "closed_at": null,
+   "department": "Operations",
+   "evergreen": false,
+   "first_seen": "2026-12-28T12:28:33+00:00",
+   "fp": "gtm strategy operations manager emea @ germany",
+   "location": "Germany",
+   "posted_at": "2026-12-28T11:45:55+00:00",
+   "posted_history": [
+    "2026-12-28T11:45:55+00:00"
+   ],
+   "reopened": 0,
+   "title": "GTM Strategy & Operations Manager, EMEA",
+   "url": "https://jobs.ashbyhq.com/n8n/a507eaef-98fd-4798-b233-5260eadd57e9"
   },
   "a74530f1-92df-4487-8239-291f7abb6345": {
    "closed_at": "2026-10-23T08:50:35+00:00",

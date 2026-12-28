@@ -275,6 +275,10 @@
   {
    "date": "2026-12-27",
    "open": 190
+  },
+  {
+   "date": "2026-12-28",
+   "open": 188
   }
  ],
  "jobs": {
@@ -785,7 +789,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/6694528"
   },
   "6694558": {
-   "closed_at": null,
+   "closed_at": "2026-12-28T12:28:33+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-24T10:55:55+00:00",
@@ -2795,7 +2799,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8173370"
   },
   "8173457": {
-   "closed_at": null,
+   "closed_at": "2026-12-28T12:28:33+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2870,7 +2874,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8177557"
   },
   "8185290": {
-   "closed_at": null,
+   "closed_at": "2026-12-28T12:28:33+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6365,7 +6369,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8443137"
   },
   "8443149": {
-   "closed_at": null,
+   "closed_at": "2026-12-28T12:28:33+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-04T04:49:01+00:00",
@@ -6845,7 +6849,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8487760"
   },
   "8494372": {
-   "closed_at": "2026-12-18T10:03:11+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-17T10:34:05+00:00",
@@ -6855,7 +6859,7 @@
    "posted_history": [
     "2026-12-16T16:31:40+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Interim Store Team Lead",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8494372"
   },
@@ -7070,7 +7074,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8507308"
   },
   "8508733": {
-   "closed_at": null,
+   "closed_at": "2026-12-28T12:28:33+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-23T10:55:15+00:00",
@@ -7143,6 +7147,36 @@
    "reopened": 0,
    "title": "Enterprise Ad Sales Manager  - Wolt Ads",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8511270"
+  },
+  "8511292": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-28T12:28:33+00:00",
+   "fp": "senior software engineer backend frameworks @ berlin, germany; london, united kingdom",
+   "location": "Berlin, Germany; London, United Kingdom",
+   "posted_at": "2026-12-28T09:57:07+00:00",
+   "posted_history": [
+    "2026-12-28T09:57:07+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Software Engineer, Backend Frameworks",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/8511292"
+  },
+  "8511436": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-28T12:28:33+00:00",
+   "fp": "enterprise ad sales manager wolt ads @ vilnius, lithuania",
+   "location": "Vilnius, Lithuania",
+   "posted_at": "2026-12-28T09:59:25+00:00",
+   "posted_history": [
+    "2026-12-28T09:59:25+00:00"
+   ],
+   "reopened": 0,
+   "title": "Enterprise Ad Sales Manager – Wolt Ads",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/8511436"
   }
  }
 }

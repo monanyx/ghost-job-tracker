@@ -275,6 +275,10 @@
   {
    "date": "2026-12-27",
    "open": 721
+  },
+  {
+   "date": "2026-12-28",
+   "open": 721
   }
  ],
  "jobs": {
@@ -6369,7 +6373,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8158086"
   },
   "8158943": {
-   "closed_at": "2026-11-18T12:16:07+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-10T11:47:05+00:00",
@@ -6379,7 +6383,7 @@
    "posted_history": [
     "2026-11-10T08:24:51+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Fraud Operations Associate SDC",
    "url": "https://stripe.com/jobs/search?gh_jid=8158943"
   },
@@ -17604,7 +17608,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8411021"
   },
   "8411217": {
-   "closed_at": null,
+   "closed_at": "2026-12-28T12:28:33+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-25T13:30:19+00:00",
