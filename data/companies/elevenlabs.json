@@ -279,6 +279,10 @@
   {
    "date": "2026-12-28",
    "open": 63
+  },
+  {
+   "date": "2026-12-29",
+   "open": 65
   }
  ],
  "jobs": {
@@ -1963,17 +1967,18 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/7758cdc5-b5c9-4a5c-8c80-11678f7cba9d"
   },
   "777342d9-9256-4227-8aaa-8bd8e4b6a08b": {
-   "closed_at": "2026-12-28T12:28:33+00:00",
+   "closed_at": null,
    "department": "Engineering & Product",
    "evergreen": false,
    "first_seen": "2026-12-15T23:50:08+00:00",
    "fp": "full stack engineer poland @ poland",
    "location": "Poland",
-   "posted_at": "2026-12-15T17:17:39+00:00",
+   "posted_at": "2026-12-28T21:28:35+00:00",
    "posted_history": [
-    "2026-12-15T17:17:39+00:00"
+    "2026-12-15T17:17:39+00:00",
+    "2026-12-28T21:28:35+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Full-Stack Engineer (Backend Leaning) - Poland",
    "url": "https://jobs.ashbyhq.com/ElevenLabs/777342d9-9256-4227-8aaa-8bd8e4b6a08b"
   },
@@ -3829,17 +3834,18 @@
    "url": "https://jobs.ashbyhq.com/elevenlabs/ede30aef-bc40-48b3-ae75-59cdc5d075b9"
   },
   "ee02db36-19e1-4a0c-9b74-4cc8cda524df": {
-   "closed_at": "2026-12-28T12:28:33+00:00",
+   "closed_at": null,
    "department": "Engineering & Product",
    "evergreen": false,
    "first_seen": "2026-12-15T23:50:08+00:00",
    "fp": "full stack engineer poland @ poland",
    "location": "Poland",
-   "posted_at": "2026-12-15T17:17:28+00:00",
+   "posted_at": "2026-12-28T21:28:10+00:00",
    "posted_history": [
-    "2026-12-15T17:17:28+00:00"
+    "2026-12-15T17:17:28+00:00",
+    "2026-12-28T21:28:10+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Full-Stack Engineer (Front-End Leaning) - Poland",
    "url": "https://jobs.ashbyhq.com/ElevenLabs/ee02db36-19e1-4a0c-9b74-4cc8cda524df"
   },

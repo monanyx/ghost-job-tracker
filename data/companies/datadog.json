@@ -279,6 +279,10 @@
   {
    "date": "2026-12-28",
    "open": 374
+  },
+  {
+   "date": "2026-12-29",
+   "open": 375
   }
  ],
  "jobs": {
@@ -5968,7 +5972,7 @@
    "url": "https://careers.datadoghq.com/detail/8223819/?gh_jid=8223819"
   },
   "8223855": {
-   "closed_at": null,
+   "closed_at": "2026-12-29T11:40:54+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6283,7 +6287,7 @@
    "url": "https://careers.datadoghq.com/detail/8238444/?gh_jid=8238444"
   },
   "8238455": {
-   "closed_at": null,
+   "closed_at": "2026-12-29T11:40:54+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -10617,6 +10621,36 @@
    "title": "Senior Partner Manager - Channels (Security)",
    "url": "https://careers.datadoghq.com/detail/8505709/?gh_jid=8505709"
   },
+  "8507283": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-29T11:40:54+00:00",
+   "fp": "senior partner marketing manager @ new york, new york, usa",
+   "location": "New York, New York, USA",
+   "posted_at": "2026-12-28T14:27:53+00:00",
+   "posted_history": [
+    "2026-12-28T14:27:53+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Partner Marketing Manager",
+   "url": "https://careers.datadoghq.com/detail/8507283/?gh_jid=8507283"
+  },
+  "8508391": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-29T11:40:54+00:00",
+   "fp": "global campaign manager field enablement registration growth dash summits @ new york, new york, usa",
+   "location": "New York, New York, USA",
+   "posted_at": "2026-12-28T16:12:39+00:00",
+   "posted_history": [
+    "2026-12-28T16:12:39+00:00"
+   ],
+   "reopened": 0,
+   "title": "Global Campaign Manager, Field Enablement & Registration Growth - DASH & Summits",
+   "url": "https://careers.datadoghq.com/detail/8508391/?gh_jid=8508391"
+  },
   "8508709": {
    "closed_at": null,
    "department": "",
@@ -10631,6 +10665,21 @@
    "reopened": 0,
    "title": "Senior Enterprise IT Support",
    "url": "https://careers.datadoghq.com/detail/8508709/?gh_jid=8508709"
+  },
+  "8512461": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-29T11:40:54+00:00",
+   "fp": "manager commercial sales @ singapore, singapore",
+   "location": "Singapore, Singapore",
+   "posted_at": "2026-12-29T04:33:35+00:00",
+   "posted_history": [
+    "2026-12-29T04:33:35+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manager, Commercial Sales",
+   "url": "https://careers.datadoghq.com/detail/8512461/?gh_jid=8512461"
   }
  }
 }

@@ -279,6 +279,10 @@
   {
    "date": "2026-12-28",
    "open": 395
+  },
+  {
+   "date": "2026-12-29",
+   "open": 395
   }
  ],
  "jobs": {
@@ -1753,7 +1757,7 @@
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7456678"
   },
   "7467955": {
-   "closed_at": null,
+   "closed_at": "2026-12-29T11:40:54+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-21T08:53:29+00:00",
@@ -6212,14 +6216,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "software engineer visualization tools doordash labs @ san francisco, ca; seattle, wa; new york, ny",
-   "location": "San Francisco, CA; Seattle, WA; New York, NY",
+   "fp": "software engineer visualization tools @ san francisco, ca",
+   "location": "San Francisco, CA",
    "posted_at": "2026-09-18T08:25:58+00:00",
    "posted_history": [
     "2026-09-18T08:25:58+00:00"
    ],
    "reopened": 0,
-   "title": "Software Engineer, Visualization Tools | DoorDash Labs",
+   "title": "Software Engineer, Visualization Tools",
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8212984"
   },
   "8213968": {
@@ -7348,7 +7352,7 @@
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8262870"
   },
   "8263362": {
-   "closed_at": null,
+   "closed_at": "2026-12-29T11:40:54+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -11622,6 +11626,21 @@
    "title": "Senior Implementation Associate",
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8499229"
   },
+  "8499796": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-29T11:40:54+00:00",
+   "fp": "strategic merchant lead @ austin, tx",
+   "location": "Austin, TX",
+   "posted_at": "2026-12-28T16:51:44+00:00",
+   "posted_history": [
+    "2026-12-28T16:51:44+00:00"
+   ],
+   "reopened": 0,
+   "title": "Strategic Merchant Lead",
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8499796"
+  },
   "8500183": {
    "closed_at": null,
    "department": "",
@@ -12092,14 +12111,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-23T10:55:15+00:00",
-   "fp": "strategic merchant lead @ las vegas, nv",
+   "fp": "strategic merchant lead west @ las vegas, nv",
    "location": "Las Vegas, NV",
    "posted_at": "2026-12-22T20:46:08+00:00",
    "posted_history": [
     "2026-12-22T20:46:08+00:00"
    ],
    "reopened": 0,
-   "title": "Strategic Merchant Lead",
+   "title": "Strategic Merchant Lead - West (2027)",
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8509974"
   },
   "8510190": {
@@ -12182,8 +12201,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-24T10:55:55+00:00",
-   "fp": "assistant site manager wyoming mi @ wyoming, mi",
-   "location": "Wyoming, MI",
+   "fp": "assistant site manager wyoming mi @ tampa, fl",
+   "location": "Tampa, FL",
    "posted_at": "2026-12-23T18:45:59+00:00",
    "posted_history": [
     "2026-12-23T18:45:59+00:00"
@@ -12221,6 +12240,21 @@
    "reopened": 0,
    "title": "Manager, Strategic Sourcing - Marketing, Creative & Production",
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8512872"
+  },
+  "8517869": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-29T11:40:54+00:00",
+   "fp": "shift lead philadelphia @ philadelphia, pa",
+   "location": "Philadelphia, PA",
+   "posted_at": "2026-12-28T19:50:00+00:00",
+   "posted_history": [
+    "2026-12-28T19:50:00+00:00"
+   ],
+   "reopened": 0,
+   "title": "Shift Lead - Philadelphia",
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8517869"
   }
  }
 }

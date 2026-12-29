@@ -279,6 +279,10 @@
   {
    "date": "2026-12-28",
    "open": 153
+  },
+  {
+   "date": "2026-12-29",
+   "open": 153
   }
  ],
  "jobs": {
@@ -802,9 +806,10 @@
    "first_seen": "2026-11-30T14:28:40+00:00",
    "fp": "member of technical staff @ san francisco",
    "location": "San Francisco",
-   "posted_at": "2026-11-30T05:51:49+00:00",
+   "posted_at": "2026-12-28T18:37:06+00:00",
    "posted_history": [
-    "2026-11-30T05:51:49+00:00"
+    "2026-11-30T05:51:49+00:00",
+    "2026-12-28T18:37:06+00:00"
    ],
    "reopened": 0,
    "title": "Member of Technical Staff (Secure Intelligence Institute)",
@@ -1006,6 +1011,21 @@
    "reopened": 0,
    "title": "Member of Technical Staff (Secure Intelligence Institute)",
    "url": "https://jobs.ashbyhq.com/Perplexity/32a36cae-ad73-4198-9354-a72b141ff055"
+  },
+  "33da1084-9d78-4dd0-bb64-6c9aae3d1836": {
+   "closed_at": null,
+   "department": "AI Research & Systems",
+   "evergreen": false,
+   "first_seen": "2026-12-29T11:40:54+00:00",
+   "fp": "engineering manager @ san francisco",
+   "location": "San Francisco",
+   "posted_at": "2026-12-29T07:31:42+00:00",
+   "posted_history": [
+    "2026-12-29T07:31:42+00:00"
+   ],
+   "reopened": 0,
+   "title": "Engineering Manager (Agent Engine)",
+   "url": "https://jobs.ashbyhq.com/Perplexity/33da1084-9d78-4dd0-bb64-6c9aae3d1836"
   },
   "35eb74aa-63e6-485a-a1da-061d4004ab50": {
    "closed_at": null,
@@ -1944,6 +1964,21 @@
    "title": "Member of Technical Staff (AI Policy and Strategic Initiatives)",
    "url": "https://jobs.ashbyhq.com/Perplexity/7e4a95c3-6322-4300-9455-96c511ab2621"
   },
+  "7e730968-12e8-44b6-a8d6-2b9dbfeff725": {
+   "closed_at": null,
+   "department": "AI Research & Systems",
+   "evergreen": false,
+   "first_seen": "2026-12-29T11:40:54+00:00",
+   "fp": "member of technical staff @ san francisco",
+   "location": "San Francisco",
+   "posted_at": "2026-12-28T18:36:20+00:00",
+   "posted_history": [
+    "2026-12-28T18:36:20+00:00"
+   ],
+   "reopened": 0,
+   "title": "Member of Technical Staff (Software Engineer, AI Policy and Strategic Initiatives)",
+   "url": "https://jobs.ashbyhq.com/Perplexity/7e730968-12e8-44b6-a8d6-2b9dbfeff725"
+  },
   "7f3dc848-6e0b-4ad1-85bc-d24a30179b74": {
    "closed_at": null,
    "department": "Search",
@@ -2189,6 +2224,21 @@
    "title": "Internship - Search Machine Learning Engineer",
    "url": "https://jobs.ashbyhq.com/Perplexity/9246cf02-26fd-4ae8-90c5-639c6e85e9e2"
   },
+  "941866a9-b1aa-4b2d-ba21-91b8e07c68d4": {
+   "closed_at": null,
+   "department": "AI Research & Systems",
+   "evergreen": false,
+   "first_seen": "2026-12-29T11:40:54+00:00",
+   "fp": "member of technical staff @ san francisco",
+   "location": "San Francisco",
+   "posted_at": "2026-12-29T07:32:09+00:00",
+   "posted_history": [
+    "2026-12-29T07:32:09+00:00"
+   ],
+   "reopened": 0,
+   "title": "Member of Technical Staff (AI Software Engineer, Agent Engine)",
+   "url": "https://jobs.ashbyhq.com/Perplexity/941866a9-b1aa-4b2d-ba21-91b8e07c68d4"
+  },
   "94ccf41e-d3e1-41aa-9569-c3bcbffc4184": {
    "closed_at": null,
    "department": "Search",
@@ -2387,7 +2437,7 @@
    "url": "https://jobs.ashbyhq.com/Perplexity/9e738c21-f2ab-49d7-b545-b519bb2cf8ae"
   },
   "9f00b1f1-f32c-40ec-a513-bed3a3c6da8d": {
-   "closed_at": null,
+   "closed_at": "2026-12-29T11:40:54+00:00",
    "department": "AI Research & Systems",
    "evergreen": false,
    "first_seen": "2026-11-30T14:28:40+00:00",
@@ -2434,7 +2484,7 @@
    "url": "https://jobs.ashbyhq.com/Perplexity/9ffca709-f4e1-40e7-81bf-270ff73c7a50"
   },
   "a095d600-f2a8-456b-bfc5-a6767be0a90b": {
-   "closed_at": null,
+   "closed_at": "2026-12-29T11:40:54+00:00",
    "department": "AI Research & Systems",
    "evergreen": false,
    "first_seen": "2026-11-30T14:28:40+00:00",
@@ -3101,7 +3151,7 @@
    "url": "https://jobs.ashbyhq.com/Perplexity/daafcaba-cc39-487a-b941-d7a407753788"
   },
   "db7270c8-3eeb-45aa-b759-b65b9638c4a0": {
-   "closed_at": null,
+   "closed_at": "2026-12-29T11:40:54+00:00",
    "department": "AI Research & Systems",
    "evergreen": false,
    "first_seen": "2026-11-30T14:28:40+00:00",

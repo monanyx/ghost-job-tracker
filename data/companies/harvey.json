@@ -279,6 +279,10 @@
   {
    "date": "2026-12-28",
    "open": 328
+  },
+  {
+   "date": "2026-12-29",
+   "open": 324
   }
  ],
  "jobs": {
@@ -1847,7 +1851,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/29d8945b-dbc8-48d1-b7fe-5a9f0b7517ed"
   },
   "2a05532b-4746-45ee-965a-ba423efb62fb": {
-   "closed_at": null,
+   "closed_at": "2026-12-29T11:40:54+00:00",
    "department": "Go to Market",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -4648,7 +4652,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/7103fd26-a5c9-4619-9ecf-e1fca89c0d6b"
   },
   "710bcb7e-c80d-4f38-99e9-5e9704a54aaf": {
-   "closed_at": null,
+   "closed_at": "2026-12-29T11:40:54+00:00",
    "department": "Go to Market",
    "evergreen": false,
    "first_seen": "2026-10-30T10:28:19+00:00",
@@ -6448,7 +6452,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/9fe1324c-8eeb-4138-ab85-f4d75968e48a"
   },
   "a009e4a8-518e-4d92-a0f4-92f2e2dcee7a": {
-   "closed_at": null,
+   "closed_at": "2026-12-29T11:40:54+00:00",
    "department": "Go to Market",
    "evergreen": false,
    "first_seen": "2026-10-22T08:55:54+00:00",
@@ -7217,7 +7221,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/b4f45d7f-6a88-40d5-83a6-e4db27f3e402"
   },
   "b63348d7-af4f-4030-83d7-663b495bfacc": {
-   "closed_at": null,
+   "closed_at": "2026-12-29T11:40:54+00:00",
    "department": "Recruiting",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
@@ -8830,7 +8834,7 @@
    "url": "https://jobs.ashbyhq.com/harvey/e04146f6-f79a-4023-9523-fe691038b330"
   },
   "e0d05322-1dd6-4271-bd15-825108273807": {
-   "closed_at": null,
+   "closed_at": "2026-12-29T11:40:54+00:00",
    "department": "Recruiting",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -9917,17 +9921,18 @@
    "url": "https://jobs.ashbyhq.com/harvey/fc038666-be6f-4365-be8d-fb46e520473d"
   },
   "fcfdeffe-5890-49b0-a98f-8689a930c151": {
-   "closed_at": "2026-12-22T10:48:15+00:00",
+   "closed_at": null,
    "department": "Go to Market",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
    "fp": "smb account executive @ new york",
    "location": "New York",
-   "posted_at": "2026-07-22T19:43:30+00:00",
+   "posted_at": "2026-12-28T22:15:48+00:00",
    "posted_history": [
-    "2026-07-22T19:43:30+00:00"
+    "2026-07-22T19:43:30+00:00",
+    "2026-12-28T22:15:48+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "SMB Account Executive",
    "url": "https://jobs.ashbyhq.com/harvey/fcfdeffe-5890-49b0-a98f-8689a930c151"
   },

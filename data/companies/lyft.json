@@ -279,6 +279,10 @@
   {
    "date": "2026-12-28",
    "open": 152
+  },
+  {
+   "date": "2026-12-29",
+   "open": 149
   }
  ],
  "jobs": {
@@ -1708,7 +1712,7 @@
    "url": "https://app.careerpuck.com/job-board/lyft/job/8783345002?gh_jid=8783345002"
   },
   "8790623002": {
-   "closed_at": null,
+   "closed_at": "2026-12-29T11:40:54+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3088,7 +3092,7 @@
    "url": "https://app.careerpuck.com/job-board/lyft/job/8900188002?gh_jid=8900188002"
   },
   "8900191002": {
-   "closed_at": null,
+   "closed_at": "2026-12-29T11:40:54+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-21T08:53:29+00:00",
@@ -3118,7 +3122,7 @@
    "url": "https://app.careerpuck.com/job-board/lyft/job/8900209002?gh_jid=8900209002"
   },
   "8900349002": {
-   "closed_at": null,
+   "closed_at": "2026-12-29T11:40:54+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-21T08:53:29+00:00",
@@ -5292,6 +5296,21 @@
    "title": "Account Manager, Hospitality Sales",
    "url": "https://app.careerpuck.com/job-board/lyft/job/8995065002?gh_jid=8995065002"
   },
+  "8995092002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-29T11:40:54+00:00",
+   "fp": "it support specialist @ london, united kingdom",
+   "location": "London, United Kingdom",
+   "posted_at": "2026-12-22T13:51:29+00:00",
+   "posted_history": [
+    "2026-12-22T13:51:29+00:00"
+   ],
+   "reopened": 0,
+   "title": "(Senior) IT Support Specialist",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8995092002?gh_jid=8995092002"
+  },
   "8995168002": {
    "closed_at": "2026-12-23T10:55:15+00:00",
    "department": "",
@@ -5503,7 +5522,7 @@
    "url": "https://app.careerpuck.com/job-board/lyft/job/8996624002?gh_jid=8996624002"
   },
   "8996924002": {
-   "closed_at": null,
+   "closed_at": "2026-12-29T11:40:54+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-23T10:55:15+00:00",
@@ -5518,7 +5537,7 @@
    "url": "https://app.careerpuck.com/job-board/lyft/job/8996924002?gh_jid=8996924002"
   },
   "8996937002": {
-   "closed_at": null,
+   "closed_at": "2026-12-29T11:40:54+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-23T10:55:15+00:00",
@@ -5531,6 +5550,21 @@
    "reopened": 0,
    "title": "Backend Engineer (m/f/d)",
    "url": "https://app.careerpuck.com/job-board/lyft/job/8996937002?gh_jid=8996937002"
+  },
+  "9001162002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-29T11:40:54+00:00",
+   "fp": "director chief of staff chief people officer @ san francisco, ca",
+   "location": "San Francisco, CA",
+   "posted_at": "2026-12-28T23:47:07+00:00",
+   "posted_history": [
+    "2026-12-28T23:47:07+00:00"
+   ],
+   "reopened": 0,
+   "title": "Director, Chief of Staff, Chief People Officer",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/9001162002?gh_jid=9001162002"
   }
  }
 }

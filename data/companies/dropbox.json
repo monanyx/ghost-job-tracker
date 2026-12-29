@@ -279,6 +279,10 @@
   {
    "date": "2026-12-28",
    "open": 82
+  },
+  {
+   "date": "2026-12-29",
+   "open": 84
   }
  ],
  "jobs": {
@@ -2233,18 +2237,18 @@
    "url": "https://jobs.dropbox.com/listing/8433775?gh_jid=8433775"
   },
   "8433783": {
-   "closed_at": "2026-12-18T10:03:11+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-08T14:54:53+00:00",
-   "fp": "account executive @ remote - us: select locations",
+   "fp": "account executive acquisition @ remote - us: select locations",
    "location": "Remote - US: Select locations",
    "posted_at": "2026-12-07T16:44:54+00:00",
    "posted_history": [
     "2026-12-07T16:44:54+00:00"
    ],
-   "reopened": 0,
-   "title": "Account Executive",
+   "reopened": 1,
+   "title": "Account Executive, Acquisition",
    "url": "https://jobs.dropbox.com/listing/8433783?gh_jid=8433783"
   },
   "8443107": {
@@ -2486,6 +2490,21 @@
    "reopened": 0,
    "title": "Global Sales Productivity Lead",
    "url": "https://jobs.dropbox.com/listing/8494968?gh_jid=8494968"
+  },
+  "8509807": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-29T11:40:54+00:00",
+   "fp": "global marketing campaigns intern @ remote - us: all locations",
+   "location": "Remote - US: All locations",
+   "posted_at": "2026-12-28T18:40:56+00:00",
+   "posted_history": [
+    "2026-12-28T18:40:56+00:00"
+   ],
+   "reopened": 0,
+   "title": "Global Marketing Campaigns Intern (Summer 2027)",
+   "url": "https://jobs.dropbox.com/listing/8509807?gh_jid=8509807"
   }
  }
 }

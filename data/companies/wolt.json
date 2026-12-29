@@ -279,6 +279,10 @@
   {
    "date": "2026-12-28",
    "open": 188
+  },
+  {
+   "date": "2026-12-29",
+   "open": 192
   }
  ],
  "jobs": {
@@ -1134,7 +1138,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/6999015"
   },
   "7192386": {
-   "closed_at": "2026-12-17T10:34:05+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-16T14:52:30+00:00",
@@ -1144,7 +1148,7 @@
    "posted_history": [
     "2025-08-26T09:15:03+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Grocery Associate",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/7192386"
   },
@@ -1284,7 +1288,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/7483616"
   },
   "7526832": {
-   "closed_at": "2026-11-09T12:08:42+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-04T11:35:04+00:00",
@@ -1294,7 +1298,7 @@
    "posted_history": [
     "2026-01-12T08:53:22+00:00"
    ],
-   "reopened": 1,
+   "reopened": 2,
    "title": "English and Romanian Speaking Support Associate - Remote work",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/7526832"
   },
@@ -5754,7 +5758,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8417584"
   },
   "8417660": {
-   "closed_at": null,
+   "closed_at": "2026-12-29T11:40:54+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-26T13:10:16+00:00",
@@ -6653,6 +6657,21 @@
    "title": "HR Specialist",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8468167"
   },
+  "8468566": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-29T11:40:54+00:00",
+   "fp": "process information senior specialist @ helsinki, finland",
+   "location": "Helsinki, Finland",
+   "posted_at": "2026-12-23T11:28:29+00:00",
+   "posted_history": [
+    "2026-12-23T11:28:29+00:00"
+   ],
+   "reopened": 0,
+   "title": "Process & Information Senior Specialist",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/8468566"
+  },
   "8468577": {
    "closed_at": null,
    "department": "",
@@ -7074,7 +7093,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8507308"
   },
   "8508733": {
-   "closed_at": "2026-12-28T12:28:33+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-23T10:55:15+00:00",
@@ -7084,7 +7103,7 @@
    "posted_history": [
     "2026-12-22T12:40:50+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Country Lead, Non Grocery",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8508733"
   },
@@ -7177,6 +7196,21 @@
    "reopened": 0,
    "title": "Enterprise Ad Sales Manager – Wolt Ads",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8511436"
+  },
+  "8517804": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-29T11:40:54+00:00",
+   "fp": "ad sales manager cpg partnerships @ baku, azerbaijan",
+   "location": "Baku, Azerbaijan",
+   "posted_at": "2026-12-28T19:40:48+00:00",
+   "posted_history": [
+    "2026-12-28T19:40:48+00:00"
+   ],
+   "reopened": 0,
+   "title": "Ad Sales Manager - CPG Partnerships",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/8517804"
   }
  }
 }

@@ -279,6 +279,10 @@
   {
    "date": "2026-12-28",
    "open": 302
+  },
+  {
+   "date": "2026-12-29",
+   "open": 296
   }
  ],
  "jobs": {
@@ -1003,7 +1007,7 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=7466529"
   },
   "7477172": {
-   "closed_at": null,
+   "closed_at": "2026-12-29T11:40:54+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1273,7 +1277,7 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=7593534"
   },
   "7595124": {
-   "closed_at": null,
+   "closed_at": "2026-12-29T11:40:54+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2908,7 +2912,7 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8056369"
   },
   "8056720": {
-   "closed_at": null,
+   "closed_at": "2026-12-29T11:40:54+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3403,7 +3407,7 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8113233"
   },
   "8116188": {
-   "closed_at": null,
+   "closed_at": "2026-12-29T11:40:54+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5038,7 +5042,7 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8231377"
   },
   "8231680": {
-   "closed_at": null,
+   "closed_at": "2026-12-29T11:40:54+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-11T11:27:30+00:00",
@@ -5428,7 +5432,7 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8244713"
   },
   "8244827": {
-   "closed_at": null,
+   "closed_at": "2026-12-29T11:40:54+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -6133,7 +6137,7 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8281664"
   },
   "8281686": {
-   "closed_at": null,
+   "closed_at": "2026-12-29T11:40:54+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-28T10:01:46+00:00",
@@ -6628,7 +6632,7 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8327902"
   },
   "8327904": {
-   "closed_at": null,
+   "closed_at": "2026-12-29T11:40:54+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-04T11:35:04+00:00",
@@ -7003,7 +7007,7 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8350687"
   },
   "8350832": {
-   "closed_at": null,
+   "closed_at": "2026-12-29T11:40:54+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-07T10:41:11+00:00",
@@ -8411,6 +8415,51 @@
    "reopened": 0,
    "title": "2027 Summer Intern,  MS/PhD, Machine Learning Intern",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8508232"
+  },
+  "8517664": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-29T11:40:54+00:00",
+   "fp": "lead noise vibration and harshness engineer @ mountain view, california, usa",
+   "location": "Mountain View, California, USA",
+   "posted_at": "2026-12-28T17:55:44+00:00",
+   "posted_history": [
+    "2026-12-28T17:55:44+00:00"
+   ],
+   "reopened": 0,
+   "title": "Lead Noise, Vibration, and Harshness (NVH) Engineer",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8517664"
+  },
+  "8517668": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-29T11:40:54+00:00",
+   "fp": "staff ml accelerator architect @ mountain view, ca, usa; new york, new york, usa",
+   "location": "Mountain View, CA, USA; New York, New York, USA",
+   "posted_at": "2026-12-28T17:56:24+00:00",
+   "posted_history": [
+    "2026-12-28T17:56:24+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff ML Accelerator Architect",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8517668"
+  },
+  "8518007": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-29T11:40:54+00:00",
+   "fp": "staff systems engineer vehicle security @ mountain view, ca, usa",
+   "location": "Mountain View, CA, USA",
+   "posted_at": "2026-12-28T21:30:32+00:00",
+   "posted_history": [
+    "2026-12-28T21:30:32+00:00"
+   ],
+   "reopened": 0,
+   "title": "Staff Systems Engineer, Vehicle Security",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8518007"
   }
  }
 }
