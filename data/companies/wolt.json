@@ -283,11 +283,15 @@
   {
    "date": "2026-12-29",
    "open": 192
+  },
+  {
+   "date": "2026-12-30",
+   "open": 192
   }
  ],
  "jobs": {
   "6693301": {
-   "closed_at": "2026-12-08T14:54:53+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-09T12:08:42+00:00",
@@ -297,7 +301,7 @@
    "posted_history": [
     "2025-03-10T09:11:39+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Support Associate",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/6693301"
   },
@@ -675,7 +679,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/6694005"
   },
   "6694009": {
-   "closed_at": "2026-12-10T18:56:55+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-21T08:53:29+00:00",
@@ -685,7 +689,7 @@
    "posted_history": [
     "2025-03-13T13:21:01+00:00"
    ],
-   "reopened": 3,
+   "reopened": 4,
    "title": "Grocery Associate (m/w/d)",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/6694009"
   },
@@ -1288,7 +1292,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/7483616"
   },
   "7526832": {
-   "closed_at": null,
+   "closed_at": "2026-12-30T11:16:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-04T11:35:04+00:00",
@@ -1303,7 +1307,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/7526832"
   },
   "7538295": {
-   "closed_at": "2026-12-08T14:54:53+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1313,7 +1317,7 @@
    "posted_history": [
     "2026-01-14T15:09:39+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Support Associate",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/7538295"
   },
@@ -5218,7 +5222,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8392867"
   },
   "8395399": {
-   "closed_at": null,
+   "closed_at": "2026-12-30T11:16:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-18T12:16:07+00:00",
@@ -7093,7 +7097,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8507308"
   },
   "8508733": {
-   "closed_at": null,
+   "closed_at": "2026-12-30T11:16:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-23T10:55:15+00:00",

@@ -283,6 +283,10 @@
   {
    "date": "2026-12-29",
    "open": 395
+  },
+  {
+   "date": "2026-12-30",
+   "open": 395
   }
  ],
  "jobs": {
@@ -1277,7 +1281,7 @@
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/6956796"
   },
   "6973900": {
-   "closed_at": null,
+   "closed_at": "2026-12-30T11:16:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -5222,7 +5226,7 @@
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8167999"
   },
   "8168866": {
-   "closed_at": "2026-12-24T10:55:55+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-26T13:10:16+00:00",
@@ -5232,7 +5236,7 @@
    "posted_history": [
     "2026-09-01T12:37:29+00:00"
    ],
-   "reopened": 2,
+   "reopened": 3,
    "title": "Senior Security Data Engineer",
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8168866"
   },
@@ -6467,7 +6471,7 @@
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8227663"
   },
   "8230773": {
-   "closed_at": null,
+   "closed_at": "2026-12-30T11:16:15+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -12255,6 +12259,21 @@
    "reopened": 0,
    "title": "Shift Lead - Philadelphia",
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8517869"
+  },
+  "8518419": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-30T11:16:15+00:00",
+   "fp": "assistant site manager minneapolis mn @ minneapolis, mn",
+   "location": "Minneapolis, MN",
+   "posted_at": "2026-12-29T13:03:35+00:00",
+   "posted_history": [
+    "2026-12-29T13:03:35+00:00"
+   ],
+   "reopened": 0,
+   "title": "Assistant Site Manager, Minneapolis, MN",
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8518419"
   }
  }
 }
