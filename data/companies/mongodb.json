@@ -287,6 +287,10 @@
   {
    "date": "2026-12-30",
    "open": 430
+  },
+  {
+   "date": "2026-12-31",
+   "open": 430
   }
  ],
  "jobs": {
@@ -9606,7 +9610,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8401388"
   },
   "8401393": {
-   "closed_at": null,
+   "closed_at": "2026-12-31T11:36:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-23T13:40:09+00:00",
@@ -11331,7 +11335,7 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8462996"
   },
   "8462999": {
-   "closed_at": null,
+   "closed_at": "2026-12-31T11:36:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-08T14:54:53+00:00",
@@ -12140,6 +12144,21 @@
    "title": "Manager, Workplace",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8500341"
   },
+  "8500477": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-31T11:36:02+00:00",
+   "fp": "principal technologist @ dublin, ireland; london",
+   "location": "Dublin, Ireland; London",
+   "posted_at": "2026-12-30T17:46:02+00:00",
+   "posted_history": [
+    "2026-12-30T17:46:02+00:00"
+   ],
+   "reopened": 0,
+   "title": "Principal Technologist",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8500477"
+  },
   "8500534": {
    "closed_at": null,
    "department": "",
@@ -12244,6 +12263,21 @@
    "reopened": 0,
    "title": "Associate Technical Services Engineer, Cloud",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8511249"
+  },
+  "8511886": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-31T11:36:02+00:00",
+   "fp": "senior enterprise account executive ventures @ san francisco",
+   "location": "San Francisco",
+   "posted_at": "2026-12-30T16:37:43+00:00",
+   "posted_history": [
+    "2026-12-30T16:37:43+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Enterprise Account Executive, Ventures",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8511886"
   }
  }
 }

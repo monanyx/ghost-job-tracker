@@ -287,6 +287,10 @@
   {
    "date": "2026-12-30",
    "open": 297
+  },
+  {
+   "date": "2026-12-31",
+   "open": 295
   }
  ],
  "jobs": {
@@ -5691,7 +5695,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8240105&gh_jid=8240105"
   },
   "8243234": {
-   "closed_at": null,
+   "closed_at": "2026-12-31T11:36:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -9471,7 +9475,7 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8400556&gh_jid=8400556"
   },
   "8400853": {
-   "closed_at": null,
+   "closed_at": "2026-12-31T11:36:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-20T12:11:54+00:00",

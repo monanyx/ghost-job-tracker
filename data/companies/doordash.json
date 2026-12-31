@@ -287,6 +287,10 @@
   {
    "date": "2026-12-30",
    "open": 395
+  },
+  {
+   "date": "2026-12-31",
+   "open": 393
   }
  ],
  "jobs": {
@@ -1806,7 +1810,7 @@
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7473132"
   },
   "7481871": {
-   "closed_at": null,
+   "closed_at": "2026-12-31T11:36:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-30T10:28:19+00:00",
@@ -3501,7 +3505,7 @@
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8065591"
   },
   "8068432": {
-   "closed_at": null,
+   "closed_at": "2026-12-31T11:36:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-14T10:56:25+00:00",
@@ -5226,7 +5230,7 @@
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8167999"
   },
   "8168866": {
-   "closed_at": null,
+   "closed_at": "2026-12-31T11:36:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-26T13:10:16+00:00",
@@ -11480,6 +11484,21 @@
    "title": "Franchise Account Executive, Ad Sales",
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8497896"
   },
+  "8497972": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-31T11:36:02+00:00",
+   "fp": "growth merchant lead @ bismarck, nd; pierre, sd; oklahoma city, ok",
+   "location": "Bismarck, ND; Pierre, SD; Oklahoma City, OK",
+   "posted_at": "2026-12-17T13:19:06+00:00",
+   "posted_history": [
+    "2026-12-17T13:19:06+00:00"
+   ],
+   "reopened": 0,
+   "title": "Growth Merchant Lead",
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8497972"
+  },
   "8498038": {
    "closed_at": null,
    "department": "",
@@ -12216,7 +12235,7 @@
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8511923"
   },
   "8512050": {
-   "closed_at": null,
+   "closed_at": "2026-12-31T11:36:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-24T10:55:55+00:00",
@@ -12274,6 +12293,21 @@
    "reopened": 0,
    "title": "Assistant Site Manager, Minneapolis, MN",
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8518419"
+  },
+  "8522115": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-31T11:36:02+00:00",
+   "fp": "senior manager analytics dashos @ new york city, ny; san francisco, ca; seattle, wa; sunnyvale, ca",
+   "location": "New York City, NY; San Francisco, CA; Seattle, WA; Sunnyvale, CA",
+   "posted_at": "2026-12-30T12:14:56+00:00",
+   "posted_history": [
+    "2026-12-30T12:14:56+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Manager, Analytics, DashOS",
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8522115"
   }
  }
 }

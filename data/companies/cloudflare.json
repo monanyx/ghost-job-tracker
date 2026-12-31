@@ -287,6 +287,10 @@
   {
    "date": "2026-12-30",
    "open": 534
+  },
+  {
+   "date": "2026-12-31",
+   "open": 533
   }
  ],
  "jobs": {
@@ -1521,7 +1525,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/7864156?gh_jid=7864156"
   },
   "7866619": {
-   "closed_at": null,
+   "closed_at": "2026-12-31T11:36:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -9621,7 +9625,7 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8381749?gh_jid=8381749"
   },
   "8382884": {
-   "closed_at": null,
+   "closed_at": "2026-12-31T11:36:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-18T12:16:07+00:00",
@@ -13054,6 +13058,21 @@
    "reopened": 0,
    "title": "Customer Engineer, Majors",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8497989?gh_jid=8497989"
+  },
+  "8498766": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-31T11:36:02+00:00",
+   "fp": "senior startups account executive @ hybrid",
+   "location": "Hybrid",
+   "posted_at": "2026-12-30T13:52:22+00:00",
+   "posted_history": [
+    "2026-12-30T13:52:22+00:00"
+   ],
+   "reopened": 0,
+   "title": "Senior Startups Account Executive",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8498766?gh_jid=8498766"
   },
   "8498826": {
    "closed_at": null,

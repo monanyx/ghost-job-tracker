@@ -287,6 +287,10 @@
   {
    "date": "2026-12-30",
    "open": 192
+  },
+  {
+   "date": "2026-12-31",
+   "open": 192
   }
  ],
  "jobs": {
@@ -1742,7 +1746,7 @@
    "url": "https://job-boards.greenhouse.io/wolt/jobs/7943989"
   },
   "7946433": {
-   "closed_at": null,
+   "closed_at": "2026-12-31T11:36:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -7035,6 +7039,21 @@
    "reopened": 0,
    "title": "Store Manager (WM)",
    "url": "https://job-boards.greenhouse.io/wolt/jobs/8500783"
+  },
+  "8506681": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-31T11:36:02+00:00",
+   "fp": "inside sales manager @ berlin, germany; cologne, germany; düsseldorf, germany; frankfurt, germany; hamburg, germany; munich, germany; stuttgart, germany",
+   "location": "Berlin, Germany; Cologne, Germany; Düsseldorf, Germany; Frankfurt, Germany; Hamburg, Germany; Munich, Germany; Stuttgart, Germany",
+   "posted_at": "2026-12-30T16:04:06+00:00",
+   "posted_history": [
+    "2026-12-30T16:04:06+00:00"
+   ],
+   "reopened": 0,
+   "title": "Inside Sales Manager",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/8506681"
   },
   "8506693": {
    "closed_at": null,

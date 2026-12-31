@@ -287,6 +287,10 @@
   {
    "date": "2026-12-30",
    "open": 685
+  },
+  {
+   "date": "2026-12-31",
+   "open": 684
   }
  ],
  "jobs": {
@@ -5766,7 +5770,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8502991002"
   },
   "8503068002": {
-   "closed_at": null,
+   "closed_at": "2026-12-31T11:36:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -15351,7 +15355,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8885043002"
   },
   "8885045002": {
-   "closed_at": null,
+   "closed_at": "2026-12-31T11:36:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -19525,14 +19529,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-24T10:55:55+00:00",
-   "fp": "ai fde master s phd new grad @ new york city, new york; san francisco, california",
+   "fp": "ai fde new grad @ new york city, new york; san francisco, california",
    "location": "New York City, New York; San Francisco, California",
    "posted_at": "2026-12-23T18:42:43+00:00",
    "posted_history": [
     "2026-12-23T18:42:43+00:00"
    ],
    "reopened": 0,
-   "title": "AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027)",
+   "title": "AI FDE (Forward Deployed Engineer) - New Grad (2027)",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002"
   },
   "8975994002": {
@@ -20299,6 +20303,21 @@
    "reopened": 0,
    "title": "Specialist Solutions Architect (Data Warehousing)",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8999628002"
+  },
+  "9004186002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-31T11:36:02+00:00",
+   "fp": "manager fde @ remote - india",
+   "location": "Remote - India",
+   "posted_at": "2026-12-31T02:54:37+00:00",
+   "posted_history": [
+    "2026-12-31T02:54:37+00:00"
+   ],
+   "reopened": 0,
+   "title": "Manager - FDE (Forward Deployed Engineering)",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=9004186002"
   }
  }
 }

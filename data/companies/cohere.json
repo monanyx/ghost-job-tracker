@@ -287,6 +287,10 @@
   {
    "date": "2026-12-30",
    "open": 140
+  },
+  {
+   "date": "2026-12-31",
+   "open": 139
   }
  ],
  "jobs": {
@@ -2815,7 +2819,7 @@
    "url": "https://jobs.ashbyhq.com/cohere/bd998a07-8e85-47c3-a8b5-b889f4a31b86"
   },
   "bdcdc6d1-2379-40fe-bfb6-d61768043b37": {
-   "closed_at": null,
+   "closed_at": "2026-12-31T11:36:02+00:00",
    "department": "Revenue",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",

@@ -287,6 +287,10 @@
   {
    "date": "2026-12-30",
    "open": 153
+  },
+  {
+   "date": "2026-12-31",
+   "open": 152
   }
  ],
  "jobs": {
@@ -851,7 +855,7 @@
    "url": "https://jobs.ashbyhq.com/Perplexity/2a5aa5f6-596b-45c3-84db-ac0b96363f93"
   },
   "2be717cb-ad3e-4052-a464-79b107a70406": {
-   "closed_at": null,
+   "closed_at": "2026-12-31T11:36:02+00:00",
    "department": "Marketing & Communications",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",

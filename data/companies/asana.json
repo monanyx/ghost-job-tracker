@@ -287,6 +287,10 @@
   {
    "date": "2026-12-30",
    "open": 117
+  },
+  {
+   "date": "2026-12-31",
+   "open": 116
   }
  ],
  "jobs": {
@@ -546,7 +550,7 @@
    "url": "https://www.asana.com/jobs/apply/7821582?gh_jid=7821582"
   },
   "7821585": {
-   "closed_at": null,
+   "closed_at": "2026-12-31T11:36:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1026,7 +1030,7 @@
    "url": "https://www.asana.com/jobs/apply/8044789?gh_jid=8044789"
   },
   "8044811": {
-   "closed_at": null,
+   "closed_at": "2026-12-31T11:36:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -2301,7 +2305,7 @@
    "url": "https://www.asana.com/jobs/apply/8293698?gh_jid=8293698"
   },
   "8293752": {
-   "closed_at": null,
+   "closed_at": "2026-12-31T11:36:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-04T04:49:01+00:00",
@@ -2335,14 +2339,14 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-24T10:55:55+00:00",
-   "fp": "sales engineer l3 @ chicago",
+   "fp": "sales engineer @ chicago",
    "location": "Chicago",
    "posted_at": "2026-12-23T19:29:22+00:00",
    "posted_history": [
     "2026-12-23T19:29:22+00:00"
    ],
    "reopened": 0,
-   "title": "Sales Engineer, L3",
+   "title": "Sales Engineer",
    "url": "https://www.asana.com/jobs/apply/8304422?gh_jid=8304422"
   },
   "8304535": {
@@ -3306,7 +3310,7 @@
    "url": "https://www.asana.com/jobs/apply/8439638?gh_jid=8439638"
   },
   "8442315": {
-   "closed_at": null,
+   "closed_at": "2026-12-31T11:36:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-04T04:49:01+00:00",
@@ -3605,6 +3609,21 @@
    "title": "Pricing Strategy Director",
    "url": "https://www.asana.com/jobs/apply/8486848?gh_jid=8486848"
   },
+  "8489532": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-31T11:36:02+00:00",
+   "fp": "enterprise account executive federal @ us dc - remote",
+   "location": "US DC - Remote",
+   "posted_at": "2026-12-30T17:50:19+00:00",
+   "posted_history": [
+    "2026-12-30T17:50:19+00:00"
+   ],
+   "reopened": 0,
+   "title": "Enterprise Account Executive, Federal",
+   "url": "https://www.asana.com/jobs/apply/8489532?gh_jid=8489532"
+  },
   "8496458": {
    "closed_at": null,
    "department": "",
@@ -3619,6 +3638,36 @@
    "reopened": 0,
    "title": "Senior Software Engineer, Product",
    "url": "https://www.asana.com/jobs/apply/8496458?gh_jid=8496458"
+  },
+  "8500812": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-31T11:36:02+00:00",
+   "fp": "mid market account executive sled @ san francisco",
+   "location": "San Francisco",
+   "posted_at": "2026-12-30T17:44:41+00:00",
+   "posted_history": [
+    "2026-12-30T17:44:41+00:00"
+   ],
+   "reopened": 0,
+   "title": "Mid-Market Account Executive, SLED",
+   "url": "https://www.asana.com/jobs/apply/8500812?gh_jid=8500812"
+  },
+  "8502468": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-31T11:36:02+00:00",
+   "fp": "enterprise account executive sled @ san francisco",
+   "location": "San Francisco",
+   "posted_at": "2026-12-30T17:47:32+00:00",
+   "posted_history": [
+    "2026-12-30T17:47:32+00:00"
+   ],
+   "reopened": 0,
+   "title": "Enterprise Account Executive, SLED",
+   "url": "https://www.asana.com/jobs/apply/8502468?gh_jid=8502468"
   },
   "8512417": {
    "closed_at": null,

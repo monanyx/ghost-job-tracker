@@ -287,6 +287,10 @@
   {
    "date": "2026-12-30",
    "open": 67
+  },
+  {
+   "date": "2026-12-31",
+   "open": 66
   }
  ],
  "jobs": {
@@ -3917,7 +3921,7 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/f00cd4ae-3429-43a9-9e78-247ca3e4c404"
   },
   "f090d901-2305-4e72-b09d-32b7e2e0ca49": {
-   "closed_at": null,
+   "closed_at": "2026-12-31T11:36:02+00:00",
    "department": "Revenue",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",

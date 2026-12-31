@@ -287,6 +287,10 @@
   {
    "date": "2026-12-30",
    "open": 28
+  },
+  {
+   "date": "2026-12-31",
+   "open": 28
   }
  ],
  "jobs": {
@@ -861,7 +865,7 @@
    "url": "http://www.squarespace.com/about/careers?gh_jid=8392753"
   },
   "8402025": {
-   "closed_at": null,
+   "closed_at": "2026-12-31T11:36:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-24T14:17:17+00:00",
@@ -1054,6 +1058,21 @@
    "reopened": 0,
    "title": "Senior Software Engineer, Traffic",
    "url": "http://www.squarespace.com/about/careers?gh_jid=8501956"
+  },
+  "8506902": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-31T11:36:02+00:00",
+   "fp": "sr crm strategist @ new york city",
+   "location": "New York City",
+   "posted_at": "2026-12-30T16:11:56+00:00",
+   "posted_history": [
+    "2026-12-30T16:11:56+00:00"
+   ],
+   "reopened": 0,
+   "title": "Sr. CRM Strategist",
+   "url": "http://www.squarespace.com/about/careers?gh_jid=8506902"
   },
   "8506912": {
    "closed_at": null,

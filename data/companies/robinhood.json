@@ -287,6 +287,10 @@
   {
    "date": "2026-12-30",
    "open": 219
+  },
+  {
+   "date": "2026-12-31",
+   "open": 217
   }
  ],
  "jobs": {
@@ -831,7 +835,7 @@
    "url": "https://boards.greenhouse.io/robinhood/jobs/7982640?t=gh_src=&gh_jid=7982640"
   },
   "7982916": {
-   "closed_at": null,
+   "closed_at": "2026-12-31T11:36:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3441,7 +3445,7 @@
    "url": "https://boards.greenhouse.io/robinhood/jobs/8329091?t=gh_src=&gh_jid=8329091"
   },
   "8329280": {
-   "closed_at": null,
+   "closed_at": "2026-12-31T11:36:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-28T10:01:46+00:00",
@@ -4581,7 +4585,7 @@
    "url": "https://boards.greenhouse.io/robinhood/jobs/8421058?t=gh_src=&gh_jid=8421058"
   },
   "8421830": {
-   "closed_at": null,
+   "closed_at": "2026-12-31T11:36:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
@@ -6019,6 +6023,21 @@
    "reopened": 0,
    "title": "Senior Security Engineer, Insider Trust",
    "url": "https://boards.greenhouse.io/robinhood/jobs/8521264?t=gh_src=&gh_jid=8521264"
+  },
+  "8522739": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2026-12-31T11:36:02+00:00",
+   "fp": "customer experience representative trump accounts @ denver, co",
+   "location": "Denver, CO",
+   "posted_at": "2026-12-30T23:26:48+00:00",
+   "posted_history": [
+    "2026-12-30T23:26:48+00:00"
+   ],
+   "reopened": 0,
+   "title": "Customer Experience Representative, Trump Accounts",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8522739?t=gh_src=&gh_jid=8522739"
   }
  }
 }

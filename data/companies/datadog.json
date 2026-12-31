@@ -287,6 +287,10 @@
   {
    "date": "2026-12-30",
    "open": 373
+  },
+  {
+   "date": "2026-12-31",
+   "open": 373
   }
  ],
  "jobs": {
@@ -1251,7 +1255,7 @@
    "url": "https://careers.datadoghq.com/detail/7134079/?gh_jid=7134079"
   },
   "7137624": {
-   "closed_at": "2026-10-24T08:24:32+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-22T08:55:54+00:00",
@@ -1261,7 +1265,7 @@
    "posted_history": [
     "2025-08-06T15:39:29+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Sales Development Representative - Denver",
    "url": "https://careers.datadoghq.com/detail/7137624/?gh_jid=7137624"
   },
@@ -4840,8 +4844,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
-   "fp": "enterprise customer success manager @ chicago, illinois, usa; denver, colorado, usa",
-   "location": "Chicago, Illinois, USA; Denver, Colorado, USA",
+   "fp": "enterprise customer success manager @ chicago, illinois, usa",
+   "location": "Chicago, Illinois, USA",
    "posted_at": "2026-08-25T13:59:06+00:00",
    "posted_history": [
     "2026-08-25T13:59:06+00:00"
@@ -9021,7 +9025,7 @@
    "url": "https://careers.datadoghq.com/detail/8414181/?gh_jid=8414181"
   },
   "8414214": {
-   "closed_at": null,
+   "closed_at": "2026-12-31T11:36:02+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-11T20:08:02+00:00",
@@ -9880,8 +9884,8 @@
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
-   "fp": "enterprise sales engineer benelux @ the netherlands, remote",
-   "location": "The Netherlands, Remote",
+   "fp": "enterprise sales engineer benelux @ amsterdam, the netherlands",
+   "location": "Amsterdam, The Netherlands",
    "posted_at": "2026-12-08T17:19:44+00:00",
    "posted_history": [
     "2026-12-08T17:19:44+00:00"
