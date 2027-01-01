@@ -291,6 +291,10 @@
   {
    "date": "2026-12-31",
    "open": 66
+  },
+  {
+   "date": "2027-01-01",
+   "open": 63
   }
  ],
  "jobs": {
@@ -2512,7 +2516,7 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/974c2288-d49d-4f05-8d74-0feb08445637"
   },
   "98f8ca46-95d1-40ad-8b41-f6d9c6860840": {
-   "closed_at": null,
+   "closed_at": "2027-01-01T11:51:44+00:00",
    "department": "Revenue",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3328,7 +3332,7 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/cdcf48bf-b6cf-41ce-88ee-34674768fb0d"
   },
   "ce3d5a59-fb8c-482b-bc3f-60e44576c5e0": {
-   "closed_at": null,
+   "closed_at": "2027-01-01T11:51:44+00:00",
    "department": "Engineering & Product",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -3593,7 +3597,7 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/e2bc0a9f-15b5-49a1-a796-2dc9b2f5b7ac"
   },
   "e4e0450f-d139-4f8e-b210-2f326a680d90": {
-   "closed_at": null,
+   "closed_at": "2027-01-01T11:51:44+00:00",
    "department": "Engineering & Product",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",

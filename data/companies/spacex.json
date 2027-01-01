@@ -291,6 +291,10 @@
   {
    "date": "2026-12-31",
    "open": 3652
+  },
+  {
+   "date": "2027-01-01",
+   "open": 3652
   }
  ],
  "jobs": {
@@ -12250,7 +12254,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8611181002?gh_jid=8611181002"
   },
   "8611189002": {
-   "closed_at": null,
+   "closed_at": "2027-01-01T11:51:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -18715,7 +18719,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8654586002?gh_jid=8654586002"
   },
   "8654606002": {
-   "closed_at": null,
+   "closed_at": "2027-01-01T11:51:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -20140,7 +20144,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8675226002?gh_jid=8675226002"
   },
   "8675232002": {
-   "closed_at": null,
+   "closed_at": "2027-01-01T11:51:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -22630,7 +22634,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8695194002?gh_jid=8695194002"
   },
   "8695469002": {
-   "closed_at": null,
+   "closed_at": "2027-01-01T11:51:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -24505,7 +24509,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8707392002?gh_jid=8707392002"
   },
   "8708617002": {
-   "closed_at": null,
+   "closed_at": "2027-01-01T11:51:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -29305,7 +29309,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8763491002?gh_jid=8763491002"
   },
   "8763492002": {
-   "closed_at": null,
+   "closed_at": "2027-01-01T11:51:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -30895,7 +30899,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8783966002?gh_jid=8783966002"
   },
   "8784022002": {
-   "closed_at": null,
+   "closed_at": "2027-01-01T11:51:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -31585,7 +31589,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8788058002?gh_jid=8788058002"
   },
   "8788062002": {
-   "closed_at": null,
+   "closed_at": "2027-01-01T11:51:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -41230,7 +41234,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8886427002?gh_jid=8886427002"
   },
   "8886432002": {
-   "closed_at": null,
+   "closed_at": "2027-01-01T11:51:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-21T08:53:29+00:00",
@@ -44110,7 +44114,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8908051002?gh_jid=8908051002"
   },
   "8908183002": {
-   "closed_at": null,
+   "closed_at": "2027-01-01T11:51:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-25T08:43:53+00:00",
@@ -44455,7 +44459,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8910020002?gh_jid=8910020002"
   },
   "8910071002": {
-   "closed_at": null,
+   "closed_at": "2027-01-01T11:51:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-24T08:24:32+00:00",
@@ -45400,7 +45404,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8918371002?gh_jid=8918371002"
   },
   "8918376002": {
-   "closed_at": "2026-12-31T11:36:02+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-28T10:01:46+00:00",
@@ -45410,7 +45414,7 @@
    "posted_history": [
     "2026-10-28T01:07:39+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Tooling Engineer, Starship Components (Materials Engineering)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8918376002?gh_jid=8918376002"
   },
@@ -50905,7 +50909,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8933992002?gh_jid=8933992002"
   },
   "8934043002": {
-   "closed_at": null,
+   "closed_at": "2027-01-01T11:51:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-10T11:47:05+00:00",
@@ -53946,7 +53950,7 @@
     "2026-11-16T19:18:19+00:00"
    ],
    "reopened": 0,
-   "title": "Manufacturing Specialist - 2nd Shift",
+   "title": "Manufacturing Specialist (PCBA) - 2nd Shift",
    "url": "https://boards.greenhouse.io/spacex/jobs/8942962002?gh_jid=8942962002"
   },
   "8943044002": {
@@ -62620,7 +62624,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8960745002?gh_jid=8960745002"
   },
   "8960894002": {
-   "closed_at": null,
+   "closed_at": "2027-01-01T11:51:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-26T13:10:16+00:00",
@@ -64480,7 +64484,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8962701002?gh_jid=8962701002"
   },
   "8962704002": {
-   "closed_at": null,
+   "closed_at": "2027-01-01T11:51:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-01T21:57:44+00:00",
@@ -73030,7 +73034,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8978919002?gh_jid=8978919002"
   },
   "8978930002": {
-   "closed_at": null,
+   "closed_at": "2027-01-01T11:51:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-10T18:56:55+00:00",
@@ -81279,6 +81283,21 @@
    "title": "Credit and Collections Manager, SI Enterprise",
    "url": "https://boards.greenhouse.io/spacex/jobs/8998120002?gh_jid=8998120002"
   },
+  "8998122002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2027-01-01T11:51:44+00:00",
+   "fp": "sr environmental health safety specialist construction safety @ bastrop, tx",
+   "location": "Bastrop, TX",
+   "posted_at": "2026-12-31T16:53:50+00:00",
+   "posted_history": [
+    "2026-12-31T16:53:50+00:00"
+   ],
+   "reopened": 0,
+   "title": "Sr. Environmental Health & Safety Specialist, Construction Safety",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8998122002?gh_jid=8998122002"
+  },
   "8998126002": {
    "closed_at": null,
    "department": "",
@@ -81460,7 +81479,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8998987002?gh_jid=8998987002"
   },
   "8999001002": {
-   "closed_at": null,
+   "closed_at": "2027-01-01T11:51:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-24T10:55:55+00:00",
@@ -81969,6 +81988,21 @@
    "title": "Buyer, Construction (SpaceXSI)",
    "url": "https://boards.greenhouse.io/spacex/jobs/9000933002?gh_jid=9000933002"
   },
+  "9000944002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2027-01-01T11:51:44+00:00",
+   "fp": "sr environmental health safety specialist workplace health @ bastrop, tx",
+   "location": "Bastrop, TX",
+   "posted_at": "2026-12-31T20:34:18+00:00",
+   "posted_history": [
+    "2026-12-31T20:34:18+00:00"
+   ],
+   "reopened": 0,
+   "title": "Sr. Environmental Health & Safety Specialist, Workplace Health",
+   "url": "https://boards.greenhouse.io/spacex/jobs/9000944002?gh_jid=9000944002"
+  },
   "9000948002": {
    "closed_at": null,
    "department": "",
@@ -82374,6 +82408,36 @@
    "title": "Supervisor, Materials Management (Starlink) - Night Shift",
    "url": "https://boards.greenhouse.io/spacex/jobs/9002812002?gh_jid=9002812002"
   },
+  "9002818002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2027-01-01T11:51:44+00:00",
+   "fp": "telecoms infrastructure counsel starlink @ hawthorne, ca",
+   "location": "Hawthorne, CA",
+   "posted_at": "2026-12-31T16:49:23+00:00",
+   "posted_history": [
+    "2026-12-31T16:49:23+00:00"
+   ],
+   "reopened": 0,
+   "title": "Telecoms Infrastructure Counsel, Starlink",
+   "url": "https://boards.greenhouse.io/spacex/jobs/9002818002?gh_jid=9002818002"
+  },
+  "9002833002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2027-01-01T11:51:44+00:00",
+   "fp": "telecoms infrastructure counsel starlink @ washington, dc",
+   "location": "Washington, DC",
+   "posted_at": "2026-12-31T16:49:25+00:00",
+   "posted_history": [
+    "2026-12-31T16:49:25+00:00"
+   ],
+   "reopened": 0,
+   "title": "Telecoms Infrastructure Counsel, Starlink",
+   "url": "https://boards.greenhouse.io/spacex/jobs/9002833002?gh_jid=9002833002"
+  },
   "9002838002": {
    "closed_at": null,
    "department": "",
@@ -82494,6 +82558,21 @@
    "title": "IT Network Infrastructure Technician",
    "url": "https://boards.greenhouse.io/spacex/jobs/9003060002?gh_jid=9003060002"
   },
+  "9003094002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2027-01-01T11:51:44+00:00",
+   "fp": "fluid systems engineer production @ cape canaveral, fl",
+   "location": "Cape Canaveral, FL",
+   "posted_at": "2026-12-31T19:37:05+00:00",
+   "posted_history": [
+    "2026-12-31T19:37:05+00:00"
+   ],
+   "reopened": 0,
+   "title": "Fluid Systems Engineer, Production (Starship)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/9003094002?gh_jid=9003094002"
+  },
   "9003100002": {
    "closed_at": null,
    "department": "",
@@ -82523,6 +82602,21 @@
    "reopened": 0,
    "title": "Supervisor, Transportation & Logistics (Materials Management) - 3rd Shift",
    "url": "https://boards.greenhouse.io/spacex/jobs/9003106002?gh_jid=9003106002"
+  },
+  "9003117002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2027-01-01T11:51:44+00:00",
+   "fp": "hr business partner @ hawthorne, ca",
+   "location": "Hawthorne, CA",
+   "posted_at": "2026-12-31T16:49:11+00:00",
+   "posted_history": [
+    "2026-12-31T16:49:11+00:00"
+   ],
+   "reopened": 0,
+   "title": "HR Business Partner (Corporate)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/9003117002?gh_jid=9003117002"
   },
   "9003545002": {
    "closed_at": null,
@@ -82568,6 +82662,21 @@
    "reopened": 0,
    "title": "Sr. Electric Propulsion Engineer, Mechanical (Starshield)",
    "url": "https://boards.greenhouse.io/spacex/jobs/9003798002?gh_jid=9003798002"
+  },
+  "9003851002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2027-01-01T11:51:44+00:00",
+   "fp": "hardware reliability specialist @ woodinville, wa",
+   "location": "Woodinville, WA",
+   "posted_at": "2026-12-31T18:10:01+00:00",
+   "posted_history": [
+    "2026-12-31T18:10:01+00:00"
+   ],
+   "reopened": 0,
+   "title": "Hardware Reliability Specialist (Starlink Aviation)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/9003851002?gh_jid=9003851002"
   },
   "9003853002": {
    "closed_at": null,
@@ -82629,6 +82738,36 @@
    "title": "Legal Counsel – X (Marketing, Advertising, Creator & Commercial)",
    "url": "https://boards.greenhouse.io/spacex/jobs/9003866002?gh_jid=9003866002"
   },
+  "9003873002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2027-01-01T11:51:44+00:00",
+   "fp": "integration test engineer @ hawthorne, ca",
+   "location": "Hawthorne, CA",
+   "posted_at": "2026-12-31T19:18:04+00:00",
+   "posted_history": [
+    "2026-12-31T19:18:04+00:00"
+   ],
+   "reopened": 0,
+   "title": "Integration & Test Engineer (Composites Test)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/9003873002?gh_jid=9003873002"
+  },
+  "9003938002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2027-01-01T11:51:44+00:00",
+   "fp": "rf characterization engineer @ redmond, wa",
+   "location": "Redmond, WA",
+   "posted_at": "2026-12-31T17:21:20+00:00",
+   "posted_history": [
+    "2026-12-31T17:21:20+00:00"
+   ],
+   "reopened": 0,
+   "title": "RF Characterization Engineer (RFIC Engineering)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/9003938002?gh_jid=9003938002"
+  },
   "9003951002": {
    "closed_at": null,
    "department": "",
@@ -82658,6 +82797,21 @@
    "reopened": 0,
    "title": "Software Engineer, Hardware Test & Automation (Starlink)",
    "url": "https://boards.greenhouse.io/spacex/jobs/9003982002?gh_jid=9003982002"
+  },
+  "9003998002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2027-01-01T11:51:44+00:00",
+   "fp": "supervisor industrial wastewater treatment plant @ cape canaveral, fl",
+   "location": "Cape Canaveral, FL",
+   "posted_at": "2026-12-31T18:54:17+00:00",
+   "posted_history": [
+    "2026-12-31T18:54:17+00:00"
+   ],
+   "reopened": 0,
+   "title": "Supervisor, Industrial Wastewater Treatment Plant (Starship)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/9003998002?gh_jid=9003998002"
   },
   "9004057002": {
    "closed_at": null,
@@ -82719,6 +82873,21 @@
    "title": "Hardware Reliability Engineer (Starlink)",
    "url": "https://boards.greenhouse.io/spacex/jobs/9004098002?gh_jid=9004098002"
   },
+  "9004109002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2027-01-01T11:51:44+00:00",
+   "fp": "data engineer ground network engineering @ redmond, wa",
+   "location": "Redmond, WA",
+   "posted_at": "2026-12-31T23:27:19+00:00",
+   "posted_history": [
+    "2026-12-31T23:27:19+00:00"
+   ],
+   "reopened": 0,
+   "title": "Data Engineer, Ground Network Engineering (Gateway)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/9004109002?gh_jid=9004109002"
+  },
   "9004116002": {
    "closed_at": null,
    "department": "",
@@ -82748,6 +82917,21 @@
    "reopened": 0,
    "title": "Maintenance Technician - Level 4/5",
    "url": "https://boards.greenhouse.io/spacex/jobs/9004134002?gh_jid=9004134002"
+  },
+  "9004144002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2027-01-01T11:51:44+00:00",
+   "fp": "storage reliability engineer @ memphis, tn",
+   "location": "Memphis, TN",
+   "posted_at": "2026-12-31T20:33:55+00:00",
+   "posted_history": [
+    "2026-12-31T20:33:55+00:00"
+   ],
+   "reopened": 0,
+   "title": "Storage Reliability Engineer",
+   "url": "https://boards.greenhouse.io/spacex/jobs/9004144002?gh_jid=9004144002"
   },
   "9004147002": {
    "closed_at": null,
@@ -82883,6 +83067,51 @@
    "reopened": 0,
    "title": "Travel Combo Welder",
    "url": "https://boards.greenhouse.io/spacex/jobs/9004187002?gh_jid=9004187002"
+  },
+  "9004190002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2027-01-01T11:51:44+00:00",
+   "fp": "sr storage reliability engineer @ memphis, tn",
+   "location": "Memphis, TN",
+   "posted_at": "2026-12-31T19:09:22+00:00",
+   "posted_history": [
+    "2026-12-31T19:09:22+00:00"
+   ],
+   "reopened": 0,
+   "title": "Sr. Storage Reliability Engineer",
+   "url": "https://boards.greenhouse.io/spacex/jobs/9004190002?gh_jid=9004190002"
+  },
+  "9004456002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2027-01-01T11:51:44+00:00",
+   "fp": "welding superintendent travel @ cape canaveral, fl",
+   "location": "Cape Canaveral, FL",
+   "posted_at": "2026-12-31T16:23:53+00:00",
+   "posted_history": [
+    "2026-12-31T16:23:53+00:00"
+   ],
+   "reopened": 0,
+   "title": "Welding Superintendent, Travel",
+   "url": "https://boards.greenhouse.io/spacex/jobs/9004456002?gh_jid=9004456002"
+  },
+  "9004527002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2027-01-01T11:51:44+00:00",
+   "fp": "ot network engineer @ bastrop, tx",
+   "location": "Bastrop, TX",
+   "posted_at": "2026-12-31T18:56:14+00:00",
+   "posted_history": [
+    "2026-12-31T18:56:14+00:00"
+   ],
+   "reopened": 0,
+   "title": "OT Network Engineer",
+   "url": "https://boards.greenhouse.io/spacex/jobs/9004527002?gh_jid=9004527002"
   }
  }
 }

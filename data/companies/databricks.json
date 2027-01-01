@@ -291,6 +291,10 @@
   {
    "date": "2026-12-31",
    "open": 684
+  },
+  {
+   "date": "2027-01-01",
+   "open": 683
   }
  ],
  "jobs": {
@@ -5875,7 +5879,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8514430002"
   },
   "8517065002": {
-   "closed_at": null,
+   "closed_at": "2027-01-01T11:51:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -15505,7 +15509,7 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8886517002"
   },
   "8886944002": {
-   "closed_at": null,
+   "closed_at": "2027-01-01T11:51:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -19823,6 +19827,21 @@
    "reopened": 0,
    "title": "Director, Field Engineering – CustomerLake (AMER)",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980004002"
+  },
+  "8980038002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2027-01-01T11:51:44+00:00",
+   "fp": "revenue operations manager @ bellevue, washington; mountain view, california; san francisco, california; seattle, washington",
+   "location": "Bellevue, Washington; Mountain View, California; San Francisco, California; Seattle, Washington",
+   "posted_at": "2026-12-31T18:52:20+00:00",
+   "posted_history": [
+    "2026-12-31T18:52:20+00:00"
+   ],
+   "reopened": 0,
+   "title": "Revenue Operations Manager",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980038002"
   },
   "8980040002": {
    "closed_at": null,

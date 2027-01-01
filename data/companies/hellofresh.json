@@ -291,6 +291,10 @@
   {
    "date": "2026-12-31",
    "open": 326
+  },
+  {
+   "date": "2027-01-01",
+   "open": 323
   }
  ],
  "jobs": {
@@ -1840,7 +1844,7 @@
    "url": "https://careers.hellofresh.com/global/en/job/8093854?gh_jid=8093854"
   },
   "8094451": {
-   "closed_at": null,
+   "closed_at": "2027-01-01T11:51:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -1855,7 +1859,7 @@
    "url": "https://careers.hellofresh.com/global/en/job/8094451?gh_jid=8094451"
   },
   "8094452": {
-   "closed_at": null,
+   "closed_at": "2027-01-01T11:51:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -9295,7 +9299,7 @@
    "url": "https://careers.hellofresh.com/global/en/job/8349839?gh_jid=8349839"
   },
   "8350487": {
-   "closed_at": null,
+   "closed_at": "2027-01-01T11:51:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-11-07T10:41:11+00:00",
@@ -13270,7 +13274,7 @@
    "url": "https://careers.hellofresh.com/global/en/job/8497413?gh_jid=8497413"
   },
   "8497670": {
-   "closed_at": null,
+   "closed_at": "2027-01-01T11:51:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-31T11:36:02+00:00",
@@ -13748,6 +13752,21 @@
    "reopened": 0,
    "title": "Seasonal Forklift Operator",
    "url": "https://careers.hellofresh.com/global/en/job/8522134?gh_jid=8522134"
+  },
+  "8523471": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2027-01-01T11:51:44+00:00",
+   "fp": "seasonal forklift operator @ lake zurich, illinois, united states",
+   "location": "Lake Zurich, Illinois, United States",
+   "posted_at": "2026-12-31T18:45:01+00:00",
+   "posted_history": [
+    "2026-12-31T18:45:01+00:00"
+   ],
+   "reopened": 0,
+   "title": "Seasonal Forklift Operator",
+   "url": "https://careers.hellofresh.com/global/en/job/8523471?gh_jid=8523471"
   }
  }
 }

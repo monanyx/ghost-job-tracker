@@ -291,6 +291,10 @@
   {
    "date": "2026-12-31",
    "open": 243
+  },
+  {
+   "date": "2027-01-01",
+   "open": 242
   }
  ],
  "jobs": {
@@ -8020,7 +8024,7 @@
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8995056002"
   },
   "8995165002": {
-   "closed_at": null,
+   "closed_at": "2027-01-01T11:51:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-23T10:55:15+00:00",

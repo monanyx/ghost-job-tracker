@@ -291,6 +291,10 @@
   {
    "date": "2026-12-31",
    "open": 3000
+  },
+  {
+   "date": "2027-01-01",
+   "open": 3000
   }
  ],
  "jobs": {
@@ -28690,7 +28694,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000153460189"
   },
   "744000153464685": {
-   "closed_at": null,
+   "closed_at": "2027-01-01T11:51:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -116980,7 +116984,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167033099"
   },
   "744000167033129": {
-   "closed_at": null,
+   "closed_at": "2027-01-01T11:51:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-15T23:50:08+00:00",
@@ -124600,7 +124604,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167881219"
   },
   "744000167884520": {
-   "closed_at": null,
+   "closed_at": "2027-01-01T11:51:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-19T09:39:09+00:00",
@@ -124720,7 +124724,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167893865"
   },
   "744000167894365": {
-   "closed_at": null,
+   "closed_at": "2027-01-01T11:51:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-19T09:39:09+00:00",
@@ -125785,7 +125789,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168200450"
   },
   "744000168200619": {
-   "closed_at": null,
+   "closed_at": "2027-01-01T11:51:44+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-21T11:13:10+00:00",
@@ -136823,6 +136827,81 @@
    "reopened": 0,
    "title": "液压系统设计工程师_DCCC",
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169504403"
+  },
+  "744000169518719": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2027-01-01T11:51:44+00:00",
+   "fp": "supply chain engineer divisional logistics em @ changsha, , china",
+   "location": "Changsha, , China",
+   "posted_at": "2026-12-31T12:49:23+00:00",
+   "posted_history": [
+    "2026-12-31T12:49:23+00:00"
+   ],
+   "reopened": 0,
+   "title": "供应链设计工程师（实物流方向）/Supply Chain Engineer Divisional Logistics_EM",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169518719"
+  },
+  "744000169521860": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2027-01-01T11:51:44+00:00",
+   "fp": "supply chain engineer divisional logistics em @ changsha, , china",
+   "location": "Changsha, , China",
+   "posted_at": "2026-12-31T13:54:00+00:00",
+   "posted_history": [
+    "2026-12-31T13:54:00+00:00"
+   ],
+   "reopened": 0,
+   "title": "供应链设计工程师（计划方向）/Supply Chain Engineer Divisional Logistics (planning LOG)_EM",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169521860"
+  },
+  "744000169528029": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2027-01-01T11:51:44+00:00",
+   "fp": "packaging engineer em @ changsha, , china",
+   "location": "Changsha, , China",
+   "posted_at": "2026-12-31T15:00:37+00:00",
+   "posted_history": [
+    "2026-12-31T15:00:37+00:00"
+   ],
+   "reopened": 0,
+   "title": "包装工程师/Packaging Engineer_EM",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169528029"
+  },
+  "744000169529904": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2027-01-01T11:51:44+00:00",
+   "fp": "teamleiter gebiet walldorf mannheim karlsruhe @ walldorf, baden-württemberg, germany",
+   "location": "Walldorf, Baden-Württemberg, Germany",
+   "posted_at": "2026-12-31T15:37:45+00:00",
+   "posted_history": [
+    "2026-12-31T15:37:45+00:00"
+   ],
+   "reopened": 0,
+   "title": "Teamleiter - Gebiet Walldorf/Mannheim/Karlsruhe (w/m/div.)",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169529904"
+  },
+  "744000169531709": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2027-01-01T11:51:44+00:00",
+   "fp": "werkstudent assistenz der teamleitung @ walldorf, , germany",
+   "location": "Walldorf, , Germany",
+   "posted_at": "2026-12-31T15:47:25+00:00",
+   "posted_history": [
+    "2026-12-31T15:47:25+00:00"
+   ],
+   "reopened": 0,
+   "title": "Werkstudent Assistenz der Teamleitung (w/m/div.)",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169531709"
   }
  }
 }
