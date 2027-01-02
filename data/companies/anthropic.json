@@ -295,6 +295,10 @@
   {
    "date": "2027-01-01",
    "open": 736
+  },
+  {
+   "date": "2027-01-02",
+   "open": 737
   }
  ],
  "jobs": {
@@ -16469,7 +16473,7 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505465008"
   },
   "5505693008": {
-   "closed_at": "2026-12-18T10:03:11+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-09T17:22:39+00:00",
@@ -16479,7 +16483,7 @@
    "posted_history": [
     "2026-12-09T03:21:01+00:00"
    ],
-   "reopened": 0,
+   "reopened": 1,
    "title": "Finance & Strategy, GTM AMER Sales",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505693008"
   },

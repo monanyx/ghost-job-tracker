@@ -295,6 +295,10 @@
   {
    "date": "2027-01-01",
    "open": 717
+  },
+  {
+   "date": "2027-01-02",
+   "open": 716
   }
  ],
  "jobs": {
@@ -12674,7 +12678,7 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8275556"
   },
   "8275558": {
-   "closed_at": null,
+   "closed_at": "2027-01-02T10:50:37+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-29T10:25:29+00:00",

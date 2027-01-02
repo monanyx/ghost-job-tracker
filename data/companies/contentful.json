@@ -295,11 +295,15 @@
   {
    "date": "2027-01-01",
    "open": 12
+  },
+  {
+   "date": "2027-01-02",
+   "open": 7
   }
  ],
  "jobs": {
   "8193675": {
-   "closed_at": null,
+   "closed_at": "2027-01-02T10:50:37+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -359,7 +363,7 @@
    "url": "https://job-boards.greenhouse.io/contentful/jobs/8197036"
   },
   "8197219": {
-   "closed_at": null,
+   "closed_at": "2027-01-02T10:50:37+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -749,7 +753,7 @@
    "url": "https://job-boards.greenhouse.io/contentful/jobs/8328259"
   },
   "8330428": {
-   "closed_at": null,
+   "closed_at": "2027-01-02T10:50:37+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-29T10:25:29+00:00",
@@ -764,7 +768,7 @@
    "url": "https://job-boards.greenhouse.io/contentful/jobs/8330428"
   },
   "8330477": {
-   "closed_at": null,
+   "closed_at": "2027-01-02T10:50:37+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-29T10:25:29+00:00",
@@ -779,7 +783,7 @@
    "url": "https://job-boards.greenhouse.io/contentful/jobs/8330477"
   },
   "8330490": {
-   "closed_at": null,
+   "closed_at": "2027-01-02T10:50:37+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-29T10:25:29+00:00",

@@ -295,6 +295,10 @@
   {
    "date": "2027-01-01",
    "open": 3652
+  },
+  {
+   "date": "2027-01-02",
+   "open": 3647
   }
  ],
  "jobs": {
@@ -12059,7 +12063,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8609670002?gh_jid=8609670002"
   },
   "8610224002": {
-   "closed_at": null,
+   "closed_at": "2027-01-02T10:50:37+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -20954,7 +20958,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8682205002?gh_jid=8682205002"
   },
   "8682682002": {
-   "closed_at": null,
+   "closed_at": "2027-01-02T10:50:37+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -22454,7 +22458,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8694710002?gh_jid=8694710002"
   },
   "8694750002": {
-   "closed_at": null,
+   "closed_at": "2027-01-02T10:50:37+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -29594,7 +29598,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8766988002?gh_jid=8766988002"
   },
   "8767245002": {
-   "closed_at": null,
+   "closed_at": "2027-01-02T10:50:37+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -32459,7 +32463,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8804201002?gh_jid=8804201002"
   },
   "8804276002": {
-   "closed_at": null,
+   "closed_at": "2027-01-02T10:50:37+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -74144,7 +74148,7 @@
    "url": "https://boards.greenhouse.io/spacex/jobs/8980343002?gh_jid=8980343002"
   },
   "8980874002": {
-   "closed_at": null,
+   "closed_at": "2027-01-02T10:50:37+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-10T18:56:55+00:00",
@@ -78732,6 +78736,21 @@
    "reopened": 0,
    "title": "Supervisor, Field Sales (Starlink) - East",
    "url": "https://boards.greenhouse.io/spacex/jobs/8990111002?gh_jid=8990111002"
+  },
+  "8990335002": {
+   "closed_at": null,
+   "department": "",
+   "evergreen": false,
+   "first_seen": "2027-01-02T10:50:37+00:00",
+   "fp": "sourcing specialist indirect @ redmond, wa",
+   "location": "Redmond, WA",
+   "posted_at": "2027-01-01T23:38:53+00:00",
+   "posted_history": [
+    "2027-01-01T23:38:53+00:00"
+   ],
+   "reopened": 0,
+   "title": "Sourcing Specialist, Indirect (Starlink)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8990335002?gh_jid=8990335002"
   },
   "8990454002": {
    "closed_at": null,

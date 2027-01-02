@@ -295,6 +295,10 @@
   {
    "date": "2027-01-01",
    "open": 3000
+  },
+  {
+   "date": "2027-01-02",
+   "open": 3000
   }
  ],
  "jobs": {
@@ -28694,7 +28698,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000153460189"
   },
   "744000153464685": {
-   "closed_at": "2027-01-01T11:51:44+00:00",
+   "closed_at": null,
    "department": "",
    "evergreen": false,
    "first_seen": "2026-10-19T21:35:52+00:00",
@@ -28704,7 +28708,7 @@
    "posted_history": [
     "2026-10-05T10:56:06+00:00"
    ],
-   "reopened": 1,
+   "reopened": 2,
    "title": "Praktikum Entwicklung eines TPM-Standards für die Instandhaltung im Halbleiterwerk",
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000153464685"
   },
@@ -119339,7 +119343,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167280240"
   },
   "744000167283219": {
-   "closed_at": null,
+   "closed_at": "2027-01-02T10:50:37+00:00",
    "department": "",
    "evergreen": false,
    "first_seen": "2026-12-15T23:50:08+00:00",
